@@ -7,10 +7,10 @@ sidebar_label: "Imgsave"
 
 ### Format
 
-**imgsave** [file_name](../en/stringexpressions.md)\
-**imgsave** ( [file_name](../en/stringexpressions.md) )\
-**imgsave** [file_name](../en/stringexpressions.md), [image_type](../en/stringexpressions.md)\
-**imgsave** ( [file_name](../en/stringexpressions.md), [image_type](../en/stringexpressions.md) )
+**imgsave** [file_name](./stringexpressions.md)\
+**imgsave** ( [file_name](./stringexpressions.md) )\
+**imgsave** [file_name](./stringexpressions.md), [image_type](./stringexpressions.md)\
+**imgsave** ( [file_name](./stringexpressions.md), [image_type](./stringexpressions.md) )
 
 ### Description
 
@@ -22,9 +22,9 @@ By default the image is saved as a Portable Networks Graphics (PNG) file. You ma
 | Constant      | Value |
 | IMAGETYPE_BMP | “BMP” |
 | IMAGETYPE_JPG | “JPG” |
-| IMAGETYPE_PNG | “BMP” |
+| IMAGETYPE_PNG | “PNG” |
 
-Sometimes images will be saved with “black” filling where the screen was undrawn. This is caused by the [CLG](../en/clg.md) statement setting the background to the color “clear” (transparent). When the image is saved the transparency is changed to black. Change your CLG statement to the following:
+Sometimes images will be saved with “black” filling where the screen was undrawn. This is caused by the [CLG](./clg.md) statement setting the background to the color “clear” (transparent). When the image is saved the transparency is changed to black. Change your CLG statement to the following:
 
     clg white
 
@@ -43,11 +43,11 @@ Sometimes images will be saved with “black” filling where the screen was und
 The file being written is checked. Saving into the program's own folder, or
 below it, happens with no question asked; saving elsewhere on the computer asks
 the user's permission, and the statement fails with `ERROR_PERMISSION` if that
-is refused. See [File and Folder Permissions](../en/filepermissions.md).
+is refused. See [File and Folder Permissions](./filepermissions.md).
 
 ### See Also
 
-[Imgload](../en/imgload.md), [Imgsave](../en/imgsave.md)
+[Imgload](./imgload.md), [Imgsave](./imgsave.md)
 
 ### History
 

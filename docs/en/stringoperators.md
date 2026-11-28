@@ -10,9 +10,9 @@ String operators perform an operation called concatenation. Concatenation is joi
 | String Operators |  |  |  |
 |----|----|----|----|
 | Operator | Name | Example | Comments |
-| ; | Concatenation | a ; b | Always concatenates (converts numbers to strings)<sup>2</sup> |
-| \+ | Concatenation | a + b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](./isnumeric.md)). <sup>2</sup> |
-| & | Concatenation | a & b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](./isnumeric.md)). <sup>3</sup> |
+| ; | Concatenation | a ; b | Always concatenates (converts numbers to strings) |
+| \+ | Concatenation | a + b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](./isnumeric.md)). |
+| & | Concatenation | a & b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](./isnumeric.md)). |
 | \* | Repeat | a \* i | Repeats string a, integer i times. If i \<= 0 an empty string will be returned. |
 
 ### History

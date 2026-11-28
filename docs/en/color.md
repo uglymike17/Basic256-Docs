@@ -32,7 +32,7 @@ If the current pen and brush are both set to CLEAR the pixels or shapes drawn wi
 | Color Constant (Name) | ARGB Values | Integer |  |
 |----|----|----|----|
 | BLACK | 255, 0, 0, 0 | 4278190080 | ![Black](@site/static/img/wiki/color_black.png) |
-| WHITE | 255, 255, 255, 255 | 4294506744 | ![White](@site/static/img/wiki/color_white.png) |
+| WHITE | 255, 255, 255, 255 | 4294967295 | ![White](@site/static/img/wiki/color_white.png) |
 | RED | 255, 255, 0, 0 | 4294901760 | ![red](@site/static/img/wiki/color_red.png) |
 | DARKRED | 255, 128, 0, 0 | 4286578688 | ![darkred](@site/static/img/wiki/color_darkred.png) |
 | GREEN | 255, 0, 255, 0 | 4278255360 | ![green](@site/static/img/wiki/color_green.png) |
@@ -46,7 +46,7 @@ If the current pen and brush are both set to CLEAR the pixels or shapes drawn wi
 | YELLOW | 255, 255, 255, 0 | 4294967040 | ![yellow](@site/static/img/wiki/color_yellow.png) |
 | DARKYELLOW | 255, 128, 128 ,0 | 4286611456 | ![darkyellow](@site/static/img/wiki/color_darkyellow.png) |
 | ORANGE | 255, 255, 102, 0 | 4294927872 | ![orange](@site/static/img/wiki/color_orange.png) |
-| DARKORANGE | 255, 176, 61 ,0 | 4289344256 | ![darkorange](@site/static/img/wiki/color_darkorange.png) |
+| DARKORANGE | 255, 176, 61 ,0 | 4289740032 | ![darkorange](@site/static/img/wiki/color_darkorange.png) |
 | GREY / GRAY | 255, 164, 164 ,164 | 4288980132 | ![grey](@site/static/img/wiki/color_grey.png) |
 | DARKGREY / DARKGRAY | 255, 128, 128 ,128 | 4286611584 | ![darkgrey](@site/static/img/wiki/color_darkgrey.png) |
 | CLEAR | 0, 0, 0, 0 | 0 |  |

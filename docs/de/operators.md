@@ -14,7 +14,7 @@ Arithmetic operators are simply the operations of simple math with integer and f
 | Arithmetic Operators |  |  |  |
 |----|----|----|----|
 | Operator | Name | Example | Comments |
-| \+ | Addition | a + b | Add two numeric values. If both are an integer, then the result will be an integer. If one or both are floating point numbers then the result will be floating point. If one or both values are strings the plus operator will concatenate the strings.<sup>2</sup> |
+| \+ | Addition | a + b | Add two numeric values. If both are an integer, then the result will be an integer. If one or both are floating point numbers then the result will be floating point. If one or both values are strings the plus operator will concatenate the strings. |
 | \- | Subtraction | a - b | Subtract two numeric values. If both were integer and the operation did not overflow then an integer will be returned else a floating point number will be the result. |
 | \* | Multiplication | a \* b | Multiply the two numbers. If both were integer and the operation did not overflow then an integer will be returned else a floating point number will be the result. |
 | / | Division | a / b | Returns a floating point number of times that b goes into a. |
@@ -36,9 +36,9 @@ String operators perform an operation called concatenation. Concatenation is joi
 | String Operators |  |  |  |
 |----|----|----|----|
 | Operator | Name | Example | Comments |
-| ; | Concatenation | a ; b | Always concatenates (converts numbers to strings)<sup>2</sup> |
-| \+ | Concatenation | a + b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](../en/isnumeric.md)). <sup>2</sup> |
-| & | Concatenation | a & b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](../en/isnumeric.md)). <sup>3</sup> |
+| ; | Concatenation | a ; b | Always concatenates (converts numbers to strings) |
+| \+ | Concatenation | a + b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](./isnumeric.md)). |
+| & | Concatenation | a & b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](./isnumeric.md)). |
 | \* | Repeat | a \* i | Repeats string a, integer i times. If i \<= 0 an empty string will be returned. |
 
 ### History
@@ -49,21 +49,21 @@ String operators perform an operation called concatenation. Concatenation is joi
 
 #### Comparison Operators
 
-Comparison operators compare two values and return a [Boolen](../en/booleanconstants.md) (true/false) value. These Operators are most commonly used in statements like [If](../en/if.md), [Case](../en/case.md) and [While](../en/while.md).
+Comparison operators compare two values and return a [Boolean](./booleanconstants.md) (true/false) value. These Operators are most commonly used in statements like [If](./if.md), [Case](./case.md) and [While](./while.md).
 
 | Comparison Operators |  |  |  |
 |----|----|----|----|
 | Operator | Name | Example | Comments |
-| = | Equal | a = b | Returns true of two values are equal |
+| = | Equal | a = b | Returns true if two values are equal |
 | \< | Less Than | a \< b |  |
 | \> | Greater Than | a \> b |  |
 | \<= | Less Than or Equal | a \<= b |  |
-| \>= | Greatet Than or Equal | a \>= b |  |
+| \>= | Greater Than or Equal | a \>= b |  |
 | \<\> | Not Equal | a \<\> b |  |
 
 #### Logical Operators
 
-Logical operators work on Boolean (true/false) values. These values often come as [Boolean Constants](../en/booleanconstants.md) and [Comparison Operators](../en/comparisonoperators.md).
+Logical operators work on Boolean (true/false) values. These values often come as [Boolean Constants](./booleanconstants.md) and [Comparison Operators](./comparisonoperators.md).
 
 | Logical Operators |                               |         |          |
 |-------------------|-------------------------------|---------|----------|
@@ -136,7 +136,7 @@ Most operators work with one or two expressions (integers, floating point number
 | ++ | Increment Suffix | a++ | Return the value of the variable and then increment the variable by one for the next time it is accessed. (may be applied ONLY to numeric variables or array elements) |
 | – | Decrement Prefix | –a | Decrement (subtract one) the variable and return the value after the decrement. (may be applied ONLY to numeric variables or array elements) |
 | – | Decrement Suffix | a– | Return the value of the variable and then decrement the variable by one for the next time it is accessed. (may be applied ONLY to numeric variables or array elements) |
-| [fill](../en/fill.md) | Array Fill | a fill 99 | Fills an array (that was previously [dim](../en/dim.md)ensioned) with a single value (may be a string or numeric expression) |
+| [fill](./fill.md) | Array Fill | a fill 99 | Fills an array (that was previously [dim](./dim.md)ensioned) with a single value (may be a string or numeric expression) |
 
 #### Bitwise Operators
 
@@ -145,8 +145,8 @@ Bitwise operators only work with long integer values (since 1.99.99.19) in the r
 | Bitwise Operators |  |  |  |
 |----|----|----|----|
 | Operator | Name | Example | Comments |
-| ~ | Bitwide Negation | ~a |  |
-| & | Bitwise Conjunction | a & b | If one or both values are strings the ampersand operator will concatenate the strings into a single string.<sup>3</sup> |
+| ~ | Bitwise Negation | ~a |  |
+| & | Bitwise Conjunction | a & b | Returns the bits set in both integer a and integer b. If one or both values are strings the ampersand operator will concatenate the strings into a single string. |
 | \| | Bitwise Disjunction | a \| b | Returns the bits of integer a or integer b. |
 | \<\< | Bitwise Shift Left | a \<\< b | Returns the bits of integer a moved b places to the left. Each place doubles the value. |
 | \>\> | Bitwise Shift Right | a \>\> b | Returns the bits of integer a moved b places to the right. Each place halves the value, discarding the bits shifted off the end. |
@@ -155,17 +155,17 @@ A negative shift count shifts in the opposite direction, so `a << -2` gives the 
 
 #### Vector Operators
 
-Vector operators do the arithmetic of vectors on ordinary [arrays](../en/arrays.md). A vector is just an array of numbers — {x,y} in two dimensions, {x,y,z} in three — and only the number of elements has to agree between the two sides, not the shape.
+Vector operators do the arithmetic of vectors on ordinary [arrays](./arrays.md). A vector is just an array of numbers — {x,y} in two dimensions, {x,y,z} in three — and only the number of elements has to agree between the two sides, not the shape.
 
 | Vector Operators |  |  |  |
 |----|----|----|----|
 | Operator | Name | Example | Comments |
-| [dot](../en/dot.md) | Dot Product | a dot b | Returns a single number: the two vectors multiplied element by element and added up. It is zero exactly when they are at right angles. |
-| [cross](../en/cross.md) | Cross Product | a cross b | With three elements each, returns the vector at right angles to both. With two elements each, returns the single number that says which way round they turn. |
-| [norm](../en/norm.md) | Vector Length | norm(v) | Returns the length of the vector. Always a decimal number. |
-| [unit](../en/unit.md) | Unit Vector | unit(v) | Returns the same vector scaled to length one — a direction with the distance taken out of it. |
+| [dot](./dot.md) | Dot Product | a dot b | Returns a single number: the two vectors multiplied element by element and added up. It is zero exactly when they are at right angles. |
+| [cross](./cross.md) | Cross Product | a cross b | With three elements each, returns the vector at right angles to both. With two elements each, returns the single number that says which way round they turn. |
+| [norm](./norm.md) | Vector Length | norm(v) | Returns the length of the vector. Always a decimal number. |
+| [unit](./unit.md) | Unit Vector | unit(v) | Returns the same vector scaled to length one — a direction with the distance taken out of it. |
 
-Whole numbers in give a whole number out for **dot** and **cross**, as they do for **a \* b**. See [Vector Operators](../en/vectoroperators.md) for the fuller picture.
+Whole numbers in give a whole number out for **dot** and **cross**, as they do for **a \* b**. See [Vector Operators](./vectoroperators.md) for the fuller picture.
 
 ### History
 
@@ -199,11 +199,11 @@ The concatenation operator `;` binds more loosely than every other operator, so 
 
 #### Links to Separate Pages
 
-- [Arithmetic Operators](../en/arithmeticoperators.md)
-- [String Operators](../en/stringoperators.md)
-- [Comparison Operators](../en/comparisonoperators.md)
-- [Boolean (Logical) Operators](../en/logicaloperators.md)
-- [Variable Operators](../en/variableoperators.md)
-- [Bitwise Operators](../en/bitwiseoperators.md)
-- [Vector Operators](../en/vectoroperators.md)
-- [Order Of Operations](../en/orderofoperators.md)
+- [Arithmetic Operators](./arithmeticoperators.md)
+- [String Operators](./stringoperators.md)
+- [Comparison Operators](./comparisonoperators.md)
+- [Boolean (Logical) Operators](./logicaloperators.md)
+- [Variable Operators](./variableoperators.md)
+- [Bitwise Operators](./bitwiseoperators.md)
+- [Vector Operators](./vectoroperators.md)
+- [Order Of Operations](./orderofoperators.md)

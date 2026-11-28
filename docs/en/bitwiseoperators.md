@@ -10,8 +10,8 @@ Bitwise operators only work with long integer values (since 1.99.99.19) in the r
 | Bitwise Operators |  |  |  |
 |----|----|----|----|
 | Operator | Name | Example | Comments |
-| ~ | Bitwide Negation | ~a |  |
-| & | Bitwise Conjunction | a & b | If one or both values are strings the ampersand operator will concatenate the strings into a single string.<sup>3</sup> |
+| ~ | Bitwise Negation | ~a |  |
+| & | Bitwise Conjunction | a & b | Returns the bits set in both integer a and integer b. If one or both values are strings the ampersand operator will concatenate the strings into a single string. |
 | \| | Bitwise Disjunction | a \| b | Returns the bits of integer a or integer b. |
 | \<\< | Bitwise Shift Left | a \<\< b | Returns the bits of integer a moved b places to the left. Each place doubles the value. |
 | \>\> | Bitwise Shift Right | a \>\> b | Returns the bits of integer a moved b places to the right. Each place halves the value, discarding the bits shifted off the end. |

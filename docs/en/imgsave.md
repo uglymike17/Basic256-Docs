@@ -22,7 +22,7 @@ By default the image is saved as a Portable Networks Graphics (PNG) file. You ma
 | Constant      | Value |
 | IMAGETYPE_BMP | “BMP” |
 | IMAGETYPE_JPG | “JPG” |
-| IMAGETYPE_PNG | “BMP” |
+| IMAGETYPE_PNG | “PNG” |
 
 Sometimes images will be saved with “black” filling where the screen was undrawn. This is caused by the [CLG](./clg.md) statement setting the background to the color “clear” (transparent). When the image is saved the transparency is changed to black. Change your CLG statement to the following:
 

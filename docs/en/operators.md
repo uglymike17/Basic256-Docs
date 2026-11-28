@@ -14,7 +14,7 @@ Arithmetic operators are simply the operations of simple math with integer and f
 | Arithmetic Operators |  |  |  |
 |----|----|----|----|
 | Operator | Name | Example | Comments |
-| \+ | Addition | a + b | Add two numeric values. If both are an integer, then the result will be an integer. If one or both are floating point numbers then the result will be floating point. If one or both values are strings the plus operator will concatenate the strings.<sup>2</sup> |
+| \+ | Addition | a + b | Add two numeric values. If both are an integer, then the result will be an integer. If one or both are floating point numbers then the result will be floating point. If one or both values are strings the plus operator will concatenate the strings. |
 | \- | Subtraction | a - b | Subtract two numeric values. If both were integer and the operation did not overflow then an integer will be returned else a floating point number will be the result. |
 | \* | Multiplication | a \* b | Multiply the two numbers. If both were integer and the operation did not overflow then an integer will be returned else a floating point number will be the result. |
 | / | Division | a / b | Returns a floating point number of times that b goes into a. |
@@ -36,9 +36,9 @@ String operators perform an operation called concatenation. Concatenation is joi
 | String Operators |  |  |  |
 |----|----|----|----|
 | Operator | Name | Example | Comments |
-| ; | Concatenation | a ; b | Always concatenates (converts numbers to strings)<sup>2</sup> |
-| \+ | Concatenation | a + b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](./isnumeric.md)). <sup>2</sup> |
-| & | Concatenation | a & b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](./isnumeric.md)). <sup>3</sup> |
+| ; | Concatenation | a ; b | Always concatenates (converts numbers to strings) |
+| \+ | Concatenation | a + b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](./isnumeric.md)). |
+| & | Concatenation | a & b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](./isnumeric.md)). |
 | \* | Repeat | a \* i | Repeats string a, integer i times. If i \<= 0 an empty string will be returned. |
 
 ### History
@@ -49,16 +49,16 @@ String operators perform an operation called concatenation. Concatenation is joi
 
 #### Comparison Operators
 
-Comparison operators compare two values and return a [Boolen](./booleanconstants.md) (true/false) value. These Operators are most commonly used in statements like [If](./if.md), [Case](./case.md) and [While](./while.md).
+Comparison operators compare two values and return a [Boolean](./booleanconstants.md) (true/false) value. These Operators are most commonly used in statements like [If](./if.md), [Case](./case.md) and [While](./while.md).
 
 | Comparison Operators |  |  |  |
 |----|----|----|----|
 | Operator | Name | Example | Comments |
-| = | Equal | a = b | Returns true of two values are equal |
+| = | Equal | a = b | Returns true if two values are equal |
 | \< | Less Than | a \< b |  |
 | \> | Greater Than | a \> b |  |
 | \<= | Less Than or Equal | a \<= b |  |
-| \>= | Greatet Than or Equal | a \>= b |  |
+| \>= | Greater Than or Equal | a \>= b |  |
 | \<\> | Not Equal | a \<\> b |  |
 
 #### Logical Operators
@@ -145,8 +145,8 @@ Bitwise operators only work with long integer values (since 1.99.99.19) in the r
 | Bitwise Operators |  |  |  |
 |----|----|----|----|
 | Operator | Name | Example | Comments |
-| ~ | Bitwide Negation | ~a |  |
-| & | Bitwise Conjunction | a & b | If one or both values are strings the ampersand operator will concatenate the strings into a single string.<sup>3</sup> |
+| ~ | Bitwise Negation | ~a |  |
+| & | Bitwise Conjunction | a & b | Returns the bits set in both integer a and integer b. If one or both values are strings the ampersand operator will concatenate the strings into a single string. |
 | \| | Bitwise Disjunction | a \| b | Returns the bits of integer a or integer b. |
 | \<\< | Bitwise Shift Left | a \<\< b | Returns the bits of integer a moved b places to the left. Each place doubles the value. |
 | \>\> | Bitwise Shift Right | a \>\> b | Returns the bits of integer a moved b places to the right. Each place halves the value, discarding the bits shifted off the end. |
