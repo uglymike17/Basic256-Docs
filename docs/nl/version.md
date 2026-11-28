@@ -3,34 +3,34 @@ title: "Version"
 sidebar_label: "Version"
 ---
 
-## Version (Function)
+## Version (Functie)
 
-### Format
+### Formaat
 
 **version**\
 **version** ( )\
-returns [integer_expression](../en/integerexpressions.md)
+geeft [gehele_uitdrukking](./integerexpressions.md) terug
 
-### Description
+### Beschrijving
 
-Returns an integer number representing the version number of the BASIC-256 environment currently running.
+Geeft een geheel getal terug dat het versienummer voorstelt van de BASIC-256 die nu draait.
 
-The number encodes the four-part version as `major * 1000000 + minor * 10000 + patch * 100 + sub`, so BASIC-256 2.1.0.0 returns 2010000.
+Het getal bevat de vier delen van de versie als `major * 1000000 + minor * 10000 + patch * 100 + sub`; BASIC-256 2.1.0.0 geeft dus 2010000.
 
-### Example
+### Voorbeeld
 
-    print "You are using version " + version()
+    print "Je gebruikt versie " + version()
 
-Will display something like
+Toont iets als
 
     You are using version 2010000
 
-### See Also
+### Zie ook
 
-[EditVisible](../en/editvisible.md), [GraphToolBarVisible](../en/graphtoolbarvisible.md), [GraphVisible](../en/graphvisible.md), [Include](../en/include.md),[MainToolbarVisible](../en/maintoolbarvisible.md), [Maximize](../en/maximize.md), [OutputToolBarVisible](../en/outputtoolbarvisible.md), [OutputVisible](../en/outputvisible.md), [RegexMinimal](../en/regexminimal.md), [Ostype](../en/ostype.md), [System](../en/system.md), [Version](../en/version.md)
+[EditVisible](./editvisible.md), [GraphToolBarVisible](./graphtoolbarvisible.md), [GraphVisible](./graphvisible.md), [Include](./include.md),[MainToolbarVisible](./maintoolbarvisible.md), [Maximize](./maximize.md), [OutputToolBarVisible](./outputtoolbarvisible.md), [OutputVisible](./outputvisible.md), [RegexMinimal](./regexminimal.md), [Ostype](./ostype.md), [System](./system.md), [Version](./version.md)
 
-### History
+### Geschiedenis
 
-|          |                |
-|----------|----------------|
-| 0.9.9.32 | New To Version |
+|          |                      |
+|----------|----------------------|
+| 0.9.9.32 | Nieuw in deze versie |

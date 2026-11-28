@@ -3,24 +3,23 @@ title: "Freedbset"
 sidebar_label: "Freedbset"
 ---
 
-## FreeDBSet (Function)
+## FreeDBSet (Functie)
 
-### Format
+### Formaat
 
-**freedbset** ( [database_number](../en/integerexpressions.md) )
+**freedbset** ( [database_number](./integerexpressions.md) )
 
-returns [integer_expression](../en/integerexpressions.md)
+geeft [gehele_uitdrukking](./integerexpressions.md) terug
 
-### Description
+### Beschrijving
 
-BASIC256 allows for multiple databases with multiple result sets to be opened at a single time. The **freedbset** function returns a free [database_recordset_number](../en/integerexpressions.md) for an open database connection that you can use in your next [DBOpenSet](../en/dbopenset.md) statement. Once a database set is closed, **freedbset** will return that file number to the list of available database set numbers and may reissue that number.
+Met BASIC256 kan je meerdere databases met meerdere resultatensets tegelijk openen. De functie **freedbset** geeft voor een open databaseverbinding een vrij [resultatenset_nummer](./integerexpressions.md) terug dat je bij je volgende [DBOpenSet](./dbopenset.md) kan gebruiken. Zodra een set gesloten is, zet **freedbset** dat nummer terug in de lijst van vrije setnummers en kan het opnieuw uitgeven.
 
-### See Also
+### Zie ook
 
-*(See [en:start](../en/start.md).)*&noheader)
 
-### History
+### Geschiedenis
 
-|          |     |
-|----------|-----|
-| 0.9.9.17 | New |
+|          |       |
+|----------|-------|
+| 0.9.9.17 | Nieuw |

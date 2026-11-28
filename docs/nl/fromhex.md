@@ -3,34 +3,34 @@ title: "Fromhex"
 sidebar_label: "Fromhex"
 ---
 
-## FromHex (Function)
+## FromHex (Functie)
 
-### Format
+### Formaat
 
-**fromhex** ( [string_expression](../en/stringexpressions.md) )
+**fromhex** ( [tekst_uitdrukking](./stringexpressions.md) )
 
-returns [integer_expression](../en/integerexpressions.md)
+geeft [gehele_uitdrukking](./integerexpressions.md) terug
 
-### Description
+### Beschrijving
 
-This function returns an integer number represented by the Hexadecimal (base 16) string. Hexadecimal represents 16 different values per digit and the symbols 0-9 and a-f are used.
+Deze functie geeft het gehele getal terug dat door de hexadecimale string (grondtal 16) wordt voorgesteld. Hexadecimaal kent 16 verschillende waarden per cijfer: daarvoor gebruik je de tekens 0-9 en a-f.
 
-### Example
+### Voorbeeld
 
     print fromhex("10")
     print fromhex("ff")
 
-displays\
+toont\
 
     16
     255
 
-### See Also
+### Zie ook
 
-[FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md),[ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md)
+[FromBinary](./frombinary.md), [FromHex](./fromhex.md), [FromOctal](./fromoctal.md), [FromRadix](./fromradix.md),[ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToOctal](./tooctal.md), [ToRadix](./toradix.md)
 
-### History
+### Geschiedenis
 
-|          |                |
-|----------|----------------|
-| 0.9.9.45 | New To Version |
+|          |                      |
+|----------|----------------------|
+| 0.9.9.45 | Nieuw in deze versie |

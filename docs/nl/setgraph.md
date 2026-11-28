@@ -3,38 +3,38 @@ title: "SetGraph"
 sidebar_label: "SetGraph"
 ---
 
-## SetGraph (Statement)
+## SetGraph (Opdracht)
 
-### Format
+### Formaat
 
-**setgraph** [internal_image_identifier](../en/stringexpressions.md)\
-**setgraph** ( [internal_image_identifier](../en/stringexpressions.md) )\
+**setgraph** [internal_image_identifier](./stringexpressions.md)\
+**setgraph** ( [internal_image_identifier](./stringexpressions.md) )\
 **setgraph**\
 **setgraph** ( )
 
-### Description
+### Beschrijving
 
-Redirects all graphics output to an image held in memory, or sends it back to the graphics output window.
+Stuurt alle grafische uitvoer naar een afbeelding in het geheugen, of weer terug naar het grafische venster.
 
-Given an identifier returned by [ImageNew](../en/imagenew.md), [ImageLoad](../en/imageload.md), or [ImageCopy](../en/imagecopy.md), every drawing statement that follows — [Plot](../en/plot.md), [Line](../en/line.md), [Rect](../en/rect.md), [Circle](../en/circle.md), [Ellipse](../en/ellipse.md), [Arc](../en/arc.md), [Chord](../en/chord.md), [Pie](../en/pie.md), [Poly](../en/poly.md), [Text](../en/text.md), [Stamp](../en/stamp.md), [ImageDraw](../en/imagedraw.md), and so on — paints onto that image instead of onto the screen.
+Geef je een id mee dat [ImageNew](./imagenew.md), [ImageLoad](./imageload.md) of [ImageCopy](./imagecopy.md) teruggaf, dan tekent elke tekenopdracht die volgt — [Plot](./plot.md), [Line](./line.md), [Rect](./rect.md), [Circle](./circle.md), [Ellipse](./ellipse.md), [Arc](./arc.md), [Chord](./chord.md), [Pie](./pie.md), [Poly](./poly.md), [Text](./text.md), [Stamp](./stamp.md), [ImageDraw](./imagedraw.md) enzovoort — op die afbeelding in plaats van op het scherm.
 
-Used with no argument, or with an empty string, drawing returns to the graphics output window.
+Zonder argument, of met een lege string, wordt er weer in het grafische venster getekend.
 
-While drawing is redirected to an image:
+Zolang er in een afbeelding getekend wordt:
 
-- [GraphWidth](../en/graphwidth.md) and [GraphHeight](../en/graphheight.md) return the size of the image, not the size of the graphics window.
-- [Clg](../en/clg.md) clears the image.
-- [Pixel](../en/pixel.md) reads from the image, and [ImgSave](../en/imgsave.md) saves the image.
-- [GetSlice](../en/getslice.md) and [SpriteDim](../en/spritedim.md) take their pixels from the image.
-- [Refresh](../en/refresh.md) and [FastGraphics](../en/fastgraphics.md) have no effect, since nothing is being drawn on the screen.
+- geven [GraphWidth](./graphwidth.md) en [GraphHeight](./graphheight.md) de grootte van de afbeelding terug, niet die van het grafische venster.
+- wist [Clg](./clg.md) de afbeelding.
+- leest [Pixel](./pixel.md) uit de afbeelding, en bewaart [ImgSave](./imgsave.md) de afbeelding.
+- halen [GetSlice](./getslice.md) en [SpriteDim](./spritedim.md) hun pixels uit de afbeelding.
+- doen [Refresh](./refresh.md) en [FastGraphics](./fastgraphics.md) niets, want er wordt niets op het scherm getekend.
 
-[Unload](../en/unload.md)ing the image that is currently being drawn on returns drawing to the graphics output window automatically.
+Geef je de afbeelding waarin nu getekend wordt vrij met [Unload](./unload.md), dan wordt er vanzelf weer in het grafische venster getekend.
 
-### Errors
+### Fouten
 
-If the value is an image identifier but no such image is loaded, ERROR_IMAGERESOURCE is raised and drawing returns to the graphics output window. If the value is not an image identifier at all, ERROR_INVALIDRESOURCE is raised and the current drawing target is left unchanged. See [Error Codes](../en/errorcodes.md).
+Is de waarde een id van een afbeelding, maar is er geen afbeelding met dat id geladen, dan krijg je de fout ERROR_IMAGERESOURCE en wordt er weer in het grafische venster getekend. Is de waarde helemaal geen id van een afbeelding, dan krijg je de fout ERROR_INVALIDRESOURCE en blijft de plaats waar getekend wordt ongewijzigd. Zie [Foutcodes](./errorcodes.md).
 
-### Example
+### Voorbeeld
 
     graphsize 300,300
     clg
@@ -42,28 +42,28 @@ If the value is an image identifier but no such image is loaded, ERROR_IMAGERESO
     color blue
     circle 50,50,50
 
-    # copy the top left corner of the window into memory
+    # kopieer de hoek linksboven van het venster naar het geheugen
     i = imagecopy(0,0,100,100)
 
-    # draw on the copy, not on the screen
+    # teken op de kopie, niet op het scherm
     setgraph i
     color red
     rect 0,0,20,20
 
-    # send drawing back to the screen
+    # stuur het tekenen terug naar het scherm
     setgraph
     color green
     rect 0,150,150,150
 
-    # place the modified copy over the green square
+    # zet de aangepaste kopie over het groene vierkant
     imagedraw i, 0, 150
     refresh
     unload i
 
-### See Also
+### Zie ook
 
-[Clg](../en/clg.md), [GraphHeight](../en/graphheight.md), [GraphWidth](../en/graphwidth.md), [ImageCopy](../en/imagecopy.md), [ImageDraw](../en/imagedraw.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImgSave](../en/imgsave.md), [Pixel](../en/pixel.md), [Unload](../en/unload.md)
+[Clg](./clg.md), [GraphHeight](./graphheight.md), [GraphWidth](./graphwidth.md), [ImageCopy](./imagecopy.md), [ImageDraw](./imagedraw.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImgSave](./imgsave.md), [Pixel](./pixel.md), [Unload](./unload.md)
 
-### Availability
+### Beschikbaarheid
 
-Present in BASIC-256 2.0 alongside the Image\* statements, but not previously documented. Described here from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256) source.
+Bestond al in BASIC-256 2.0, samen met de Image\*-opdrachten, maar was nog niet gedocumenteerd. Hier beschreven aan de hand van de broncode van het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

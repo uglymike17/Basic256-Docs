@@ -3,21 +3,21 @@ title: "SoundSampleRate"
 sidebar_label: "SoundSampleRate"
 ---
 
-## SoundSampleRate (Function)
+## SoundSampleRate (Functie)
 
-### Format
+### Formaat
 
 **soundsamplerate**
 
-returns [integer_expression](../en/integerexpressions.md)
+geeft [gehele_uitdrukking](./integerexpressions.md) terug
 
-### Description
+### Beschrijving
 
-Returns the sample rate, in samples per second (Hz), used by the sound system to generate and play audio. This is the rate at which the raw sample values passed to [SoundLoadRaw](../en/soundloadraw.md) and custom waveforms in [SoundWaveform](../en/soundwaveform.md) are played back — one array element per sample at this rate.
+Geeft de samplefrequentie terug, in samples per seconde (Hz), waarmee het geluidssysteem geluid maakt en afspeelt. Met deze snelheid worden de ruwe samplewaarden van [SoundLoadRaw](./soundloadraw.md) en de eigen golfvormen van [SoundWaveform](./soundwaveform.md) afgespeeld — één element van de tabel per sample.
 
-### Example
+### Voorbeeld
 
-    rem build one second of a 440 Hz sine wave as raw samples
+    rem maak één seconde van een sinusgolf van 440 Hz als ruwe samples
     sr = soundsamplerate
     dim wave(sr)
     for i = 0 to sr - 1
@@ -26,10 +26,10 @@ Returns the sample rate, in samples per second (Hz), used by the sound system to
     tone$ = soundloadraw(wave[])
     sound tone$
 
-### See Also
+### Zie ook
 
-[Sound](../en/sound.md), [SoundLoadRaw](../en/soundloadraw.md), [SoundWaveform](../en/soundwaveform.md)
+[Sound](./sound.md), [SoundLoadRaw](./soundloadraw.md), [SoundWaveform](./soundwaveform.md)
 
-### Availability
+### Beschikbaarheid
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 en later. Gedocumenteerd vanuit het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

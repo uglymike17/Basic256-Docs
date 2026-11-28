@@ -3,6 +3,6 @@ title: "Until"
 sidebar_label: "Until"
 ---
 
-## Until (Statement)
+## Until (Opdracht)
 
-See [Do](../en/do.md)
+Zie [Do](./do.md)

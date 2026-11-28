@@ -3,45 +3,45 @@ title: "Maximize"
 sidebar_label: "Maximize"
 ---
 
-## Maximize (Statement)
+## Maximize (Opdracht)
 
-### Format
+### Formaat
 
-**maximize** ( [boolean_expression](../en/booleanexpressions.md) )\
-**maximize** [boolean_expression](../en/booleanexpressions.md)
+**maximize** ( [booleaanse_uitdrukking](./booleanexpressions.md) )\
+**maximize** [booleaanse_uitdrukking](./booleanexpressions.md)
 
-### Description
+### Beschrijving
 
-Maximizes or restores the main BASIC-256 window — the one that holds the Edit, Text Output and Graphics Output windows — from inside a program.
+Maakt het hoofdvenster van BASIC-256 — het venster met de editor, het Tekst Venster en het Grafisch Venster — vanuit een programma zo groot mogelijk, of zet het terug.
 
-**maximize 1** does exactly what the window's own maximize button does, and **maximize 0** does what the restore button does, putting the window back to the size and position it had before it was maximized.
+**maximize 1** doet precies wat de knop maximaliseren van het venster doet, en **maximize 0** doet wat de knop herstellen doet: het venster krijgt weer de grootte en de plaats die het had voordat het gemaximaliseerd werd.
 
-The windows inside share the extra room the same way they do when you maximize by hand: the Edit window keeps at most two thirds of the width and the Graphics and Text Output windows share the rest.
+De vensters binnenin verdelen de extra ruimte op dezelfde manier als wanneer je zelf maximaliseert: de editor krijgt hoogstens twee derde van de breedte, en het Grafisch Venster en het Tekst Venster delen de rest.
 
-Because this is the ordinary window state and not a setting of its own, it is remembered with the rest of the window geometry when BASIC-256 closes, just as it is when you press those buttons yourself. A program that maximizes the window therefore leaves it maximized the next time BASIC-256 starts. Add a **maximize 0** at the end of the program if that is not what you want.
+Omdat dit de gewone toestand van het venster is en geen aparte instelling, wordt ze samen met de rest van de vensterafmetingen onthouden als BASIC-256 afsluit, net zoals wanneer je zelf op die knoppen drukt. Een programma dat het venster maximaliseert, laat het dus ook gemaximaliseerd achter voor de volgende keer dat BASIC-256 start. Zet een **maximize 0** aan het einde van je programma als je dat niet wilt.
 
-Unlike [EditVisible](../en/editvisible.md), [GraphVisible](../en/graphvisible.md) and [OutputVisible](../en/outputvisible.md), which show and hide the panes inside the main window, **maximize** changes the main window itself. The two can be combined — hide the panes you do not need, then maximize what is left.
+Anders dan [EditVisible](./editvisible.md), [GraphVisible](./graphvisible.md) en [OutputVisible](./outputvisible.md), die de deelvensters binnen het hoofdvenster tonen en verbergen, verandert **maximize** het hoofdvenster zelf. Je kan ze samen gebruiken — verberg de deelvensters die je niet nodig hebt, en maximaliseer dan wat overblijft.
 
-Two cases where the statement does nothing:
+In twee gevallen doet de opdracht niets:
 
-- A program started with the **-f** (**--full**) [command line option](../en/commandline.md) is resized to fill the available screen without ever being maximized, so **maximize 0** finds nothing to restore there. **maximize 1** still works.
-- A program started with **-s** (**--silent**) has no window on the screen at all, so neither value has anything to act on.
+- Een programma dat gestart werd met de [opdrachtregeloptie](./commandline.md) **-f** (**--full**) wordt vergroot tot het hele scherm zonder ooit gemaximaliseerd te worden, dus **maximize 0** vindt daar niets om te herstellen. **maximize 1** werkt wel.
+- Een programma dat gestart werd met **-s** (**--silent**) heeft helemaal geen venster op het scherm, dus geen van beide waarden kan iets doen.
 
-### Example
+### Voorbeeld
 
-    print "filling the screen"
+    print "het hele scherm vullen"
     editvisible 0
     maximize 1
     pause 2
 
-    print "and back the way it was found"
+    print "en terug zoals het was"
     maximize 0
     editvisible 1
 
-### See Also
+### Zie ook
 
-[Command Line Options](../en/commandline.md), [EditVisible](../en/editvisible.md), [Graphsize](../en/graphsize.md), [GraphToolBarVisible](../en/graphtoolbarvisible.md), [GraphVisible](../en/graphvisible.md), [Include](../en/include.md), [MainToolbarVisible](../en/maintoolbarvisible.md), [Ostype](../en/ostype.md), [OutputToolBarVisible](../en/outputtoolbarvisible.md), [OutputVisible](../en/outputvisible.md), [RegexMinimal](../en/regexminimal.md), [System](../en/system.md), [Version](../en/version.md)
+[Command Line Options](./commandline.md), [EditVisible](./editvisible.md), [Graphsize](./graphsize.md), [GraphToolBarVisible](./graphtoolbarvisible.md), [GraphVisible](./graphvisible.md), [Include](./include.md), [MainToolbarVisible](./maintoolbarvisible.md), [Ostype](./ostype.md), [OutputToolBarVisible](./outputtoolbarvisible.md), [OutputVisible](./outputvisible.md), [RegexMinimal](./regexminimal.md), [System](./system.md), [Version](./version.md)
 
-### New To Version
+### Nieuw in deze versie
 
 2.1.0.0

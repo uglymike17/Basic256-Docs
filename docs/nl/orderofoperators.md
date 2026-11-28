@@ -1,28 +1,28 @@
 ---
-title: "Order of Operations"
-sidebar_label: "Order of Operations"
+title: "Volgorde van de bewerkingen"
+sidebar_label: "Volgorde van de bewerkingen"
 ---
 
-#### Order of Operations
+#### Volgorde van de bewerkingen
 
-Operators are evaluated according to a strict set of rules. These rules are called the “Order of Operations”.
+Operatoren worden uitgerekend volgens strenge regels. Die regels heten de “volgorde van de bewerkingen” (de voorrangsregels).
 
-| Order of Operations |  |  |
-|----|----|----|
-| Level | Operators | Category/Description |
-| 1 | ( ) | Grouping |
-| 2 | ^ | Exponent |
-| 3 | \- ~ | Unary Minus and Bitwise Negation (NOT) |
-| 4 | \* / \\ % mod | Multiplication, Division, Integer Division, and Remainder (Mod) |
-| 5 | \+ - | Addition/Concatenation, and Subtraction |
-| 6 | \<\< \>\> | Bitwise Shift Left and Right |
-| 7 | & \| | Bitwise And and Bitwise Or |
-| 8 | cross | Vector Cross Product |
-| 9 | dot | Vector Dot Product |
-| 10 | \< \<= \> \>= = \<\> | Comparison (Numeric and String) |
-| 11 | NOT | Not |
-| 12 | AND | Logical And |
-| 13 | OR XOR | Logical Or and Logical Exclusive Or |
-| 14 | ; | Concatenation |
+| Volgorde van de bewerkingen |                      |                                                      |
+|-----------------------------|----------------------|------------------------------------------------------|
+| Niveau                      | Operatoren           | Soort/Beschrijving                                   |
+| 1                           | ( )                  | Haakjes                                              |
+| 2                           | ^                    | Machtsverheffing                                     |
+| 3                           | \- ~                 | Min-teken en bitsgewijze negatie (NOT)               |
+| 4                           | \* / \\ % mod        | Vermenigvuldigen, delen, gehele deling en rest (Mod) |
+| 5                           | \+ -                 | Optellen/aaneenschakelen en aftrekken                |
+| 6                           | \<\< \>\>            | Bits naar links en naar rechts schuiven              |
+| 7                           | & \|                 | Bitsgewijze En en bitsgewijze Of                     |
+| 8                           | cross                | Uitwendig product van vectoren                       |
+| 9                           | dot                  | Inwendig product van vectoren                        |
+| 10                          | \< \<= \> \>= = \<\> | Vergelijken (getallen en strings)                    |
+| 11                          | NOT                  | Logische Niet                                        |
+| 12                          | AND                  | Logische En                                          |
+| 13                          | OR XOR               | Logische Of en logische exclusieve Of                |
+| 14                          | ;                    | Aaneenschakelen                                      |
 
-The concatenation operator `;` binds more loosely than every other operator, so `a ; b or c` is evaluated as `a ; (b or c)`. Use parentheses when you mean `(a ; b) or c`.
+De operator `;` om aan elkaar te plakken heeft de laagste voorrang van allemaal, dus `a ; b or c` wordt uitgerekend als `a ; (b or c)`. Gebruik haakjes als je `(a ; b) or c` bedoelt.

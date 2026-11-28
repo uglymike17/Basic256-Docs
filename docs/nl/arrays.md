@@ -31,7 +31,7 @@ Arrays kunnen dus ook in 2 dimensies bestaan. Dan kna je naar een element verwij
 Array wordt op de volgende manier gedefinieerd.
 
 - dim numericvariable ( integer )
-- dim stringvariable\$ ( [Dim](../en/dim.md)integer )
+- dim stringvariable\$ ( [Dim](./dim.md)integer )
 - dim numericvariable ( rows , columns )
 - dim stringvariable\$ ( rows , columns )
 

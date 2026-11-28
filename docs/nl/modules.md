@@ -5,60 +5,60 @@ sidebar_label: "Modules"
 
 ## Modules
 
-A **module** is an ordinary BASIC-256 source file (`.kbs`) containing functions and subroutines that you pull into a program with the [Include](../en/include.md) statement. Instead of copying the same helper routines into every program, you keep them in one file and include it:
+Een **module** is een gewoon BASIC-256-bronbestand (`.kbs`) met functies en subroutines die je met de opdracht [Include](./include.md) in een programma haalt. In plaats van dezelfde hulproutines in elk programma te kopiëren, bewaar je ze in één bestand en voeg je dat in:
 
     include "math.kbs"
 
-The `include` happens at **compile time** — when you press Run, the module's text is inserted into your program before it executes, exactly as if you had typed it yourself. Everything the module defines (functions, subroutines, and any variables it sets) becomes available to the rest of your program.
+De `include` gebeurt **tijdens het compileren** — als je op Uitvoeren drukt, wordt de tekst van de module in je programma gezet voordat het uitgevoerd wordt, precies alsof je die zelf getypt had. Alles wat de module maakt (functies, subroutines en de variabelen die ze een waarde geeft), kan je daarna in de rest van je programma gebruiken.
 
-### Where modules are found
+### Waar modules gezocht worden
 
-When you write `include "math.kbs"`, BASIC-256 looks for the file in three places, in order:
+Schrijf je `include "math.kbs"`, dan zoekt BASIC-256 het bestand op drie plaatsen, in deze volgorde:
 
-1. The path exactly as written (relative to the program, or an absolute path).
-2. Next to the BASIC-256 program (the executable folder).
-3. The bundled **Modules** folder that ships with BASIC-256.
+1. Het pad precies zoals je het schreef (ten opzichte van het programma, of een absoluut pad).
+2. Naast het programma BASIC-256 zelf (de map met het uitvoerbare bestand).
+3. De map **Modules** die bij BASIC-256 hoort.
 
-Because of the third step, the modules shipped with BASIC-256 — `math.kbs`, `turtle.kbs` and `toolkit.kbs` — can be included by their bare name from any program, wherever that program is saved. Your own module files can be dropped into that folder, or kept beside your program and included with a relative path.
+Door die derde stap kan je de modules die bij BASIC-256 horen — `math.kbs`, `turtle.kbs` en `toolkit.kbs` — gewoon bij hun naam invoegen in elk programma, waar dat programma ook bewaard is. Je eigen modulebestanden kan je in die map zetten, of naast je programma bewaren en invoegen met een relatief pad.
 
-An `include` statement must be alone on its line, and programs may nest includes up to ten levels deep.
+Een opdracht `include` moet alleen op haar regel staan, en includes mogen tot tien niveaus diep in elkaar zitten.
 
-### Why every name has a prefix
+### Waarom elke naam een voorvoegsel heeft
 
-Every function and subroutine in a bundled module starts with two letters and an underscore that name the module it comes from:
+Elke functie en subroutine in een meegeleverde module begint met twee letters en een liggend streepje, die de module noemen waar ze vandaan komt:
 
-| Prefix | Module | Example |
-|--------|--------|---------|
-| `ma_` | `math.kbs` | `ma_clamp(x, 0, 255)` |
-| `tu_` | `turtle.kbs` | `call tu_forward(100)` |
-| `tk_` | `toolkit.kbs` | `call tk_button(10, 10, 80, 24, "OK", 0)` |
+| Voorvoegsel | Module        | Voorbeeld                                 |
+|-------------|---------------|-------------------------------------------|
+| `ma_`       | `math.kbs`    | `ma_clamp(x, 0, 255)`                     |
+| `tu_`       | `turtle.kbs`  | `call tu_forward(100)`                    |
+| `tk_`       | `toolkit.kbs` | `call tk_button(10, 10, 80, 24, "OK", 0)` |
 
-The reason is that an included module has no namespace of its own. Its text is pasted into your program, so its routines and yours all live in **one shared list of names** — and in BASIC-256 that list holds your variables too, since a function and a variable cannot share a name. Without a prefix, every routine a module adds takes a name away from you:
+De reden is dat een ingevoegde module geen eigen naamruimte heeft. Haar tekst wordt in je programma geplakt, dus haar routines en de jouwe zitten allemaal in **één gedeelde lijst met namen** — en in BASIC-256 staan je variabelen ook in die lijst, want een functie en een variabele kunnen niet dezelfde naam hebben. Zonder voorvoegsel neemt elke routine die een module toevoegt jou een naam af:
 
-- a program that included a module defining `max` could not write its own `max`, nor use `max` as a variable;
-- two modules that both wanted a `help` or a `reset` routine could never be included in the same program;
-- each new module shipped with BASIC-256 would risk breaking programs that already used one of its names.
+- een programma dat een module met `max` invoegt, kan geen eigen `max` schrijven en `max` ook niet als variabele gebruiken;
+- twee modules die allebei een routine `help` of `reset` willen, zouden nooit in hetzelfde programma kunnen;
+- elke nieuwe module die bij BASIC-256 komt, zou programma's kunnen breken die al een van haar namen gebruikten.
 
-A prefix fixes all three at once. Names such as `ma_max` or `tu_reset` are unlikely to turn up in a program by accident, the modules cannot collide with each other, and new modules can be added later — each with its own two letters — without touching the names of the old ones. It also makes a program easier to read: `ma_lerp` tells you at a glance that the routine is not part of the language, and which `include` it comes from.
+Een voorvoegsel lost die drie problemen in één keer op. Namen als `ma_max` of `tu_reset` kom je niet per ongeluk in een programma tegen, de modules kunnen niet met elkaar botsen, en er kunnen later nieuwe modules bijkomen — elk met hun eigen twee letters — zonder dat de namen van de oude veranderen. Het maakt een programma ook makkelijker te lezen: `ma_lerp` vertelt je in één oogopslag dat de routine geen deel van de taal is, en uit welke `include` ze komt.
 
-If you write modules of your own, follow the same rule: pick a short prefix that no bundled module uses, and put it in front of every routine and every global variable the module defines.
+Schrijf je zelf modules, volg dan dezelfde regel: kies een kort voorvoegsel dat geen enkele meegeleverde module gebruikt, en zet het voor elke routine en elke globale variabele die de module maakt.
 
-### Asking a module what it contains
+### Een module vragen wat erin zit
 
-Each bundled module has a help routine that prints its contents in the [Text Output](../en/textoutputwindow.md) window:
+Elke meegeleverde module heeft een hulproutine die haar inhoud print in het [Tekst Venster](./textoutputwindow.md):
 
     include "math.kbs"
     call ma_help()
 
-| Module | Help routine |
-|--------|--------------|
-| `math.kbs` | `call ma_help()` |
-| `turtle.kbs` | `call tu_help()` |
+| Module        | Hulproutine      |
+|---------------|------------------|
+| `math.kbs`    | `call ma_help()` |
+| `turtle.kbs`  | `call tu_help()` |
 | `toolkit.kbs` | `call tk_help()` |
 
-### The math module
+### De module math
 
-`math.kbs` adds common math helpers that build on the language's own built-ins ([Abs](../en/abs.md), [Atan](../en/atan.md), [Sqr](../en/sqr.md), [Rand](../en/rand.md), and the rest). Including it makes all of its functions available:
+`math.kbs` voegt veelgebruikte rekenhulpjes toe die verder bouwen op de ingebouwde functies van de taal ([Abs](./abs.md), [Atan](./atan.md), [Sqr](./sqr.md), [Rand](./rand.md) en de rest). Als je haar invoegt, kan je al haar functies gebruiken:
 
     include "math.kbs"
 
@@ -67,41 +67,41 @@ Each bundled module has a help routine that prints its contents in the [Text Out
     print ma_randint(1, 6)          # a random dice roll, 1 to 6
     print ma_map(5, 0, 10, 0, 100)  # 50 -- rescale from 0..10 to 0..100
 
-**Array helpers**
+**Hulpjes voor tabellen**
 
-| Function | Purpose |
-|-----------------------------|-----------------------------------------------|
-| `ma_sumarr(a)` | total of every element of array *a* |
-| `ma_avgarr(a)` | arithmetic mean of array *a* |
-| `ma_minarr(a)` | smallest element of array *a* |
-| `ma_maxarr(a)` | largest element of array *a* |
+| Functie        | Doel                                    |
+|----------------|-----------------------------------------|
+| `ma_sumarr(a)` | totaal van alle elementen van tabel *a* |
+| `ma_avgarr(a)` | rekenkundig gemiddelde van tabel *a*    |
+| `ma_minarr(a)` | kleinste element van tabel *a*          |
+| `ma_maxarr(a)` | grootste element van tabel *a*          |
 
-**Scalar helpers**
+**Hulpjes voor losse getallen**
 
-| Function | Purpose |
-|-----------------------------|-----------------------------------------------|
-| `ma_min(a, b)`, `ma_max(a, b)` | smaller / larger of two values |
-| `ma_hypot(a, b)` | length of the hypotenuse, `sqrt(a*a + b*b)` |
-| `ma_dist(x1, y1, x2, y2)` | distance between the points (*x1*, *y1*) and (*x2*, *y2*) |
-| `ma_clamp(x, lo, hi)` | *x* constrained to the range *lo* .. *hi* |
-| `ma_wrap(x, lo, hi)` | *x* wrapped cyclically into *lo* <= *x* < *hi*, e.g. `ma_wrap(angle, 0, 2 * pi)` |
-| `ma_lerp(a, b, t)` | linear interpolation: *a* at *t* = 0, *b* at *t* = 1 |
-| `ma_map(x, a1, a2, b1, b2)` | *x* rescaled from the range *a1* .. *a2* to *b1* .. *b2* |
-| `ma_sign(x)` | -1, 0, or 1 as *x* is negative, zero, or positive |
-| `ma_fmod(a, b)` | floating-point remainder of *a* / *b*; keeps the fraction, has the sign of *a* |
-| `ma_cbrt(x)` | cube root, defined for negative *x* too |
-| `ma_atan2(y, x)` | angle of the point (*x*, *y*) in radians, from just above -pi to pi — note the (*y*, *x*) order |
+| Functie                        | Doel                                                                                               |
+|--------------------------------|----------------------------------------------------------------------------------------------------|
+| `ma_min(a, b)`, `ma_max(a, b)` | kleinste / grootste van twee waarden                                                               |
+| `ma_hypot(a, b)`               | lengte van de schuine zijde, `sqrt(a*a + b*b)`                                                     |
+| `ma_dist(x1, y1, x2, y2)`      | afstand tussen de punten (*x1*, *y1*) en (*x2*, *y2*)                                              |
+| `ma_clamp(x, lo, hi)`          | *x* binnen het bereik *lo* .. *hi* gehouden                                                        |
+| `ma_wrap(x, lo, hi)`           | *x* rondgewikkeld in *lo* <= *x* < *hi*, bijvoorbeeld `ma_wrap(angle, 0, 2 * pi)`                  |
+| `ma_lerp(a, b, t)`             | lineaire interpolatie: *a* bij *t* = 0, *b* bij *t* = 1                                            |
+| `ma_map(x, a1, a2, b1, b2)`    | *x* omgerekend van het bereik *a1* .. *a2* naar *b1* .. *b2*                                       |
+| `ma_sign(x)`                   | -1, 0 of 1, naargelang *x* negatief, nul of positief is                                            |
+| `ma_fmod(a, b)`                | rest van *a* / *b* bij decimale getallen; houdt de breuk en heeft het teken van *a*                |
+| `ma_cbrt(x)`                   | derdemachtswortel, ook voor een negatieve *x*                                                      |
+| `ma_atan2(y, x)`               | hoek van het punt (*x*, *y*) in radialen, van net boven -pi tot pi — let op de volgorde (*y*, *x*) |
 
-**Random numbers**
+**Toevalsgetallen**
 
-| Function | Purpose |
-|-----------------------------|-----------------------------------------------|
-| `ma_randint(lo, hi)` | random integer from *lo* to *hi* inclusive |
-| `ma_gaussian(mean, sd)` | normally distributed random number with the given mean and standard deviation |
+| Functie                 | Doel                                                                                          |
+|-------------------------|-----------------------------------------------------------------------------------------------|
+| `ma_randint(lo, hi)`    | toevallig geheel getal van *lo* tot en met *hi*                                               |
+| `ma_gaussian(mean, sd)` | normaal verdeeld toevalsgetal met het opgegeven gemiddelde en de opgegeven standaardafwijking |
 
-### The turtle module
+### De module turtle
 
-`turtle.kbs` adds a turtle: an imaginary pen steered with instructions like *go forward* and *turn right*, rather than by working out coordinates.
+`turtle.kbs` voegt een schildpad toe: een denkbeeldige pen die je bestuurt met opdrachten als *ga vooruit* en *draai naar rechts*, in plaats van coördinaten uit te rekenen.
 
     include "turtle.kbs"
 
@@ -110,27 +110,27 @@ Each bundled module has a help routine that prints its contents in the [Text Out
        call tu_right(90)
     next n
 
-Its commands all begin with `tu_`. See [Turtle Graphics](../en/turtle.md) for the full list.
+Al haar opdrachten beginnen met `tu_`. Zie [Schildpadgrafiek](./turtle.md) voor de volledige lijst.
 
-### The toolkit module
+### De module toolkit
 
-`toolkit.kbs` draws classic-style user-interface elements on the graphics output — push buttons, checkboxes, radio buttons, sliders, spin boxes, tabs, group boxes, drawing fields and single-line text fields — each with a matching hit-test function that tells your program whether a mouse click landed on it.
+`toolkit.kbs` tekent klassieke elementen van een gebruikersinterface in het grafische venster — drukknoppen, aankruisvakjes, keuzerondjes, schuifbalken, draaivakjes, tabbladen, groepsvakken, tekenvelden en tekstvelden van één regel — elk met een bijpassende functie die je programma vertelt of er met de muis op geklikt werd.
 
     include "toolkit.kbs"
 
     clg rgb(192,192,192)
-    call tk_button(20, 20, 80, 24, "Click me", 0)
+    call tk_button(20, 20, 80, 24, "Klik hier", 0)
 
-Its routines all begin with `tk_`. See [GUI Toolkit](../en/toolkit.md) for the full list and a worked example.
+Al haar routines beginnen met `tk_`. Zie [GUI-toolkit](./toolkit.md) voor de volledige lijst en een uitgewerkt voorbeeld.
 
-### Programs written for 2.3.0
+### Programma's geschreven voor 2.3.0
 
-In BASIC-256 2.3.0 the module routines had no prefix (`clamp`, `hypot`, `randint`) or a one-letter one (`t_forward`, `t_right`). A program written for that version stops with an error on the first old name it calls. To bring it up to date, put `ma_` in front of the math names and change `t_` to `tu_` for the turtle. Two math names changed beyond the prefix: `remap` is now `ma_map`, and `fround` is gone — the built-in [Round](../en/round.md) does the same job, `round(x, 2)`.
+In BASIC-256 2.3.0 hadden de routines van de modules geen voorvoegsel (`clamp`, `hypot`, `randint`) of een van één letter (`t_forward`, `t_right`). Een programma dat voor die versie geschreven is, stopt met een fout bij de eerste oude naam die het aanroept. Om het bij te werken, zet je `ma_` voor de namen uit math en verander je `t_` in `tu_` voor de schildpad. Twee namen uit math zijn meer veranderd dan alleen het voorvoegsel: `remap` heet nu `ma_map`, en `fround` is verdwenen — de ingebouwde functie [Round](./round.md) doet hetzelfde, `round(x, 2)`.
 
-### See Also
+### Zie ook
 
-[Turtle Graphics](../en/turtle.md), [GUI Toolkit](../en/toolkit.md), [Include](../en/include.md), [Function](../en/function.md), [Subroutine](../en/subroutine.md), [Call](../en/call.md), [Global](../en/global.md), [Program Syntax](../en/programsyntax.md)
+[Turtle Graphics](./turtle.md), [GUI Toolkit](./toolkit.md), [Include](./include.md), [Function](./function.md), [Subroutine](./subroutine.md), [Call](./call.md), [Global](./global.md), [Program Syntax](./programsyntax.md)
 
-### Availability
+### Beschikbaarheid
 
-BASIC-256 2.0 and later. The bundled module library is part of the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256). The module prefixes, the help routines and `toolkit.kbs` were added in BASIC-256 2.3.1.
+BASIC-256 2.0 en later. De meegeleverde modulebibliotheek hoort bij het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256). De voorvoegsels van de modules, de hulproutines en `toolkit.kbs` kwamen erbij in BASIC-256 2.3.1.

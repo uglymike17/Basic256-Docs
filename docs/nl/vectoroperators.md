@@ -1,117 +1,117 @@
 ---
-title: "Vector Operators"
-sidebar_label: "Vector Operators"
+title: "Vectoroperatoren"
+sidebar_label: "Vectoroperatoren"
 ---
 
 ## Dot, Cross, Norm, Unit
 
-### Format
+### Formaat
 
-[vectorA](../en/arrays.md) **dot** [vectorB](../en/arrays.md)\
-[vectorA](../en/arrays.md) **cross** [vectorB](../en/arrays.md)\
-**norm** ( [vector](../en/arrays.md) )\
-**unit** ( [vector](../en/arrays.md) )
+[vectorA](./arrays.md) **dot** [vectorB](./arrays.md)\
+[vectorA](./arrays.md) **cross** [vectorB](./arrays.md)\
+**norm** ( [vector](./arrays.md) )\
+**unit** ( [vector](./arrays.md) )
 
-### Description
+### Beschrijving
 
-The vector operators do the arithmetic of vectors on ordinary BASIC-256 [arrays](../en/arrays.md). They are not a new kind of variable — a vector is just an array holding the numbers of the vector, made with [Dim](../en/dim.md) or written out as an [array literal](../en/arrays.md).
+De vectoroperatoren doen het rekenwerk met vectoren op gewone [tabellen](./arrays.md) van BASIC-256. Het is geen nieuwe soort variabele — een vector is gewoon een tabel met de getallen van de vector, gemaakt met [Dim](./dim.md) of uitgeschreven als [tabel-letterwaarde](./arrays.md).
 
     Velocity = {3, 4}          # a two dimensional vector
     Facing = {0, 0, 1}         # a three dimensional one
 
-An array is read as a plain list of its elements, in the order they are stored, so a row, a column, and whatever [Mat Trn](../en/mat.md) hands back all work as vectors. Only the **number** of elements has to agree between the two sides — not the shape.
+Een tabel wordt gelezen als een gewone lijst van haar elementen, in de volgorde waarin ze bewaard zijn, dus een rij, een kolom en wat [Mat Trn](./mat.md) teruggeeft, werken allemaal als vector. Alleen het **aantal** elementen moet aan beide kanten hetzelfde zijn — niet de vorm.
 
-| Operator | Gives | Description |
-|----|----|----|
-| a **dot** b | a number | The dot product. How much the two vectors point the same way. |
-| a **cross** b | a vector, or a number | The cross product. A vector when both sides have three elements; the single turning number when both have two. |
-| **norm**(v) | a number | The length of the vector. |
-| **unit**(v) | a vector | The same vector scaled to length one. |
+| Operator      | Geeft                   | Beschrijving                                                                                                                |
+|---------------|-------------------------|-----------------------------------------------------------------------------------------------------------------------------|
+| a **dot** b   | een getal               | Het inwendig product. Hoeveel de twee vectoren in dezelfde richting wijzen.                                                 |
+| a **cross** b | een vector of een getal | Het uitwendig product. Een vector als beide kanten drie elementen hebben; het ene draaigetal als ze er allebei twee hebben. |
+| **norm**(v)   | een getal               | De lengte van de vector.                                                                                                    |
+| **unit**(v)   | een vector              | Dezelfde vector, geschaald tot lengte één.                                                                                  |
 
-Whole numbers stay whole numbers. The dot product of two vectors of integers is an integer, exactly as **a \* b** is for two single values, and a fraction anywhere makes the answer a fraction. **norm** and **unit** are the exception — a square root is not a whole number except by accident, so their answers are always decimal numbers.
+Gehele getallen blijven gehele getallen. Het inwendig product van twee vectoren met gehele getallen is een geheel getal, precies zoals **a \* b** dat is voor twee losse waarden, en een breuk ergens maakt van het antwoord een breuk. **norm** en **unit** zijn de uitzondering — een vierkantswortel is alleen bij toeval een geheel getal, dus hun antwoorden zijn altijd decimale getallen.
 
 #### Dot
 
-**a dot b** multiplies the two vectors element by element and adds up the results.
+**a dot b** vermenigvuldigt de twee vectoren element per element en telt de resultaten op.
 
     print {1,2,3} dot {4,5,6}
 
-prints
+toont
 
     32
 
-because 1×4 + 2×5 + 3×6 is 32.
+omdat 1×4 + 2×5 + 3×6 gelijk is aan 32.
 
-The dot product is the same whichever way round it is written, and it is zero exactly when the two vectors are at right angles to each other. It is also **norm**(a) × **norm**(b) × the cosine of the angle between them, which is the usual way to get that angle:
+Het inwendig product is hetzelfde, in welke volgorde je het ook schrijft, en het is precies nul als de twee vectoren loodrecht op elkaar staan. Het is ook **norm**(a) × **norm**(b) × de cosinus van de hoek ertussen, en zo vind je meestal die hoek:
 
     cosine = (a dot b) / (norm(a) * norm(b))
     print degrees(acos(cosine))
 
-Both vectors must have the same number of elements. Any number of elements will do — two, three, or a hundred.
+Beide vectoren moeten evenveel elementen hebben. Elk aantal elementen mag — twee, drie of honderd.
 
 #### Cross
 
-**a cross b** in three dimensions gives the vector at right angles to both of them:
+**a cross b** geeft in drie dimensies de vector die loodrecht op allebei staat:
 
     c = {1,2,3} cross {4,5,6}
     print c[0,0]; ","; c[0,1]; ","; c[0,2]
 
-prints
+toont
 
     -3,6,-3
 
-The answer takes the shape of the left hand vector, so a row crossed with anything gives a row and a column gives a column.
+Het antwoord krijgt de vorm van de linkse vector, dus een rij maal om het even wat geeft een rij, en een kolom geeft een kolom.
 
-**a cross b** in two dimensions gives a single number instead of a vector — the number that would be the third element of the three dimensional answer:
+**a cross b** geeft in twee dimensies één getal in plaats van een vector — het getal dat het derde element van het driedimensionale antwoord zou zijn:
 
     print {3,4} cross {5,6}
 
-prints
+toont
 
     -2
 
-The sign of that number says which way round the two vectors turn, which is how a two dimensional program finds a torque, a winding order, or which side of a line a point falls on. It is zero when the two vectors are parallel.
+Het teken van dat getal zegt in welke richting de twee vectoren draaien; zo vindt een tweedimensionaal programma een draaimoment, een draairichting, of aan welke kant van een lijn een punt ligt. Het is nul als de twee vectoren evenwijdig zijn.
 
-A cross product of anything but two or three elements is an error.
+Een uitwendig product van iets anders dan twee of drie elementen geeft een fout.
 
 #### Norm
 
-**norm**(v) is the length of the vector — the square root of the sum of the squares of its elements, which is the same as the square root of **v dot v**.
+**norm**(v) is de lengte van de vector — de vierkantswortel van de som van de kwadraten van de elementen, en dat is hetzelfde als de vierkantswortel van **v dot v**.
 
     print norm({3,4})
 
-prints
+toont
 
     5.0
 
-It works for any number of elements, and the answer is always a decimal number.
+Het werkt voor elk aantal elementen, en het antwoord is altijd een decimaal getal.
 
 #### Unit
 
-**unit**(v) is the same vector scaled to length one, in the shape it came in. It is a direction with the distance taken out of it, which is what a program wants whenever something should move at a set speed however far away its target is.
+**unit**(v) is dezelfde vector, geschaald tot lengte één, in de vorm waarin hij binnenkwam. Het is een richting zonder de afstand, en dat heb je nodig als iets met een vaste snelheid moet bewegen, hoe ver het doel ook is.
 
     u = unit({3,4})
     print u[0,0]; ","; u[0,1]
 
-prints
+toont
 
     0.6,0.8
 
-Every element of the answer is a decimal number. **unit** of a vector with no length — one whose elements are all zero — is an error, because there is no direction to give back.
+Elk element van het antwoord is een decimaal getal. **unit** van een vector zonder lengte — een waarvan alle elementen nul zijn — geeft een fout, want er is geen richting om terug te geven.
 
-#### Order of Operations
+#### Volgorde van de bewerkingen
 
-**cross** binds more tightly than **dot**, and both bind more tightly than a comparison, so the two triple products read the way they are written on paper and a dot product may be compared without brackets:
+**cross** heeft meer voorrang dan **dot**, en allebei hebben ze meer voorrang dan een vergelijking. Zo lezen de twee drievoudige producten zoals ze op papier geschreven worden, en kan je een inwendig product vergelijken zonder haakjes:
 
     a dot b cross c        is    a dot (b cross c)
     a cross b dot c        is    (a cross b) dot c
     if a dot b = 0 then    is    if (a dot b) = 0 then
 
-See [Order of Operations](../en/orderofoperators.md) for where they sit among the rest.
+Zie [Volgorde van de bewerkingen](./orderofoperators.md) voor hun plaats tussen de rest.
 
-### Example
+### Voorbeeld
 
-    # the angle between two vectors, and the direction at right angles to both
+    # de hoek tussen twee vectoren, en de richting loodrecht op allebei
 
     a = {1, 0, 0}
     b = {0, 1, 0}
@@ -121,16 +121,16 @@ See [Order of Operations](../en/orderofoperators.md) for where they sit among th
 
     c = a cross b
     print "a cross b     = "; c[0,0]; ","; c[0,1]; ","; c[0,2]
-    print "at right angles to a  "; (c dot a) = 0
-    print "at right angles to b  "; (c dot b) = 0
+    print "loodrecht op a  "; (c dot a) = 0
+    print "loodrecht op b  "; (c dot b) = 0
 
-    print "length of {3,4,12} = "; norm({3,4,12})
+    print "lengte van {3,4,12} = "; norm({3,4,12})
 
     u = unit({3, 4})
-    print "unit of {3,4} = "; u[0,0]; ","; u[0,1]
-    print "and its length = "; norm(u)
+    print "unit van {3,4} = "; u[0,0]; ","; u[0,1]
+    print "en zijn lengte = "; norm(u)
 
-will print
+toont
 
     a dot b       = 0
     angle         = 90 degrees
@@ -141,28 +141,28 @@ will print
     unit of {3,4} = 0.6,0.8
     and its length = 1.0
 
-### Errors
+### Fouten
 
-All of these may be caught with [Try](../en/try.md) or [OnError](../en/onerror.md).
+Al deze fouten kan je opvangen met [Try](./try.md) of [OnError](./onerror.md).
 
-| Error | Cause |
-|----|----|
-| 136 | An operand is not an array. |
-| 137 | **dot** or **cross** was given two vectors with different numbers of elements. |
-| 138 | **cross** was given vectors of anything but two or three elements. |
-| 139 | An element of the vector has never been given a value. |
-| 140 | **unit** was given a vector of length zero. |
+| Fout | Oorzaak                                                                         |
+|------|---------------------------------------------------------------------------------|
+| 136  | Een operand is geen tabel.                                                      |
+| 137  | **dot** of **cross** kreeg twee vectoren met een verschillend aantal elementen. |
+| 138  | **cross** kreeg vectoren met iets anders dan twee of drie elementen.            |
+| 139  | Een element van de vector heeft nooit een waarde gekregen.                      |
+| 140  | **unit** kreeg een vector met lengte nul.                                       |
 
-### A Longer Example
+### Een langer voorbeeld
 
-The program **Examples/Physics/VectorProducts.kbs**, included with BASIC-256, takes each of the four operators in turn: the angle between two arrows with **dot**, which side of a line a point falls on with the two dimensional **cross**, a ball that chases the mouse at a steady speed with **unit**, and a turning triangle lit by the direction it faces — which is **unit** of the **cross** product of two of its edges, shaded by its **dot** product with the light.
+Het programma **Examples/Physics/VectorProducts.kbs**, dat bij BASIC-256 hoort, behandelt de vier operatoren om de beurt: de hoek tussen twee pijlen met **dot**, aan welke kant van een lijn een punt ligt met de tweedimensionale **cross**, een bal die met een vaste snelheid de muis achternazit met **unit**, en een draaiende driehoek die verlicht wordt volgens de richting waarin hij kijkt — en dat is **unit** van het **cross**-product van twee van zijn zijden, gekleurd door zijn **dot**-product met het licht.
 
-### See Also
+### Zie ook
 
-[Array Lengths](../en/arraylength.md), [Arrays](../en/arrays.md), [Dim](../en/dim.md), [Mat](../en/mat.md), [OnError](../en/onerror.md), [Operators](../en/operators.md), [Order Of Operations](../en/orderofoperators.md), [Sqr](../en/sqr.md), [Try](../en/try.md)
+[Array Lengths](./arraylength.md), [Arrays](./arrays.md), [Dim](./dim.md), [Mat](./mat.md), [OnError](./onerror.md), [Operators](./operators.md), [Order Of Operations](./orderofoperators.md), [Sqr](./sqr.md), [Try](./try.md)
 
-### History
+### Geschiedenis
 
-|         |                |
-|---------|----------------|
-| 2.2     | New To Version |
+|     |                      |
+|-----|----------------------|
+| 2.2 | Nieuw in deze versie |

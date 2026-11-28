@@ -28,7 +28,7 @@ Print "en heb nu na 20 seconden gedaan"
 
 ### Zie ook
 
-[FrameRate](../en/framerate.md), [Msec](../en/msec.md)
+[FrameRate](./framerate.md), [Msec](./msec.md)
 
 ------------------------------------------------------------------------
 

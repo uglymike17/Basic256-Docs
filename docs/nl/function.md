@@ -3,23 +3,23 @@ title: "Function"
 sidebar_label: "Function"
 ---
 
-## Function (Statement)
+## Function (Opdracht)
 
-### Format
+### Formaat
 
-**function** function_name ( [function_variable_list](../en/functionvariablelist.md) )\
-(tab)[statement(s)](../en/programsyntax.md)\
+**function** function_name ( [function_variable_list](./functionvariablelist.md) )\
+(tab)[opdracht(en)](./programsyntax.md)\
 **end function**
 
-### Description
+### Beschrijving
 
-Create a function that will receive zero or more values, process those values and return either a value. Strings, integers, and floating point numbers may be returned by a function and are returned by executing a [Return](../en/return.md) statement with a value ovby assigning the name of the function a value and allowing the *End Function* statement to be executed. All variables used within the function will be local to the function and will not change the values in the calling code.
+Maakt een functie die nul of meer waarden krijgt, die waarden verwerkt en een waarde teruggeeft. Een functie kan strings, gehele getallen en decimale getallen teruggeven. Dat doe je met een opdracht [Return](./return.md) met een waarde, of door de naam van de functie een waarde te geven en de opdracht *End Function* te laten uitvoeren. Alle variabelen die je in de functie gebruikt, zijn lokaal: ze veranderen de waarden in de code die de functie aanroept niet.
 
-Function variables may a list of zero or more, comma separated, variables. Arrays and variables may be passed by reference using the [Ref](../en/ref.md) definition.
+De lijst met variabelen van een functie kan nul of meer variabelen bevatten, gescheiden door komma's. Tabellen en variabelen kan je ook doorgeven als verwijzing, met [Ref](./ref.md).
 
-Functions can be defined anywhere in your program, and can not be defined within another function, [Subroutine](../en/subroutine.md) or control block ([If/Then](../en/if.md), [Do/Until](../en/do.md), …)
+Je kan functies overal in je programma maken, maar niet binnen een andere functie, een [Subroutine](./subroutine.md) of een blok ([If/Then](./if.md), [Do/Until](./do.md), …)
 
-### Example
+### Voorbeeld
 
     print double("Hello")
     print double(9)
@@ -34,19 +34,19 @@ Functions can be defined anywhere in your program, and can not be defined within
        return b * 3
     end function
 
-will display\
+toont\
 
     HelloHello
     18
     9
 
-### See Also
+### Zie ook
 
-[Begin Case / Case / End Case](../en/case.md), [Call](../en/call.md), [Continue Do](../en/continuedo.md), [Continue For](../en/continuefor.md), [Continue While](../en/continuewhile.md), [Do / Until](../en/do.md), [End](../en/end.md), [Exit Do](../en/exitdo.md), [Exit For](../en/exitfor.md), [Exit While](../en/exitwhile.md), [For / Next](../en/for.md), [For Each / Next](../en/foreach.md), [Function](../en/function.md), [Global](../en/global.md), [Goto](../en/goto.md), [Gosub](../en/gosub.md), [If Then](../en/if.md), [Pause](../en/pause.md), [Ref](../en/ref.md), [Rem](../en/rem.md), [Return](../en/return.md), [Subroutine](../en/subroutine.md), [While / End While](../en/while.md)
+[Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
-### History
+### Geschiedenis
 
-|          |                                |
-|----------|--------------------------------|
-| 0.9.9.1  | New To Version                 |
-| 1.99.99. | Removed variable/function type |
+|          |                                       |
+|----------|---------------------------------------|
+| 0.9.9.1  | Nieuw in deze versie                  |
+| 1.99.99. | Type van variabele/functie weggehaald |

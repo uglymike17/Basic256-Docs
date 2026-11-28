@@ -1,14 +1,14 @@
 ---
-title: "Removed Features"
-sidebar_label: "Removed Features"
+title: "Verwijderde functies"
+sidebar_label: "Verwijderde functies"
 ---
 
-## Removed Features and Statements
+## Verwijderde functies en opdrachten
 
-Sometimes during the evolution of a program (and many systems) it becomes apparent that features that were added at one point have become unnecessary or must be radically changed to support the future. This page lists the changes that fall into that category.
+Soms blijkt tijdens de ontwikkeling van een programma (en van veel systemen) dat functies die ooit toegevoegd werden overbodig geworden zijn, of grondig moeten veranderen om de toekomst mogelijk te maken. Op deze pagina staan de wijzigingen van die soort.
 
-| Statements and Features Removed |  |  |
-|----|----|----|
-| Version | Statement(s) | Discussion |
-| 0.9.9.26 | **color** *red*, *blue*, *green* -and- **color** ( *red*, *blue*, *green* ) | This form of the color statement was deprecated and should be replaced with “**color** **rgb** ( *red*, *blue*, *green* ) |
-| 0.9.9.45 | **decimal** *n* | The decimal statement was used to specify the maximum number of decimal digits to show when displaying a floating point number. In the re-write to support the display of very large and really small numbers in scientific notation this feature was removed. |
+| Verwijderde opdrachten en functies |                                                                            |                                                                                                                                                                                                                                                         |
+|------------------------------------|----------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Versie                             | Opdracht(en)                                                               | Toelichting                                                                                                                                                                                                                                             |
+| 0.9.9.26                           | **color** *red*, *blue*, *green* -en- **color** ( *red*, *blue*, *green* ) | Deze vorm van de opdracht color werd afgeschaft; vervang ze door “**color** **rgb** ( *red*, *blue*, *green* )”                                                                                                                                         |
+| 0.9.9.45                           | **decimal** *n*                                                            | Met de opdracht decimal gaf je op hoeveel cijfers na de komma er maximaal getoond werden bij een decimaal getal. Bij het herschrijven om heel grote en heel kleine getallen in wetenschappelijke notatie te kunnen tonen, werd deze functie weggehaald. |

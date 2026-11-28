@@ -1,10 +1,10 @@
 ---
-title: "Function Variable List"
-sidebar_label: "Function Variable List"
+title: "Lijst met variabelen van een functie"
+sidebar_label: "Lijst met variabelen van een functie"
 ---
 
-#### Function and Subroutine Variable List
+#### Lijst met variabelen van een functie of subroutine
 
-When a function or Subroutine is defined a list of variables to “catch” the values being sent from where it is called from. These variables are local, even if they have the same name as other variables (outside the function/subroutine) the outside values will not change.
+Als je een functie of subroutine maakt, geef je haar een lijst met variabelen die de waarden “opvangen” die vanaf de plaats van de aanroep worden meegegeven. Die variabelen zijn lokaal: ook als ze dezelfde naam hebben als andere variabelen (buiten de functie of subroutine), veranderen de waarden daarbuiten niet.
 
-Subroutine variables may a list of zero or more, comma separated, variables. Arrays and variables may be passed by reference using the Ref definition.
+De lijst kan nul of meer variabelen bevatten, gescheiden door komma's. Tabellen en variabelen kan je ook doorgeven als verwijzing, met [Ref](./ref.md).

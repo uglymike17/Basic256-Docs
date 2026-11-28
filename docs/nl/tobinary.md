@@ -3,25 +3,25 @@ title: "Tobinary"
 sidebar_label: "Tobinary"
 ---
 
-## ToBinary (Function)
+## ToBinary (Functie)
 
-### Format
+### Formaat
 
-ToBinary ( [numeric_expression](../en/numericexpressions.md) )
+ToBinary ( [numerieke_uitdrukking](./numericexpressions.md) )
 
-returns [string_expression](../en/stringexpressions.md)
+geeft [tekst_uitdrukking](./stringexpressions.md) terug
 
-### Description
+### Beschrijving
 
-Converts a number to its a string containing a binary value of ones and zeros.
+Zet een getal om naar een string met de binaire waarde, opgebouwd uit enen en nullen.
 
-### Example
+### Voorbeeld
 
     For t = 0 to 10
     print ToBinary(t)
     next t
 
-Results in
+Resultaat:
 
     0
     1
@@ -35,12 +35,12 @@ Results in
     1001
     1010
 
-### See Also
+### Zie ook
 
-[FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md),[ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md)
+[FromBinary](./frombinary.md), [FromHex](./fromhex.md), [FromOctal](./fromoctal.md), [FromRadix](./fromradix.md),[ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToOctal](./tooctal.md), [ToRadix](./toradix.md)
 
-### History
+### Geschiedenis
 
-|          |                |
-|----------|----------------|
-| 0.9.9.45 | New To Version |
+|          |                      |
+|----------|----------------------|
+| 0.9.9.45 | Nieuw in deze versie |

@@ -3,6 +3,6 @@ title: "Else"
 sidebar_label: "Else"
 ---
 
-## Else (Statement)
+## Else (Opdracht)
 
-See [If](../en/if.md)
+Zie [If](./if.md)

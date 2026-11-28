@@ -3,24 +3,24 @@ title: "Penwidth"
 sidebar_label: "Penwidth"
 ---
 
-## PenWidth (Statement)
+## PenWidth (Opdracht)
 
-### Format
+### Formaat
 
-penwidth [width](../en/numericexpressions.md)\
-penwidth( [width](../en/numericexpressions.md) )
+penwidth [breedte](./numericexpressions.md)\
+penwidth( [breedte](./numericexpressions.md) )
 
-### Description
+### Beschrijving
 
-Set the width of the current drawing pen. The pen width is used in the drawing statements to define how wide the line, point, or border of a shape should be. The default width is 1 pixel wide. If no border is desired the width may be set to 0.
+Stelt de breedte van de huidige tekenpen in. De penbreedte bepaalt hoe breed de lijn, het punt of de rand van een figuur getekend wordt. Standaard is de pen 1 pixel breed. Wil je geen rand, dan zet je de breedte op 0.
 
-### See Also
+### Zie ook
 
-[Arc](../en/arc.md), [Chord](../en/chord.md), [Circle](../en/circle.md), [GetPenWidth](../en/getpenwidth.md), [Line](../en/line.md), [PenWidth](../en/penwidth.md), [Pie](../en/pie.md), [Plot](../en/plot.md), [Poly](../en/poly.md), [Rect](../en/rect.md), [Stamp](../en/stamp.md)
+[Arc](./arc.md), [Chord](./chord.md), [Circle](./circle.md), [GetPenWidth](./getpenwidth.md), [Line](./line.md), [PenWidth](./penwidth.md), [Pie](./pie.md), [Plot](./plot.md), [Poly](./poly.md), [Rect](./rect.md), [Stamp](./stamp.md)
 
-### History
+### Geschiedenis
 
-|            |                     |
-|------------|---------------------|
-| 0.9.9.28   | New to version      |
-| 1.99.99.25 | added penwidth zero |
+|            |                           |
+|------------|---------------------------|
+| 0.9.9.28   | Nieuw in deze versie      |
+| 1.99.99.25 | penbreedte nul toegevoegd |

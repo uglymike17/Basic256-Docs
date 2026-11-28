@@ -3,17 +3,17 @@ title: "Tooctal"
 sidebar_label: "Tooctal"
 ---
 
-## ToOctal (Function)
+## ToOctal (Functie)
 
 **Format**
 
-ToOctal ( [numeric_expression](../en/numericexpressions.md) )
+ToOctal ( [numerieke_uitdrukking](./numericexpressions.md) )
 
-returns [string_expression](../en/stringexpressions.md)
+geeft [tekst_uitdrukking](./stringexpressions.md) terug
 
 **Description**
 
-This function returns a string containing the Octal (base 8) representation for the number you entered.
+Deze functie geeft een string terug met de octale voorstelling (grondtal 8) van het getal dat je meegeeft.
 
 **Example**
 
@@ -21,7 +21,7 @@ This function returns a string containing the Octal (base 8) representation for 
     print ToOctal(t)
     next t
 
-Results in
+Resultaat:
 
     1
     2
@@ -34,12 +34,12 @@ Results in
     11
     12
 
-### See Also
+### Zie ook
 
-[FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md),[ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md)
+[FromBinary](./frombinary.md), [FromHex](./fromhex.md), [FromOctal](./fromoctal.md), [FromRadix](./fromradix.md),[ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToOctal](./tooctal.md), [ToRadix](./toradix.md)
 
-### History
+### Geschiedenis
 
-|          |                |
-|----------|----------------|
-| 0.9.9.45 | New To Version |
+|          |                      |
+|----------|----------------------|
+| 0.9.9.45 | Nieuw in deze versie |

@@ -3,32 +3,32 @@ title: "For"
 sidebar_label: "For"
 ---
 
-## For / Next (Statement)
+## For / Next (Opdracht)
 
-### Format
+### Formaat
 
-**for** [variable](../en/variables.md) = [start_expression](../en/numericexpressions.md) **to** [stop_expression](../en/numericexpressions.md) \[ **step** [step_expression](../en/numericexpressions.md) \]\
-(tab)[statement(s)](../en/programsyntax.md)\
-**next** [variable](../en/variables.md)
+**for** [variabele](./variables.md) = [start_uitdrukking](./numericexpressions.md) **to** [stop_expression](./numericexpressions.md) \[ **step** [step_expression](./numericexpressions.md) \]\
+(tab)[opdracht(en)](./programsyntax.md)\
+**next** [variabele](./variables.md)
 
-### Description
+### Beschrijving
 
-The FOR and NEXT commands are used in conjunction to execute a command or group of commands a specified number of times. When the FOR command is first encountered, the variable is set to [start_expression](../en/numericexpressions.md).\
-After each NEXT command, variable is incremented by 1 (the default), or by [step_expression](../en/numericexpressions.md) if the optional STEP is used, until the variable is greater than [stop_expression](../en/numericexpressions.md) for positive step values, or less than [stop_expression](../en/numericexpressions.md) for negative step values.
+De opdrachten FOR en NEXT gebruik je samen om een opdracht of een groep opdrachten een bepaald aantal keer uit te voeren. De eerste keer dat de opdracht FOR uitgevoerd wordt, krijgt de variabele de waarde [start_uitdrukking](./numericexpressions.md).\
+Na elke NEXT wordt de variabele met 1 verhoogd (de standaard), of met [stap_uitdrukking](./numericexpressions.md) als je de STEP gebruikt (die mag je weglaten). Dat gaat door tot de variabele groter is dan [stop_uitdrukking](./numericexpressions.md) bij een positieve stap, of kleiner dan [stop_uitdrukking](./numericexpressions.md) bij een negatieve stap.
 
-### Example
+### Voorbeeld
 
     for i = 1 to 5
         print i
     next i
 
-    print "after the for " + i
+    print "na de for " + i
 
     for k = 5 to 1 step -1
         ? k
     next
 
-displays
+toont
 
     1
     2
@@ -42,12 +42,12 @@ displays
     2
     1
 
-### See Also
+### Zie ook
 
-[Begin Case / Case / End Case](../en/case.md), [Call](../en/call.md), [Continue Do](../en/continuedo.md), [Continue For](../en/continuefor.md), [Continue While](../en/continuewhile.md), [Do / Until](../en/do.md), [End](../en/end.md), [Exit Do](../en/exitdo.md), [Exit For](../en/exitfor.md), [Exit While](../en/exitwhile.md), [For / Next](../en/for.md), [For Each / Next](../en/foreach.md), [Function](../en/function.md), [Global](../en/global.md), [Goto](../en/goto.md), [Gosub](../en/gosub.md), [If Then](../en/if.md), [Pause](../en/pause.md), [Ref](../en/ref.md), [Rem](../en/rem.md), [Return](../en/return.md), [Subroutine](../en/subroutine.md), [While / End While](../en/while.md)
+[Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
-### History
+### Geschiedenis
 
-|         |                                            |
-|---------|--------------------------------------------|
-| 2.0.0.0 | Variable in Next statement is now optional |
+|         |                                          |
+|---------|------------------------------------------|
+| 2.0.0.0 | De variabele bij Next mag je nu weglaten |

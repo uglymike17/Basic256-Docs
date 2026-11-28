@@ -1,11 +1,11 @@
 ---
-title: "Label Program Syntax"
-sidebar_label: "Label Program Syntax"
+title: "Labels"
+sidebar_label: "Labels"
 ---
 
 #### Label
 
-A line may optional begin with a label followed without a space with a colon to be used as a destination of a [goto](../en/goto.md), [gosub](../en/gosub.md), or [onerror](../en/onerror.md).
+Een regel mag beginnen met een label, met direct daarachter (zonder spatie) een dubbelepunt. Zo'n label is een plaats waar [goto](./goto.md), [gosub](./gosub.md) of [onerror](./onerror.md) naartoe kan springen.
 
     print "before"
     gosub display

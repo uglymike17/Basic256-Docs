@@ -3,20 +3,20 @@ title: "Round"
 sidebar_label: "Round"
 ---
 
-## Round (Function)
+## Round (Functie)
 
-### Format
+### Formaat
 
-**round** ( [Numeric_expression](../en/numericexpressions.md) )\
-**round** ( [Numeric_expression](../en/numericexpressions.md), [Integer_expression](../en/numericexpressions.md) )\
+**round** ( [Numeric_expression](./numericexpressions.md) )\
+**round** ( [Numeric_expression](./numericexpressions.md), [Integer_expression](./numericexpressions.md) )\
 
-return [Numeric_expression](../en/numericexpressions.md)
+geeft [Numeric_expression](./numericexpressions.md) terug
 
-### Description
+### Beschrijving
 
-This function rounds a floating point number. The optional second argument (an integer) defines how many decimal places to round to.
+Deze functie rondt een decimaal getal af. Het tweede argument (een geheel getal) mag je weglaten; het bepaalt tot op hoeveel cijfers na de komma er afgerond wordt.
 
-### Example
+### Voorbeeld
 
     a = 3.1415926535
     print round(a)
@@ -31,12 +31,12 @@ This function rounds a floating point number. The optional second argument (an i
     3.142
     3.1416
 
-### See Also
+### Zie ook
 
-[Abs](../en/abs.md), [Acos](../en/acos.md), [Asin](../en/asin.md), [Atan](../en/atan.md), [Ceil](../en/ceil.md), [Cos](../en/cos.md), [Degrees](../en/degrees.md), [Exp](../en/exp.md), [Float](../en/float.md), [Floor](../en/floor.md), [Int](../en/int.md), [IsNumeric](../en/isnumeric.md), [Log](../en/log.md), [Log10](../en/log10.md), [Radians](../en/radians.md), [Rand](../en/rand.md), [Round](../en/round.md), [Seed](../en/seed.md), [Sin](../en/sin.md), [Sqr](../en/sqr.md), [Tan](../en/tan.md)
+[Abs](./abs.md), [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Ceil](./ceil.md), [Cos](./cos.md), [Degrees](./degrees.md), [Exp](./exp.md), [Float](./float.md), [Floor](./floor.md), [Int](./int.md), [IsNumeric](./isnumeric.md), [Log](./log.md), [Log10](./log10.md), [Radians](./radians.md), [Rand](./rand.md), [Round](./round.md), [Seed](./seed.md), [Sin](./sin.md), [Sqr](./sqr.md), [Tan](./tan.md)
 
-### History
+### Geschiedenis
 
-|         |                |
-|---------|----------------|
-| 2.0.0.0 | New To Version |
+|         |                      |
+|---------|----------------------|
+| 2.0.0.0 | Nieuw in deze versie |

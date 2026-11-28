@@ -3,23 +3,23 @@ title: "Printeroff"
 sidebar_label: "Printeroff"
 ---
 
-## PrinterOff (Statement)
+## PrinterOff (Opdracht)
 
-### Format
+### Formaat
 
 **printeroff**\
 **printer off**
 
-### Description
+### Beschrijving
 
-Turns printing off. Completes the current print document and sends it to the print device or PDF file.
+Zet het printen uit. Het huidige printdocument wordt afgewerkt en naar de printer of het PDF-bestand gestuurd.
 
-### See Also
+### Zie ook
 
-[Printercancel](../en/printercancel.md), [Printeroff](../en/printeroff.md), [Printeron](../en/printeron.md), [Printerpage](../en/printerpage.md)
+[Printercancel](./printercancel.md), [Printeroff](./printeroff.md), [Printeron](./printeron.md), [Printerpage](./printerpage.md)
 
-### History
+### Geschiedenis
 
-|          |                |
-|----------|----------------|
-| 0.9.9.70 | New To Version |
+|          |                      |
+|----------|----------------------|
+| 0.9.9.70 | Nieuw in deze versie |

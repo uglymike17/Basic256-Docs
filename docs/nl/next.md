@@ -3,6 +3,6 @@ title: "Next"
 sidebar_label: "Next"
 ---
 
-## Next (Statement)
+## Next (Opdracht)
 
-See [For](../en/for.md)
+Zie [For](./for.md)

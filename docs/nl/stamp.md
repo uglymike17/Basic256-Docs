@@ -5,7 +5,7 @@ sidebar_label: "Stamp"
 
 ## Stamp
 
-### Format
+### Formaat
 
 **stamp** *x*, *y*, *array*\
 **stamp** *x*, *y*, {x1, y1, x2, y2, x3, y3 …}\

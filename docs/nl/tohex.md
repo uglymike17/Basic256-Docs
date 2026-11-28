@@ -3,17 +3,17 @@ title: "Tohex"
 sidebar_label: "Tohex"
 ---
 
-## ToHex (Function)
+## ToHex (Functie)
 
 **Format**
 
-ToHex ( [numeric_expression](../en/numericexpressions.md) )
+ToHex ( [numerieke_uitdrukking](./numericexpressions.md) )
 
-returns [string_expression](../en/stringexpressions.md)
+geeft [tekst_uitdrukking](./stringexpressions.md) terug
 
 **Description**
 
-This function converts the integer part of the number passed into a Hexadecimal (base 16) string. Hexadecimal represents 16 different values per digit and the symbols 0-9 and a-f are used.
+Deze functie zet het gehele deel van het getal om naar een hexadecimale string (grondtal 16). Hexadecimaal kent 16 verschillende waarden per cijfer: daarvoor gebruik je de tekens 0-9 en a-f.
 
 **Example**
 
@@ -21,7 +21,7 @@ This function converts the integer part of the number passed into a Hexadecimal 
     print ToHex(t)
     next t
 
-Results in
+Resultaat:
 
     1
     2
@@ -34,12 +34,12 @@ Results in
     9
     a
 
-### See Also
+### Zie ook
 
-[FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md),[ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md)
+[FromBinary](./frombinary.md), [FromHex](./fromhex.md), [FromOctal](./fromoctal.md), [FromRadix](./fromradix.md),[ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToOctal](./tooctal.md), [ToRadix](./toradix.md)
 
-### History
+### Geschiedenis
 
-|          |                |
-|----------|----------------|
-| 0.9.9.45 | New To Version |
+|          |                      |
+|----------|----------------------|
+| 0.9.9.45 | Nieuw in deze versie |

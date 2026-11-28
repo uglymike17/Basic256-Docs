@@ -3,40 +3,40 @@ title: "SoundEnvelope"
 sidebar_label: "SoundEnvelope"
 ---
 
-## SoundEnvelope (Statement)
+## SoundEnvelope (Opdracht)
 
-### Format
+### Formaat
 
 **soundenvelope** *attack*, *decay*, *sustain*, *release*\
-**soundenvelope** [array\[](../en/arrays.md)\]\
+**soundenvelope** [tabel\[](./arrays.md)\]\
 **soundenvelope**
 
-### Description
+### Beschrijving
 
-Shapes the volume of generated tones over their duration, instead of playing them at a flat level. It affects tones generated *after* it is called.
+Geeft het volume van gemaakte tonen een vorm over hun duur, in plaats van ze op een vlak niveau te spelen. Het geldt voor tonen die *daarna* gemaakt worden.
 
-**Four-value (ADSR) form** — the classic amplitude envelope:
+**Vorm met vier waarden (ADSR)** — de klassieke volumevorm (envelope):
 
-- *attack* — time, in milliseconds, to rise from silence to full amplitude.
-- *decay* — time, in milliseconds, to fall from full amplitude to the sustain level.
-- *sustain* — the held amplitude, 0.0 to 1.0.
-- *release* — time, in milliseconds, to fade from the sustain level down to silence at the end.
+- *attack* — de tijd, in milliseconden, om van stilte naar het volle volume te stijgen.
+- *decay* — de tijd, in milliseconden, om van het volle volume naar het sustain-niveau te dalen.
+- *sustain* — het volume dat aangehouden wordt, van 0.0 tot 1.0.
+- *release* — de tijd, in milliseconden, om aan het einde van het sustain-niveau weg te sterven tot stilte.
 
-**Array form** — a custom envelope given as alternating *level, duration* breakpoints ending with a level and then a release time: `level0, dur0, level1, dur1, ..., levelN, release`. Levels are 0.0 to 1.0 and durations are in milliseconds. The array must have an odd number of values (more than four). The amplitude moves in straight lines between successive levels.
+**Vorm met een tabel** — een eigen volumevorm, gegeven als breekpunten die afwisselend een *niveau* en een *duur* zijn, en die eindigen met een niveau en dan een release-tijd: `level0, dur0, level1, dur1, ..., levelN, release`. Niveaus gaan van 0.0 tot 1.0 en de duur is in milliseconden. De tabel heeft dus altijd een even aantal waarden, minstens vier. Het volume gaat in rechte lijnen van het ene niveau naar het volgende.
 
-**No arguments** — removes the envelope, so tones play at a constant amplitude again.
+**Zonder argumenten** — haalt de volumevorm weg, zodat tonen weer met een vast volume spelen.
 
-### Example
+### Voorbeeld
 
     soundenvelope 50, 100, 0.6, 200    # attack 50ms, decay 100ms,
                                        # sustain 0.6, release 200ms
     sound 440, 1000
-    soundenvelope                      # back to flat tones
+    soundenvelope                      # terug naar vlakke tonen
 
-### See Also
+### Zie ook
 
-[Sound](../en/sound.md), [SoundHarmonics](../en/soundharmonics.md), [SoundWaveform](../en/soundwaveform.md), [Volume](../en/volume.md)
+[Sound](./sound.md), [SoundHarmonics](./soundharmonics.md), [SoundWaveform](./soundwaveform.md), [Volume](./volume.md)
 
-### Availability
+### Beschikbaarheid
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 en later. Gedocumenteerd vanuit het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

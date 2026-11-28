@@ -3,58 +3,58 @@ title: "TextFont"
 sidebar_label: "TextFont"
 ---
 
-## TextFont (Statement)
+## TextFont (Opdracht)
 
-### Format
+### Formaat
 
-**textfont** [font_name](../en/stringexpressions.md)\
-**textfont** [font_name](../en/stringexpressions.md), [font_size_in_point](../en/floatexpressions.md)\
-**textfont** [font_name](../en/stringexpressions.md), [font_size_in_point](../en/floatexpressions.md), [font_weight](../en/floatexpressions.md)\
-**textfont** [font_name](../en/stringexpressions.md), [font_size_in_point](../en/floatexpressions.md), [font_weight](../en/floatexpressions.md), [italic](../en/booleanexpressions.md)
+**textfont** [font_name](./stringexpressions.md)\
+**textfont** [font_name](./stringexpressions.md), [font_size_in_point](./floatexpressions.md)\
+**textfont** [font_name](./stringexpressions.md), [font_size_in_point](./floatexpressions.md), [font_weight](./floatexpressions.md)\
+**textfont** [lettertype](./stringexpressions.md), [grootte_in_punten](./floatexpressions.md), [dikte](./floatexpressions.md), [cursief](./booleanexpressions.md)
 
-Any of the forms above may also be written with the arguments in brackets.
+Elk van de vormen hierboven mag je ook met de argumenten tussen haakjes schrijven.
 
-### Description
+### Beschrijving
 
-Sets the font that [Print](../en/print.md) writes with in the text output window. The arguments are the same ones the graphics [Font](../en/font.md) statement takes.
+Stelt het lettertype in waarmee [Print](./print.md) in het tekstuitvoervenster schrijft. De argumenten zijn dezelfde als bij de grafische opdracht [Font](./font.md).
 
-The size is in points (1/72"). The weight runs from 1 to 100 -- Light is about 25, Normal 50 and Bold 75. The fourth argument is true for italic. Arguments left off keep their ordinary values.
+De grootte is in punten (1/72 duim). De dikte gaat van 1 tot 100 -- Light is ongeveer 25, Normal 50 en Bold 75. Het vierde argument is waar voor cursief. Argumenten die je weglaat, houden hun gewone waarde.
 
-**textfont ""** -- an empty name -- goes back to the font chosen in Preferences, which is what the window starts with.
+**textfont ""** -- een lege naam -- gaat terug naar het lettertype dat in de Voorkeuren gekozen is, en daarmee begint het venster ook.
 
-[Cls](../en/cls.md) keeps the font, and the font goes back to the Preferences one when a program starts.
+[Cls](./cls.md) houdt het lettertype, en als een programma start, krijgt het venster weer het lettertype uit de Voorkeuren.
 
 :::warning
-**textfont "monospace" does not work on Windows.** The generic family names are not resolved there and a *proportional* face is handed back instead, so `iiii` and `MMMM` come out different widths and nothing lines up. Ask for a real family by name: **"Courier New"** is present on Windows and macOS and is mapped to a fixed-width face on Linux.
+**textfont "monospace" werkt niet op Windows.** De algemene familienamen worden daar niet herkend en je krijgt een *proportioneel* lettertype terug, zodat `iiii` en `MMMM` niet even breed zijn en niets mooi onder elkaar staat. Vraag een echt lettertype bij naam: **"Courier New"** is er op Windows en macOS, en op Linux wordt het vervangen door een lettertype met vaste breedte.
 :::
 
 :::note
-In the ordinary text window a column is one *character*, so lining columns up or drawing a box with [Locate](../en/locate.md) needs a fixed-width font. [TextScreen](../en/textscreen.md) removes the problem altogether -- on a fixed screen the characters are laid out on a grid whatever font is chosen, and **textfont** then sets only the family, the weight and the slant, its size being ignored because only one size fits.
+In het gewone tekstvenster is een kolom één *teken*, dus om kolommen onder elkaar te zetten of een kader te tekenen met [Locate](./locate.md) heb je een lettertype met vaste breedte nodig. [TextScreen](./textscreen.md) lost dat helemaal op -- op een vast scherm staan de tekens in een rooster, welk lettertype je ook kiest, en **textfont** stelt dan alleen de familie, de dikte en het cursief in; de grootte wordt genegeerd, omdat er maar één grootte past.
 :::
 
-### Example
+### Voorbeeld
 
     textfont "Courier New", 12
-    print "fixed width, so these line up:"
+    print "vaste breedte, dus deze staan onder elkaar:"
     print "iiii MMMM"
     print "MMMM iiii"
     print
 
     textfont "Times New Roman", 16, 75
-    print "bold serif at 16 point"
+    print "vette schreef op 16 punten"
 
     textfont "Courier New", 12, 50, true
-    print "italic again"
+    print "weer cursief"
 
     textfont ""
-    print "and back to the font set in Preferences"
+    print "en terug naar het lettertype uit de Voorkeuren"
 
-### See Also
+### Zie ook
 
-[Cls](../en/cls.md), [Font](../en/font.md), [Locate](../en/locate.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Cls](./cls.md), [Font](./font.md), [Locate](./locate.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### Geschiedenis
 
-|         |                |
-|---------|----------------|
-| 2.3     | New To Version |
+|     |                      |
+|-----|----------------------|
+| 2.3 | Nieuw in deze versie |

@@ -1,19 +1,19 @@
 ---
-title: "Integer Expressions"
-sidebar_label: "Integer Expressions"
+title: "Gehele uitdrukkingen"
+sidebar_label: "Gehele uitdrukkingen"
 ---
 
-#### Integer Expressions
+#### Gehele uitdrukkingen
 
-Integer Expressions are expressions that return a whole number.
+Gehele uitdrukkingen zijn uitdrukkingen die een geheel getal teruggeven.
 
-Examples include:
+Enkele voorbeelden:
 
-| Integer Expressions |
-|---------------------|
-| 10                  |
-| ABS(-2345)          |
-| int(9.987)          |
-| 5\*8                |
+| Gehele uitdrukkingen |
+|----------------------|
+| 10                   |
+| ABS(-2345)           |
+| int(9.987)           |
+| 5\*8                 |
 
-Positive integer values may also be expressed in binary (base 2), octal (base 8), and hexadecimal (base 16). Precede binary values with 0b (0b1110 = 14), octal with 0o (0o177 = 127), and hexadecimal with 0x (0xff = 255).
+Positieve gehele getallen kan je ook schrijven in het binair (grondtal 2), het octaal (grondtal 8) en het hexadecimaal (grondtal 16). Zet 0b voor een binaire waarde (0b1110 = 14), 0o voor een octale waarde (0o177 = 127) en 0x voor een hexadecimale waarde (0xff = 255).

@@ -3,36 +3,35 @@ title: "Dbnull"
 sidebar_label: "Dbnull"
 ---
 
-## DBNull (Function)
+## DBNull (Functie)
 
-### Format
+### Formaat
 
-**dbnull** ( [numeric_expression](../en/numericexpressions.md) )\
-**dbnull** ( [database_number](../en/integerexpressions.md) , [numeric_expression](../en/numericexpressions.md) )\
-**dbnull** ( [database_number](../en/integerexpressions.md) , [database_recordset_number](../en/integerexpressions.md) , [numeric_expression](../en/numericexpressions.md) )\
-**dbnull** ( [string_expression](../en/stringexpressions.md) )\
-**dbnull** ( [database_number](../en/integerexpressions.md) , [string_expression](../en/stringexpressions.md) )\
-**dbnull** ( [database_number](../en/integerexpressions.md) , [database_recordset_number](../en/integerexpressions.md) , [string_expression](../en/stringexpressions.md) )\
-returns [boolean_expression](../en/booleanexpressions.md)
+**dbnull** ( [numerieke_uitdrukking](./numericexpressions.md) )\
+**dbnull** ( [database_number](./integerexpressions.md) , [numerieke_uitdrukking](./numericexpressions.md) )\
+**dbnull** ( [database_number](./integerexpressions.md) , [database_recordset_number](./integerexpressions.md) , [numerieke_uitdrukking](./numericexpressions.md) )\
+**dbnull** ( [tekst_uitdrukking](./stringexpressions.md) )\
+**dbnull** ( [database_number](./integerexpressions.md) , [tekst_uitdrukking](./stringexpressions.md) )\
+**dbnull** ( [database_number](./integerexpressions.md) , [database_recordset_number](./integerexpressions.md) , [tekst_uitdrukking](./stringexpressions.md) )\
+geeft [booleaanse_uitdrukking](./booleanexpressions.md) terug
 
-### Description
+### Beschrijving
 
-Return a [true](../en/booleanexpressions.md) if the specified column number or name of the current row of the open recordset is a NULL vale. If the field contains a value a [false](../en/booleanexpressions.md) will be returned.
+Geeft [true](./booleanexpressions.md) terug als de opgegeven kolom (nummer of naam) van de huidige rij van de open recordset een NULL-waarde is. Bevat het veld een waarde, dan krijg je [false](./booleanexpressions.md) terug.
 
-### Example
+### Voorbeeld
 
-See example of usage on [DBOpen](../en/dbopen.md) page.
+Zie het voorbeeld bij [DBOpen](./dbopen.md).
 
-### See Also
+### Zie ook
 
-*(See [en:start](../en/start.md).)*&noheader)
 
-### External Links
+### Externe links
 
-More information about databases in general and SQLite specifically can be found at [SQLite Home Page](http://sqlite.org) and [SQL at Wikipedia](http://en.wikipedia.org/wiki/SQL).
+Meer informatie over databases in het algemeen en SQLite in het bijzonder vind je op de [SQLite-website](http://sqlite.org) en bij [SQL op Wikipedia](https://nl.wikipedia.org/wiki/SQL).
 
-### History
+### Geschiedenis
 
-|          |                |
-|----------|----------------|
-| 0.9.9.23 | New to Version |
+|          |                      |
+|----------|----------------------|
+| 0.9.9.23 | Nieuw in deze versie |

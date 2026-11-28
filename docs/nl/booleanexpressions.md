@@ -1,88 +1,88 @@
 ---
-title: "Boolean Expressions"
-sidebar_label: "Boolean Expressions"
+title: "Booleaanse uitdrukkingen"
+sidebar_label: "Booleaanse uitdrukkingen"
 ---
 
-## Boolean Expressions
+## Booleaanse uitdrukkingen
 
-A Boolean expression is an expression that answers a true or false question.
+Een booleaanse uitdrukking is een uitdrukking die een vraag met waar of onwaar beantwoordt.
 
-BASIC-256 has no separate Boolean type. True is the whole number **1** and false is the whole number **0** (see [Boolean Constants](../en/booleanconstants.md)), so a Boolean expression is an integer expression whose value happens to be one of those two. The answer can therefore be stored in a variable, printed, or even added up.
+BASIC-256 heeft geen apart booleaans type. Waar is het gehele getal **1** en onwaar het gehele getal **0** (zie [Booleaanse constanten](./booleanconstants.md)), dus een booleaanse uitdrukking is een gehele uitdrukking waarvan de waarde toevallig een van die twee is. Je kan het antwoord dus in een variabele bewaren, printen of zelfs optellen.
 
     print 3 > 2
     print 3 = 2
     print (3 > 2) + (4 > 3)
 
-displays
+toont
 
     1
     0
     2
 
-Boolean expressions are built with [Comparison Operators](../en/comparisonoperators.md), [Logical Operators](../en/logicaloperators.md), the constants **true** and **false**, and any function that answers a true or false question, such as [Exists](../en/exists.md) or [IsNumeric](../en/isnumeric.md).
+Booleaanse uitdrukkingen bouw je met [vergelijkingsoperatoren](./comparisonoperators.md), [logische operatoren](./logicaloperators.md), de constanten **true** en **false**, en elke functie die een vraag met waar of onwaar beantwoordt, zoals [Exists](./exists.md) of [IsNumeric](./isnumeric.md).
 
-### When a Value Counts as True
+### Wanneer een waarde als waar telt
 
-Anywhere a true or false value is expected — in an [If](../en/if.md), a [While](../en/while.md) or an [Until](../en/do.md), or on either side of NOT, AND, OR and XOR — any value may be used. It is judged like this:
+Overal waar een waarde waar of onwaar verwacht wordt — in een [If](./if.md), een [While](./while.md) of een [Until](./do.md), of aan een van beide kanten van NOT, AND, OR en XOR — mag je elke waarde gebruiken. Ze wordt zo beoordeeld:
 
-|  |  |
-|----|----|
-| Value | Counts as |
-| A whole number | True when it is not zero. |
-| A decimal number | True when it differs from zero by more than 0.00000001. A smaller number, such as 0.000000001, counts as **false**. |
-| A string | True when it is not empty. Every non-empty string is true, including “0” and “false”. |
-| A variable that has never been assigned | False. |
-| An array or a map | Not allowed. The program stops with “Unable to convert to a Boolean”. |
+|                                          |                                                                                                                |
+|------------------------------------------|----------------------------------------------------------------------------------------------------------------|
+| Waarde                                   | Telt als                                                                                                       |
+| Een geheel getal                         | Waar als het niet nul is.                                                                                      |
+| Een decimaal getal                       | Waar als het meer dan 0.00000001 van nul verschilt. Een kleiner getal, zoals 0.000000001, telt als **onwaar**. |
+| Een string                               | Waar als hij niet leeg is. Elke string die niet leeg is, is waar, ook “0” en “false”.                          |
+| Een variabele die nooit een waarde kreeg | Onwaar.                                                                                                        |
+| Een tabel of een map                     | Niet toegelaten. Het programma stopt met “Unable to convert to a Boolean”.                                     |
 
-### How Two Values are Compared
+### Hoe twee waarden vergeleken worden
 
-What a comparison actually compares depends on the types of the two values:
+Wat een vergelijking precies vergelijkt, hangt af van het type van de twee waarden:
 
-|  |  |
-|----|----|
-| Both values | Are compared |
-| Two whole numbers | Exactly. |
-| Two strings | Character by character, using the character codes. The comparison is case sensitive and “Z” comes before “a”. |
-| Anything else | As decimal numbers, and they count as equal when they differ by no more than 0.00000001. |
+|                      |                                                                                                             |
+|----------------------|-------------------------------------------------------------------------------------------------------------|
+| Beide waarden        | Worden vergeleken                                                                                           |
+| Twee gehele getallen | Precies.                                                                                                    |
+| Twee strings         | Teken per teken, met de tekencodes. Hoofdletters en kleine letters zijn verschillend, en “Z” komt vóór “a”. |
+| Iets anders          | Als decimale getallen, en ze tellen als gelijk als ze niet meer dan 0.00000001 verschillen.                 |
 
-The last row also covers a string compared against a number: the string is converted to a number first, and a string that is not a number counts as 0 and reports “Unable to convert to a number”.
+De laatste rij geldt ook voor een string die je met een getal vergelijkt: de string wordt eerst omgezet naar een getal, en een string die geen getal is, telt als 0 en meldt “Unable to convert to a number”.
 
     print "10" = 10
     print "abc" < "abd"
     print "Z" < "a"
     print 0.1 + 0.2 = 0.3
 
-displays
+toont
 
     1
     1
     1
     1
 
-The last line is not what most programming languages give. 0.1 + 0.2 is not exactly 0.3 in binary arithmetic, but the difference is far smaller than 0.00000001, so BASIC-256 calls the two equal.
+De laatste regel is niet wat de meeste programmeertalen geven. 0.1 + 0.2 is binair niet precies 0.3, maar het verschil is veel kleiner dan 0.00000001, dus BASIC-256 noemt de twee gelijk.
 
-### Both Sides are Always Evaluated
+### Beide kanten worden altijd uitgerekend
 
-AND and OR do not stop early. Both sides are worked out before the operator is applied, even when the left-hand side has already settled the answer. A function call on the right of an AND therefore always happens.
+AND en OR stoppen niet vroeg. Beide kanten worden uitgerekend voordat de operator toegepast wordt, ook als de linkerkant het antwoord al bepaald heeft. Een functie die rechts van een AND staat, wordt dus altijd aangeroepen.
 
-### Not the Same as the Bit Operators
+### Niet hetzelfde als de bitoperatoren
 
-NOT, AND, OR and XOR work on the truth of a whole value. The [Bitwise Operators](../en/bitwiseoperators.md) work on the individual bits of a number. They are not interchangeable:
+NOT, AND, OR en XOR werken op de waarheid van een hele waarde. De [bitsgewijze operatoren](./bitwiseoperators.md) werken op de afzonderlijke bits van een getal. Je kan ze niet zomaar verwisselen:
 
     print 6 and 3
     print 6 & 3
 
-displays
+toont
 
     1
     2
 
-Six and three are both non-zero, so both are true and “6 and 3” is true. The bits of six (110) and three (011) have only one bit in common, so “6 & 3” is two.
+Zes en drie zijn allebei niet nul, dus allebei waar, en “6 and 3” is waar. De bits van zes (110) en drie (011) hebben maar één bit gemeen, dus “6 & 3” is twee.
 
-### See Also
+### Zie ook
 
-[Bitwise Operators](../en/bitwiseoperators.md), [Boolean Constants](../en/booleanconstants.md), [Case](../en/case.md), [Comparison Operators](../en/comparisonoperators.md), [Do / Until](../en/do.md), [Expressions](../en/expressions.md), [If](../en/if.md), [IsNumeric](../en/isnumeric.md), [Logical Operators](../en/logicaloperators.md), [String Expressions](../en/stringexpressions.md), [Variables](../en/variables.md), [While](../en/while.md)
+[Bitwise Operators](./bitwiseoperators.md), [Boolean Constants](./booleanconstants.md), [Case](./case.md), [Comparison Operators](./comparisonoperators.md), [Do / Until](./do.md), [Expressions](./expressions.md), [If](./if.md), [IsNumeric](./isnumeric.md), [Logical Operators](./logicaloperators.md), [String Expressions](./stringexpressions.md), [Variables](./variables.md), [While](./while.md)
 
-### Availability
+### Beschikbaarheid
 
-Present in BASIC-256 but never described — this page was empty. Written from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256) source.
+Bestond al in BASIC-256, maar was nooit beschreven — deze pagina was leeg. Geschreven aan de hand van de broncode van het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

@@ -3,34 +3,34 @@ title: "Getbrushcolor"
 sidebar_label: "Getbrushcolor"
 ---
 
-## GetBrushColor (Function)
+## GetBrushColor (Functie)
 
-### Format
+### Formaat
 
 getbrushcolor\
 getbrushcolor()
 
-returns [rgb_expression](../en/rgb.md)
+geeft [rgb_expression](./rgb.md) terug
 
-### Description
+### Beschrijving
 
-Returns the ARGB value of the current drawing brush color (last set by color statement). ARGB is calculated by the formula ( (a \* 256 + r) \* 256 + g) \* 256 + b where alpha, red, green, and blue are between 0 and 255. A colour with an alpha of 128 or more, which includes every solid colour, comes out as a negative number, as it does from [Rgb](../en/rgb.md), so the value can be given straight back to [Color](../en/color.md). If the brush has been set to CLEAR, 0 is returned. A program starts with a black brush, -16777216.
+Geeft de ARGB-waarde terug van de huidige kleur van het tekenpenseel (zoals laatst ingesteld met de opdracht color). ARGB wordt berekend met de formule ( (a \* 256 + r) \* 256 + g) \* 256 + b, waarbij alfa, rood, groen en blauw tussen 0 en 255 liggen. Een kleur met een alfa van 128 of meer, en dat zijn alle volle kleuren, komt eruit als een negatief getal, net als bij [Rgb](./rgb.md); zo kan je de waarde meteen weer aan [Color](./color.md) geven. Staat het penseel op CLEAR, dan krijg je 0 terug. Een programma begint met een zwart penseel, -16777216.
 
-### Example
+### Voorbeeld
 
     color red, blue
     print getbrushcolor
 
-will print
+toont
 
     -16776961
 
-### See Also
+### Zie ook
 
-[Color](../en/color.md), [GetBrushColor](../en/getbrushcolor.md), [GetColor](../en/getcolor.md), [Rgb](../en/rgb.md)
+[Color](./color.md), [GetBrushColor](./getbrushcolor.md), [GetColor](./getcolor.md), [Rgb](./rgb.md)
 
-### History
+### Geschiedenis
 
-|          |                |
-|----------|----------------|
-| 0.9.9.28 | New to version |
+|          |                      |
+|----------|----------------------|
+| 0.9.9.28 | Nieuw in deze versie |

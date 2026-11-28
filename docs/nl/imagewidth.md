@@ -3,31 +3,31 @@ title: "ImageWidth"
 sidebar_label: "ImageWidth"
 ---
 
-## ImageWidth (Function)
+## ImageWidth (Functie)
 
-### Format
+### Formaat
 
-**imagewidth** ( [internal_image_identifier](../en/stringexpressions.md))
+**imagewidth** ( [internal_image_identifier](./stringexpressions.md))
 
-returns [width](../en/integerexpressions.md)
+geeft [breedte](./integerexpressions.md) terug
 
-### Description
+### Beschrijving
 
-Returns the width of an image in memory.
+Geeft de breedte van een afbeelding in het geheugen terug.
 
-### Example
+### Voorbeeld
 
-    # shows the size of a selected image file (does not display)
+    # toont de grootte van een gekozen afbeeldingsbestand (zonder het te tonen)
     f = openfiledialog("","","Image Files (*.png *.jpg *.bmp)")
     a = imageload(f)
     print imagewidth(a), imageheight(a)
 
-### See Also
+### Zie ook
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### History
+### Geschiedenis
 
-|      |                |
-|------|----------------|
-| 1.99 | New to Version |
+|      |                      |
+|------|----------------------|
+| 1.99 | Nieuw in deze versie |

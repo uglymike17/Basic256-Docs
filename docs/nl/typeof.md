@@ -3,30 +3,30 @@ title: "Typeof"
 sidebar_label: "Typeof"
 ---
 
-## TypeOf (Function)
+## TypeOf (Functie)
 
-### Format
+### Formaat
 
-**typeof** ( expression )\
-**typeof** ( variable )\
-returns [integer_expression](../en/integerexpressions.md)
+**typeof** ( uitdrukking )\
+**typeof** ( variabele )\
+geeft [gehele_uitdrukking](./integerexpressions.md) terug
 
-### Description
+### Beschrijving
 
-Returns a number representing the type of value that was passed.
+Geeft een getal terug dat het type voorstelt van de waarde die je meegaf.
 
-| Return Values   |       |                     |
-|-----------------|-------|---------------------|
-| Constant        | Value | Type                |
-| TYPE_UNASSIGNED | 0     | Unassigned Variable |
-| TYPE_INT        | 1     | Integer             |
-| TYPE_FLOAT      | 2     | Decimal Number      |
-| TYPE_STRING     | 3     | String              |
-| TYPE_ARRAY      | 4     | Array Variable      |
-| TYPE_REF        | 5     | Variable Reference  |
-| TYPE_MAP        | 6     | Map                 |
+| Teruggegeven waarden |        |                               |
+|----------------------|--------|-------------------------------|
+| Constante            | Waarde | Type                          |
+| TYPE_UNASSIGNED      | 0      | Variabele zonder waarde       |
+| TYPE_INT             | 1      | Geheel getal                  |
+| TYPE_FLOAT           | 2      | Decimaal getal                |
+| TYPE_STRING          | 3      | String                        |
+| TYPE_ARRAY           | 4      | Tabelvariabele                |
+| TYPE_REF             | 5      | Verwijzing naar een variabele |
+| TYPE_MAP             | 6      | Map                           |
 
-### Example
+### Voorbeeld
 
     print typeof(a)
     print typeof(1)
@@ -35,7 +35,7 @@ Returns a number representing the type of value that was passed.
     dim b(99)
     print typeof(b)
 
-Will display something like
+Toont iets als
 
     0
     1
@@ -43,13 +43,13 @@ Will display something like
     3
     4
 
-### See Also
+### Zie ook
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)
 
-### History
+### Geschiedenis
 
-|           |                |
-|-----------|----------------|
-| 1.99.99.8 | New To Version |
-| 2.0.0.0   | Added Map      |
+|           |                      |
+|-----------|----------------------|
+| 1.99.99.8 | Nieuw in deze versie |
+| 2.0.0.0   | Map toegevoegd       |

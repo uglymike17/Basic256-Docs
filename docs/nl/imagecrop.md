@@ -3,28 +3,28 @@ title: "ImageCrop"
 sidebar_label: "ImageCrop"
 ---
 
-## ImageCrop (Statement)
+## ImageCrop (Opdracht)
 
-### Format
+### Formaat
 
-**imagecrop** [image](../en/stringexpressions.md), [x](../en/integerexpressions.md), [y](../en/integerexpressions.md), [width](../en/integerexpressions.md), [height](../en/integerexpressions.md)
+**imagecrop** [afbeelding](./stringexpressions.md), [x](./integerexpressions.md), [y](./integerexpressions.md), [breedte](./integerexpressions.md), [hoogte](./integerexpressions.md)
 
-### Description
+### Beschrijving
 
-Crops an image held in memory down to the rectangle starting at (*x*, *y*) with the given *width* and *height*, in pixels. The change is made to the image in place — *image* is the identifier returned by [ImageNew](../en/imagenew.md), [ImageLoad](../en/imageload.md), or [ImageCopy](../en/imagecopy.md).
+Snijdt een afbeelding in het geheugen bij tot de rechthoek die begint op (*x*, *y*) met de opgegeven *width* (breedte) en *height* (hoogte), in pixels. De afbeelding zelf wordt aangepast — *image* is het id dat [ImageNew](./imagenew.md), [ImageLoad](./imageload.md) of [ImageCopy](./imagecopy.md) teruggaf.
 
-To trim a uniform border automatically instead of specifying exact bounds, see [ImageAutoCrop](../en/imageautocrop.md).
+Wil je een gelijkmatige rand automatisch wegsnijden in plaats van de grenzen precies op te geven, kijk dan bij [ImageAutoCrop](./imageautocrop.md).
 
-### Example
+### Voorbeeld
 
     a = imageload("photo.png")
-    imagecrop a, 10, 10, 100, 100   # keep a 100x100 region
+    imagecrop a, 10, 10, 100, 100   # houd een stuk van 100x100 over
     imagedraw a, 0, 0
 
-### See Also
+### Zie ook
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Beschikbaarheid
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 en later. Gedocumenteerd vanuit het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

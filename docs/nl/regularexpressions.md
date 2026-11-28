@@ -1,8 +1,8 @@
 ---
-title: "Regular Expressions"
-sidebar_label: "Regular Expressions"
+title: "Reguliere uitdrukkingen"
+sidebar_label: "Reguliere uitdrukkingen"
 ---
 
-### Regular Expressions
+### Reguliere uitdrukkingen
 
-Regular Expressions are just normal strings but have a specific format used in searching and replacing text.
+Reguliere uitdrukkingen (regular expressions) zijn gewone strings, maar ze hebben een speciale vorm die je gebruikt om tekst te zoeken en te vervangen.

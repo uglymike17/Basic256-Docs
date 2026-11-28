@@ -247,7 +247,7 @@ Arrays kunnen dus ook in 2 dimensies bestaan. Dan kna je naar een element verwij
 Array wordt op de volgende manier gedefinieerd.
 
 - dim numericvariable ( integer )
-- dim stringvariable\$ ( [Dim](../en/dim.md)integer )
+- dim stringvariable\$ ( [Dim](./dim.md)integer )
 - dim numericvariable ( rows , columns )
 - dim stringvariable\$ ( rows , columns )
 
@@ -1026,7 +1026,7 @@ next x
 **currentdir**\
 **currentdir** ( )
 
-### Description
+### Beschrijving
 
 Geeft het volledig gekwalificeerd pad naar de werking directory van BASIC-256
 
@@ -2941,11 +2941,11 @@ toont dan
     Ik heb '10  Hallo' ontvangen.
     Ik heb 'end' ontvangen.
 
-### See Also
+### Zie ook
 
 [NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
 
-### New To Version
+### Nieuw vanaf
 
 0.9.6.31
 
@@ -3294,7 +3294,7 @@ Beide programma’s tonen hetzelfde resultaat:\
 
 **print** *uitdrukking* \[ ; \]
 
-### Description
+### Beschrijving
 
 Deze opdracht schrijft de *uitdrukking* naar het tekstvenster. Indien de puntkomma wordt meegegeven, komt er geen nieuwe lijn op het einde.
 
@@ -4421,7 +4421,7 @@ uit te werken
 [vorige](./spritex.md) \| [Tekenen en kleuren](./a_real_dali.md) \| [volgende](./pixel.md)
 ## Stamp
 
-### Format
+### Formaat
 
 **stamp** *x*, *y*, *array*\
 **stamp** *x*, *y*, {x1, y1, x2, y2, x3, y3 …}\
@@ -4843,7 +4843,7 @@ Dit komt op de volgende lijn na Hello
 
 [Close](./close.md), [Eof](./eof.md), [Open](./open.md), [Read](./read.md), [Readline](./readline.md), [Reset](./reset.md), [Write](./write.md), [Exists](./exists.md), [Seek](./seek.md), [Size](./size.md)
 
-### New To Version
+### Nieuw vanaf
 
 0.9.4
 

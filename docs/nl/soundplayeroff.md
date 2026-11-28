@@ -3,30 +3,30 @@ title: "SoundPlayerOff"
 sidebar_label: "SoundPlayerOff"
 ---
 
-## SoundPlayerOff (Statement)
+## SoundPlayerOff (Opdracht)
 
-### Format
+### Formaat
 
-**soundplayeroff** *player#*\
+**soundplayeroff** *speler#*\
 **soundplayeroff**
 
-### Description
+### Beschrijving
 
-Turns a player created with [SoundPlayer](../en/soundplayer.md) back into an ordinary sound: it is stopped and then released so it is cleaned up automatically like any finished sound, instead of being kept alive for later reuse. *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md); with no argument the most recently played sound is used.
+Maakt van een speler die met [SoundPlayer](./soundplayer.md) gemaakt werd weer een gewoon geluid: hij wordt gestopt en vrijgegeven, zodat hij vanzelf opgeruimd wordt zoals elk geluid dat klaar is, in plaats van bewaard te worden om later opnieuw te gebruiken. *speler#* is het gehele id dat [SoundPlayer](./soundplayer.md) teruggaf; zonder argument wordt het geluid gebruikt dat het laatst gestart werd.
 
-Use this to free a player you no longer need without shutting down the whole sound system (compare [SoundSystem](../en/soundsystem.md) code 3, which releases everything).
+Zo geef je een speler vrij die je niet meer nodig hebt, zonder het hele geluidssysteem stil te leggen (vergelijk met code 3 van [SoundSystem](./soundsystem.md), die alles vrijgeeft).
 
-### Example
+### Voorbeeld
 
     music = soundplayer("song.mp3")
     soundplay music
     pause 2.0
-    soundplayeroff music     # stop and release this player
+    soundplayeroff music     # stop deze speler en geef hem vrij
 
-### See Also
+### Zie ook
 
-[Sound](../en/sound.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundStop](../en/soundstop.md), [SoundSystem](../en/soundsystem.md)
+[Sound](./sound.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundStop](./soundstop.md), [SoundSystem](./soundsystem.md)
 
-### Availability
+### Beschikbaarheid
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 en later. Gedocumenteerd vanuit het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

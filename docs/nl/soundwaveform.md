@@ -3,48 +3,48 @@ title: "SoundWaveform"
 sidebar_label: "SoundWaveform"
 ---
 
-## SoundWaveform (Statement)
+## SoundWaveform (Opdracht)
 
-### Format
+### Formaat
 
-**soundwaveform** *number*\
-**soundwaveform** [array\[](../en/arrays.md)\]\
-**soundwaveform** [array\[](../en/arrays.md)\], *logic*
+**soundwaveform** *getal*\
+**soundwaveform** [tabel\[](./arrays.md)\]\
+**soundwaveform** [tabel\[](./arrays.md)\], *logic*
 
-### Description
+### Beschrijving
 
-Chooses the shape of the wave used to generate tones by [Sound](../en/sound.md), [SoundPlay](../en/soundplay.md), and [SoundLoad](../en/soundload.md). It affects tones generated *after* it is called; it has no effect on media files or raw sounds.
+Kiest de vorm van de golf waarmee [Sound](./sound.md), [SoundPlay](./soundplay.md) en [SoundLoad](./soundload.md) tonen maken. Het geldt voor tonen die *daarna* gemaakt worden; op mediabestanden en ruwe geluiden heeft het geen invloed.
 
-**Built-in waveforms** — pass a *number*:
+**Ingebouwde golfvormen** — geef een *getal* mee:
 
-| Number | Waveform |
-|--------|----------|
-| 0 | Sine (the default) |
-| 1 | Square |
-| 2 | Triangle |
-| 3 | Sawtooth |
-| 4 | Pulse |
+| Getal | Golfvorm             |
+|-------|----------------------|
+| 0     | Sinus (de standaard) |
+| 1     | Blok                 |
+| 2     | Driehoek             |
+| 3     | Zaagtand             |
+| 4     | Puls                 |
 
-**Custom waveform** — pass a one-dimensional array describing one full cycle of the wave. There are two interpretations, selected by the optional *logic* flag (default false / off):
+**Eigen golfvorm** — geef een eendimensionale tabel mee die één volledige golf beschrijft. Er zijn twee manieren, die je kiest met de vlag *logic* (die mag je weglaten; standaard false / uit):
 
-- *logic* off — the array is a list of raw amplitude values (each -1.0 to 1.0) sampled evenly across one cycle. Passing exactly [SoundSampleRate](../en/soundsamplerate.md) values defines the cycle sample-for-sample.
-- *logic* on — the array is a list of *amplitude, length* breakpoints (`a1, len1, a2, len2, ...`); the wave is drawn by interpolating straight lines between the amplitudes, with each segment given its relative length.
+- *logic* uit — de tabel is een lijst met ruwe amplitudes (elk van -1.0 tot 1.0), gelijkmatig verdeeld over één golf. Geef je precies [SoundSampleRate](./soundsamplerate.md) waarden mee, dan leg je de golf sample per sample vast.
+- *logic* aan — de tabel is een lijst met breekpunten *amplitude, lengte* (`a1, len1, a2, len2, ...`); de golf wordt getekend met rechte lijnen tussen de amplitudes, waarbij elk stuk zijn eigen lengte krijgt.
 
-### Example
+### Voorbeeld
 
-    soundwaveform 1        # square wave
+    soundwaveform 1        # blokgolf
     sound 440, 500
 
-    rem custom triangle from breakpoints (logic form)
+    rem eigen driehoek met breekpunten (vorm met logic)
     soundwaveform {-1, 1, 1, 1, -1, 0}, true
     sound 440, 500
 
-    soundwaveform 0        # back to the default sine
+    soundwaveform 0        # terug naar de standaard sinus
 
-### See Also
+### Zie ook
 
-[Sound](../en/sound.md), [SoundEnvelope](../en/soundenvelope.md), [SoundHarmonics](../en/soundharmonics.md), [SoundLoadRaw](../en/soundloadraw.md), [SoundSampleRate](../en/soundsamplerate.md)
+[Sound](./sound.md), [SoundEnvelope](./soundenvelope.md), [SoundHarmonics](./soundharmonics.md), [SoundLoadRaw](./soundloadraw.md), [SoundSampleRate](./soundsamplerate.md)
 
-### Availability
+### Beschikbaarheid
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 en later. Gedocumenteerd vanuit het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

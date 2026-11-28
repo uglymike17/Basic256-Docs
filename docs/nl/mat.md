@@ -3,112 +3,112 @@ title: "Mat"
 sidebar_label: "Mat"
 ---
 
-## Mat Add, Mat Sub, Mat Mul, Mat Trn, Mat Inv (Statements)
+## Mat Add, Mat Sub, Mat Mul, Mat Trn, Mat Inv (Opdrachten)
 
-### Format
+### Formaat
 
-**mat add** [destination](../en/variables.md) = [matrixA](../en/arrays.md) + [matrixB](../en/arrays.md)\
-**mat add** [destination](../en/variables.md) = [matrixA](../en/arrays.md) + [number](../en/numericexpressions.md)\
-**mat sub** [destination](../en/variables.md) = [matrixA](../en/arrays.md) - [matrixB](../en/arrays.md)\
-**mat sub** [destination](../en/variables.md) = [matrixA](../en/arrays.md) - [number](../en/numericexpressions.md)\
-**mat mul** [destination](../en/variables.md) = [matrixA](../en/arrays.md) \* [matrixB](../en/arrays.md)\
-**mat mul** [destination](../en/variables.md) = [matrixA](../en/arrays.md) \* [number](../en/numericexpressions.md)\
-**mat trn** [destination](../en/variables.md) = [matrixA](../en/arrays.md)\
-**mat inv** [destination](../en/variables.md) = [matrixA](../en/arrays.md)
+**mat add** [bestemming](./variables.md) = [matrixA](./arrays.md) + [matrixB](./arrays.md)\
+**mat add** [bestemming](./variables.md) = [matrixA](./arrays.md) + [getal](./numericexpressions.md)\
+**mat sub** [bestemming](./variables.md) = [matrixA](./arrays.md) - [matrixB](./arrays.md)\
+**mat sub** [bestemming](./variables.md) = [matrixA](./arrays.md) - [getal](./numericexpressions.md)\
+**mat mul** [bestemming](./variables.md) = [matrixA](./arrays.md) \* [matrixB](./arrays.md)\
+**mat mul** [bestemming](./variables.md) = [matrixA](./arrays.md) \* [getal](./numericexpressions.md)\
+**mat trn** [bestemming](./variables.md) = [matrixA](./arrays.md)\
+**mat inv** [bestemming](./variables.md) = [matrixA](./arrays.md)
 
-The space in the statement name is optional, so **matadd** and **mat add** are the same statement.
+De spatie in de naam van de opdracht mag je weglaten, dus **matadd** en **mat add** zijn dezelfde opdracht.
 
-### Description
+### Beschrijving
 
-The **mat** statements do arithmetic on whole [arrays](../en/arrays.md) at once. They are not a new kind of variable — the matrices are ordinary BASIC-256 arrays, made with [Dim](../en/dim.md) and read back with square brackets like any other array.
+De opdrachten **mat** rekenen in één keer met hele [tabellen](./arrays.md). Het is geen nieuwe soort variabele — de matrices zijn gewone tabellen van BASIC-256, gemaakt met [Dim](./dim.md) en uitgelezen met vierkante haken, zoals elke andere tabel.
 
-An array is read as **rows by columns**, the way [Dim](../en/dim.md) writes it. So
+Een tabel wordt gelezen als **rijen maal kolommen**, zoals [Dim](./dim.md) ze schrijft. Dus
 
     dim Position(200,2)
 
-is a matrix of 200 rows and 2 columns:
+is een matrix met 200 rijen en 2 kolommen:
 
     x1    y1
     x2    y2
     ...
     x200  y200
 
-[a\[?,\]](../en/arraylength.md) gives the number of rows and [a\[,?\]](../en/arraylength.md) the number of columns. A one dimensional array, **dim** a(10), counts as one row of ten columns.
+[a\[?,\]](./arraylength.md) geeft het aantal rijen en [a\[,?\]](./arraylength.md) het aantal kolommen. Een eendimensionale tabel, **dim** a(10), telt als één rij met tien kolommen.
 
-The destination does not have to exist beforehand, and it does not have to be the right shape — it is given the shape of the answer. The destination may also be one of the sources, so **mat add** Position = Position + Velocity is allowed and does what it says.
+De bestemming hoeft vooraf niet te bestaan, en ze hoeft niet de juiste vorm te hebben — ze krijgt de vorm van het antwoord. De bestemming mag ook een van de bronnen zijn, dus **mat add** Position = Position + Velocity mag en doet wat het zegt.
 
-Whole numbers stay whole numbers. Adding two matrices of integers gives a matrix of integers, exactly as **a + b** does for two single values, and a fraction anywhere in either matrix makes the answer a fraction. The one exception is **mat inv**, whose answer is always a decimal number.
+Gehele getallen blijven gehele getallen. Twee matrices met gehele getallen optellen geeft een matrix met gehele getallen, precies zoals **a + b** dat doet voor twee losse waarden, en een breuk ergens in een van beide matrices maakt van het antwoord een breuk. De enige uitzondering is **mat inv**, waarvan het antwoord altijd een decimaal getal is.
 
-#### Mat Add and Mat Sub
+#### Mat Add en Mat Sub
 
-Add or subtract element by element. Both matrices must have the same number of rows and the same number of columns.
+Telt element per element op of trekt element per element af. Beide matrices moeten evenveel rijen en evenveel kolommen hebben.
 
     mat add C = A + B
 
-|                 |     |                   |     |                   |
-|-----------------|-----|-------------------|-----|-------------------|
-| A =             |     | B =               |     | C =               |
-| 1&nbsp;&nbsp;2  |  +  | 10&nbsp;&nbsp;20  |  =  | 11&nbsp;&nbsp;22  |
-| 3&nbsp;&nbsp;4  |     | 30&nbsp;&nbsp;40  |     | 33&nbsp;&nbsp;44  |
+|                |     |                  |     |                  |
+|----------------|-----|------------------|-----|------------------|
+| A =            |     | B =              |     | C =              |
+| 1&nbsp;&nbsp;2 | +   | 10&nbsp;&nbsp;20 | =   | 11&nbsp;&nbsp;22 |
+| 3&nbsp;&nbsp;4 |     | 30&nbsp;&nbsp;40 |     | 33&nbsp;&nbsp;44 |
 
-Where the second operand is a single number instead of a matrix, that number is added to (or subtracted from) every element.
+Is de tweede operand een los getal in plaats van een matrix, dan wordt dat getal bij elk element opgeteld (of ervan afgetrokken).
 
     mat add C = A + 100
     mat sub C = A - offset
 
 #### Mat Mul
 
-**mat mul** is the mathematician's matrix product, not an element by element multiply. The first matrix must have as many columns as the second has rows, and the answer has the rows of the first and the columns of the second.
+**mat mul** is het matrixproduct van de wiskundigen, geen vermenigvuldiging element per element. De eerste matrix moet evenveel kolommen hebben als de tweede rijen heeft, en het antwoord heeft de rijen van de eerste en de kolommen van de tweede.
 
     mat mul C = A * B
 
-|                 |     |                 |     |                   |
-|-----------------|-----|-----------------|-----|-------------------|
-| A =             |  \* | B =             |  =  | C =               |
-| 1&nbsp;&nbsp;2  |     | 5&nbsp;&nbsp;6  |     | 19&nbsp;&nbsp;22  |
-| 3&nbsp;&nbsp;4  |     | 7&nbsp;&nbsp;8  |     | 43&nbsp;&nbsp;50  |
+|                |     |                |     |                  |
+|----------------|-----|----------------|-----|------------------|
+| A =            | \*  | B =            | =   | C =              |
+| 1&nbsp;&nbsp;2 |     | 5&nbsp;&nbsp;6 |     | 19&nbsp;&nbsp;22 |
+| 3&nbsp;&nbsp;4 |     | 7&nbsp;&nbsp;8 |     | 43&nbsp;&nbsp;50 |
 
-A vector is simply a matrix with one column, so a 3 by 3 matrix multiplied by a 3 by 1 vector gives a 3 by 1 vector.
+Een vector is gewoon een matrix met één kolom, dus een matrix van 3 bij 3 vermenigvuldigd met een vector van 3 bij 1 geeft een vector van 3 bij 1.
 
-Where the second operand is a single number, every element is multiplied by it.
+Is de tweede operand een los getal, dan wordt elk element ermee vermenigvuldigd.
 
     mat mul C = A * 2
 
 #### Mat Trn
 
-Transpose. Row r column c of the answer is row c column r of the source, so an n by m matrix becomes an m by n matrix.
+Transponeren. Rij r, kolom c van het antwoord is rij c, kolom r van de bron, dus een matrix van n bij m wordt een matrix van m bij n.
 
     mat trn T = Position
 
-|                 |     |                          |
-|-----------------|-----|--------------------------|
-| Position =      |     | T =                      |
-| 1&nbsp;&nbsp;2  |     | 1&nbsp;&nbsp;3&nbsp;&nbsp;5 |
-| 3&nbsp;&nbsp;4  |     | 2&nbsp;&nbsp;4&nbsp;&nbsp;6 |
-| 5&nbsp;&nbsp;6  |     |                          |
+|                |     |                             |
+|----------------|-----|-----------------------------|
+| Position =     |     | T =                         |
+| 1&nbsp;&nbsp;2 |     | 1&nbsp;&nbsp;3&nbsp;&nbsp;5 |
+| 3&nbsp;&nbsp;4 |     | 2&nbsp;&nbsp;4&nbsp;&nbsp;6 |
+| 5&nbsp;&nbsp;6 |     |                             |
 
 #### Mat Inv
 
-The inverse of a square matrix — the matrix that, multiplied by the original, gives the identity matrix. It is worked out by Gaussian elimination with partial pivoting, so it is as accurate as decimal arithmetic allows.
+De inverse van een vierkante matrix — de matrix die, vermenigvuldigd met de oorspronkelijke, de eenheidsmatrix geeft. Ze wordt berekend met Gauss-eliminatie met gedeeltelijke pivotering, zodat ze zo nauwkeurig is als rekenen met decimale getallen toelaat.
 
     mat inv Inverse = Transformation
 
-The matrix must be square, and it must not be singular. A singular matrix (one with no inverse) is reported as an error rather than filled with meaningless numbers.
+De matrix moet vierkant zijn, en hij mag niet singulier zijn. Een singuliere matrix (een matrix zonder inverse) wordt als fout gemeld, in plaats van gevuld met getallen die niets betekenen.
 
-### Errors
+### Fouten
 
-|                                                             |                                                    |
-|-------------------------------------------------------------|----------------------------------------------------|
-| The two matrices do not have the same rows and columns       | **mat add**, **mat sub**                            |
-| The first matrix has a different number of columns than the second has rows | **mat mul**                         |
-| The matrix is not square                                     | **mat inv**                                        |
-| The matrix is singular and has no inverse                    | **mat inv**                                        |
-| A source is a single value rather than an array              | all                                                |
-| An element of a source has never been given a value          | all                                                |
+|                                                                            |                          |
+|----------------------------------------------------------------------------|--------------------------|
+| De twee matrices hebben niet evenveel rijen en kolommen                    | **mat add**, **mat sub** |
+| De eerste matrix heeft een ander aantal kolommen dan de tweede rijen heeft | **mat mul**              |
+| De matrix is niet vierkant                                                 | **mat inv**              |
+| De matrix is singulier en heeft geen inverse                               | **mat inv**              |
+| Een bron is een losse waarde in plaats van een tabel                       | alle                     |
+| Een element van een bron heeft nooit een waarde gekregen                   | alle                     |
 
-All of these can be caught with [Try/Catch](../en/try.md) or [OnError](../en/onerror.md).
+Al deze fouten kan je opvangen met [Try/Catch](./try.md) of [OnError](./onerror.md).
 
-### Example
+### Voorbeeld
 
     dim A(2,2)
     A[0,0] = 1 : A[0,1] = 2
@@ -139,7 +139,7 @@ All of these can be caught with [Try/Catch](../en/try.md) or [OnError](../en/one
     mat mul C = A * C
     print "A * A-1   " + C[0,0] + " " + C[0,1] + " " + C[1,0] + " " + C[1,1]
 
-outputs
+toont
 
     A + B     6 8 10 12
     B - A     4 4 4 4
@@ -149,9 +149,9 @@ outputs
     inverse   -2.0 1.0 1.5 -0.5
     A * A-1   1.0 0.0 0.0 1.0
 
-### Example - A Particle System
+### Voorbeeld - Een deeltjessysteem
 
-This is what **mat** is for. Two hundred particles are held in two matrices, one row each: Position holds an x and a y, Velocity holds a dx and a dy, and Acceleration holds the force on each one. The entire physics step for all two hundred particles is two statements, and there is no [For](../en/for.md) loop in it at all. The only loop left in the frame is the one that draws.
+Hiervoor is **mat** gemaakt. Tweehonderd deeltjes zitten in twee matrices, met één rij per deeltje: Position bevat een x en een y, Velocity een dx en een dy, en Acceleration de kracht op elk deeltje. De hele natuurkundige stap voor alle tweehonderd deeltjes bestaat uit twee opdrachten, en er zit helemaal geen [For](./for.md)-lus in. De enige lus die in het beeld overblijft, is die om te tekenen.
 
     N = 200
     W = 500
@@ -170,15 +170,15 @@ This is what **mat** is for. Two hundred particles are held in two matrices, one
        Velocity[i,1] = rand * 10 - 5
     next i
 
-    # gravity, as a force on every particle
+    # zwaartekracht, als een kracht op elk deeltje
     dim Acceleration(N,2)
     for i = 0 to N-1
        Acceleration[i,0] = 0
        Acceleration[i,1] = 0.06
     next i
 
-    # a transformation matrix that turns a direction by 3 degrees, and the
-    # matrix that undoes it
+    # een transformatiematrix die een richting 3 graden draait, en de
+    # matrix die dat weer ongedaan maakt
     ANGLE = radians(3)
     dim Spin(2,2)
     Spin[0,0] = cos(ANGLE)  : Spin[0,1] = sin(ANGLE)
@@ -189,18 +189,18 @@ This is what **mat** is for. Two hundred particles are held in two matrices, one
     frame = 0
     while true
 
-       # the physics: 200 particles, two statements, no loop
+       # de natuurkunde: 200 deeltjes, twee opdrachten, geen lus
        mat add Velocity = Velocity + Acceleration
        mat add Position = Position + Velocity
 
-       # and one matrix multiply turns all 200 directions at once
+       # en één matrixvermenigvuldiging draait alle 200 richtingen tegelijk
        swirl = frame % 300
        if swirl < 40 then mat mul Velocity = Velocity * Spin
        if swirl >= 150 and swirl < 190 then mat mul Velocity = Velocity * Unspin
 
-       # bouncing needs a different answer for each particle, which is the one
-       # thing a matrix operation can not give -- but all that is left of it is
-       # a test and a change of sign
+       # stuiteren vraagt een ander antwoord voor elk deeltje, en dat is het enige
+       # wat een matrixbewerking niet kan geven -- maar wat ervan overblijft, is
+       # een test en een tekenwissel
        for i = 0 to N-1
           if Position[i,0] < R then Position[i,0] = R : Velocity[i,0] = abs(Velocity[i,0])
           if Position[i,0] > W-R then Position[i,0] = W-R : Velocity[i,0] = -abs(Velocity[i,0])
@@ -219,19 +219,19 @@ This is what **mat** is for. Two hundred particles are held in two matrices, one
        pause 0.01
     end while
 
-draws\
+tekent\
 ![Mat](@site/static/img/wiki/mat.png)
 
-The point is not that the program is shorter. It is that the arithmetic happens inside BASIC-256 instead of one interpreted statement at a time, so the same two lines cost about the same whether there are two hundred particles or two thousand. Give each row of Acceleration a different value and every particle has its own force, with no change to the loop.
+Het gaat er niet om dat het programma korter is. Het rekenwerk gebeurt binnen BASIC-256 in plaats van één geïnterpreteerde opdracht tegelijk, dus dezelfde twee regels kosten ongeveer even veel, of er nu tweehonderd deeltjes zijn of tweeduizend. Geef elke rij van Acceleration een andere waarde, en elk deeltje heeft zijn eigen kracht, zonder dat de lus verandert.
 
-The program is included with BASIC-256 as **Examples/Simulations/MatrixParticles.kbs**.
+Het programma zit bij BASIC-256 als **Examples/Simulations/MatrixParticles.kbs**.
 
-### See Also
+### Zie ook
 
-[ArrayBase](../en/arraybase.md), [Array Lengths](../en/arraylength.md), [Arrays](../en/arrays.md), [Cross](../en/cross.md), [Dim](../en/dim.md), [Dot](../en/dot.md), [Norm](../en/norm.md), [OnError](../en/onerror.md), [Redim](../en/redim.md), [Try](../en/try.md), [Unit](../en/unit.md), [Vector Operators](../en/vectoroperators.md)
+[ArrayBase](./arraybase.md), [Array Lengths](./arraylength.md), [Arrays](./arrays.md), [Cross](./cross.md), [Dim](./dim.md), [Dot](./dot.md), [Norm](./norm.md), [OnError](./onerror.md), [Redim](./redim.md), [Try](./try.md), [Unit](./unit.md), [Vector Operators](./vectoroperators.md)
 
-### History
+### Geschiedenis
 
-|         |                |
-|---------|----------------|
-| 2.1.2   | New To Version |
+|       |                      |
+|-------|----------------------|
+| 2.1.2 | Nieuw in deze versie |

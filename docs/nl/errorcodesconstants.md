@@ -1,36 +1,36 @@
 ---
-title: "Error Code Constants"
-sidebar_label: "Error Code Constants"
+title: "Constanten voor foutcodes"
+sidebar_label: "Constanten voor foutcodes"
 ---
 
-## Error Code Constants
+## Constanten voor foutcodes
 
-Every error and warning number has a name, such as ERROR_DIVZERO (50) or WARNING_VARNOTASSIGNED (65549). Most of these names are also constants in BASIC-256, so a program can compare [LastError](../en/lasterror.md) with a name instead of a number. Like all constants they may be written in small letters.
+Elk fout- en waarschuwingsnummer heeft een naam, zoals ERROR_DIVZERO (50) of WARNING_VARNOTASSIGNED (65549). De meeste van die namen zijn ook constanten in BASIC-256, zodat een programma [LastError](./lasterror.md) kan vergelijken met een naam in plaats van met een getal. Zoals alle constanten mag je ze ook in kleine letters schrijven.
 
-The full list of numbers, names and messages is on the [Error Codes](../en/errorcodes.md) page. The names marked † there have only a number, not a constant.
+De volledige lijst met nummers, namen en meldingen staat op de pagina [Foutcodes](./errorcodes.md). De namen die daar met † gemarkeerd zijn, hebben alleen een nummer en geen constante.
 
-### Example
+### Voorbeeld
 
     try
        print 1 / 0
     catch
-       if lasterror = error_divzero then print "division by zero"
+       if lasterror = error_divzero then print "deling door nul"
     end try
     print error_divzero
     print warning_varnotassigned
 
-will display
+toont
 
     division by zero
     50
     65549
 
-### See Also
+### Zie ook
 
-[Error Codes](../en/errorcodes.md), [Lasterror](../en/lasterror.md), [Lasterrorextra](../en/lasterrorextra.md), [Lasterrorline](../en/lasterrorline.md), [Lasterrormessage](../en/lasterrormessage.md), [Offerror](../en/offerror.md), [Onerror](../en/onerror.md), [ThrowError](../en/throwerror.md), [Try / Catch / EndTry](../en/try.md)
+[Error Codes](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-### History
+### Geschiedenis
 
-|         |                        |
-|---------|------------------------|
-| 2.0.0.0 | Added to Documentation |
+|         |                                |
+|---------|--------------------------------|
+| 2.0.0.0 | Toegevoegd aan de documentatie |

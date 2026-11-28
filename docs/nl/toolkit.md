@@ -1,138 +1,138 @@
 ---
-title: "GUI Toolkit"
-sidebar_label: "GUI Toolkit"
+title: "GUI-toolkit"
+sidebar_label: "GUI-toolkit"
 ---
 
-## GUI Toolkit
+## GUI-toolkit
 
-`toolkit.kbs` is a [module](../en/modules.md) shipped with BASIC-256. It draws classic-style user-interface elements — push buttons, checkboxes, radio buttons, sliders, spin boxes, tabs, group boxes, drawing fields and single-line text fields — on the graphics output, so a program can offer a familiar control panel instead of asking the user to type numbers into [Input](../en/input.md).
+`toolkit.kbs` is een [module](./modules.md) die bij BASIC-256 hoort. Ze tekent klassieke elementen van een gebruikersinterface — drukknoppen, aankruisvakjes, keuzerondjes, schuifbalken, draaivakjes, tabbladen, groepsvakken, tekenvelden en tekstvelden van één regel — in het grafische venster, zodat een programma een vertrouwd bedieningspaneel kan aanbieden in plaats van de gebruiker getallen te laten typen met [Input](./input.md).
 
-Pull it into a program with a single line:
+Je haalt ze in je programma met één regel:
 
     include "toolkit.kbs"
 
-Every routine it adds begins with `tk_`, so the toolkit's vocabulary never collides with the language's own, with your program's, or with another module's (see [why every name has a prefix](../en/modules.md#why-every-name-has-a-prefix)). Because it is a module and not part of the language, these names only exist in programs that include the file. `call tk_help()` prints a summary of every routine in the Text Output window.
+Elke routine die ze toevoegt, begint met `tk_`, zodat de woorden van de toolkit nooit botsen met die van de taal, van je programma of van een andere module (zie [waarom elke naam een voorvoegsel heeft](./modules.md#waarom-elke-naam-een-voorvoegsel-heeft)). Omdat het een module is en geen deel van de taal, bestaan deze namen alleen in programma's die het bestand invoegen. `call tk_help()` print een overzicht van alle routines in het Tekst Venster.
 
-### How it works: draw, then hit-test
+### Hoe het werkt: tekenen, dan testen waar geklikt werd
 
-The toolkit **remembers nothing**. It has no global variables and no list of the elements on screen: each routine draws one element at the place you give it, in the state you give it, and returns. Your program keeps the values — whether a box is ticked, where a slider stands, what a text field holds — in its own variables, and redraws an element whenever its value changes.
+De toolkit **onthoudt niets**. Ze heeft geen globale variabelen en geen lijst met de elementen op het scherm: elke routine tekent één element op de plaats die je opgeeft, in de toestand die je opgeeft, en is dan klaar. Je programma bewaart de waarden — of een vakje aangekruist is, waar een schuifbalk staat, wat er in een tekstveld staat — in zijn eigen variabelen, en tekent een element opnieuw als zijn waarde verandert.
 
-Almost every element therefore comes as a pair:
+Bijna elk element bestaat dus uit een paar:
 
-- a **drawing subroutine**, called with `call`, that paints the element: `tk_button`, `tk_checkbox`, `tk_slider`, …
-- a **hit-test function**, given the same position and a mouse point, that says whether that point is on the element: `tk_buttonhit`, `tk_checkhit`, `tk_sliderhit`, …
+- een **tekensubroutine**, die je met `call` aanroept en die het element tekent: `tk_button`, `tk_checkbox`, `tk_slider`, …
+- een **testfunctie**, die dezelfde positie en een muispunt krijgt, en zegt of dat punt op het element ligt: `tk_buttonhit`, `tk_checkhit`, `tk_sliderhit`, …
 
-A toolkit program is then a loop that waits for a click with [ClickB](../en/clickb.md), asks each element in turn whether the click ([ClickX](../en/clickx.md), [ClickY](../en/clicky.md)) landed on it, updates the matching variable and redraws that one element. Because the hit-test takes the same arguments as the drawing routine, it is worth keeping each element's position in variables rather than repeating the numbers.
+Een toolkitprogramma is dan een lus die met [ClickB](./clickb.md) op een klik wacht, elk element om de beurt vraagt of de klik ([ClickX](./clickx.md), [ClickY](./clicky.md)) erop terechtkwam, de bijpassende variabele aanpast en dat ene element opnieuw tekent. Omdat de testfunctie dezelfde argumenten krijgt als de tekenroutine, bewaar je de positie van elk element best in variabelen in plaats van de getallen te herhalen.
 
-### Elements at a glance
+### De elementen in één oogopslag
 
-| Draw | Hit-test | Element |
-|------|----------|---------|
-| `tk_button(x, y, w, h, caption$, state)` | `tk_buttonhit(x, y, w, h, px, py)` | push button |
-| `tk_checkbox(x, y, caption$, state)` | `tk_checkhit(x, y, caption$, px, py)` | checkbox with label |
-| `tk_radio(x, y, caption$, state)` | `tk_radiohit(x, y, caption$, px, py)` | radio button with label |
-| `tk_slider(x, y, len, orient, value, maxval, bg)` | `tk_sliderhit(x, y, len, orient, px, py)` | slider (trackbar) |
-| `tk_spinner(x, y, w, h, caption$, state)` | `tk_spinhit(x, y, w, h, px, py)` | spin box with up/down arrows |
-| `tk_drawtabs(x, y, w, h, captions$, active, pageh)` | `tk_tabhit(x, y, w, h, captions$, px, py)` | tab strip and page |
-| `tk_textfield(x, y, w, h, text$, caret, state)` | `tk_texthit(x, y, w, h, px, py)` | single-line edit field |
-| `tk_drawing(x, y, w, h, nx, ny, gapx, gapy, fillcol)` | `tk_drawhit(x, y, w, h, nx, ny, gapx, gapy, px, py)` | recessed field (or grid of fields) to draw in |
-| `tk_grouper(x, y, w, h, caption$)` | — | group box or separator line |
+| Tekenen                                               | Testen                                               | Element                                                 |
+|-------------------------------------------------------|------------------------------------------------------|---------------------------------------------------------|
+| `tk_button(x, y, w, h, caption$, state)`              | `tk_buttonhit(x, y, w, h, px, py)`                   | drukknop                                                |
+| `tk_checkbox(x, y, caption$, state)`                  | `tk_checkhit(x, y, caption$, px, py)`                | aankruisvakje met tekst                                 |
+| `tk_radio(x, y, caption$, state)`                     | `tk_radiohit(x, y, caption$, px, py)`                | keuzerondje met tekst                                   |
+| `tk_slider(x, y, len, orient, value, maxval, bg)`     | `tk_sliderhit(x, y, len, orient, px, py)`            | schuifbalk                                              |
+| `tk_spinner(x, y, w, h, caption$, state)`             | `tk_spinhit(x, y, w, h, px, py)`                     | draaivak met pijltjes omhoog en omlaag                  |
+| `tk_drawtabs(x, y, w, h, captions$, active, pageh)`   | `tk_tabhit(x, y, w, h, captions$, px, py)`           | rij tabbladen met pagina                                |
+| `tk_textfield(x, y, w, h, text$, caret, state)`       | `tk_texthit(x, y, w, h, px, py)`                     | tekstveld van één regel                                 |
+| `tk_drawing(x, y, w, h, nx, ny, gapx, gapy, fillcol)` | `tk_drawhit(x, y, w, h, nx, ny, gapx, gapy, px, py)` | verzonken veld (of rooster van velden) om in te tekenen |
+| `tk_grouper(x, y, w, h, caption$)`                    | —                                                    | groepsvak of scheidingslijn                             |
 
-All the drawing routines are subroutines, called with `call`; the hit-tests are functions. Every routine calls [Refresh](../en/refresh.md) itself, so the toolkit works with [FastGraphics](../en/fastgraphics.md) switched on — the usual choice, since it stops the screen flickering while elements are redrawn.
+Alle tekenroutines zijn subroutines, die je met `call` aanroept; de testfuncties zijn functies. Elke routine roept zelf [Refresh](./refresh.md) aan, dus de toolkit werkt met [FastGraphics](./fastgraphics.md) aan — de gewone keuze, want dan flikkert het scherm niet terwijl de elementen opnieuw getekend worden.
 
-### Buttons
+### Knoppen
 
-`call tk_button(x, y, w, h, caption$, state)` draws a push button with its top-left corner at (*x*, *y*). The caption is centred, in the largest font up to 12 point that fits.
+`call tk_button(x, y, w, h, caption$, state)` tekent een drukknop met zijn hoek linksboven op (*x*, *y*). Het opschrift staat in het midden, in het grootste lettertype tot 12 punten dat past.
 
-| state | Button |
-|-------|--------|
-| 0 | raised (normal) |
-| 1 | sunken (held down) |
-| 2 | click animation: sunken, a short pause, raised again |
-| 3 | disabled: raised, with an embossed grey caption |
+| state | Knop                                                  |
+|-------|-------------------------------------------------------|
+| 0     | omhoog (normaal)                                      |
+| 1     | ingedrukt (vastgehouden)                              |
+| 2     | klikanimatie: ingedrukt, een korte pauze, weer omhoog |
+| 3     | uitgeschakeld: omhoog, met een grijs reliëfopschrift  |
 
-State 2 is the one to use when a button has been clicked — it gives the user the press-and-release feedback in one call. `tk_buttonhit(x, y, w, h, px, py)` is true when (*px*, *py*) is on the button.
+State 2 gebruik je als er op een knop geklikt werd — zo krijgt de gebruiker in één aanroep te zien dat de knop ingedrukt en weer losgelaten werd. `tk_buttonhit(x, y, w, h, px, py)` is waar als (*px*, *py*) op de knop ligt.
 
-### Checkboxes and radio buttons
+### Aankruisvakjes en keuzerondjes
 
-`call tk_checkbox(x, y, caption$, state)` draws a 13 × 13 box at (*x*, *y*) with its label to the right; `call tk_radio(x, y, caption$, state)` draws a 12 × 12 circle the same way. Both take the same states:
+`call tk_checkbox(x, y, caption$, state)` tekent een vakje van 13 × 13 op (*x*, *y*) met de tekst rechts ervan; `call tk_radio(x, y, caption$, state)` tekent op dezelfde manier een rondje van 12 × 12. Allebei gebruiken ze dezelfde toestanden:
 
-| state | Checkbox | Radio button |
-|-------|----------|--------------|
-| 0 | unchecked | not selected |
-| 1 | checked | selected |
-| 2 | disabled, unchecked | disabled, not selected |
-| 3 | disabled, checked | disabled, selected |
+| state | Aankruisvakje                   | Keuzerondje                 |
+|-------|---------------------------------|-----------------------------|
+| 0     | niet aangekruist                | niet gekozen                |
+| 1     | aangekruist                     | gekozen                     |
+| 2     | uitgeschakeld, niet aangekruist | uitgeschakeld, niet gekozen |
+| 3     | uitgeschakeld, aangekruist      | uitgeschakeld, gekozen      |
 
-`tk_checkhit` and `tk_radiohit` are true when the point is on the box **or on its label**, as in most desktop programs, so the user does not have to aim for the little square.
+`tk_checkhit` en `tk_radiohit` zijn waar als het punt op het vakje **of op de tekst ervan** ligt, zoals in de meeste programma's, zodat de gebruiker niet precies op het kleine vierkantje hoeft te mikken.
 
-The toolkit does not group radio buttons for you: a radio group is a loop in your program. Keep the captions in an array and the index of the selected one in a variable; when a click lands on another button, redraw the old one with state 0 and the new one with state 1. The [example](#example) below does exactly that.
+De toolkit groepeert keuzerondjes niet voor je: een groep keuzerondjes is een lus in je programma. Bewaar de opschriften in een tabel en de index van het gekozen rondje in een variabele; komt een klik op een ander rondje terecht, teken dan het oude opnieuw met state 0 en het nieuwe met state 1. Het [voorbeeld](#voorbeeld) hieronder doet precies dat.
 
-### Sliders
+### Schuifbalken
 
-`call tk_slider(x, y, len, orient, value, maxval, bg)` draws a sunken track with a raised thumb at the position of *value*.
+`call tk_slider(x, y, len, orient, value, maxval, bg)` tekent een verzonken spoor met een verhoogde knop op de plaats van *value*.
 
-| Argument | Meaning |
-|----------|---------|
-| *x*, *y* | start of the track, on its centre line — the left end of a horizontal slider, the top of a vertical one |
-| *len* | track length in pixels |
-| *orient* | 1 = horizontal (0 at the left), 0 = vertical (0 at the top) |
-| *value* | current value, 0 to *maxval* (values outside are clamped) |
-| *maxval* | largest value; *len* = *maxval* + 1 gives one pixel per step |
-| *bg* | background colour, used to erase the old thumb |
+| Argument | Betekenis                                                                                                                 |
+|----------|---------------------------------------------------------------------------------------------------------------------------|
+| *x*, *y* | begin van het spoor, op zijn middellijn — het linkse einde van een horizontale schuifbalk, de bovenkant van een verticale |
+| *len*    | lengte van het spoor in pixels                                                                                            |
+| *orient* | 1 = horizontaal (0 links), 0 = verticaal (0 boven)                                                                        |
+| *value*  | huidige waarde, van 0 tot *maxval* (waarden daarbuiten worden op de grens gezet)                                          |
+| *maxval* | grootste waarde; met *len* = *maxval* + 1 krijg je één pixel per stap                                                     |
+| *bg*     | achtergrondkleur, gebruikt om de oude knop uit te wissen                                                                  |
 
-The slider occupies 21 pixels across the track and *len* + 10 along it. `tk_sliderhit(x, y, len, orient, px, py)` is true anywhere in that area, and `tk_sliderval(x, y, len, orient, maxval, px, py)` turns a mouse position into a value. For a slider that follows the mouse while it is dragged, test [MouseB](../en/mouseb.md), [MouseX](../en/mousex.md) and [MouseY](../en/mousey.md) rather than the click functions.
+De schuifbalk beslaat 21 pixels dwars op het spoor en *len* + 10 in de lengte. `tk_sliderhit(x, y, len, orient, px, py)` is waar overal in dat gebied, en `tk_sliderval(x, y, len, orient, maxval, px, py)` maakt van een muispositie een waarde. Voor een schuifbalk die de muis volgt terwijl je sleept, test je [MouseB](./mouseb.md), [MouseX](./mousex.md) en [MouseY](./mousey.md) in plaats van de klikfuncties.
 
-### Spin boxes
+### Draaivakken
 
-`call tk_spinner(x, y, w, h, caption$, state)` draws a sunken field with up and down arrow buttons inside its right edge. The field shows *caption$*, which you format yourself, so the same routine serves numbers, months, names or anything else you step through.
+`call tk_spinner(x, y, w, h, caption$, state)` tekent een verzonken veld met een knop met een pijltje omhoog en een met een pijltje omlaag aan de rechterkant. Het veld toont *caption$*, dat je zelf opmaakt, zodat dezelfde routine dient voor getallen, maanden, namen of wat je ook doorloopt.
 
-| state | Spin box |
-|-------|----------|
-| 0 | normal |
-| 1 | up button pressed |
-| 2 | down button pressed |
-| 3 | disabled |
+| state | Draaivak              |
+|-------|-----------------------|
+| 0     | normaal               |
+| 1     | knop omhoog ingedrukt |
+| 2     | knop omlaag ingedrukt |
+| 3     | uitgeschakeld         |
 
-`tk_spinhit(x, y, w, h, px, py)` returns 1 on the up button, -1 on the down button and 0 anywhere else — the step direction itself, so `value = value + tk_spinhit(x, y, w, h, clickx, clicky)` is all the arithmetic needed.
+`tk_spinhit(x, y, w, h, px, py)` geeft 1 terug op de knop omhoog, -1 op de knop omlaag en 0 overal anders — de richting van de stap zelf, dus `value = value + tk_spinhit(x, y, w, h, clickx, clicky)` is al het rekenwerk dat je nodig hebt.
 
-### Tabs
+### Tabbladen
 
-`call tk_drawtabs(x, y, w, h, captions$, active, pageh)` draws a row of tabs *w* wide and *h* high at (*x*, *y*). The captions are given in one string separated by `|`, such as `"General|Colours|Advanced"`, and the tabs share the width equally. *active* is the index of the selected tab, counting from 0. When *pageh* is greater than 0 a raised page *pageh* high is drawn below the tabs, which also clears whatever the previous page showed; with 0 only the tab strip is drawn.
+`call tk_drawtabs(x, y, w, h, captions$, active, pageh)` tekent een rij tabbladen, *w* breed en *h* hoog, op (*x*, *y*). De opschriften geef je in één string, gescheiden door `|`, bijvoorbeeld `"Algemeen|Kleuren|Geavanceerd"`, en de tabbladen delen de breedte gelijk. *active* is de index van het gekozen tabblad, geteld vanaf 0. Is *pageh* groter dan 0, dan wordt onder de tabbladen een verhoogde pagina van *pageh* hoog getekend, die ook wist wat de vorige pagina toonde; met 0 wordt alleen de rij tabbladen getekend.
 
-`tk_tabhit(x, y, w, h, captions$, px, py)` returns the index of the tab under the point, or -1. On a new tab, redraw with the new *active* and then draw that page's contents.
+`tk_tabhit(x, y, w, h, captions$, px, py)` geeft de index terug van het tabblad onder het punt, of -1. Bij een nieuw tabblad teken je opnieuw met de nieuwe *active*, en teken je dan de inhoud van die pagina.
 
-### Text fields
+### Tekstvelden
 
-`call tk_textfield(x, y, w, h, text$, caret, state)` draws a single-line edit field showing *text$*. *caret* is the caret position as a character index, from 0 (before the first character) to the length of the text.
+`call tk_textfield(x, y, w, h, text$, caret, state)` tekent een tekstveld van één regel dat *text$* toont. *caret* is de positie van de tekstcursor als index van een teken, van 0 (vóór het eerste teken) tot de lengte van de tekst.
 
-| state | Text field |
-|-------|------------|
-| 0 | no focus, no caret |
-| 1 | focused, caret visible |
-| 2 | focused, caret hidden — alternate 1 and 2 to make the caret blink |
-| 3 | disabled |
+| state | Tekstveld                                                                  |
+|-------|----------------------------------------------------------------------------|
+| 0     | geen focus, geen cursor                                                    |
+| 1     | focus, cursor zichtbaar                                                    |
+| 2     | focus, cursor verborgen — wissel 1 en 2 af om de cursor te laten knipperen |
+| 3     | uitgeschakeld                                                              |
 
-Text wider than the field scrolls so the caret stays in view. Editing is done by four functions, which your program feeds with the mouse and the key codes from [Key](../en/key.md):
+Tekst die breder is dan het veld, schuift op zodat de cursor zichtbaar blijft. Het bewerken gebeurt met vier functies, die je programma voedt met de muis en met de toetscodes van [Key](./key.md):
 
-| Function | Returns |
-|----------|---------|
-| `tk_texthit(x, y, w, h, px, py)` | true when the point is inside the field — give it the focus |
-| `tk_textcaretat(x, y, w, h, text$, caret, px)` | the caret index nearest mouse x position *px*, to place the caret with a click |
-| `tk_textedit$(text$, caret, k)` | the text after key code *k* has been applied |
-| `tk_textcaret(text$, caret, k)` | the caret position after key code *k* has been applied |
+| Functie                                        | Geeft terug                                                                                          |
+|------------------------------------------------|------------------------------------------------------------------------------------------------------|
+| `tk_texthit(x, y, w, h, px, py)`               | waar als het punt in het veld ligt — geef het dan de focus                                           |
+| `tk_textcaretat(x, y, w, h, text$, caret, px)` | de cursorpositie die het dichtst bij de muispositie *px* ligt, om de cursor met een klik te plaatsen |
+| `tk_textedit$(text$, caret, k)`                | de tekst nadat toetscode *k* toegepast is                                                            |
+| `tk_textcaret(text$, caret, k)`                | de cursorpositie nadat toetscode *k* toegepast is                                                    |
 
-They handle printable characters (Shift gives upper case), Backspace, Delete, Left, Right, Home and End. Call `tk_textcaret` **before** storing the result of `tk_textedit$`: both must see the text as it was before the key.
+Ze verwerken tekens die je kan printen (met Shift krijg je hoofdletters), Backspace, Delete, Links, Rechts, Home en End. Roep `tk_textcaret` aan **voordat** je het resultaat van `tk_textedit$` bewaart: allebei moeten ze de tekst zien zoals hij was vóór de toets.
 
-### Drawing fields and group boxes
+### Tekenvelden en groepsvakken
 
-`call tk_drawing(x, y, w, h, nx, ny, gapx, gapy, fillcol)` draws a recessed area filled with *fillcol* for your program to draw in — a canvas, a preview, a game board. (*x*, *y*) and *w* × *h* are the **interior**, the part you draw in; the 2-pixel sunken border is added outside it. With *nx* and *ny* greater than 1 it draws a grid of such fields, *gapx* and *gapy* pixels apart, and `tk_drawhit` returns the index (row × *nx* + column, counting from 0) of the field under a point, or -1. Calling it again clears the field.
+`call tk_drawing(x, y, w, h, nx, ny, gapx, gapy, fillcol)` tekent een verzonken gebied, gevuld met *fillcol*, waarin je programma kan tekenen — een tekenblad, een voorbeeld, een spelbord. (*x*, *y*) en *w* × *h* zijn de **binnenkant**, het deel waarin je tekent; de verzonken rand van 2 pixels komt erbuiten. Met *nx* en *ny* groter dan 1 tekent het een rooster van zulke velden, *gapx* en *gapy* pixels uit elkaar, en `tk_drawhit` geeft de index (rij × *nx* + kolom, geteld vanaf 0) van het veld onder een punt terug, of -1. Roep je het opnieuw aan, dan wordt het veld gewist.
 
-`call tk_grouper(x, y, w, h, caption$)` draws an etched frame with a caption on its top edge, to group related elements. With *h* = 0 it draws a horizontal separator line *w* long instead, and with *w* = 0 a vertical one. Pass `""` for no caption. A group box is only decoration and has no hit-test.
+`call tk_grouper(x, y, w, h, caption$)` tekent een gegraveerd kader met een opschrift op de bovenrand, om elementen die bij elkaar horen te groeperen. Met *h* = 0 tekent het in plaats daarvan een horizontale scheidingslijn van *w* lang, en met *w* = 0 een verticale. Geef `""` mee voor geen opschrift. Een groepsvak is alleen versiering en heeft geen testfunctie.
 
-### Example
+### Voorbeeld
 
-A small control panel: a checkbox, a slider, a group of three radio buttons and a button, all steering one circle in a drawing field.
+Een klein bedieningspaneel: een aankruisvakje, een schuifbalk, een groep van drie keuzerondjes en een knop, die samen één cirkel in een tekenveld besturen.
 
     include "toolkit.kbs"
 
@@ -141,7 +141,7 @@ A small control panel: a checkbox, a slider, a group of three radio buttons and 
     face = rgb(192,192,192)
     clg face
 
-    # the program keeps every value -- the toolkit only draws and hit-tests
+    # het programma bewaart elke waarde -- de toolkit tekent en test alleen
     csize = 80
     filled = 1
     colours$ = {"Red", "Green", "Blue"}
@@ -204,25 +204,25 @@ A small control panel: a checkbox, a slider, a group of three radio buttons and 
        refresh
     return
 
-draws\
-![GUI Toolkit](@site/static/img/wiki/toolkit.png)
+tekent\
+![GUI-toolkit](@site/static/img/wiki/toolkit.png)
 
-Everything the panel shows lives in four variables — `csize`, `filled`, `picked` and the constant captions — and the loop's only job is to change one of them when a click lands on its element, then redraw that element and the picture. `i = picked` passes 1 for the selected radio button and 0 for the others, since a comparison is itself a number. Clicks are read with [ClickB](../en/clickb.md) and cleared with [ClickClear](../en/clickclear.md), while the slider uses [MouseB](../en/mouseb.md) so that it follows the mouse for as long as the button is held.
+Alles wat het paneel toont, zit in vier variabelen — `csize`, `filled`, `picked` en de vaste opschriften — en de lus moet alleen een ervan veranderen als een klik op het bijpassende element terechtkomt, en dan dat element en de tekening opnieuw tekenen. `i = picked` geeft 1 mee voor het gekozen keuzerondje en 0 voor de andere, want een vergelijking is zelf een getal. Klikken worden gelezen met [ClickB](./clickb.md) en gewist met [ClickClear](./clickclear.md), terwijl de schuifbalk [MouseB](./mouseb.md) gebruikt, zodat hij de muis volgt zolang de knop ingedrukt is.
 
-The `Examples/GUI-Demo` folder has a small program for each element, including a text field with a blinking caret and a tabbed page, and `Examples/Demo/tk_gui_demo.kbs` puts them all together in one tabbed window. Both are in the browser version's File/Open Example list too.
+De map `Examples/GUI-Demo` heeft een klein programma voor elk element, waaronder een tekstveld met een knipperende cursor en een pagina met tabbladen, en `Examples/Demo/tk_gui_demo.kbs` zet ze allemaal samen in één venster met tabbladen. Je vindt ze ook allebei in de lijst File/Open Example van de browserversie.
 
-### Notes
+### Opmerkingen
 
-The toolkit sets the current [Color](../en/color.md) and [Font](../en/font.md) as it draws — and `tk_checkhit`, `tk_radiohit` and `tk_textcaretat` set the font too, since they measure text. Set your own colour and font again before drawing anything of your own after a toolkit call, as the example does before its "Size" label and its circle.
+De toolkit stelt de huidige [Color](./color.md) en [Font](./font.md) in terwijl ze tekent — en ook `tk_checkhit`, `tk_radiohit` en `tk_textcaretat` stellen het lettertype in, omdat ze tekst opmeten. Stel je eigen kleur en lettertype opnieuw in voordat je na een toolkitaanroep zelf iets tekent, zoals het voorbeeld doet voor zijn label "Size" en zijn cirkel.
 
-The elements are drawn in the light grey of classic desktop programs, `rgb(192,192,192)`; clear the window to that colour with [Clg](../en/clg.md) for them to sit on a matching background. Captions use the Tahoma font.
+De elementen worden getekend in het lichtgrijs van klassieke programma's, `rgb(192,192,192)`; wis het venster met [Clg](./clg.md) in die kleur, zodat ze op een passende achtergrond staan. De opschriften gebruiken het lettertype Tahoma.
 
-`tk_outline(x1, y1, x2, y2)` is a helper used by `tk_grouper` that draws an unfilled one-pixel rectangle between two corners; a program may use it too.
+`tk_outline(x1, y1, x2, y2)` is een hulproutine die `tk_grouper` gebruikt en die een rechthoek zonder vulling van één pixel tekent tussen twee hoeken; een programma mag ze ook gebruiken.
 
-### See Also
+### Zie ook
 
-[Modules](../en/modules.md), [Include](../en/include.md), [Call](../en/call.md), [ClickB](../en/clickb.md), [ClickClear](../en/clickclear.md), [ClickX](../en/clickx.md), [ClickY](../en/clicky.md), [MouseB](../en/mouseb.md), [MouseX](../en/mousex.md), [MouseY](../en/mousey.md), [Key](../en/key.md), [FastGraphics](../en/fastgraphics.md), [Refresh](../en/refresh.md), [Color](../en/color.md), [Font](../en/font.md)
+[Modules](./modules.md), [Include](./include.md), [Call](./call.md), [ClickB](./clickb.md), [ClickClear](./clickclear.md), [ClickX](./clickx.md), [ClickY](./clicky.md), [MouseB](./mouseb.md), [MouseX](./mousex.md), [MouseY](./mousey.md), [Key](./key.md), [FastGraphics](./fastgraphics.md), [Refresh](./refresh.md), [Color](./color.md), [Font](./font.md)
 
-### Availability
+### Beschikbaarheid
 
-The bundled module library is part of the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256). `toolkit.kbs` was added in BASIC-256 2.3.1.
+De meegeleverde modulebibliotheek hoort bij het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256). `toolkit.kbs` werd toegevoegd in BASIC-256 2.3.1.

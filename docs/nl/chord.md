@@ -3,29 +3,29 @@ title: "Chord"
 sidebar_label: "Chord"
 ---
 
-## Chord (Statement)
+## Chord (Opdracht)
 
-### Format
+### Formaat
 
-**chord** [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), [height](../en/numericexpressions.md), [start_angle](../en/numericexpressions.md), [width_angle](../en/numericexpressions.md)\
-**chord** ( [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), [height](../en/numericexpressions.md), [start_angle](../en/numericexpressions.md), [width_angle](../en/numericexpressions.md) )\
-**chord** [center_x_position](../en/numericexpressions.md), [center_y_position](../en/numericexpressions.md), [radius](../en/numericexpressions.md), [start_angle](../en/numericexpressions.md), [width_angle](../en/numericexpressions.md)\
-**chord** ( [center_x_position](../en/numericexpressions.md), [center_y_position](../en/numericexpressions.md), [radius](../en/numericexpressions.md), [start_angle](../en/numericexpressions.md), [width_angle](../en/numericexpressions.md) )
+**chord** [x_position](./numericexpressions.md), [y_position](./numericexpressions.md), [breedte](./numericexpressions.md), [hoogte](./numericexpressions.md), [start_angle](./numericexpressions.md), [width_angle](./numericexpressions.md)\
+**chord** ( [x_position](./numericexpressions.md), [y_position](./numericexpressions.md), [breedte](./numericexpressions.md), [hoogte](./numericexpressions.md), [start_angle](./numericexpressions.md), [width_angle](./numericexpressions.md) )\
+**chord** [center_x_position](./numericexpressions.md), [center_y_position](./numericexpressions.md), [straal](./numericexpressions.md), [start_angle](./numericexpressions.md), [width_angle](./numericexpressions.md)\
+**chord** ( [center_x_position](./numericexpressions.md), [center_y_position](./numericexpressions.md), [straal](./numericexpressions.md), [start_angle](./numericexpressions.md), [width_angle](./numericexpressions.md) )
 
-### Description
+### Beschrijving
 
-Draws an area bounded by an arc and chord (segment) of the circle or ellipse inside the rectangle defined by a bounding rectangle (defined by [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), and [height](../en/numericexpressions.md)) or by a square bounding a circle (defined by [center_x_position](../en/numericexpressions.md), [center_y_position](../en/numericexpressions.md), [radius](../en/numericexpressions.md)). The angles are defined from the 12 o’clock position in a clockwise direction in radians.
+Tekent het vlak tussen een boog en een koorde van een cirkel of ellips, binnen een omringende rechthoek (bepaald door [x_positie](./numericexpressions.md), [y_positie](./numericexpressions.md), [breedte](./numericexpressions.md) en [hoogte](./numericexpressions.md)) of binnen een vierkant rond een cirkel (bepaald door [x_middelpunt](./numericexpressions.md), [y_middelpunt](./numericexpressions.md) en [straal](./numericexpressions.md)). De hoeken worden in radialen gemeten vanaf 12 uur, met de wijzers van de klok mee.
 
-As seen in the example below a chord may be used to draw a filled circle or an ellipse by defining the angular width to go all the way around (2\*pi).
+Zoals je in het voorbeeld hieronder ziet, kan je met chord ook een gevulde cirkel of ellips tekenen, door de hoek helemaal rond te laten gaan (2\*pi).
 
-The coordinates may be whole numbers or fractions. They are measured in pixels unless a [Window](../en/window.md) has been set, in which case they are in the units that window defines.
+De coördinaten mogen gehele getallen of breuken zijn. Ze zijn in pixels, tenzij er een [Window](./window.md) ingesteld is; dan zijn ze in de eenheden van dat venster.
 
-### Example
+### Voorbeeld
 
     # chord_example.kbs
     # 2012-12-29 j.m.reneau
     #
-    # example of chord statement added on 0.9.9.25
+    # voorbeeld van de opdracht chord, toegevoegd in 0.9.9.25
 
     clg
     color black
@@ -37,16 +37,16 @@ The coordinates may be whole numbers or fractions. They are measured in pixels u
     color green
     chord 200,200,25,75,0,pi*2
 
-draws\
+tekent\
 ![chord_example](@site/static/img/wiki/chord_example.png)
 
-### See Also
+### Zie ook
 
-[Arc](../en/arc.md), [Chord](../en/chord.md), [Circle](../en/circle.md), [GetPenWidth](../en/getpenwidth.md), [Line](../en/line.md), [PenWidth](../en/penwidth.md), [Pie](../en/pie.md), [Plot](../en/plot.md), [Poly](../en/poly.md), [Rect](../en/rect.md), [Stamp](../en/stamp.md), [Window](../en/window.md)
+[Arc](./arc.md), [Chord](./chord.md), [Circle](./circle.md), [GetPenWidth](./getpenwidth.md), [Line](./line.md), [PenWidth](./penwidth.md), [Pie](./pie.md), [Plot](./plot.md), [Poly](./poly.md), [Rect](./rect.md), [Stamp](./stamp.md), [Window](./window.md)
 
-### History
+### Geschiedenis
 
-|            |                                         |
-|------------|-----------------------------------------|
-| 0.9.9.25   | New To Version                          |
-| 1.99.99.65 | Added bounding square defined by circle |
+|            |                                               |
+|------------|-----------------------------------------------|
+| 0.9.9.25   | Nieuw in deze versie                          |
+| 1.99.99.65 | Omringend vierkant rond een cirkel toegevoegd |

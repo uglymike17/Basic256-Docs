@@ -32,7 +32,7 @@ graphvisible(1) # grafisch venster is terug...
 
 [EditVisible](./editvisible.md), [OutputVisible](./outputvisible.md)
 
-### New To Version
+### Nieuw vanaf
 
 0.9.6.65
 

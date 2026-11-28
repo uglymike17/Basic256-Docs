@@ -3,28 +3,28 @@ title: "ImageCopy"
 sidebar_label: "ImageCopy"
 ---
 
-## ImageCopy (Function)
+## ImageCopy (Functie)
 
-### Format
+### Formaat
 
-**imagecopy** ( [x](../en/integerexpressions.md), [y](../en/integerexpressions.md), [w](../en/integerexpressions.md), [h](../en/integerexpressions.md) )
+**imagecopy** ( [x](./integerexpressions.md), [y](./integerexpressions.md), [w](./integerexpressions.md), [h](./integerexpressions.md) )
 
-returns [internal_image_identifier](../en/stringexpressions.md)
+geeft [internal_image_identifier](./stringexpressions.md) terug
 
-### Description
+### Beschrijving
 
-Copy area of image from the graphics output window into memory and returns a string with an identifier for use with the other Image\* functions and statements.
+Kopieert een stuk van het grafische venster naar het geheugen en geeft een string terug met een id, die je gebruikt bij de andere Image\*-functies en -opdrachten.
 
-### Example
+### Voorbeeld
 
-    # TODO
+    # NOG TE DOEN
 
-### See Also
+### Zie ook
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### History
+### Geschiedenis
 
-|      |                |
-|------|----------------|
-| 1.99 | New to Version |
+|      |                      |
+|------|----------------------|
+| 1.99 | Nieuw in deze versie |

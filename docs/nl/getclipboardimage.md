@@ -3,19 +3,19 @@ title: "Getclipboardimage"
 sidebar_label: "Getclipboardimage"
 ---
 
-## GetClipboardImage (Function)
+## GetClipboardImage (Functie)
 
-### Format
+### Formaat
 
 **GetClipboardImage** ( )
 
-returns [internal_image_identifier](../en/stringexpressions.md)
+geeft [internal_image_identifier](./stringexpressions.md) terug
 
-### Description
+### Beschrijving
 
-Gets the image data on the system clipboard and creates a new memory image. Returns a string with an identifier for use with the other Image\* functions and statements.
+Haalt de afbeelding op die op het klembord van het systeem staat en maakt er een nieuwe afbeelding in het geheugen van. Geeft een string terug met een id, die je gebruikt bij de andere Image\*-functies en -opdrachten.
 
-### Example
+### Voorbeeld
 
     clg
     color blue
@@ -30,13 +30,13 @@ Gets the image data on the system clipboard and creates a new memory image. Retu
     imagedraw b, 0,0
     imagedraw b, 100,100
 
-### See Also
+### Zie ook
 
-[GetClipboardImage](../en/getclipboardimage.md), [GetClipboardString](../en/getclipboardstring.md), [SetClipboardImage](../en/setclipboardimage.md), [SetClipboardString](../en/setclipboardstring.md)
-ImageAutoCrop, ImageCentered, [ImageCopy](../en/imagecopy.md), ImageCrop, [ImageDraw](../en/imagedraw.md), ImageFlip, [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), ImageNew, ImagePixel, [ImageResize](../en/imageresize.md), ImageRotate, ImageSetPixel, ImageSmooth, ImageTransformed, [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[GetClipboardImage](./getclipboardimage.md), [GetClipboardString](./getclipboardstring.md), [SetClipboardImage](./setclipboardimage.md), [SetClipboardString](./setclipboardstring.md)
+ImageAutoCrop, ImageCentered, [ImageCopy](./imagecopy.md), ImageCrop, [ImageDraw](./imagedraw.md), ImageFlip, [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), ImageNew, ImagePixel, [ImageResize](./imageresize.md), ImageRotate, ImageSetPixel, ImageSmooth, ImageTransformed, [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### History
+### Geschiedenis
 
-|         |                |
-|---------|----------------|
-| 2.0.0.8 | New to Version |
+|         |                      |
+|---------|----------------------|
+| 2.0.0.8 | Nieuw in deze versie |

@@ -3,9 +3,9 @@ title: "TextColor"
 sidebar_label: "TextColor"
 ---
 
-## TextColor (Statement)
+## TextColor (Opdracht)
 
-### Format
+### Formaat
 
 **textcolor** color\
 **textcolor** ( color )\
@@ -13,46 +13,46 @@ sidebar_label: "TextColor"
 **textcolor** ( text_color, background_color )\
 **textcolor**
 
-### Description
+### Beschrijving
 
-Sets the colour that [Print](../en/print.md) writes in, in the text output window.
+Stelt de kleur in waarin [Print](./print.md) in het tekstuitvoervenster schrijft.
 
-The colours are given exactly as they are to the graphics [Color](../en/color.md) statement: a colour constant, an integer ARGB value, the [Rgb](../en/rgb.md) function, an SVG colour name in a string, or a string of hexadecimal digits beginning with "\#". So **textcolor** "yellow", "blue" reads as it sounds.
+De kleuren geef je precies zoals bij de grafische opdracht [Color](./color.md): een kleurconstante, een gehele ARGB-waarde, de functie [Rgb](./rgb.md), een SVG-kleurnaam in een string, of een string met hexadecimale cijfers die begint met "\#". **textcolor** "yellow", "blue" betekent dus gewoon geel op blauw.
 
-With two arguments the second colour is painted **behind the characters**, a strip only as wide as the text itself. With one argument any background set earlier is cleared again, and the characters are drawn on whatever is behind them.
+Met twee argumenten wordt de tweede kleur **achter de tekens** geschilderd, in een strook die maar zo breed is als de tekst zelf. Met één argument wordt een achtergrond die eerder ingesteld werd weer gewist, en worden de tekens getekend op wat erachter staat.
 
-To colour the *whole* window rather than the strip behind the characters, use [TextBackground](../en/textbackground.md).
+Wil je het *hele* venster kleuren in plaats van de strook achter de tekens, gebruik dan [TextBackground](./textbackground.md).
 
-Text already on the screen keeps the colour it was written in -- **textcolor** applies to what is printed after it, not to what is there already.
+Tekst die al op het scherm staat, houdt de kleur waarin hij geschreven werd -- **textcolor** geldt voor wat je daarna print, niet voor wat er al staat.
 
-[Cls](../en/cls.md) clears the text and **keeps** the colours, the way a console always did, so a program may clear the screen as often as it likes without saying again what it wants. Everything goes back to normal when a program starts, so one program can never hand the window on to the next in a state where the text is invisible.
+[Cls](./cls.md) wist de tekst en **houdt** de kleuren, zoals een console altijd deed, zodat een programma het scherm zo vaak mag wissen als het wil, zonder opnieuw te zeggen wat het wil. Als een programma start, wordt alles weer normaal; zo kan een programma het venster nooit doorgeven aan het volgende in een toestand waarin je de tekst niet kan zien.
 
-A program that never calls **textcolor** prints in the ordinary text colour, which follows the light or dark theme.
+Een programma dat nooit **textcolor** gebruikt, print in de gewone tekstkleur, die het lichte of donkere thema volgt.
 
-**textcolor** on its own, with no arguments at all, hands the colour back to that theme -- black on a light theme and white on a dark one -- and clears any background with it. It is the counterpart of [TextBackground](../en/textbackground.md) written on its own, and it is what a program should use to finish with: naming a colour such as `black` only suits one of the two themes, and would be invisible on the other.
+**textcolor** alleen, helemaal zonder argumenten, geeft de kleur terug aan dat thema -- zwart bij een licht thema en wit bij een donker thema -- en wist meteen ook de achtergrond. Het is de tegenhanger van [TextBackground](./textbackground.md) zonder argumenten, en daarmee eindigt een programma best: een kleur zoals `black` noemen past maar bij een van de twee thema's, en zou bij het andere onzichtbaar zijn.
 
-### Example
+### Voorbeeld
 
     textcolor rgb(255,220,0), rgb(20,20,90)
-    print " a yellow warning on navy "
+    print " een gele waarschuwing op marineblauw "
     textcolor rgb(255,220,0)
-    print "the background is cleared again by the one argument form"
+    print "de achtergrond wordt weer gewist door de vorm met één argument"
 
     textcolor "white", "darkred"
-    print " names work too "
+    print " namen werken ook "
 
     textcolor rgb(120,200,255)
-    print "and the text already printed keeps its own colours"
+    print "en de tekst die al geprint was, houdt zijn eigen kleuren"
 
     textcolor
-    print "and this line is back to the theme's own colour"
+    print "en deze regel heeft weer de kleur van het thema"
 
-### See Also
+### Zie ook
 
-[Cls](../en/cls.md), [Color](../en/color.md), [Locate](../en/locate.md), [Print](../en/print.md), [Rgb](../en/rgb.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextFont](../en/textfont.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Cls](./cls.md), [Color](./color.md), [Locate](./locate.md), [Print](./print.md), [Rgb](./rgb.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextFont](./textfont.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### Geschiedenis
 
-|         |                |
-|---------|----------------|
-| 2.3     | New To Version |
+|     |                      |
+|-----|----------------------|
+| 2.3 | Nieuw in deze versie |

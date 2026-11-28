@@ -1,103 +1,103 @@
 ---
-title: "Turtle Graphics"
-sidebar_label: "Turtle Graphics"
+title: "Schildpadgrafiek"
+sidebar_label: "Schildpadgrafiek"
 ---
 
-## Turtle Graphics
+## Schildpadgrafiek (turtle)
 
-`turtle.kbs` is a [module](../en/modules.md) shipped with BASIC-256. It adds a **turtle**: an imaginary pen that you steer with instructions like *go forward* and *turn right*, rather than by working out coordinates. Drawing a square becomes four repetitions of one instruction instead of four sets of endpoints.
+`turtle.kbs` is een [module](./modules.md) die bij BASIC-256 hoort. Ze voegt een **schildpad** toe: een denkbeeldige pen die je bestuurt met opdrachten als *ga vooruit* en *draai naar rechts*, in plaats van coördinaten uit te rekenen. Een vierkant tekenen wordt dan vier keer dezelfde opdracht in plaats van vier paar eindpunten.
 
-Pull it into a program with a single line:
+Je haalt ze in je programma met één regel:
 
     include "turtle.kbs"
 
-Every command it adds begins with `tu_`, so the turtle's vocabulary never collides with the language's own, with your program's, or with another module's (see [why every name has a prefix](../en/modules.md#why-every-name-has-a-prefix)). Because it is a module and not part of the language, these names only exist in programs that include the file.
+Elke opdracht die ze toevoegt, begint met `tu_`, zodat de woorden van de schildpad nooit botsen met die van de taal, van je programma of van een andere module (zie [waarom elke naam een voorvoegsel heeft](./modules.md#waarom-elke-naam-een-voorvoegsel-heeft)). Omdat het een module is en geen deel van de taal, bestaan deze namen alleen in programma's die het bestand invoegen.
 
-### Conventions
+### Afspraken
 
-Angles are in **degrees**, measured **clockwise from north**, which is what turtle graphics has always used:
+Hoeken zijn in **graden**, gemeten **met de klok mee vanaf het noorden**, zoals schildpadgrafiek altijd gedaan heeft:
 
-|     |     |
-|-----|-----|
-| 0 | north / up |
-| 90 | east / right |
-| 180 | south / down |
-| 270 | west / left |
+|     |                  |
+|-----|------------------|
+| 0   | noorden / omhoog |
+| 90  | oosten / rechts  |
+| 180 | zuiden / omlaag  |
+| 270 | westen / links   |
 
-The language's own [Sin](../en/sin.md) and [Cos](../en/cos.md) take radians, but the turtle does not — if you are already holding an angle in radians, convert it with [Degrees](../en/degrees.md):
+De functies [Sin](./sin.md) en [Cos](./cos.md) van de taal zelf gebruiken radialen, maar de schildpad niet — heb je al een hoek in radialen, zet hem dan om met [Degrees](./degrees.md):
 
     call tu_right(degrees(a))
 
-The turtle starts **in the middle of the graphics window, facing north, with its pen down**. Nothing draws the turtle itself: it leaves a trail, it is not a cursor on screen.
+De schildpad begint **in het midden van het grafische venster, met de neus naar het noorden en de pen omlaag**. De schildpad zelf wordt niet getekend: hij laat een spoor achter, hij is geen cursor op het scherm.
 
-### Moving the turtle
+### De schildpad bewegen
 
-| Command | Effect |
-|-------------------------|--------------------------------------------------|
-| `call tu_forward(d)` | move *d* pixels along the current heading |
-| `call tu_backward(d)` | move *d* pixels opposite the current heading |
-| `call tu_goto(x, y)` | move to the point (*x*, *y*) |
-| `call tu_home()` | move back to the middle of the graphics window |
-| `call tu_reset()` | back to the start: centred, facing north, pen down |
+| Opdracht              | Wat ze doet                                                            |
+|-----------------------|------------------------------------------------------------------------|
+| `call tu_forward(d)`  | ga *d* pixels vooruit in de richting waarin hij kijkt                  |
+| `call tu_backward(d)` | ga *d* pixels achteruit, tegen de richting in                          |
+| `call tu_goto(x, y)`  | ga naar het punt (*x*, *y*)                                            |
+| `call tu_home()`      | ga terug naar het midden van het grafische venster                     |
+| `call tu_reset()`     | terug naar het begin: in het midden, neus naar het noorden, pen omlaag |
 
-Each of these draws a line if the pen is down, and moves silently if it is up — except `tu_reset`, which never draws.
+Elk van deze opdrachten tekent een lijn als de pen omlaag is, en beweegt zonder te tekenen als ze omhoog is — behalve `tu_reset`, die nooit tekent.
 
-`tu_backward` reverses the turtle; it does not turn it round, so the heading is unchanged. `tu_goto` likewise carries the turtle to the new point without turning it to face that way. `tu_home` restores the position only, leaving the heading and the pen as they are; `tu_reset` is the one that puts everything back.
+`tu_backward` laat de schildpad achteruitgaan; hij draait niet om, dus de richting blijft dezelfde. Ook `tu_goto` brengt de schildpad naar het nieuwe punt zonder hem die kant op te draaien. `tu_home` zet alleen de positie terug en laat de richting en de pen zoals ze zijn; `tu_reset` is degene die alles terugzet.
 
-### Turning
+### Draaien
 
-| Command | Effect |
-|-------------------------|--------------------------------------------------|
-| `call tu_right(a)` | turn *a* degrees clockwise, without moving |
-| `call tu_left(a)` | turn *a* degrees anticlockwise, without moving |
-| `call tu_setheading(a)` | face *a* degrees clockwise from north |
+| Opdracht                | Wat ze doet                                            |
+|-------------------------|--------------------------------------------------------|
+| `call tu_right(a)`      | draai *a* graden met de klok mee, zonder te bewegen    |
+| `call tu_left(a)`       | draai *a* graden tegen de klok in, zonder te bewegen   |
+| `call tu_setheading(a)` | kijk naar *a* graden met de klok mee vanaf het noorden |
 
-`tu_right` and `tu_left` are relative — they turn the turtle from wherever it is already pointing. `tu_setheading` is absolute, and ignores the previous heading entirely.
+`tu_right` en `tu_left` zijn relatief — ze draaien de schildpad vanaf de kant waar hij al naartoe kijkt. `tu_setheading` is absoluut en houdt helemaal geen rekening met de vorige richting.
 
-### The pen
+### De pen
 
-| Command | Effect |
-|-------------------------|--------------------------------------------------|
-| `call tu_pendown()` | the turtle leaves a trail from here on |
-| `call tu_penup()` | the turtle moves without drawing from here on |
+| Opdracht            | Wat ze doet                                     |
+|---------------------|-------------------------------------------------|
+| `call tu_pendown()` | de schildpad laat vanaf nu een spoor achter     |
+| `call tu_penup()`   | de schildpad beweegt vanaf nu zonder te tekenen |
 
-Only *whether* the pen draws lives in the module. What it draws *with* stays with the language's own statements, and they apply to the turtle's lines exactly as they do to anything else: [Color](../en/color.md) sets the pen colour, [PenWidth](../en/penwidth.md) its width, and [Clg](../en/clg.md) clears the canvas.
+Alleen *of* de pen tekent, zit in de module. *Waarmee* hij tekent, regel je met de opdrachten van de taal zelf, en die gelden voor de lijnen van de schildpad net zoals voor al de rest: [Color](./color.md) stelt de kleur van de pen in, [PenWidth](./penwidth.md) de breedte, en [Clg](./clg.md) maakt het tekenblad leeg.
 
-### Reading the turtle back
+### De schildpad uitlezen
 
-| Function | Returns |
-|-------------------------|--------------------------------------------------|
-| `tu_x()` | the turtle's x position |
-| `tu_y()` | the turtle's y position |
-| `tu_getheading()` | the heading in degrees, 0 to just under 360 |
-| `tu_getpen()` | 1 if the pen is down, 0 if it is up |
+| Functie           | Geeft terug                                    |
+|-------------------|------------------------------------------------|
+| `tu_x()`          | de x-positie van de schildpad                  |
+| `tu_y()`          | de y-positie van de schildpad                  |
+| `tu_getheading()` | de richting in graden, van 0 tot net onder 360 |
+| `tu_getpen()`     | 1 als de pen omlaag is, 0 als ze omhoog is     |
 
-These let a program do arithmetic against the turtle, mix turtle drawing with ordinary coordinate drawing, or put the turtle back where it found it. To drop a circle where the turtle is standing:
+Hiermee kan een programma rekenen met de positie van de schildpad, schildpadtekeningen mengen met gewone tekeningen met coördinaten, of de schildpad terugzetten waar het hem vond. Zo zet je een cirkel op de plaats waar de schildpad staat:
 
     circle tu_x(), tu_y(), 5
 
-They are also what makes branching figures possible: a routine that draws a branch can note the position and heading it started from, and restore them before the next branch begins.
+Ze maken ook vertakte figuren mogelijk: een routine die een tak tekent, kan de positie en de richting onthouden waar ze begon, en die terugzetten voordat de volgende tak begint.
 
-### Help
+### Hulp
 
-`call tu_help()` prints a summary of every command in the Text Output window.
+`call tu_help()` print een overzicht van alle opdrachten in het Tekst Venster.
 
-### Short aliases
+### Korte namen
 
-| Alias | Same as |
-|-------------------------|--------------------------------------------------|
-| `tu_fw(d)` | `tu_forward(d)` |
+| Korte naam | Hetzelfde als    |
+|------------|------------------|
+| `tu_fw(d)` | `tu_forward(d)`  |
 | `tu_bw(d)` | `tu_backward(d)` |
-| `tu_r(a)` | `tu_right(a)` |
-| `tu_l(a)` | `tu_left(a)` |
-| `tu_pd()` | `tu_pendown()` |
-| `tu_pu()` | `tu_penup()` |
+| `tu_r(a)`  | `tu_right(a)`    |
+| `tu_l(a)`  | `tu_left(a)`     |
+| `tu_pd()`  | `tu_pendown()`   |
+| `tu_pu()`  | `tu_penup()`     |
 
-These are plain forwarders, so anything true of the long name is true of the short one. Note that they take those names away from your own program: a program that includes `turtle.kbs` cannot also use `tu_r` or `tu_l` as a variable.
+Dit zijn gewone doorgeefluiken, dus alles wat geldt voor de lange naam, geldt ook voor de korte. Let wel: je programma kan die namen dan zelf niet meer gebruiken — een programma dat `turtle.kbs` invoegt, kan `tu_r` of `tu_l` niet ook als variabele gebruiken.
 
-### Example
+### Voorbeeld
 
-Twelve squares, each turned a little further round than the last:
+Twaalf vierkanten, elk een beetje verder gedraaid dan het vorige:
 
     include "turtle.kbs"
 
@@ -112,29 +112,29 @@ Twelve squares, each turned a little further round than the last:
        call tu_right(30)
     next n
 
-draws\
-![Turtle Graphics](@site/static/img/wiki/turtle.png)
+tekent\
+![Schildpadgrafiek](@site/static/img/wiki/turtle.png)
 
-The inner loop draws a square — forward and turn, four times, the turn being 360 / 4. The outer loop turns 30 degrees between squares, which is 360 / 12. No coordinate is worked out anywhere in the program.
+De binnenste lus tekent een vierkant — vooruit en draaien, vier keer, waarbij de draai 360 / 4 is. De buitenste lus draait 30 graden tussen twee vierkanten, en dat is 360 / 12. Nergens in het programma wordt een coördinaat uitgerekend.
 
-A longer tour of the module, including a recursive tree, ships as `Examples/Turtle/turtle_demo.kbs`.
+Een langere rondleiding door de module, met onder meer een recursieve boom, vind je in `Examples/Turtle/turtle_demo.kbs`.
 
-### When the turtle is placed
+### Wanneer de schildpad geplaatst wordt
 
-The turtle is placed on the **first `tu_` command the program issues**, not when the file is included. This matters because the starting point is the middle of the graphics window, and [GraphSize](../en/graphsize.md) is usually called after the include. Placing the turtle on first use means the two can come in either order and the turtle still starts in the middle of the canvas you actually draw on.
+De schildpad wordt geplaatst bij de **eerste `tu_`-opdracht die het programma geeft**, niet als het bestand ingevoegd wordt. Dat is belangrijk omdat het beginpunt het midden van het grafische venster is, en [GraphSize](./graphsize.md) meestal na de include komt. Doordat de schildpad pas bij het eerste gebruik geplaatst wordt, mogen die twee in elke volgorde staan, en begint de schildpad toch in het midden van het tekenblad waarop je echt tekent.
 
-If you resize the graphics window *after* the turtle has already moved, call `tu_reset()` to re-centre it on the new size.
+Verander je de grootte van het grafische venster *nadat* de schildpad al bewogen heeft, roep dan `tu_reset()` aan om hem opnieuw in het midden van de nieuwe grootte te zetten.
 
-### Notes
+### Opmerkingen
 
-Screen y grows **downward** in BASIC-256, as it does for [Line](../en/line.md) and every other graphics statement, so north is the direction in which y decreases. The module accounts for this; programs using the turtle do not have to.
+De y op het scherm wordt in BASIC-256 **naar beneden** groter, zoals bij [Line](./line.md) en elke andere grafische opdracht, dus het noorden is de richting waarin y kleiner wordt. De module houdt daar rekening mee; programma's die de schildpad gebruiken, hoeven dat niet.
 
-The turtle's state is held in variables named `tu_state_x`, `tu_state_y`, `tu_state_h`, `tu_state_pen` and `tu_state_ready`. They are [Global](../en/global.md), so avoid those five names in a program that includes the module, and change them only through the commands above.
+De toestand van de schildpad zit in variabelen met de namen `tu_state_x`, `tu_state_y`, `tu_state_h`, `tu_state_pen` en `tu_state_ready`. Ze zijn [Global](./global.md), dus gebruik die vijf namen niet in een programma dat de module invoegt, en verander ze alleen met de opdrachten hierboven.
 
-### See Also
+### Zie ook
 
-[Modules](../en/modules.md), [Include](../en/include.md), [Call](../en/call.md), [Subroutine](../en/subroutine.md), [Color](../en/color.md), [PenWidth](../en/penwidth.md), [Clg](../en/clg.md), [GraphSize](../en/graphsize.md), [Line](../en/line.md), [Degrees](../en/degrees.md)
+[Modules](./modules.md), [Include](./include.md), [Call](./call.md), [Subroutine](./subroutine.md), [Color](./color.md), [PenWidth](./penwidth.md), [Clg](./clg.md), [GraphSize](./graphsize.md), [Line](./line.md), [Degrees](./degrees.md)
 
-### Availability
+### Beschikbaarheid
 
-The bundled module library is part of the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256). `turtle.kbs` was added in BASIC-256 2.2. In 2.3.1 its commands were renamed from `t_` to `tu_` and `tu_help` was added; programs written for an earlier version need the new names.
+De meegeleverde modulebibliotheek hoort bij het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256). `turtle.kbs` werd toegevoegd in BASIC-256 2.2. In 2.3.1 werden de opdrachten hernoemd van `t_` naar `tu_` en kwam `tu_help` erbij; programma's die voor een oudere versie geschreven zijn, hebben de nieuwe namen nodig.

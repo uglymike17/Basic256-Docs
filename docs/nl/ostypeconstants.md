@@ -1,12 +1,12 @@
 ---
-title: "OS Type Constants"
-sidebar_label: "OS Type Constants"
+title: "Constanten voor het besturingssysteem"
+sidebar_label: "Constanten voor het besturingssysteem"
 ---
 
-| Return Values    |       |
-|------------------|-------|
-| Constant         | Value |
-| OSTYPE_WINDOWS   | 0     |
-| OSTYPE_LINUX     | 1     |
-| OSTYPE_MACINTOSH | 2     |
-| OSTYPE_ANDROID   | 3     |
+| Teruggegeven waarden |        |
+|----------------------|--------|
+| Constante            | Waarde |
+| OSTYPE_WINDOWS       | 0      |
+| OSTYPE_LINUX         | 1      |
+| OSTYPE_MACINTOSH     | 2      |
+| OSTYPE_ANDROID       | 3      |

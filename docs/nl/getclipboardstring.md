@@ -3,29 +3,29 @@ title: "Getclipboardstring"
 sidebar_label: "Getclipboardstring"
 ---
 
-## GetClipboardString (Function)
+## GetClipboardString (Functie)
 
-### Format
+### Formaat
 
 **GetClipboardString** ( )
 
-returns [string](../en/stringexpressions.md)
+geeft [tekst](./stringexpressions.md) terug
 
-### Description
+### Beschrijving
 
-Returns the string on the system system clipboard. If there is not a string on the clipboard it will return an empty string ’’.
+Geeft de string terug die op het klembord van het systeem staat. Staat er geen string op het klembord, dan krijg je een lege string ’’ terug.
 
-### Example
+### Voorbeeld
 
     a = GetClipboardString()
-    print("the clipboard contains '"; a; "'")
+    print("het klembord bevat '"; a; "'")
 
-### See Also
+### Zie ook
 
-[GetClipboardImage](../en/getclipboardimage.md), [GetClipboardString](../en/getclipboardstring.md), [SetClipboardImage](../en/setclipboardimage.md), [SetClipboardString](../en/setclipboardstring.md)
+[GetClipboardImage](./getclipboardimage.md), [GetClipboardString](./getclipboardstring.md), [SetClipboardImage](./setclipboardimage.md), [SetClipboardString](./setclipboardstring.md)
 
-### History
+### Geschiedenis
 
-|         |                |
-|---------|----------------|
-| 2.0.0.8 | New to Version |
+|         |                      |
+|---------|----------------------|
+| 2.0.0.8 | Nieuw in deze versie |

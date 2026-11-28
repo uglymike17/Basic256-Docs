@@ -3,21 +3,21 @@ title: "KeyPressed"
 sidebar_label: "KeyPressed"
 ---
 
-## KeyPressed (Function)
+## KeyPressed (Functie)
 
-### Format
+### Formaat
 
-**keypressed** ( [expression](../en/expressions.md) )
+**keypressed** ( [uitdrukking](./expressions.md) )
 
-return [boolean_expression](../en/booleanexpressions.md) or [integer_expression](../en/integerexpressions.md)
+geeft [booleaanse_uitdrukking](./booleanexpressions.md) of [gehele_uitdrukking](./integerexpressions.md) terug
 
-### Description
+### Beschrijving
 
-The KeyPressed function returns a true or false value if a key is currently pressed, or returns the number of keys that are currently being pressed. Unlike the [key](../en/key.md) function that clears the keyboard buffer, the KeyPressed function does not. This allows for the creation of much more responsive games and other uses of the keyboard.
+De functie KeyPressed geeft waar of onwaar terug, naargelang er op dit moment een toets ingedrukt is, of geeft het aantal toetsen terug dat nu ingedrukt is. Anders dan de functie [sleutel](./key.md), die de toetsenbordbuffer leegmaakt, doet KeyPressed dat niet. Zo kan je spelletjes en andere programma's maken die veel sneller op het toetsenbord reageren.
 
-See the [key](../en/key.md) function for a list of common key codes or see [here](https://doc.qt.io/qt-6/qt.html#Key-enum) for a complete list codes.
+Bij de functie [sleutel](./key.md) vind je een lijst met de meest gebruikte toetscodes, of kijk [hier](https://doc.qt.io/qt-6/qt.html#Key-enum) voor de volledige lijst.
 
-### Example
+### Voorbeeld
 
     ar_down=16777237
     ar_up=16777235
@@ -29,28 +29,28 @@ See the [key](../en/key.md) function for a list of common key codes or see [here
     y = 150
     color blue
 
-    print "use arrows to move the ball, space to exit"
+    print "gebruik de pijltjes om de bal te bewegen, spatie om te stoppen"
 
     while not keypressed(32)
        if keypressed(ar_down) then y = y + 1
        if keypressed(ar_up) then y = y - 1
        if keypressed(ar_right) then x = x + 1
        if keypressed(ar_left) then x = x - 1
-       # keep x and y in bounds 0-300
+       # houd x en y binnen 0-300
        x = (x + 300) % 300
        y = (y + 300) % 300
-       # draw ball
+       # teken de bal
        clg
        circle x,y,10
        refresh
     end while
 
-### See Also
+### Zie ook
 
-[Alert](../en/alert.md), [Confirm](../en/confirm.md), [Input](../en/input.md), [Input Float](../en/input.md), [Input Integer](../en/input.md), [Input String](../en/input.md), [Key](../en/key.md), [Keypressed](../en/keypressed.md), [Prompt](../en/prompt.md)
+[Alert](./alert.md), [Confirm](./confirm.md), [Input](./input.md), [Input Float](./input.md), [Input Integer](./input.md), [Input String](./input.md), [Key](./key.md), [Keypressed](./keypressed.md), [Prompt](./prompt.md)
 
-### History
+### Geschiedenis
 
-|            |                |
-|------------|----------------|
-| 1.99.99.26 | New To Version |
+|            |                      |
+|------------|----------------------|
+| 1.99.99.26 | Nieuw in deze versie |

@@ -9,7 +9,7 @@ sidebar_label: "Print"
 
 **print** *uitdrukking* \[ ; \]
 
-### Description
+### Beschrijving
 
 Deze opdracht schrijft de *uitdrukking* naar het tekstvenster. Indien de puntkomma wordt meegegeven, komt er geen nieuwe lijn op het einde.
 

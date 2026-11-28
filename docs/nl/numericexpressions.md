@@ -1,47 +1,47 @@
 ---
-title: "Numeric Expressions"
-sidebar_label: "Numeric Expressions"
+title: "Numerieke uitdrukkingen"
+sidebar_label: "Numerieke uitdrukkingen"
 ---
 
-### Numeric Expressions
+### Numerieke uitdrukkingen
 
-Numeric expressions in BASIC-256 come in two varieties; 1) integer, and 2) floating point numbers. They are created by using [Arithmetic Operators](../en/arithmeticoperators.md) and functions with [Numeric Constants](../en/numericconstants.md) and [Variables](../en/variables.md).
+Numerieke uitdrukkingen zijn in BASIC-256 van twee soorten: 1) gehele getallen en 2) decimale getallen (met drijvende komma). Je maakt ze met [rekenkundige operatoren](./arithmeticoperators.md) en functies, uit [numerieke constanten](./numericconstants.md) en [variabelen](./variables.md).
 
-#### Integer Expressions
+#### Gehele uitdrukkingen
 
-Integer Expressions are expressions that return a whole number.
+Gehele uitdrukkingen zijn uitdrukkingen die een geheel getal teruggeven.
 
-Examples include:
+Enkele voorbeelden:
 
-| Integer Expressions |
-|---------------------|
-| 10                  |
-| ABS(-2345)          |
-| int(9.987)          |
-| 5\*8                |
+| Gehele uitdrukkingen |
+|----------------------|
+| 10                   |
+| ABS(-2345)           |
+| int(9.987)           |
+| 5\*8                 |
 
-Positive integer values may also be expressed in binary (base 2), octal (base 8), and hexadecimal (base 16). Precede binary values with 0b (0b1110 = 14), octal with 0o (0o177 = 127), and hexadecimal with 0x (0xff = 255).
+Positieve gehele getallen kan je ook schrijven in het binair (grondtal 2), het octaal (grondtal 8) en het hexadecimaal (grondtal 16). Zet 0b voor een binaire waarde (0b1110 = 14), 0o voor een octale waarde (0o177 = 127) en 0x voor een hexadecimale waarde (0xff = 255).
 
-#### Floating Point Expressions
+#### Decimale uitdrukkingen
 
-Expressions that return a decimal number, even if it ends in .0, are known as floating point expressions.
+Uitdrukkingen die een decimaal getal teruggeven, ook als het eindigt op .0, noemen we decimale uitdrukkingen (met drijvende komma).
 
-Examples include:
+Enkele voorbeelden:
 
-| Floating Point Expressions |
-|----------------------------|
-| 3/7                        |
-| float(56)                  |
-| sin(2\*pi)                 |
+| Decimale uitdrukkingen |
+|------------------------|
+| 3/7                    |
+| float(56)              |
+| sin(2\*pi)             |
 
-Very large and small floating point numbers may also be represented in scientific E notation (added in version 0.9.9.46). <http://en.wikipedia.org/wiki/Scientific_notation>
+Heel grote en heel kleine decimale getallen kan je ook schrijven in de wetenschappelijke E-notatie (toegevoegd in versie 0.9.9.46). <https://nl.wikipedia.org/wiki/Wetenschappelijke_notatie>
 
-| Scientific E Notation |                |
-|-----------------------|----------------|
-| E Notation            | Decimal Number |
-| 2e0                   | 2              |
-| 3e2                   | 300            |
-| 1.234e10              | 12340000000    |
-| -5.3e4                | -53000         |
-| 2e-1                  | 0.2            |
-| 5.12e-9               | 0.00000000512  |
+| Wetenschappelijke E-notatie |                |
+|-----------------------------|----------------|
+| E-notatie                   | Decimaal getal |
+| 2e0                         | 2              |
+| 3e2                         | 300            |
+| 1.234e10                    | 12340000000    |
+| -5.3e4                      | -53000         |
+| 2e-1                        | 0.2            |
+| 5.12e-9                     | 0.00000000512  |

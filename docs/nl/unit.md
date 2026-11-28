@@ -3,31 +3,31 @@ title: "Unit"
 sidebar_label: "Unit"
 ---
 
-## Unit (Function)
+## Unit (Functie)
 
-### Format
+### Formaat
 
-**unit** ( [vector](../en/arrays.md) )
+**unit** ( [vector](./arrays.md) )
 
-returns an [array](../en/arrays.md).
+geeft een [tabel](./arrays.md) terug.
 
-### Description
+### Beschrijving
 
-Returns the same vector scaled to length one — a direction with the distance taken out of it. Every element of the vector held in the [array](../en/arrays.md) is divided by the length of the vector, which is what **[norm](../en/norm.md)** gives.
+Geeft dezelfde vector terug, geschaald tot lengte één — een richting zonder de afstand. Elk element van de vector in de [tabel](./arrays.md) wordt gedeeld door de lengte van de vector, en dat is wat **[norm](./norm.md)** geeft.
 
-The answer keeps the shape of the vector it was given, and every element of it is a decimal number.
+Het antwoord heeft dezelfde vorm als de vector die je meegaf, en elk element ervan is een decimaal getal.
 
-This is what a program wants whenever something should move at a set speed however far away its target is: **unit** of the gap between two points is a step of exactly one toward the target, so multiplying it by a speed moves that far and no further.
+Dit heb je nodig als iets met een vaste snelheid moet bewegen, hoe ver het doel ook is: **unit** van het verschil tussen twee punten is een stap van precies één naar het doel. Vermenigvuldig je die met een snelheid, dan beweeg je precies zo ver en niet verder.
 
-**unit** of a vector with no length — one whose elements are all zero — is an error, because there is no direction to give back. Where that can happen, check the length with **[norm](../en/norm.md)** first, or catch the error with [Try](../en/try.md).
+**unit** van een vector zonder lengte — een waarvan alle elementen nul zijn — is een fout, want er is geen richting om terug te geven. Kan dat gebeuren, kijk dan eerst de lengte na met **[norm](./norm.md)**, of vang de fout op met [Try](./try.md).
 
-### Example
+### Voorbeeld
 
     u = unit({3,4})
     print u[0,0]; ","; u[0,1]
     print norm(u)
 
-    # move ball_x, ball_y three pixels toward target_x, target_y
+    # beweeg ball_x, ball_y drie pixels naar target_x, target_y
     gap = {target_x - ball_x, target_y - ball_y}
     if norm(gap) > 0 then
        step = unit(gap)
@@ -35,25 +35,25 @@ This is what a program wants whenever something should move at a set speed howev
        ball_y = ball_y + step[0,1] * 3
     end if
 
-will print
+toont
 
     0.6,0.8
     1.0
 
-### Errors
+### Fouten
 
-| Error | Cause |
-|----|----|
-| 136 | The value passed is not an array. |
-| 139 | An element of the vector has never been given a value. |
-| 140 | The vector has no length, so it has no direction. |
+| Fout | Oorzaak                                                    |
+|------|------------------------------------------------------------|
+| 136  | De waarde die je meegeeft is geen tabel.                   |
+| 139  | Een element van de vector heeft nooit een waarde gekregen. |
+| 140  | De vector heeft geen lengte, dus ook geen richting.        |
 
-### See Also
+### Zie ook
 
-[Arrays](../en/arrays.md), [Cross](../en/cross.md), [Dot](../en/dot.md), [Norm](../en/norm.md), [Try](../en/try.md), [Vector Operators](../en/vectoroperators.md)
+[Arrays](./arrays.md), [Cross](./cross.md), [Dot](./dot.md), [Norm](./norm.md), [Try](./try.md), [Vector Operators](./vectoroperators.md)
 
-### History
+### Geschiedenis
 
-|         |                |
-|---------|----------------|
-| 2.2     | New To Version |
+|     |                      |
+|-----|----------------------|
+| 2.2 | Nieuw in deze versie |

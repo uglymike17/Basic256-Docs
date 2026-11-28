@@ -3,34 +3,34 @@ title: "SoundVolume"
 sidebar_label: "SoundVolume"
 ---
 
-## SoundVolume (Statement)
+## SoundVolume (Opdracht)
 
-### Format
+### Formaat
 
-**soundvolume** *player#*, *volume*\
-**soundvolume** *resource*, *volume*
+**soundvolume** *speler#*, *volume*\
+**soundvolume** *bron*, *volume*
 
-### Description
+### Beschrijving
 
-Sets the volume of an individual sound, without affecting other sounds or the master [Volume](../en/volume.md). *volume* ranges from 0 (silent) to 10 (full volume); values outside that range are clamped.
+Stelt het volume in van één geluid, zonder de andere geluiden of het hoofdvolume ([Volume](./volume.md)) te veranderen. *volume* gaat van 0 (stil) tot 10 (vol volume); waarden daarbuiten worden op de grens gezet.
 
-- **soundvolume** *player#*, *volume* — sets the volume of a specific sound instance, where *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md).
-- **soundvolume** *resource*, *volume* — sets the default volume for a resource loaded with [SoundLoad](../en/soundload.md); every future play of that resource starts at this volume. If no resource with that handle is loaded, ERROR_SOUNDRESOURCE is thrown.
+- **soundvolume** *speler#*, *volume* — stelt het volume in van een bepaald geluid, waarbij *speler#* het gehele id is dat [SoundPlayer](./soundplayer.md) teruggaf.
+- **soundvolume** *bron*, *volume* — stelt het standaardvolume in voor een bron die met [SoundLoad](./soundload.md) geladen werd; elke keer dat die bron daarna speelt, begint ze op dit volume. Is er geen bron met die naam geladen, dan krijg je de fout ERROR_SOUNDRESOURCE.
 
-### Example
+### Voorbeeld
 
     quiet$ = soundload("bounce.mp3")
-    soundvolume quiet$, 3      # future plays of this resource are quiet
+    soundvolume quiet$, 3      # deze bron speelt voortaan stil
     soundplay quiet$
 
     music = soundplayer("song.mp3")
     soundplay music
-    soundvolume music, 8       # just this instance
+    soundvolume music, 8       # alleen dit geluid
 
-### See Also
+### Zie ook
 
-[Sound](../en/sound.md), [SoundLoad](../en/soundload.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [Volume](../en/volume.md)
+[Sound](./sound.md), [SoundLoad](./soundload.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [Volume](./volume.md)
 
-### Availability
+### Beschikbaarheid
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 en later. Gedocumenteerd vanuit het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

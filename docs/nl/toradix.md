@@ -3,19 +3,19 @@ title: "Toradix"
 sidebar_label: "Toradix"
 ---
 
-## ToRadix (Function)
+## ToRadix (Functie)
 
-### Format
+### Formaat
 
-**toradix** ( [numeric_expression](../en/numericexpressions.md) , [numeric_base](../en/integerexpressions.md) )
+**toradix** ( [numerieke_uitdrukking](./numericexpressions.md) , [numeric_base](./integerexpressions.md) )
 
-return [string_expression](../en/stringexpressions.md)
+geeft [tekst_uitdrukking](./stringexpressions.md) terug
 
-### Description
+### Beschrijving
 
-Changes a *number* (base 10) to the same number in whatever *base* defined. The number is returned as a string.
+Zet een *getal* (grondtal 10) om naar hetzelfde getal in het opgegeven *grondtal*. Je krijgt het getal terug als string.
 
-### Example
+### Voorbeeld
 
     t = 1
     print "bases"
@@ -30,7 +30,7 @@ Changes a *number* (base 10) to the same number in whatever *base* defined. The 
        t*=2
     until t >  10000
 
-displays\
+toont\
 
     bases
     10,2,5,16,26,36
@@ -49,12 +49,12 @@ displays\
     4096,1000000000000,112341,1000,61e,400
     8192,10000000000000,230232,2000,c32,800
 
-### See Also
+### Zie ook
 
-[FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md),[ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md)
+[FromBinary](./frombinary.md), [FromHex](./fromhex.md), [FromOctal](./fromoctal.md), [FromRadix](./fromradix.md),[ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToOctal](./tooctal.md), [ToRadix](./toradix.md)
 
-### History
+### Geschiedenis
 
-|          |                |
-|----------|----------------|
-| 0.9.9.45 | New To Version |
+|          |                      |
+|----------|----------------------|
+| 0.9.9.45 | Nieuw in deze versie |

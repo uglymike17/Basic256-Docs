@@ -3,29 +3,29 @@ title: "Writebyte"
 sidebar_label: "Writebyte"
 ---
 
-## Writebyte (Statement)
+## Writebyte (Opdracht)
 
-### Format
+### Formaat
 
 **writebyte** *byte*\
 **writebyte** ( *byte* )\
-**writebyte** [open_file_number](../en/integerexpressions.md), *byte*\
-**writebyte** ( [open_file_number](../en/integerexpressions.md), *byte* )
+**writebyte** [open_bestandsnummer](./integerexpressions.md), *byte*\
+**writebyte** ( [open_bestandsnummer](./integerexpressions.md), *byte* )
 
-### Description
+### Beschrijving
 
-Writes an byte (8 bit number) to the end of an open file. If the file number is not specified file number zero (0) will be used.\
-File should be opened with the [Openb](../en/open.md) statement so that ASCII CR/LF translation does not happen.
+Schrijft een byte (een getal van 8 bits) aan het einde van een open bestand. Geef je geen bestandsnummer op, dan wordt bestandsnummer nul (0) gebruikt.\
+Open het bestand met de opdracht [Openb](./open.md), zodat er geen ASCII CR/LF-omzetting gebeurt.
 
-### Example
+### Voorbeeld
 
-See example on [readbyte](../en/readbyte.md)
+Zie het voorbeeld bij [readbyte](./readbyte.md)
 
-### See Also
+### Zie ook
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### History
+### Geschiedenis
 
 |     |     |
 |-----|-----|

@@ -3,6 +3,6 @@ title: "Endwhile"
 sidebar_label: "Endwhile"
 ---
 
-## EndWhile (Statement)
+## EndWhile (Opdracht)
 
-See [While](../en/while.md)
+Zie [While](./while.md)

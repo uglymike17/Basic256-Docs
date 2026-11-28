@@ -3,37 +3,37 @@ title: "Case"
 sidebar_label: "Case"
 ---
 
-## Begin Case / Case / End Case (Statement)
+## Begin Case / Case / End Case (Opdracht)
 
-### Format
+### Formaat
 
 **begin case**\
-(tab)**case** [boolean_expression](../en/booleanexpressions.md)\
-(tab)(tab)[statement(s)](../en/programsyntax.md)\
-(tab)**case** [boolean_expression](../en/booleanexpressions.md)\
-(tab)(tab)[statement(s)](../en/programsyntax.md)\
+(tab)**case** [booleaanse_uitdrukking](./booleanexpressions.md)\
+(tab)(tab)[opdracht(en)](./programsyntax.md)\
+(tab)**case** [booleaanse_uitdrukking](./booleanexpressions.md)\
+(tab)(tab)[opdracht(en)](./programsyntax.md)\
 (tab)**else**\
-(tab)(tab)[statement(s)](../en/programsyntax.md)\
+(tab)(tab)[opdracht(en)](./programsyntax.md)\
 **end case**
 
-### Description
+### Beschrijving
 
-The **case** structure allows the programmer to create a structure to test multiple conditions. Only the first true condition is executed and all of the other conditions are skipped. If there is an optional **else** as the last condition this will be executed if no other conditions are met.
+Met de structuur **case** kan je meerdere voorwaarden na elkaar testen. Alleen de eerste voorwaarde die waar is, wordt uitgevoerd; alle andere worden overgeslagen. Staat er als laatste voorwaarde een **else** (die mag je weglaten), dan wordt die uitgevoerd als geen enkele andere voorwaarde waar is.
 
-### Example
+### Voorbeeld
 
     for t = 1 to 10
        begin case
           case t < 3
-             print t + " is less than 3"
+             print t + " is kleiner dan 3"
           case t < 7
-             print t + " is less than 7 but 3 or larger"
+             print t + " is kleiner dan 7, maar 3 of groter"
           else
              print t +  " is 7 or larger"
        end case
     next t
 
-displays:
+toont:
 
     1 is less than 3
     2 is less than 3
@@ -46,12 +46,12 @@ displays:
     9 is 7 or larger
     10 is 7 or larger
 
-### See Also
+### Zie ook
 
-[Begin Case / Case / End Case](../en/case.md), [Call](../en/call.md), [Continue Do](../en/continuedo.md), [Continue For](../en/continuefor.md), [Continue While](../en/continuewhile.md), [Do / Until](../en/do.md), [End](../en/end.md), [Exit Do](../en/exitdo.md), [Exit For](../en/exitfor.md), [Exit While](../en/exitwhile.md), [For / Next](../en/for.md), [For Each / Next](../en/foreach.md), [Function](../en/function.md), [Global](../en/global.md), [Goto](../en/goto.md), [Gosub](../en/gosub.md), [If Then](../en/if.md), [Pause](../en/pause.md), [Ref](../en/ref.md), [Rem](../en/rem.md), [Return](../en/return.md), [Subroutine](../en/subroutine.md), [While / End While](../en/while.md)
+[Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
-### History
+### Geschiedenis
 
-|         |                |
-|---------|----------------|
-| 1.0.0.9 | New To Version |
+|         |                      |
+|---------|----------------------|
+| 1.0.0.9 | Nieuw in deze versie |

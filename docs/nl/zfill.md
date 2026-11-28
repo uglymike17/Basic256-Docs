@@ -3,36 +3,36 @@ title: "Zfill"
 sidebar_label: "Zfill"
 ---
 
-## zfill (Function)
+## zfill (Functie)
 
-### Format
+### Formaat
 
-**zfill** ( [string_expression](../en/stringexpressions.md), [length_expression](../en/integerexpressions.md))
+**zfill** ( [tekst_uitdrukking](./stringexpressions.md), [lengte_uitdrukking](./integerexpressions.md))
 
-returns [string_expression](../en/stringexpressions.md)
+geeft [tekst_uitdrukking](./stringexpressions.md) terug
 
-### Description
+### Beschrijving
 
-Return a right justified string of at least [length_expression](../en/integerexpressions.md) characters, with zeros added on the left. A number is turned into a string first, and a string that is already long enough is returned as it is. A minus sign is treated like any other character, so zfill(-5, 4) is "00-5". It is equivalent to **rjust** ( [string_expression](../en/stringexpressions.md), [length_expression](../en/integerexpressions.md), “0”).
+Geeft een rechts uitgelijnde string terug van minstens [lengte_uitdrukking](./integerexpressions.md) tekens, met nullen links aangevuld. Een getal wordt eerst een string, en een string die al lang genoeg is, krijg je ongewijzigd terug. Een minteken telt als elk ander teken, dus zfill(-5, 4) is "00-5". Het is hetzelfde als **rjust** ( [tekst_uitdrukking](./stringexpressions.md), [lengte_uitdrukking](./integerexpressions.md), “0”).
 
-### Example
+### Voorbeeld
 
     print zfill(7, 3)
     print zfill("42", 5)
     print zfill(12345, 3)
 
-will display
+toont
 
     007
     00042
     12345
 
-### See Also
+### Zie ook
 
-[Asc](../en/asc.md), [Chr](../en/chr.md), [Count](../en/count.md), [Countx](../en/countx.md), [Explode](../en/explode.md), [Explodex](../en/explodex.md), [Implode](../en/implode.md), [Instr](../en/instr.md), [Instrx](../en/instrx.md), [Left](../en/left.md), [Length](../en/length.md), [Ljust](../en/ljust.md), [Lower](../en/lower.md), [LTrim](../en/ltrim.md), [MD5](../en/md5.md), [Mid](../en/mid.md), [Midx](../en/midx.md), [Replace](../en/replace.md), [Replacex](../en/replacex.md), [Right](../en/right.md), [Rjust](../en/rjust.md), [RTrim](../en/rtrim.md), [Serialize](../en/serialize.md), [String](../en/string.md), [Trim](../en/trim.md), [Unserialize](../en/unserialize.md), [Upper](../en/upper.md), [Zfill](../en/zfill.md)
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
-### History
+### Geschiedenis
 
-|       |                |
-|-------|----------------|
-| 2.0.0 | New To Version |
+|       |                      |
+|-------|----------------------|
+| 2.0.0 | Nieuw in deze versie |

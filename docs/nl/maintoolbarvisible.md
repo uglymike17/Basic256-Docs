@@ -3,27 +3,27 @@ title: "Maintoolbarvisible"
 sidebar_label: "Maintoolbarvisible"
 ---
 
-## MainToolbarVisible (Statement)
+## MainToolbarVisible (Opdracht)
 
-### Format
+### Formaat
 
-**maintoolbarvisible** ( [boolean_expression](../en/booleanexpressions.md) )\
-**maintoolbarvisible** [boolean_expression](../en/booleanexpressions.md)
+**maintoolbarvisible** ( [booleaanse_uitdrukking](./booleanexpressions.md) )\
+**maintoolbarvisible** [booleaanse_uitdrukking](./booleanexpressions.md)
 
-### Description
+### Beschrijving
 
-Sets the view option for the main tool bar on the the window.
+Toont of verbergt de hoofdwerkbalk van het venster.
 
-### Example
+### Voorbeeld
 
     maintoolbarvisible 0
     pause 2
     maintoolbarvisible 1
 
-### See Also
+### Zie ook
 
-[EditVisible](../en/editvisible.md), [GraphToolBarVisible](../en/graphtoolbarvisible.md), [GraphVisible](../en/graphvisible.md), [Include](../en/include.md),[MainToolbarVisible](../en/maintoolbarvisible.md), [Maximize](../en/maximize.md), [OutputToolBarVisible](../en/outputtoolbarvisible.md), [OutputVisible](../en/outputvisible.md), [RegexMinimal](../en/regexminimal.md), [Ostype](../en/ostype.md), [System](../en/system.md), [Version](../en/version.md)
+[EditVisible](./editvisible.md), [GraphToolBarVisible](./graphtoolbarvisible.md), [GraphVisible](./graphvisible.md), [Include](./include.md),[MainToolbarVisible](./maintoolbarvisible.md), [Maximize](./maximize.md), [OutputToolBarVisible](./outputtoolbarvisible.md), [OutputVisible](./outputvisible.md), [RegexMinimal](./regexminimal.md), [Ostype](./ostype.md), [System](./system.md), [Version](./version.md)
 
-### New To Version
+### Nieuw in deze versie
 
 2.0.0.4

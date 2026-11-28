@@ -1,20 +1,20 @@
 ---
-title: "Boolean Constants"
-sidebar_label: "Boolean Constants"
+title: "Booleaanse constanten"
+sidebar_label: "Booleaanse constanten"
 ---
 
-## Boolean Constants
+## Booleaanse constanten
 
-Boolean values represent the two values of True and false. There are defined constants *true* and *false* that represent the value 1 and 0 respectively.
+Booleaanse waarden zijn de twee waarden waar (true) en onwaar (false). De vaste constanten *true* en *false* staan voor de waarden 1 en 0.
 
-### Examples
+### Voorbeelden
 
-| True Values | False Values |
-|-------------|--------------|
-| TRUE        | FALSE        |
-| 1           | 0            |
-| -56         | 0.0          |
-| 9.9         | “” (empty string) |
-| “something” |              |
+| Ware waarden | Onware waarden   |
+|--------------|------------------|
+| TRUE         | FALSE            |
+| 1            | 0                |
+| -56          | 0.0              |
+| 9.9          | “” (lege string) |
+| “iets”       |                  |
 
-In a test any non-zero number is true. A string is true unless it is empty, even “0”; only the empty string is false.
+In een test is elk getal dat niet nul is waar. Een string is waar zodra hij niet leeg is, zelfs “0”; alleen de lege string is onwaar.

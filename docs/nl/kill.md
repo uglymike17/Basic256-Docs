@@ -18,7 +18,7 @@ Indien het bestand niet bestaat, krijg je een foutmelding.
 
 Een programma mag bestanden in zijn eigen map vrij gebruiken. Voor alles buiten
 die map wordt toestemming aan de gebruiker gevraagd; wordt die geweigerd, dan
-mislukt de opdracht met `ERROR_PERMISSION`. Zie [File and Folder Permissions](../en/filepermissions.md).
+mislukt de opdracht met `ERROR_PERMISSION`. Zie [File and Folder Permissions](./filepermissions.md).
 
 ### Zie ook
 

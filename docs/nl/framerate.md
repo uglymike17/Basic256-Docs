@@ -3,20 +3,20 @@ title: "Framerate"
 sidebar_label: "Framerate"
 ---
 
-## FrameRate (Statement)
+## FrameRate (Opdracht)
 
-### Format
+### Formaat
 
-**framerate** [numeric_expression](../en/numericexpressions.md)\
-**framerate** ( [numeric_expression](../en/numericexpressions.md) )
+**framerate** [numerieke_uitdrukking](./numericexpressions.md)\
+**framerate** ( [numerieke_uitdrukking](./numericexpressions.md) )
 
-### Description
+### Beschrijving
 
-Holds the loop it is written in to a steady number of frames a second.
+Houdt de lus waarin het staat op een vast aantal beelden per seconde.
 
-**framerate** waits until the next frame is *due*, not for a fixed length of time. Whatever the loop has already spent drawing comes out of the wait instead of being added to it, so the rate you ask for is the rate you get however heavy the scene is and however fast the computer is. A program written on a fast machine keeps its speed on a slow one, and runs slower only when a single frame genuinely takes longer than its share of a second.
+**framerate** wacht tot het volgende beeld *aan de beurt* is, niet een vaste tijd. De tijd die de lus al aan tekenen besteed heeft, gaat van het wachten af in plaats van erbij te komen; zo krijg je de snelheid die je vraagt, hoe zwaar de tekening ook is en hoe snel de computer ook is. Een programma dat op een snelle computer geschreven is, houdt zijn snelheid op een trage, en loopt alleen trager als één beeld echt langer duurt dan zijn deel van een seconde.
 
-Write it once in the loop, usually next to [Refresh](../en/refresh.md):
+Zet het één keer in de lus, meestal naast [Refresh](./refresh.md):
 
     fastgraphics
     while true
@@ -26,59 +26,59 @@ Write it once in the loop, usually next to [Refresh](../en/refresh.md):
        framerate 60
     end while
 
-The first **framerate** of a run does not wait -- it starts the clock. Every one after it waits for its turn.
+De eerste **framerate** van een uitvoering wacht niet -- die start de klok. Elke volgende wacht op haar beurt.
 
-If a frame overruns, which is to say it took longer than one over the rate, **framerate** does not try to win the time back by running a burst of short frames afterwards. It starts counting afresh from the moment the slow frame ended, so one heavy frame costs one heavy frame and nothing more.
+Loopt een beeld uit, dat wil zeggen dat het langer duurde dan één gedeeld door de snelheid, dan probeert **framerate** de tijd niet terug te winnen met een reeks korte beelden daarna. Het begint opnieuw te tellen vanaf het moment dat het trage beeld klaar was, dus één zwaar beeld kost één zwaar beeld en niets meer.
 
-**framerate 0** takes the cap off and forgets the timing, so a later **framerate** *n* begins again from that point. A rate of zero or less always means no cap.
+**framerate 0** haalt de grens weg en vergeet de tijden, zodat een latere **framerate** *n* vanaf dat moment opnieuw begint. Een snelheid van nul of minder betekent altijd: geen grens.
 
-The rate need not be a whole number and may be changed while the program runs. A rate higher than the loop can manage simply has no effect: **framerate** sets a maximum, it cannot make a slow loop fast.
+De snelheid hoeft geen geheel getal te zijn en mag veranderen terwijl het programma loopt. Een snelheid die hoger is dan wat de lus aankan, heeft gewoon geen effect: **framerate** zet een maximum, het kan een trage lus niet snel maken.
 
-Like [Pause](../en/pause.md), the wait ends at once if you press the Stop button.
+Net als bij [Pause](./pause.md) stopt het wachten meteen als je op de knop Stop drukt.
 
-**framerate** is not limited to drawing. Any loop that should run at a steady rate -- reading a port, stepping a simulation, printing a display -- can use it.
+**framerate** is niet alleen voor tekenen. Elke lus die met een vaste snelheid moet lopen -- een poort lezen, een simulatie laten verdergaan, een scherm printen -- kan het gebruiken.
 
-### FrameRate or Pause?
+### FrameRate of Pause?
 
-[Pause](../en/pause.md) waits **for** a length of time. **framerate** waits **until** a moment. In a loop that is the whole difference:
+[Pause](./pause.md) wacht **gedurende** een tijd. **framerate** wacht **tot** een moment. In een lus is dat het hele verschil:
 
-    pause 1/60          # one frame's drawing PLUS a sixtieth of a second
-    framerate 60        # a sixtieth of a second COUNTING the drawing
+    pause 1/60          # de tekening van één beeld PLUS een zestigste seconde
+    framerate 60        # een zestigste seconde, de tekening INBEGREPEN
 
-So a loop ended with **pause** 1/60 always runs slower than sixty a second, and slower still as the drawing grows. Use [Pause](../en/pause.md) when you want to wait a set time, and **framerate** when you want a loop to run at a set rate.
+Een lus die eindigt met **pause** 1/60 loopt dus altijd trager dan zestig keer per seconde, en nog trager naarmate de tekening groeit. Gebruik [Pause](./pause.md) als je een vaste tijd wilt wachten, en **framerate** als je wilt dat een lus met een vaste snelheid loopt.
 
-### Example
+### Voorbeeld
 
-    # sixty frames at thirty a second should take two seconds,
-    # even though every frame has work in it
+    # zestig beelden aan dertig per seconde horen twee seconden te duren,
+    # ook al zit er in elk beeld werk
     framerate 30
     start = msec
     for frame = 1 to 60
-       pause 0.005                  # stand in for the drawing
+       pause 0.005                  # in plaats van het tekenen
        framerate 30
     next frame
-    print "60 frames took " + ((msec - start) / 1000) + " seconds"
+    print "60 beelden duurden " + ((msec - start) / 1000) + " seconden"
 
     start = msec
     for frame = 1 to 60
        pause 0.005
-       pause 1 / 30                 # the same loop paced with pause
+       pause 1 / 30                 # dezelfde lus, maar met pause
     next frame
-    print "with pause 1/30 instead: " + ((msec - start) / 1000) + " seconds"
+    print "met pause 1/30: " + ((msec - start) / 1000) + " seconden"
 
-will print something close to
+toont iets als
 
-    60 frames took 2.0 seconds
-    with pause 1/30 instead: 2.384 seconds
+    60 beelden duurden 2.0 seconden
+    met pause 1/30: 2.384 seconden
 
-The five milliseconds of work in each frame come out of the wait in the first loop and are added to it in the second.
+De vijf milliseconden werk in elk beeld gaan van het wachten af in de eerste lus en komen erbij in de tweede.
 
-### See Also
+### Zie ook
 
-[Clg](../en/clg.md), [FastGraphics](../en/fastgraphics.md), [Graphsize](../en/graphsize.md), [Msec](../en/msec.md), [Pause](../en/pause.md), [Refresh](../en/refresh.md)
+[Clg](./clg.md), [FastGraphics](./fastgraphics.md), [Graphsize](./graphsize.md), [Msec](./msec.md), [Pause](./pause.md), [Refresh](./refresh.md)
 
-### History
+### Geschiedenis
 
-|         |                |
-|---------|----------------|
-| 2.2     | New To Version |
+|     |                      |
+|-----|----------------------|
+| 2.2 | Nieuw in deze versie |

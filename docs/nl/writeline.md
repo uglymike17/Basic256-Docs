@@ -44,7 +44,7 @@ Dit komt op de volgende lijn na Hello
 
 [Close](./close.md), [Eof](./eof.md), [Open](./open.md), [Read](./read.md), [Readline](./readline.md), [Reset](./reset.md), [Write](./write.md), [Exists](./exists.md), [Seek](./seek.md), [Size](./size.md)
 
-### New To Version
+### Nieuw vanaf
 
 0.9.4
 

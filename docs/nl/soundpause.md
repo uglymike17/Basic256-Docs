@@ -3,31 +3,31 @@ title: "SoundPause"
 sidebar_label: "SoundPause"
 ---
 
-## SoundPause (Statement)
+## SoundPause (Opdracht)
 
-### Format
+### Formaat
 
-**soundpause** *player#*
+**soundpause** *speler#*
 
-### Description
+### Beschrijving
 
-Pauses playback of a sound instance, where *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md). The playback position is kept; resume from the same spot with **soundplay** *player#*.
+Pauzeert het afspelen van een geluid; *speler#* is het gehele id dat [SoundPlayer](./soundplayer.md) teruggaf. De afspeelpositie wordt bewaard: met **soundplay** *speler#* speel je verder vanaf dezelfde plaats.
 
-There is no separate "resume" statement — [SoundPlay](../en/soundplay.md) with a *player#* starts a stopped player or resumes a paused one.
+Er is geen aparte opdracht om verder te spelen — [SoundPlay](./soundplay.md) met een *speler#* start een gestopte speler of speelt een gepauzeerde verder.
 
-### Example
+### Voorbeeld
 
     music = soundplayer("song.mp3")
     soundplay music
     pause 2.0
-    soundpause music     # freeze playback
+    soundpause music     # zet het afspelen stil
     pause 1.0
-    soundplay music      # resume where it left off
+    soundplay music      # speel verder waar het gestopt was
 
-### See Also
+### Zie ook
 
-[Sound](../en/sound.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md)
+[Sound](./sound.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md)
 
-### Availability
+### Beschikbaarheid
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 en later. Gedocumenteerd vanuit het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

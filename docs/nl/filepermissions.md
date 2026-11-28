@@ -1,140 +1,93 @@
 ---
-title: "File and Folder Permissions"
-sidebar_label: "File Permissions"
+title: "Toestemming voor bestanden en mappen"
+sidebar_label: "Toestemming voor bestanden en mappen"
 ---
 
-## File and Folder Permissions
+## Toestemming voor bestanden en mappen
 
-### Description
+### Beschrijving
 
-BASIC-256 programs are shared, downloaded and handed around, and are often run
-by somebody who did not write them and has not read them. So that a program
-cannot quietly damage, delete or read files elsewhere on the computer, every
-statement that names a file or a folder is checked before it runs.
+BASIC-256-programma's worden gedeeld, gedownload en doorgegeven, en vaak uitgevoerd door iemand die ze niet geschreven en niet gelezen heeft. Zodat een programma niet stilletjes bestanden elders op de computer kan beschadigen, wissen of lezen, wordt elke opdracht die een bestand of een map noemt, gecontroleerd voordat ze uitgevoerd wordt.
 
-**A program may use its own folder freely.** The folder the program was loaded
-from, and every folder below it, belongs to the program. Creating, reading,
-writing and deleting files there happens with no question asked. Most programs
-never touch anything else and are completely unaffected by this.
+**Een programma mag zijn eigen map vrij gebruiken.** De map waaruit het programma geladen werd, en elke map daaronder, hoort bij het programma. Bestanden maken, lezen, schrijven en wissen gebeurt daar zonder iets te vragen. De meeste programma's komen nooit aan iets anders en merken hier helemaal niets van.
 
-When run from the IDE, that folder is the one the program file is saved in.
-When run from the command line, it is the folder you were in when you started
-BASIC-256.
+Als je het programma vanuit de IDE uitvoert, is dat de map waarin het programmabestand bewaard is. Voer je het uit vanaf de opdrachtregel, dan is het de map waarin je was toen je BASIC-256 startte.
 
-**Anything outside that folder is the user's decision**, not the program's.
+**Alles buiten die map beslist de gebruiker**, niet het programma.
 
-### Statements that are checked
+### Opdrachten die gecontroleerd worden
 
-| Statement | What is checked |
-|----|----|
-| [Open](../en/open.md), [Openb](../en/open.md) | the file being opened |
-| [Kill](../en/kill.md) | the file being deleted |
-| [MkDir](../en/mkdir.md) | the folder being created |
-| [ImgSave](../en/imgsave.md) | the image file being written |
-| [DbOpen](../en/dbopen.md) | the database file being opened |
-| [DbExecute](../en/dbexecute.md), [DbOpenSet](../en/dbopenset.md) | the file named by an `ATTACH DATABASE` or `VACUUM INTO` statement |
+| Opdracht                                                 | Wat er gecontroleerd wordt                                                       |
+|----------------------------------------------------------|----------------------------------------------------------------------------------|
+| [Open](./open.md), [Openb](./open.md)                    | het bestand dat geopend wordt                                                    |
+| [Kill](./kill.md)                                        | het bestand dat gewist wordt                                                     |
+| [MkDir](./mkdir.md)                                      | de map die gemaakt wordt                                                         |
+| [ImgSave](./imgsave.md)                                  | het afbeeldingsbestand dat geschreven wordt                                      |
+| [DbOpen](./dbopen.md)                                    | het databasebestand dat geopend wordt                                            |
+| [DbExecute](./dbexecute.md), [DbOpenSet](./dbopenset.md) | het bestand dat genoemd wordt in een opdracht `ATTACH DATABASE` of `VACUUM INTO` |
 
-### Statements that are not checked
+### Opdrachten die niet gecontroleerd worden
 
-[Read](../en/read.md), [Readline](../en/readline.md), [Readbyte](../en/readbyte.md),
-[Write](../en/write.md), [Writeline](../en/writeline.md), [Writebyte](../en/writebyte.md),
-[Seek](../en/seek.md), [Reset](../en/reset.md), [Close](../en/close.md), [Eof](../en/eof.md) and
-[Size](../en/size.md) are **not** checked separately. They all work on a file that
-[Open](../en/open.md) has already opened, and the decision was made then. A program
-that writes ten thousand lines is asked at most once, when it opens the file.
+[Read](./read.md), [Readline](./readline.md), [Readbyte](./readbyte.md),
+[Write](./write.md), [Writeline](./writeline.md), [Writebyte](./writebyte.md),
+[Seek](./seek.md), [Reset](./reset.md), [Close](./close.md), [Eof](./eof.md) en [Size](./size.md) worden **niet** apart gecontroleerd. Ze werken allemaal op een bestand dat [Open](./open.md) al geopend heeft, en de beslissing werd toen al genomen. Een programma dat tienduizend regels schrijft, krijgt de vraag hoogstens één keer, als het het bestand opent.
 
-[Exists](../en/exists.md), [Dir](../en/dir.md), [Currentdir](../en/currentdir.md) and
-[Changedir](../en/changedir.md) do not read or change the contents of any file and
-are not checked.
+[Exists](./exists.md), [Dir](./dir.md), [Currentdir](./currentdir.md) en [Changedir](./changedir.md) lezen of veranderen de inhoud van geen enkel bestand en worden niet gecontroleerd.
 
-### How permission is asked
+### Hoe er om toestemming gevraagd wordt
 
-Running in the IDE, a program that reaches outside its folder brings up a
-window naming the full path it is trying to use, with three answers:
+Als een programma in de IDE buiten zijn map wil, verschijnt er een venster met het volledige pad dat het wil gebruiken, en drie antwoorden. De knoppen staan in het Engels:
 
-| Answer | Meaning |
-|----|----|
-| Don't allow | The statement fails with an error. This is the default if the window is dismissed. |
-| Allow once | This one statement goes ahead. The next one asks again. |
-| Allow for this run | Nothing more is asked until the program stops. |
+| Antwoord                                                   | Betekenis                                                                   |
+|------------------------------------------------------------|-----------------------------------------------------------------------------|
+| Niet toestaan (*Don't allow*)                              | De opdracht mislukt met een fout. Dit gebeurt ook als je het venster sluit. |
+| Eén keer toestaan (*Allow once*)                           | Deze ene opdracht mag doorgaan. De volgende vraagt het opnieuw.             |
+| Toestaan zolang het programma loopt (*Allow for this run*) | Er wordt niets meer gevraagd tot het programma stopt.                       |
 
-There is deliberately no "do not ask me again" here: the widest answer offered
-ends when the program does.
+Er is bewust geen "vraag het me niet meer": het ruimste antwoord stopt als het programma stopt.
 
-A lasting answer is set in **Preferences**, on the Advanced tab, under *Allow
-files outside the program's folder*:
+Een blijvend antwoord stel je in bij **Voorkeuren**, op het tabblad Geavanceerd, bij *Bestanden buiten de programmamap toestaan*:
 
-| Setting | Meaning |
-|----|----|
-| Do not allow | Reaching outside the folder always fails. |
-| Ask confirmation from user | The window above appears. This is the default. |
-| Allow | No checking; any file on the computer may be used. |
+| Instelling                      | Betekenis                                                      |
+|---------------------------------|----------------------------------------------------------------|
+| Niet toestaan                   | Buiten de map gaan mislukt altijd.                             |
+| Gebruiker om bevestiging vragen | Het venster hierboven verschijnt. Dit is de standaard.         |
+| Toestaan                        | Geen controle; elk bestand op de computer mag gebruikt worden. |
 
-Preferences can be given a password, so a school or a parent can set this once
-and fix it.
+De Voorkeuren kunnen een wachtwoord krijgen, zodat een school of een ouder dit één keer kan instellen en vastzetten.
 
-Run from the command line with `-s` or `--silent` there is nobody to ask, so a
-program that reaches outside its folder is refused.
+Voer je het programma uit vanaf de opdrachtregel met `-s` of `--silent`, dan is er niemand om het te vragen, dus een programma dat buiten zijn map wil, wordt geweigerd.
 
-In the browser version there is no checking at all. The files a program sees
-there are private to the browser and to that page, and cannot reach the rest of
-the computer in the first place.
+In de versie voor de browser wordt er helemaal niets gecontroleerd. De bestanden die een programma daar ziet, horen alleen bij de browser en bij die pagina, en kunnen de rest van de computer sowieso niet bereiken.
 
-### Things worth knowing
+### Goed om te weten
 
-**[Changedir](../en/changedir.md) does not move the boundary.** The folder a program
-may use is fixed when the program starts. `changedir` changes the working
-directory, so a plain file name will be looked for somewhere else, but the area
-the program is allowed to use does not follow it.
+**[Changedir](./changedir.md) verschuift de grens niet.** De map die een programma mag gebruiken, ligt vast als het programma start. `changedir` verandert de werkmap, zodat een gewone bestandsnaam ergens anders gezocht wordt, maar het gebied dat het programma mag gebruiken, gaat niet mee.
 
-**Paths are worked out before they are checked.** `"../../wages.txt"` is
-resolved to the real file it names, and so are shortcuts and symbolic links. A
-path that goes up out of the folder and comes back into it again -- for example
-`"pictures/../notes.txt"` -- is inside the folder and is allowed.
+**Paden worden uitgerekend voordat ze gecontroleerd worden.** `"../../wages.txt"` wordt omgezet naar het echte bestand dat het noemt, en hetzelfde geldt voor snelkoppelingen en symbolische koppelingen. Een pad dat uit de map omhooggaat en er weer in terugkomt -- bijvoorbeeld `"pictures/../notes.txt"` -- ligt binnen de map en mag.
 
-**A file the user chose is already allowed.** When a path comes back from
-[OpenFileDialog or SaveFileDialog](../en/opensavefiledialog.md), the user picked
-that file themselves, so nothing further is asked about it even if it is
-somewhere else on the computer. This is the tidy way for a program to work on a
-file outside its own folder.
+**Een bestand dat de gebruiker koos, mag al.** Komt een pad terug van [OpenFileDialog of SaveFileDialog](./opensavefiledialog.md), dan heeft de gebruiker dat bestand zelf gekozen, dus er wordt niets meer over gevraagd, ook al ligt het ergens anders op de computer. Zo werkt een programma netjes met een bestand buiten zijn eigen map.
 
-**Being refused is an error a program can catch.** It is
-`ERROR_PERMISSION`, number 46, *You do not have permission to use this
-statement/function*, and the message names the path. A program that may
-reasonably be told no can put the statement in a
-[Try / Catch](../en/try.md) block and carry on.
+**Geweigerd worden is een fout die een programma kan opvangen.** Het is `ERROR_PERMISSION`, nummer 46, *You do not have permission to use this statement/function*, en de melding noemt het pad. Een programma dat redelijkerwijs "nee" kan krijgen, kan de opdracht in een blok [Try / Catch](./try.md) zetten en verdergaan.
 
 ### Databases
 
-[DbOpen](../en/dbopen.md) is checked, but that only covers the first file. SQLite
-can be told to open further files from a connection that is already open, so
-the file named by `ATTACH DATABASE` or by `VACUUM INTO` is checked in the same
-way. Attaching a second database beside the program works as it always did;
-attaching one somewhere else is refused.
+[DbOpen](./dbopen.md) wordt gecontroleerd, maar dat geldt alleen voor het eerste bestand. SQLite kan vanuit een verbinding die al open is, nog andere bestanden openen, dus het bestand dat genoemd wordt in `ATTACH DATABASE` of in `VACUUM INTO` wordt op dezelfde manier gecontroleerd. Een tweede database naast het programma koppelen werkt zoals altijd; een database ergens anders koppelen wordt geweigerd.
 
-Two forms are refused outright rather than checked, because what they would do
-cannot be known in advance: a name written as a `file:` URI, which carries its
-own settings, and a name built up by an expression instead of written out as
-text. `ATTACH DATABASE ':memory:'` needs no file and is always allowed.
+Twee vormen worden meteen geweigerd in plaats van gecontroleerd, omdat je vooraf niet kan weten wat ze zouden doen: een naam die als `file:`-URI geschreven is, die zijn eigen instellingen meebrengt, en een naam die met een uitdrukking opgebouwd wordt in plaats van als tekst uitgeschreven. `ATTACH DATABASE ':memory:'` heeft geen bestand nodig en mag altijd.
 
-### Removing folders
+### Mappen verwijderen
 
-There is no `rmdir` statement. To remove a folder, use the
-[System](../en/system.md) statement to run the command your operating system
-provides for it, which is governed separately by *Allow SYSTEM statement* in
-Preferences and is switched off by default. On Windows `rmdir` is built into
-the command interpreter rather than being a program of its own, so it has to be
-run as `system "cmd /c rmdir myfolder"`.
+Er is geen opdracht `rmdir`. Om een map te verwijderen, gebruik je de opdracht [System](./system.md) om de opdracht uit te voeren die je besturingssysteem daarvoor heeft. Die valt onder de aparte instelling *SYSTEM-opdracht toestaan* in de Voorkeuren en staat standaard uit. Op Windows zit `rmdir` in de opdrachtinterpreter zelf en is het geen apart programma, dus je moet het uitvoeren als `system "cmd /c rmdir myfolder"`.
 
-### Networking
+### Netwerk
 
-[NetListen](../en/netlisten.md) accepts connections only from this computer unless
-that is changed in Preferences. See that page.
+[NetListen](./netlisten.md) aanvaardt alleen verbindingen van deze computer, tenzij je dat in de Voorkeuren verandert. Zie die pagina.
 
-### See Also
+### Zie ook
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [System](../en/system.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [System](./system.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### History
+### Geschiedenis
 
-Introduced after version 2.2.0.
+Ingevoerd na versie 2.2.0.

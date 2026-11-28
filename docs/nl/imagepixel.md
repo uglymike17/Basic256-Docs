@@ -3,30 +3,30 @@ title: "ImagePixel"
 sidebar_label: "ImagePixel"
 ---
 
-## ImagePixel (Function)
+## ImagePixel (Functie)
 
-### Format
+### Formaat
 
-**imagepixel** ( [image](../en/stringexpressions.md), [x](../en/integerexpressions.md), [y](../en/integerexpressions.md) )
+**imagepixel** ( [afbeelding](./stringexpressions.md), [x](./integerexpressions.md), [y](./integerexpressions.md) )
 
-returns [integer_expression](../en/integerexpressions.md)
+geeft [gehele_uitdrukking](./integerexpressions.md) terug
 
-### Description
+### Beschrijving
 
-Returns the color of the pixel at (*x*, *y*) in an image held in memory, as an integer that includes the alpha (transparency) channel. *image* is the identifier returned by [ImageNew](../en/imagenew.md), [ImageLoad](../en/imageload.md), or [ImageCopy](../en/imagecopy.md).
+Geeft de kleur terug van de pixel op (*x*, *y*) in een afbeelding in het geheugen, als een geheel getal dat ook het alfakanaal (doorzichtigheid) bevat. *image* is het id dat [ImageNew](./imagenew.md), [ImageLoad](./imageload.md) of [ImageCopy](./imagecopy.md) teruggaf.
 
-Set a pixel with [ImageSetPixel](../en/imagesetpixel.md).
+Een pixel zet je met [ImageSetPixel](./imagesetpixel.md).
 
-### Example
+### Voorbeeld
 
     a = imageload("photo.png")
     c = imagepixel(a, 0, 0)
-    print "top-left pixel color value: " + c
+    print "kleurwaarde van de pixel linksboven: " + c
 
-### See Also
+### Zie ook
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Beschikbaarheid
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 en later. Gedocumenteerd vanuit het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

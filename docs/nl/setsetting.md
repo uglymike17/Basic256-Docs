@@ -3,36 +3,36 @@ title: "Setsetting"
 sidebar_label: "Setsetting"
 ---
 
-## SetSetting (Statement)
+## SetSetting (Opdracht)
 
-### Format
+### Formaat
 
-**setsetting** [program_name](../en/stringexpressions.md), [setting_key_name](../en/stringexpressions.md), [string_expression](../en/stringexpressions.md)\
-**setsetting** ( [program_name](../en/stringexpressions.md), [setting_key_name](../en/stringexpressions.md), [string_expression](../en/stringexpressions.md) )
+**setsetting** [program_name](./stringexpressions.md), [setting_key_name](./stringexpressions.md), [tekst_uitdrukking](./stringexpressions.md)\
+**setsetting** ( [program_name](./stringexpressions.md), [setting_key_name](./stringexpressions.md), [tekst_uitdrukking](./stringexpressions.md) )
 
-### Description
+### Beschrijving
 
-Save a [string_expression](../en/stringexpressions.md) to the system registry (or other persistent storage). The [program_name](../en/stringexpressions.md) and [setting_key_name](../en/stringexpressions.md) are used to categorize and to make sure that settings accessed when needed and not accidentally changed by another program.
+Bewaart een [tekst_uitdrukking](./stringexpressions.md) in het register van het systeem (of een andere blijvende opslag). Met de [programmanaam](./stringexpressions.md) en de [naam_van_de_instelling](./stringexpressions.md) worden de instellingen ingedeeld, zodat je ze terugvindt wanneer je ze nodig hebt en een ander programma ze niet per ongeluk verandert.
 
-The saved value will be available to other BASIC-256 programs and should remain available for an extended period.
+De bewaarde waarde is ook beschikbaar voor andere BASIC-256-programma's en blijft lange tijd bewaard.
 
-This statement may be disabled because of potential system security issues. Availability may be configured in the IDE by going to the Edit\>Preferences menu.
+Deze opdracht kan uitgeschakeld zijn, omdat ze een risico kan zijn voor de beveiliging van het systeem. Je stelt dat in de IDE in via het menu Aanpassen\>Voorkeuren.
 
-### Example
+### Voorbeeld
 
-    setsetting "thisprogram", "testsetting", "value of setting"
+    setsetting "ditprogramma", "testinstelling", "waarde van de instelling"
     print getsetting("thisprogram", "testsetting")
 
-will print
+toont
 
     value of setting
 
-### See Also
+### Zie ook
 
-[GetSetting](../en/getsetting.md)
+[GetSetting](./getsetting.md)
 
-### History
+### Geschiedenis
 
-|          |                |
-|----------|----------------|
-| 0.9.6.38 | New To Version |
+|          |                      |
+|----------|----------------------|
+| 0.9.6.38 | Nieuw in deze versie |

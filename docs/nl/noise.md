@@ -3,28 +3,31 @@ title: "Noise"
 sidebar_label: "Noise"
 ---
 
-## Noise (Function)
+## Noise (Functie)
 
-### Format
+### Formaat
 
-**noise** ( [x](../en/numericexpressions.md) )\
-**noise** ( [x](../en/numericexpressions.md) , [y](../en/numericexpressions.md) )
+**noise** ( [x](./numericexpressions.md) )\
+**noise** ( [x](./numericexpressions.md) , [y](./numericexpressions.md) )\
+**noise** ( [x](./numericexpressions.md) , [y](./numericexpressions.md) , [z](./numericexpressions.md) )
 
-### Description
+### Beschrijving
 
-Returns a smooth, repeatable value between -1 and 1 taken from an OpenSimplex noise field. Give it one number for a value taken along a line, or two for a value taken from a plane.
+Geeft een vloeiende waarde tussen -1 en 1 terug, die altijd hetzelfde is voor dezelfde coördinaat en die uit een OpenSimplex-ruisveld komt. Geef één getal voor een waarde langs een lijn, twee voor een waarde uit een vlak, of drie voor een waarde uit een ruimte.
 
-Noise is not [rand](../en/rand.md). Rand hands you an unrelated value every time you call it, and never the same one twice in a row by design. Noise is a landscape that is already there: the same coordinate always gives the same value, and nearby coordinates give nearby values. That is what makes it useful for terrain, clouds, textures, wandering paths and anything else that should look natural rather than jumbled.
+Noise is niet hetzelfde als [rand](./rand.md). Rand geeft je elke keer een waarde die niets met de vorige te maken heeft, en met opzet nooit twee keer na elkaar dezelfde. Noise is een landschap dat er al ligt: dezelfde coördinaat geeft altijd dezelfde waarde, en coördinaten die dicht bij elkaar liggen, geven waarden die dicht bij elkaar liggen. Daardoor is het handig voor landschappen, wolken, texturen, slingerende paden en alles wat er natuurlijk moet uitzien in plaats van door elkaar gegooid.
 
-The step you take between coordinates decides how quickly the value changes. Small steps such as 0.01 wander slowly and give broad, rolling shapes; large steps such as 5 land far apart in the field and give values with no visible relation to each other.
+De stap die je tussen de coördinaten neemt, bepaalt hoe snel de waarde verandert. Kleine stappen zoals 0.01 dwalen langzaam en geven brede, golvende vormen; grote stappen zoals 5 komen ver uit elkaar in het veld terecht en geven waarden die niets met elkaar te maken lijken te hebben.
 
-The field is fixed by [seed](../en/seed.md). Seeding with the same number gives you the same landscape every run, which is what you want while you are still working on a program. Without a seed you get a different landscape each run, exactly as [rand](../en/rand.md) does.
+Het veld wordt vastgelegd met [seed](./seed.md). Gebruik je telkens hetzelfde getal als seed, dan krijg je bij elke uitvoering hetzelfde landschap, en dat wil je terwijl je nog aan een programma werkt. Zonder seed krijg je bij elke uitvoering een ander landschap, net zoals bij [rand](./rand.md).
 
-The value approaches -1 and 1 without ever quite reaching them, so a short sample will not span the whole range. If you need a value from 0 to 1 use `(noise(x)+1)/2`.
+De waarde komt dicht bij -1 en 1, maar bereikt ze nooit helemaal, dus een kort stukje zal niet het hele bereik beslaan. Heb je een waarde van 0 tot 1 nodig, gebruik dan `(noise(x)+1)/2`.
 
-The one dimensional form is not the two dimensional field read along y=0. OpenSimplex has no one dimensional form of its own, so **noise(x)** walks a line through the plane that is deliberately turned off the grid — reading straight along an axis would cross the field at a repeating angle and the regularity would show.
+De eendimensionale vorm is niet het tweedimensionale veld gelezen langs y=0. OpenSimplex heeft geen eigen eendimensionale vorm, dus **noise(x)** loopt langs een lijn door het vlak die met opzet schuin op het rooster staat — recht langs een as lezen zou het veld steeds onder dezelfde hoek kruisen, en dan zou je de regelmaat zien.
 
-### Example
+De driedimensionale vorm is voor afbeeldingen die veranderen. Teken zoals gewoonlijk met x en y en gebruik z als tijd: verschuif z bij elk beeld een klein beetje, en elk punt van de afbeelding verandert vloeiend, zodat wolken drijven, water rimpelt en vuur flakkert in plaats van stil te staan. Het veld is zo gedraaid dat x en y er het mooist uitzien, en daarom is z degene die je verschuift. Een doorsnede bij z = 0 is een veld op zich, dus **noise(x, y, 0)** is niet dezelfde waarde als **noise(x, y)**.
+
+### Voorbeeld
 
     # a rolling landscape drawn across the graphics window
     seed 42
@@ -37,26 +40,26 @@ The one dimensional form is not the two dimensional field read along y=0. OpenSi
     next x
     refresh
 
-### Example Two
+### Voorbeeld twee
 
-    # the same coordinate always gives the same value
+    # dezelfde coördinaat geeft altijd dezelfde waarde
     seed 42
     print noise(3.75)
     print noise(3.75)
     print noise(3.75, 0)
 
-will print
+toont
 
     0.06553833932
     0.06553833932
     -0.84611207247
 
-### Example Three - More Detail With Octaves
+### Voorbeeld drie - meer detail met octaven
 
-**noise** gives you one octave: one smooth layer with a single level of detail. Real landscapes have detail at several scales at once — broad hills, smaller mounds on them, and roughness on those. You get that by adding several layers of noise together, each one twice as fine and half as strong as the one before. This is called fractal Brownian motion, and it is a short loop rather than anything built into the language:
+**noise** geeft je één octaaf: één vloeiende laag met één niveau van detail. Echte landschappen hebben detail op verschillende schalen tegelijk — brede heuvels, kleinere bulten daarop, en ruwheid daar weer op. Dat krijg je door meerdere lagen ruis bij elkaar op te tellen, elke laag twee keer zo fijn en half zo sterk als de vorige. Dat heet fractale Brownse beweging, en het is een korte lus, niet iets wat in de taal ingebouwd is:
 
     function fbm(x, octaves)
-       # add layers of noise, each half as strong and twice as detailed
+       # tel lagen ruis op, elke laag half zo sterk en twee keer zo gedetailleerd
        total = 0
        amplitude = 1
        frequency = 1
@@ -67,7 +70,7 @@ will print
           amplitude = amplitude * 0.5
           frequency = frequency * 2
        next octave
-       # dividing by the total strength keeps the result between -1 and 1
+       # delen door de totale sterkte houdt het resultaat tussen -1 en 1
        return total / maxvalue
     end function
 
@@ -81,16 +84,38 @@ will print
     next x
     refresh
 
-Two numbers control what you get. **octaves** is how many layers to add — four or five is usually plenty, and each further layer adds less than the one before. The 0.5 is the *persistence*, how much strength each layer keeps of the one before it: lower than 0.5 gives smooth, rounded shapes, higher gives rough, jagged ones.
+Twee getallen bepalen wat je krijgt. **octaves** is het aantal lagen dat je optelt — vier of vijf is meestal genoeg, en elke extra laag voegt minder toe dan de vorige. De 0.5 is de *persistentie*, hoeveel sterkte elke laag houdt van de laag ervoor: lager dan 0.5 geeft vloeiende, ronde vormen, hoger geeft ruwe, grillige vormen.
 
-The same loop works for the two dimensional form — use `noise(x * frequency, y * frequency)` and pass both coordinates through.
+Dezelfde lus werkt voor de twee- en driedimensionale vorm — gebruik `noise(x * frequency, y * frequency)` en geef elke coördinaat door.
 
-### See Also
+### Voorbeeld vier - wolken die bewegen
 
-[Rand](../en/rand.md), [Seed](../en/seed.md)
+    # wolken die veranderen terwijl z verschuift, alsof de tijd voorbijgaat
+    seed 7
+    graphsize 200, 200
+    fastgraphics
+    z = 0
+    while true
+       for y = 0 to graphheight-1 step 4
+          for x = 0 to graphwidth-1 step 4
+             v = (noise(x * 0.02, y * 0.02, z) + 1) / 2
+             color rgb(v * 255, v * 255, 255)
+             rect x, y, 4, 4
+          next x
+       next y
+       refresh
+       z = z + 0.05
+    end while
 
-### History
+Een grotere stap voor z laat de wolken sneller veranderen; een kleinere laat ze langzaam drijven.
 
-|         |                |
-|---------|----------------|
-| 2.1.2   | New To Version |
+### Zie ook
+
+[Rand](./rand.md), [Seed](./seed.md)
+
+### Geschiedenis
+
+|       |                                                      |
+|-------|------------------------------------------------------|
+| 2.1.2 | Nieuw in deze versie                                 |
+| 2.3   | Een derde coördinaat leest een driedimensionaal veld |

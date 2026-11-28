@@ -3,20 +3,20 @@ title: "Printeron"
 sidebar_label: "Printeron"
 ---
 
-## PrinterOn (Statement)
+## PrinterOn (Opdracht)
 
-### Format
+### Formaat
 
 **printeron**\
 **printer on**
 
-### Description
+### Beschrijving
 
-Turns printing on. Once printing is on the graphics commands [Arc](../en/arc.md), [Chord](../en/chord.md), [Circle](../en/circle.md), [Color](../en/color.md), [Imgload](../en/imgload.md), [Line](../en/line.md), [PenWidth](../en/penwidth.md), [Pie](../en/pie.md), [Plot](../en/plot.md), [Poly](../en/poly.md), [Rect](../en/rect.md), [Stamp](../en/stamp.md), and [Text](../en/text.md) will draw on the printer page and not the graphics area of the screen. [Graphheight](../en/graphheight.md), [Graphwidth](../en/graphwidth.md), [TextHeight](../en/textheight.md), and [TextWidth](../en/textwidth.md) also reports information about the printer graphical page.
+Zet het printen aan. Zolang het printen aan staat, tekenen de grafische opdrachten [Arc](./arc.md), [Chord](./chord.md), [Circle](./circle.md), [Color](./color.md), [Imgload](./imgload.md), [Line](./line.md), [PenWidth](./penwidth.md), [Pie](./pie.md), [Plot](./plot.md), [Poly](./poly.md), [Rect](./rect.md), [Stamp](./stamp.md) en [Text](./text.md) op de printerpagina en niet in het grafische deel van het scherm. Ook [Graphheight](./graphheight.md), [Graphwidth](./graphwidth.md), [TextHeight](./textheight.md) en [TextWidth](./textwidth.md) geven dan informatie over de printerpagina.
 
-Once the printer pages are rendered the [printeroff](../en/printeroff.md) statement sends the print document to the selected printer or to a PDF file. The device and device options can be setup from the Edit/Printer Preferences menu option.
+Zodra de printerpagina's klaar zijn, stuurt de opdracht [printeroff](./printeroff.md) het printdocument naar de gekozen printer of naar een PDF-bestand. De printer en zijn opties stel je in via het menu Aanpassen/Voorkeuren.
 
-### Example
+### Voorbeeld
 
     printer on
     font "Arial", 20, 50
@@ -25,12 +25,12 @@ Once the printer pages are rendered the [printeroff](../en/printeroff.md) statem
     next l
     printer off
 
-### See Also
+### Zie ook
 
-[Printercancel](../en/printercancel.md), [Printeroff](../en/printeroff.md), [Printeron](../en/printeron.md), [Printerpage](../en/printerpage.md)
+[Printercancel](./printercancel.md), [Printeroff](./printeroff.md), [Printeron](./printeron.md), [Printerpage](./printerpage.md)
 
-### History
+### Geschiedenis
 
-|          |                |
-|----------|----------------|
-| 0.9.9.70 | New To Version |
+|          |                      |
+|----------|----------------------|
+| 0.9.9.70 | Nieuw in deze versie |

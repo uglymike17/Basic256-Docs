@@ -24,7 +24,7 @@ Voorbeeld uitgewerkt op [NetConnect](./netconnect.md).
 
 NETLISTEN aanvaardt alleen verbindingen vanaf deze computer. Verbindingen van
 andere machines zet je aan in de voorkeuren. Zie
-[NetListen](../en/netlisten.md).
+[NetListen](./netlisten.md).
 
 ### Zie ook
 

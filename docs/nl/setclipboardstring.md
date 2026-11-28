@@ -3,31 +3,31 @@ title: "Setclipboardstring"
 sidebar_label: "Setclipboardstring"
 ---
 
-## SetClipboardString (Statement)
+## SetClipboardString (Opdracht)
 
-### Format
+### Formaat
 
-**SetClipboardString** ( [string](../en/stringexpressions.md) )
+**SetClipboardString** ( [tekst](./stringexpressions.md) )
 
-### Description
+### Beschrijving
 
-Copies the string to the system clipboard.
+Kopieert de string naar het klembord van het systeem.
 
-### Example
+### Voorbeeld
 
     password = "kjjhJHK678."
     setclipboardstring password
-    print "paste password now"
+    print "plak nu het wachtwoord"
     pause 10
     setclipboardstring ""
-    print "clipboard cleared"
+    print "klembord gewist"
 
-### See Also
+### Zie ook
 
-[GetClipboardImage](../en/getclipboardimage.md), [GetClipboardString](../en/getclipboardstring.md), [SetClipboardImage](../en/setclipboardimage.md), [SetClipboardString](../en/setclipboardstring.md)
+[GetClipboardImage](./getclipboardimage.md), [GetClipboardString](./getclipboardstring.md), [SetClipboardImage](./setclipboardimage.md), [SetClipboardString](./setclipboardstring.md)
 
-### History
+### Geschiedenis
 
-|         |                |
-|---------|----------------|
-| 2.0.0.8 | New to Version |
+|         |                      |
+|---------|----------------------|
+| 2.0.0.8 | Nieuw in deze versie |

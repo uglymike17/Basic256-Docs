@@ -3,25 +3,24 @@ title: "Freedb"
 sidebar_label: "Freedb"
 ---
 
-## FreeDB (Function)
+## FreeDB (Functie)
 
-### Format
+### Formaat
 
 **freedb**\
 **freedb** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+geeft [gehele_uitdrukking](./integerexpressions.md) terug
 
-### Description
+### Beschrijving
 
-BASIC256 allows for multiple databases to be opened at a single time. The **freedb** function returns a free [database_number](../en/integerexpressions.md) that you can use in your next [DBOpen](../en/dbopen.md) statement. Once a database is closed, **freedb** will return that database number to the list of available database numbers and may reissue that number.
+Met BASIC256 kan je meerdere databases tegelijk openen. De functie **freedb** geeft een vrij [databasenummer](./integerexpressions.md) terug dat je bij je volgende [DBOpen](./dbopen.md) kan gebruiken. Zodra een database gesloten is, zet **freedb** dat nummer terug in de lijst van vrije databasenummers en kan het opnieuw uitgeven.
 
-### See Also
+### Zie ook
 
-*(See [en:start](../en/start.md).)*&noheader)
 
-### History
+### Geschiedenis
 
-|          |                |
-|----------|----------------|
-| 0.9.9.17 | New to Version |
+|          |                      |
+|----------|----------------------|
+| 0.9.9.17 | Nieuw in deze versie |

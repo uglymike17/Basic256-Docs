@@ -3,19 +3,19 @@ title: "Do"
 sidebar_label: "Do"
 ---
 
-## Do / Until (Statement)
+## Do / Until (Opdracht)
 
-### Format
+### Formaat
 
 **do**\
-(tab)[statement(s)](../en/programsyntax.md)\
-**until** [boolean_expression](../en/booleanexpressions.md)
+(tab)[opdracht(en)](./programsyntax.md)\
+**until** [booleaanse_uitdrukking](./booleanexpressions.md)
 
-### Description
+### Beschrijving
 
-Execute the [statement(s)](../en/programsyntax.md) inside the do loop until the [boolean_expression](../en/booleanexpressions.md) evaluates to true. Do / Until executes the statements one or more times. The test is done after each time the code in the loop is executed.
+Voert de [opdracht(en)](./programsyntax.md) in de do-lus uit tot de [booleaanse_uitdrukking](./booleanexpressions.md) waar is. Do / Until voert de opdrachten één of meer keer uit. De test gebeurt telkens nadat de code in de lus uitgevoerd is.
 
-### Example
+### Voorbeeld
 
     t = 1
     do
@@ -23,7 +23,7 @@ Execute the [statement(s)](../en/programsyntax.md) inside the do loop until the 
       t = t + 1
     until t > 5
 
-will print
+toont
 
     1
     2
@@ -31,12 +31,12 @@ will print
     4
     5
 
-### See Also
+### Zie ook
 
-[Begin Case / Case / End Case](../en/case.md), [Call](../en/call.md), [Continue Do](../en/continuedo.md), [Continue For](../en/continuefor.md), [Continue While](../en/continuewhile.md), [Do / Until](../en/do.md), [End](../en/end.md), [Exit Do](../en/exitdo.md), [Exit For](../en/exitfor.md), [Exit While](../en/exitwhile.md), [For / Next](../en/for.md), [For Each / Next](../en/foreach.md), [Function](../en/function.md), [Global](../en/global.md), [Goto](../en/goto.md), [Gosub](../en/gosub.md), [If Then](../en/if.md), [Pause](../en/pause.md), [Ref](../en/ref.md), [Rem](../en/rem.md), [Return](../en/return.md), [Subroutine](../en/subroutine.md), [While / End While](../en/while.md)
+[Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
-### History
+### Geschiedenis
 
-|        |                |
-|--------|----------------|
-| 0.9.4g | New To Version |
+|        |                      |
+|--------|----------------------|
+| 0.9.4g | Nieuw in deze versie |

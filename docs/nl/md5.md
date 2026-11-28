@@ -31,7 +31,7 @@ toont
     68422a08c4d52fc4b5ff275f451e2724
     5c23aa3b894915ef2d4a39495005658d
 
-### New To Version
+### Nieuw vanaf
 
 0.9.6.37
 

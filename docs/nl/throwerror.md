@@ -3,20 +3,20 @@ title: "ThrowError"
 sidebar_label: "ThrowError"
 ---
 
-## ThrowError (Statement)
+## ThrowError (Opdracht)
 
-### Format
+### Formaat
 
 **throwerror** *int_expr*\
 **throwerror** ( *int_expr* )
 
-### Description
+### Beschrijving
 
-Cause a runtime error to occur, with the number given. It is handled like any other error: it can be caught with [Try / Catch / EndTry](../en/try.md) or an [OnError](../en/onerror.md) trap, and without one the program stops. Thrown from inside a [Subroutine](../en/subroutine.md) or [Function](../en/function.md), it jumps right out of it to the catch.
+Laat een fout gebeuren tijdens de uitvoering, met het opgegeven nummer. Die fout wordt behandeld zoals elke andere fout: je kan ze opvangen met [Try / Catch / EndTry](./try.md) of een [OnError](./onerror.md)-val, en zonder zo'n val stopt het programma. Gebeurt het binnen een [Subroutine](./subroutine.md) of [Function](./function.md), dan springt het programma er meteen uit naar de catch.
 
-Use a number that BASIC-256 does not use itself (see [Error Codes](../en/errorcodes.md)), for example 1000 or more: [LastErrorMessage](../en/lasterrormessage.md) then returns "User thrown error number". A number that BASIC-256 already uses gets that error's message.
+Gebruik een nummer dat BASIC-256 zelf niet gebruikt (zie [Foutcodes](./errorcodes.md)), bijvoorbeeld 1000 of meer: [LastErrorMessage](./lasterrormessage.md) geeft dan "User thrown error number" terug. Een nummer dat BASIC-256 al gebruikt, krijgt de melding van die fout.
 
-### Example
+### Voorbeeld
 
     for speed = 50 to 150 step 50
        try
@@ -29,39 +29,39 @@ Use a number that BASIC-256 does not use itself (see [Error Codes](../en/errorco
 
     subroutine setspeed(s)
        if s > 100 then throwerror 1001
-       print "speed set to " + s
+       print "snelheid ingesteld op " + s
     end subroutine
 
-will display
+toont
 
     speed set to 50
     speed set to 100
     error 1001: User thrown error number
 
-With an [OnError](../en/onerror.md) trap:
+Met een [OnError](./onerror.md)-val:
 
     onerror errortrap
-    print "before error"
+    print "voor de fout"
     throwerror 99
-    print "after error"
+    print "na de fout"
     end
 
     errortrap:
     print "error " + lasterror + " happened"
     return
 
-will display
+toont
 
     before error
     error 99 happened
     after error
 
-### See Also
+### Zie ook
 
-[Error Codes](../en/errorcodes.md), [Lasterror](../en/lasterror.md), [Lasterrorextra](../en/lasterrorextra.md), [Lasterrorline](../en/lasterrorline.md), [Lasterrormessage](../en/lasterrormessage.md), [Offerror](../en/offerror.md), [Onerror](../en/onerror.md), [ThrowError](../en/throwerror.md), [Try / Catch / EndTry](../en/try.md)
+[Error Codes](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-### History
+### Geschiedenis
 
-|          |                |
-|----------|----------------|
-| 0.9.6.75 | New To Version |
+|          |                      |
+|----------|----------------------|
+| 0.9.6.75 | Nieuw in deze versie |

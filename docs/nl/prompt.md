@@ -3,37 +3,37 @@ title: "Prompt"
 sidebar_label: "Prompt"
 ---
 
-## Prompt (Function)
+## Prompt (Functie)
 
-### Format
+### Formaat
 
-**prompt** ( [prompt](../en/expressions.md) )\
-**prompt** ( [prompt](../en/expressions.md) , *default_expr*)
+**prompt** ( [vraag](./expressions.md) )\
+**prompt** ( [vraag](./expressions.md) , *default_expr*)
 
-returns [string_expression](../en/stringexpressions.md)
+geeft [tekst_uitdrukking](./stringexpressions.md) terug
 
-### Description
+### Beschrijving
 
-This function displays a message box with an input box and returns a string value of what the user typed in the box. You may set the default value by setting a second string argument.
+Deze functie toont een berichtvenster met een invulvak en geeft als string terug wat de gebruiker in het vak getypt heeft. Met een tweede string kan je een standaardwaarde invullen.
 
-### Example
+### Voorbeeld
 
-    a$ = prompt("What state do you live?","KY")
+    a$ = prompt("In welke provincie woon je?","Utrecht")
     if a$ = "KY" then
        print "Kentucky."
     else
        print "Somewhere Else"
     end if
 
-draws\
+tekent\
 ![Prompt](@site/static/img/wiki/prompt.png)
 
-### See Also
+### Zie ook
 
-[Alert](../en/alert.md), [Confirm](../en/confirm.md), [Input](../en/input.md), [Input Float](../en/input.md), [Input Integer](../en/input.md), [Input String](../en/input.md), [Key](../en/key.md), [Keypressed](../en/keypressed.md), [Prompt](../en/prompt.md)
+[Alert](./alert.md), [Confirm](./confirm.md), [Input](./input.md), [Input Float](./input.md), [Input Integer](./input.md), [Input String](./input.md), [Key](./key.md), [Keypressed](./keypressed.md), [Prompt](./prompt.md)
 
-### History
+### Geschiedenis
 
-|          |                 |
-|----------|-----------------|
-| 0.9.9.42 | added statement |
+|          |                     |
+|----------|---------------------|
+| 0.9.9.42 | opdracht toegevoegd |

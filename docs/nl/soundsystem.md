@@ -3,38 +3,38 @@ title: "SoundSystem"
 sidebar_label: "SoundSystem"
 ---
 
-## SoundSystem (Statement)
+## SoundSystem (Opdracht)
 
-### Format
+### Formaat
 
 **soundsystem** *code*
 
-### Description
+### Beschrijving
 
-Sends a command that affects **all** sounds and players at once. *code* is an integer:
+Stuurt een opdracht die **alle** geluiden en spelers tegelijk beïnvloedt. *code* is een geheel getal:
 
-| Code | Action |
+| Code | Actie                                                       |
 |------|-------------------------------------------------------------|
-| 0 | Stop all playing sounds |
-| 1 | Play / resume all sounds paused with code 2 |
-| 2 | Pause all playing sounds |
-| 3 | Stop and delete all sounds and players |
-| 4 | Play / resume all paused sounds |
+| 0    | Stop alle geluiden die spelen                               |
+| 1    | Speel alle geluiden verder die met code 2 gepauzeerd werden |
+| 2    | Pauzeer alle geluiden die spelen                            |
+| 3    | Stop en verwijder alle geluiden en spelers                  |
+| 4    | Speel alle gepauzeerde geluiden verder                      |
 
-Code 3 is the most thorough — it releases every sound instance and player, freeing their memory.
+Code 3 is de grondigste — die geeft elk geluid en elke speler vrij, zodat hun geheugen vrijkomt.
 
-### Example
+### Voorbeeld
 
-    soundsystem 2      # pause everything
+    soundsystem 2      # pauzeer alles
     pause 1.0
-    soundsystem 1      # resume everything
+    soundsystem 1      # speel alles verder
     # ... on shutdown ...
-    soundsystem 3      # stop and free all sounds
+    soundsystem 3      # stop alle geluiden en geef ze vrij
 
-### See Also
+### Zie ook
 
-[Sound](../en/sound.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPlayerOff](../en/soundplayeroff.md), [SoundStop](../en/soundstop.md)
+[Sound](./sound.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPlayerOff](./soundplayeroff.md), [SoundStop](./soundstop.md)
 
-### Availability
+### Beschikbaarheid
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 en later. Gedocumenteerd vanuit het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

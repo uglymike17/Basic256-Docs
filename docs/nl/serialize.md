@@ -3,28 +3,28 @@ title: "Serialize"
 sidebar_label: "Serialize"
 ---
 
-## Serialize (Function)
+## Serialize (Functie)
 
-### Format
+### Formaat
 
-**serialize** ( [variable\[](../en/arrays.md)\] )\
-**serialize** ( [{ x1, y1, x2, y2, x3, y3 ... }](../en/lists.md) )
+**serialize** ( [variabele\[](./arrays.md)\] )\
+**serialize** ( [{ x1, y1, x2, y2, x3, y3 ... }](./lists.md) )
 
-returns [string_expression](../en/stringexpressions.md)
+geeft [tekst_uitdrukking](./stringexpressions.md) terug
 
-### Description
+### Beschrijving
 
-The serialize statement creates a string that encodes the dimensions, types, and values in an array. The [Unserialize](../en/unserialize.md) function will take a “serialized” string and return an array or list.
+De opdracht serialize maakt een string waarin de dimensies, de types en de waarden van een tabel gecodeerd zijn. De functie [Unserialize](./unserialize.md) neemt zo'n “geserialiseerde” string en geeft een tabel of lijst terug.
 
-Often developers will create a serialized string so that they may save the values in an array into a data file or a database table.
+Programmeurs maken vaak een geserialiseerde string om de waarden van een tabel in een gegevensbestand of een databasetabel te bewaren.
 
-#### Format of the Serialized Array
+#### Vorm van de geserialiseerde tabel
 
-The string representing the array‘s data is a series of values separated by a colon ’:‘. The first value represents the number of rows and the second the number of columns. A one dimensional array will have a single row (1), with the length in the second value. The elements of the array follow. The first character of each value contains a marker byte defining the data type (’0’-unassigned, ‘1’-integer, ‘2’-float, and ‘3’-string). The actual array data follows. Strings are converted to hexadecimal so that any Unicode or special characters will be stored without change. The strings returned will contain ONLY ‘:’, ‘.’, ‘0’-‘9’, and ‘a’-‘f’.
+De string met de gegevens van de tabel is een reeks waarden, gescheiden door een dubbelepunt ‘:’. De eerste waarde is het aantal rijen en de tweede het aantal kolommen. Een eendimensionale tabel heeft één rij (1), met de lengte in de tweede waarde. Daarna volgen de elementen van de tabel. Het eerste teken van elke waarde geeft het type gegevens aan (‘0’ - geen waarde, ‘1’ - geheel getal, ‘2’ - decimaal getal en ‘3’ - string). Daarna komen de eigenlijke gegevens. Strings worden omgezet naar hexadecimaal, zodat Unicode en speciale tekens ongewijzigd bewaard worden. De strings die je terugkrijgt bevatten ALLEEN ‘:’, ‘.’, ‘0’-‘9’ en ‘a’-‘f’.
 
-The array {1,2,3,4,5.555,“six”} would be serialized to “1:6:11:12:13:14:25.555:3736978” and the array {{1,2},{3,4}} would be serialized to “2:2:11:12:13:14”.
+De tabel {1,2,3,4,5.555,“six”} wordt geserialiseerd tot “1:6:11:12:13:14:25.555:3736978” en de tabel {{1,2},{3,4}} tot “2:2:11:12:13:14”.
 
-### Example
+### Voorbeeld
 
     dim a(3,4)
     a[0,0] = 0
@@ -37,19 +37,19 @@ The array {1,2,3,4,5.555,“six”} would be serialized to “1:6:11:12:13:14:25
     print stuff
 
     dim c = unserialize(stuff)
-    # the array c is an exact copy of the array a
+    # de tabel c is een precieze kopie van de tabel a
 
-will display
+toont
 
     3:4:10:3737472696e672077697468202271756f74657322:0:0:0:11:21.234:0:0:0:12:0
 
-### See Also
+### Zie ook
 
-[Asc](../en/asc.md), [Chr](../en/chr.md), [Count](../en/count.md), [Countx](../en/countx.md), [Explode](../en/explode.md), [Explodex](../en/explodex.md), [Implode](../en/implode.md), [Instr](../en/instr.md), [Instrx](../en/instrx.md), [Left](../en/left.md), [Length](../en/length.md), [Ljust](../en/ljust.md), [Lower](../en/lower.md), [LTrim](../en/ltrim.md), [MD5](../en/md5.md), [Mid](../en/mid.md), [Midx](../en/midx.md), [Replace](../en/replace.md), [Replacex](../en/replacex.md), [Right](../en/right.md), [Rjust](../en/rjust.md), [RTrim](../en/rtrim.md), [Serialize](../en/serialize.md), [String](../en/string.md), [Trim](../en/trim.md), [Unserialize](../en/unserialize.md), [Upper](../en/upper.md), [Zfill](../en/zfill.md)
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
-### History
+### Geschiedenis
 
-|            |                                               |
-|------------|-----------------------------------------------|
-| 1.99.99.66 | New to Version                                |
-| 1.99.99.72 | added required \[\] to passing variable array |
+|            |                                                               |
+|------------|---------------------------------------------------------------|
+| 1.99.99.66 | Nieuw in deze versie                                          |
+| 1.99.99.72 | de \[\] zijn nu verplicht als je een tabelvariabele doorgeeft |

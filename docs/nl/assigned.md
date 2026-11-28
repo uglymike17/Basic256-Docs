@@ -3,22 +3,22 @@ title: "Assigned"
 sidebar_label: "Assigned"
 ---
 
-## Assigned (Statement)
+## Assigned (Opdracht)
 
-### Format
+### Formaat
 
-**assigned**([Variable](../en/variables.md))\
-**assigned**([Array_Variable\[i](../en/arrayelements.md)\])\
-**assigned**([Array_Variable\[row, col](../en/arrayelements.md)\])\
-**assigned**([Map_Variable\[key](../en/mapelements.md)\])
+**assigned**([variabele](./variables.md))\
+**assigned**([Array_Variable\[i](./arrayelements.md)\])\
+**assigned**([tabelvariabele\[rij, kolom](./arrayelements.md)\])\
+**assigned**([Map_Variable\[sleutel](./mapelements.md)\])
 
-returns [boolean_expression](../en/booleanexpressions.md)
+geeft [booleaanse_uitdrukking](./booleanexpressions.md) terug
 
-### Description
+### Beschrijving
 
-Returns true if this variable, array element, or map element has been assigned a value, and false if it has not or if [Unassign](../en/unassign.md) has cleared it. It never stops the program, so it is the way to check a variable before reading it. For a map it tells whether the key is in the map, as [*key* in *map*](../en/mapelements.md) does. An element of an array made with [Dim](../en/dim.md) is assigned, because DIM fills it with 0.
+Geeft waar terug als deze variabele, dit element van een tabel of dit element van een map een waarde gekregen heeft, en onwaar als dat niet zo is of als [Unassign](./unassign.md) de waarde gewist heeft. Het programma stopt hierdoor nooit, dus zo controleer je een variabele voordat je ze leest. Bij een map zegt het of de sleutel in de map zit, net als [*sleutel* in *map*](./mapelements.md). Een element van een tabel die met [Dim](./dim.md) gemaakt werd heeft altijd een waarde, want DIM vult de tabel met 0.
 
-### Example
+### Voorbeeld
 
     a = 5
     print assigned(a)
@@ -32,7 +32,7 @@ Returns true if this variable, array element, or map element has been assigned a
     print assigned(ages["Ann"])
     print assigned(ages["Bob"])
 
-displays
+toont
 
     1
     0
@@ -41,13 +41,13 @@ displays
     1
     0
 
-### See Also
+### Zie ook
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Mat](../en/mat.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Mat](./mat.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)
 
-### History
+### Geschiedenis
 
-|         |                |
-|---------|----------------|
-| 2.0.0.0 | New To Version |
-| 2.3.2   | A map key that is not in the map returns false instead of raising error 126, "Map key has not been assigned a value" |
+|         |                                                                                                                       |
+|---------|-----------------------------------------------------------------------------------------------------------------------|
+| 2.0.0.0 | Nieuw in deze versie                                                                                                  |
+| 2.3.2   | Een sleutel die niet in de map zit geeft onwaar terug in plaats van fout 126, "Map key has not been assigned a value" |

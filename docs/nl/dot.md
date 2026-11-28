@@ -5,52 +5,52 @@ sidebar_label: "Dot"
 
 ## Dot (Operator)
 
-### Format
+### Formaat
 
-[vectorA](../en/arrays.md) **dot** [vectorB](../en/arrays.md)
+[vectorA](./arrays.md) **dot** [vectorB](./arrays.md)
 
-returns [float_expression](../en/floatexpressions.md) or [integer_expression](../en/integerexpressions.md) depending on the type of the elements.
+geeft [decimale_uitdrukking](./floatexpressions.md) of [gehele_uitdrukking](./integerexpressions.md) terug, afhankelijk van het type van de elementen.
 
-### Description
+### Beschrijving
 
-Returns the dot product of two vectors — the two [arrays](../en/arrays.md) multiplied element by element and added up. It is zero exactly when the two vectors are at right angles to each other.
+Geeft het inwendig product (dot product) van twee vectoren terug — de twee [tabellen](./arrays.md) element per element vermenigvuldigd en opgeteld. Het is precies nul als de twee vectoren loodrecht op elkaar staan.
 
-Both vectors must hold the same number of elements, but they need not be the same shape: a row, a column, or whatever [Mat Trn](../en/mat.md) hands back all count as vectors, because the elements are read in the order they are stored.
+De twee vectoren moeten evenveel elementen hebben, maar ze hoeven niet dezelfde vorm te hebben: een rij, een kolom of wat [Mat Trn](./mat.md) teruggeeft, telt allemaal als vector, omdat de elementen gelezen worden in de volgorde waarin ze bewaard zijn.
 
-If every element of both vectors is a whole number the answer is a whole number, and a fraction anywhere makes the answer a fraction.
+Zijn alle elementen van beide vectoren gehele getallen, dan is het antwoord een geheel getal; staat er ergens een breuk, dan is het antwoord een breuk.
 
-**dot** binds more tightly than a comparison and less tightly than **[cross](../en/cross.md)**, so `a dot b cross c` is `a dot (b cross c)` and `a dot b = 0` is `(a dot b) = 0`.
+**dot** heeft meer voorrang dan een vergelijking en minder dan **[cross](./cross.md)**, dus `a dot b cross c` is `a dot (b cross c)` en `a dot b = 0` is `(a dot b) = 0`.
 
-### Example
+### Voorbeeld
 
     print {1,2,3} dot {4,5,6}
     print {3,4} dot {3,4}
 
-    # the cosine of the angle between two vectors
+    # de cosinus van de hoek tussen twee vectoren
     a = {1,0}
     b = {0,1}
     print (a dot b) / (norm(a) * norm(b))
 
-will print
+toont
 
     32
     25
     0
 
-### Errors
+### Fouten
 
-| Error | Cause |
-|----|----|
-| 136 | An operand is not an array. |
-| 137 | The two vectors have different numbers of elements. |
-| 139 | An element of the vector has never been given a value. |
+| Fout | Oorzaak                                                    |
+|------|------------------------------------------------------------|
+| 136  | Een operand is geen tabel.                                 |
+| 137  | De twee vectoren hebben niet evenveel elementen.           |
+| 139  | Een element van de vector heeft nooit een waarde gekregen. |
 
-### See Also
+### Zie ook
 
-[Arrays](../en/arrays.md), [Cross](../en/cross.md), [Mat](../en/mat.md), [Norm](../en/norm.md), [Unit](../en/unit.md), [Vector Operators](../en/vectoroperators.md)
+[Arrays](./arrays.md), [Cross](./cross.md), [Mat](./mat.md), [Norm](./norm.md), [Unit](./unit.md), [Vector Operators](./vectoroperators.md)
 
-### History
+### Geschiedenis
 
-|         |                |
-|---------|----------------|
-| 2.2     | New To Version |
+|     |                      |
+|-----|----------------------|
+| 2.2 | Nieuw in deze versie |

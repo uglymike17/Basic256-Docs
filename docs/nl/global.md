@@ -3,19 +3,19 @@ title: "Global"
 sidebar_label: "Global"
 ---
 
-## Global (Statement)
+## Global (Opdracht)
 
-### Format
+### Formaat
 
-**global** [global_variable_list](../en/variables.md)\
+**global** [global_variable_list](./variables.md)\
 
-### Description
+### Beschrijving
 
-Global will define a list of one or more (comma separated) variables that will be accessible and changeable within [Subroutine](../en/subroutine.md)s and [Function](../en/function.md)s. These variables can be simple variables, or array variables.
+Global maakt een lijst van een of meer variabelen (gescheiden door komma's) die je ook binnen [Subroutines](./subroutine.md) en [Functions](./function.md) kan gebruiken en veranderen. Het kunnen gewone variabelen of tabelvariabelen zijn.
 
-Global variables can only be defined outside of any block statement and should be defined BEFORE you call a [Function](../en/function.md) or [Subroutine](../en/subroutine.md).
+Globale variabelen kan je alleen buiten een blok-opdracht maken, en je maakt ze best VOORDAT je een [Function](./function.md) of [Subroutine](./subroutine.md) aanroept.
 
-### Example
+### Voorbeeld
 
     global a, name$
     dim a(10)
@@ -24,7 +24,7 @@ Global variables can only be defined outside of any block statement and should b
     name$ = {"Bob","Sue","Sam","Jim","Luis","Guido","Steve","Angela","Joe","Paul"} 
     t = 99
     call printnames()
-    print t + " was unchanged - not global"
+    print t + " is niet veranderd - niet globaal"
     end
 
     subroutine printnames()
@@ -33,7 +33,7 @@ Global variables can only be defined outside of any block statement and should b
       next t
     end subroutine
 
-displays\
+toont\
 
     1 Bob
     4 Sue
@@ -47,10 +47,10 @@ displays\
     12 Paul
     99 was unchanged - not global
 
-### See Also
+### Zie ook
 
-[Begin Case / Case / End Case](../en/case.md), [Call](../en/call.md), [Continue Do](../en/continuedo.md), [Continue For](../en/continuefor.md), [Continue While](../en/continuewhile.md), [Do / Until](../en/do.md), [End](../en/end.md), [Exit Do](../en/exitdo.md), [Exit For](../en/exitfor.md), [Exit While](../en/exitwhile.md), [For / Next](../en/for.md), [For Each / Next](../en/foreach.md), [Function](../en/function.md), [Global](../en/global.md), [Goto](../en/goto.md), [Gosub](../en/gosub.md), [If Then](../en/if.md), [Pause](../en/pause.md), [Ref](../en/ref.md), [Rem](../en/rem.md), [Return](../en/return.md), [Subroutine](../en/subroutine.md), [While / End While](../en/while.md)
+[Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
-### New To Version
+### Nieuw in deze versie
 
 0.9.9.1

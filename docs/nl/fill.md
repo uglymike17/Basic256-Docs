@@ -3,37 +3,37 @@ title: "Fill"
 sidebar_label: "Fill"
 ---
 
-## Fill (Statement)
+## Fill (Opdracht)
 
-### Format
+### Formaat
 
-#### Create a One Dimensional Array and Fill With a Value
+#### Een tabel met één dimensie maken en vullen met een waarde
 
-**dim** [variable](../en/variables.md) ( [array_size](../en/integerexpressions.md) ) **fill** [expression](../en/expressions.md)\
-**dim** [variable](../en/variables.md) \[ [array_size](../en/integerexpressions.md) \] **fill** [expression](../en/expressions.md)
+**dim** [variabele](./variables.md) ( [array_size](./integerexpressions.md) ) **fill** [uitdrukking](./expressions.md)\
+**dim** [variabele](./variables.md) \[ [array_size](./integerexpressions.md) \] **fill** [uitdrukking](./expressions.md)
 
-#### Create a Two Dimensional Array and Fill With a Value
+#### Een tabel met twee dimensies maken en vullen met een waarde
 
-**dim** [variable](../en/variables.md) ( [array_size_rows](../en/integerexpressions.md) , [array_size_columns](../en/integerexpressions.md)) **fill** [expression](../en/expressions.md)\
-**dim** [variable](../en/variables.md) \[ [array_size_rows](../en/integerexpressions.md) , [array_size_columns](../en/integerexpressions.md)\] **fill** [expression](../en/expressions.md)
+**dim** [variabele](./variables.md) ( [array_size_rows](./integerexpressions.md) , [array_size_columns](./integerexpressions.md)) **fill** [uitdrukking](./expressions.md)\
+**dim** [variabele](./variables.md) \[ [array_size_rows](./integerexpressions.md) , [array_size_columns](./integerexpressions.md)\] **fill** [uitdrukking](./expressions.md)
 
-#### Fill an Existing Array With a Single Value
+#### Een bestaande tabel vullen met één waarde
 
-**dim** [variable](../en/variables.md) **fill** [expression](../en/expressions.md)\
-**dim** [variable](../en/variables.md)\[\] **fill** [expression](../en/expressions.md)\
-[variable](../en/variables.md) **fill** [expression](../en/expressions.md)\
-[variable](../en/variables.md)\[\] **fill** [expression](../en/expressions.md)
+**dim** [variabele](./variables.md) **fill** [uitdrukking](./expressions.md)\
+**dim** [variabele](./variables.md)\[\] **fill** [uitdrukking](./expressions.md)\
+[variabele](./variables.md) **fill** [uitdrukking](./expressions.md)\
+[variabele](./variables.md)\[\] **fill** [uitdrukking](./expressions.md)
 
-### Description
+### Beschrijving
 
-Fills a newly dimensioned or previously dimensioned array with a single value.
+Vult een nieuwe of al eerder gedimensioneerde tabel met één waarde.
 
-### See Also
+### Zie ook
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Mat](../en/mat.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Mat](./mat.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)
 
-### History
+### Geschiedenis
 
-|            |                |
-|------------|----------------|
-| 1.99.99.56 | New to version |
+|            |                      |
+|------------|----------------------|
+| 1.99.99.56 | Nieuw in deze versie |

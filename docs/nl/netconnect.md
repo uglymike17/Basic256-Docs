@@ -88,11 +88,11 @@ toont dan
     Ik heb '10  Hallo' ontvangen.
     Ik heb 'end' ontvangen.
 
-### See Also
+### Zie ook
 
 [NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
 
-### New To Version
+### Nieuw vanaf
 
 0.9.6.31
 

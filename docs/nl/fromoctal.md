@@ -3,32 +3,32 @@ title: "Fromoctal"
 sidebar_label: "Fromoctal"
 ---
 
-## FromOctal (Function)
+## FromOctal (Functie)
 
-### Format
+### Formaat
 
-FromOctal ( [string_expression](../en/stringexpressions.md) )
+FromOctal ( [tekst_uitdrukking](./stringexpressions.md) )
 
-returns [integer_expression](../en/integerexpressions.md)
+geeft [gehele_uitdrukking](./integerexpressions.md) terug
 
-### Description
+### Beschrijving
 
-This function returns an integer number represented by the Octal (base 8) string.
+Deze functie geeft het gehele getal terug dat door de octale string (grondtal 8) wordt voorgesteld.
 
-### Example
+### Voorbeeld
 
     print FromOctal("33")
 
-Results in
+Resultaat:
 
     27
 
-### See Also
+### Zie ook
 
-[FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md),[ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md)
+[FromBinary](./frombinary.md), [FromHex](./fromhex.md), [FromOctal](./fromoctal.md), [FromRadix](./fromradix.md),[ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToOctal](./tooctal.md), [ToRadix](./toradix.md)
 
-### History
+### Geschiedenis
 
-|          |                |
-|----------|----------------|
-| 0.9.9.45 | New To Version |
+|          |                      |
+|----------|----------------------|
+| 0.9.9.45 | Nieuw in deze versie |

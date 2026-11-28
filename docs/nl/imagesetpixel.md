@@ -3,33 +3,33 @@ title: "ImageSetPixel"
 sidebar_label: "ImageSetPixel"
 ---
 
-## ImageSetPixel (Statement)
+## ImageSetPixel (Opdracht)
 
-### Format
+### Formaat
 
-**imagesetpixel** [image](../en/stringexpressions.md), [x](../en/integerexpressions.md), [y](../en/integerexpressions.md), [color](../en/integerexpressions.md)\
-**imagesetpixel** [image](../en/stringexpressions.md), [x](../en/integerexpressions.md), [y](../en/integerexpressions.md)
+**imagesetpixel** [afbeelding](./stringexpressions.md), [x](./integerexpressions.md), [y](./integerexpressions.md), [kleur](./integerexpressions.md)\
+**imagesetpixel** [afbeelding](./stringexpressions.md), [x](./integerexpressions.md), [y](./integerexpressions.md)
 
-### Description
+### Beschrijving
 
-Sets the single pixel at (*x*, *y*) in an image held in memory to *color* (see [Rgb](../en/rgb.md)). *image* is the identifier returned by [ImageNew](../en/imagenew.md), [ImageLoad](../en/imageload.md), or [ImageCopy](../en/imagecopy.md).
+Geeft de pixel op (*x*, *y*) in een afbeelding in het geheugen de kleur *color* (zie [Rgb](./rgb.md)). *image* is het id dat [ImageNew](./imagenew.md), [ImageLoad](./imageload.md) of [ImageCopy](./imagecopy.md) teruggaf.
 
-If *color* is omitted, the current pen color (as set by [Color](../en/color.md)) is used.
+Laat je *color* weg, dan wordt de huidige penkleur gebruikt (die je met [Color](./color.md) instelt).
 
-Read a pixel back with [ImagePixel](../en/imagepixel.md).
+Een pixel lees je terug met [ImagePixel](./imagepixel.md).
 
-### Example
+### Voorbeeld
 
     a = imagenew(50, 50, rgb(0,0,0))
     for x = 0 to 49
-        imagesetpixel a, x, x, rgb(255,255,0)   # yellow diagonal
+        imagesetpixel a, x, x, rgb(255,255,0)   # gele diagonaal
     next x
     imagedraw a, 0, 0
 
-### See Also
+### Zie ook
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Beschikbaarheid
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 en later. Gedocumenteerd vanuit het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

@@ -3,32 +3,32 @@ title: "ImageAutoCrop"
 sidebar_label: "ImageAutoCrop"
 ---
 
-## ImageAutoCrop (Statement)
+## ImageAutoCrop (Opdracht)
 
-### Format
+### Formaat
 
-**imageautocrop** [image](../en/stringexpressions.md)\
-**imageautocrop** [image](../en/stringexpressions.md), [color](../en/integerexpressions.md)
+**imageautocrop** [afbeelding](./stringexpressions.md)\
+**imageautocrop** [afbeelding](./stringexpressions.md), [kleur](./integerexpressions.md)
 
-### Description
+### Beschrijving
 
-Trims a uniform border away from an image held in memory, shrinking it to the smallest rectangle that contains the interesting content. The change is made to the image in place — *image* is the identifier returned by [ImageNew](../en/imagenew.md), [ImageLoad](../en/imageload.md), or [ImageCopy](../en/imagecopy.md).
+Snijdt een gelijkmatige rand weg van een afbeelding in het geheugen, zodat ze krimpt tot de kleinste rechthoek waarin de interessante inhoud past. De afbeelding zelf wordt aangepast — *image* is het id dat [ImageNew](./imagenew.md), [ImageLoad](./imageload.md) of [ImageCopy](./imagecopy.md) teruggaf.
 
-- With no *color*, the fully transparent edges of the image are removed.
-- With a *color* (see [Rgb](../en/rgb.md)), edges made entirely of that color are removed instead.
+- Zonder *color* worden de helemaal doorzichtige randen van de afbeelding weggehaald.
+- Met een *color* (zie [Rgb](./rgb.md)) worden in plaats daarvan de randen weggehaald die helemaal uit die kleur bestaan.
 
-To crop to an exact rectangle rather than by content, use [ImageCrop](../en/imagecrop.md).
+Wil je bijsnijden tot een precieze rechthoek in plaats van op inhoud, gebruik dan [ImageCrop](./imagecrop.md).
 
-### Example
+### Voorbeeld
 
     a = imageload("scan.png")
-    imageautocrop a, rgb(255,255,255)   # trim the white margins
+    imageautocrop a, rgb(255,255,255)   # snijd de witte marges weg
     print imagewidth(a) + " x " + imageheight(a)
 
-### See Also
+### Zie ook
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Beschikbaarheid
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 en later. Gedocumenteerd vanuit het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

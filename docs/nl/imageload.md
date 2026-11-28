@@ -3,31 +3,31 @@ title: "ImageLoad"
 sidebar_label: "ImageLoad"
 ---
 
-## ImageLoad (Function)
+## ImageLoad (Functie)
 
-### Format
+### Formaat
 
-**imageload** ( [file_name](../en/stringexpressions.md))
+**imageload** ( [file_name](./stringexpressions.md))
 
-returns [internal_image_identifier](../en/stringexpressions.md)
+geeft [internal_image_identifier](./stringexpressions.md) terug
 
-### Description
+### Beschrijving
 
-Load an image file into memory and returns a string with an identifier for use with the other Image\* functions and statements.
+Laadt een afbeeldingsbestand in het geheugen en geeft een string terug met een id, die je gebruikt bij de andere Image\*-functies en -opdrachten.
 
-### Example
+### Voorbeeld
 
-    # shows the size of a selected image file (does not display)
+    # toont de grootte van een gekozen afbeeldingsbestand (zonder het te tonen)
     f = openfiledialog("","","Image Files (*.png *.jpg *.bmp)")
     a = imageload(f)
     print imagewidth(a), imageheight(a)
 
-### See Also
+### Zie ook
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### History
+### Geschiedenis
 
-|      |                |
-|------|----------------|
-| 1.99 | New to Version |
+|      |                      |
+|------|----------------------|
+| 1.99 | Nieuw in deze versie |

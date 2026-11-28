@@ -3,40 +3,40 @@ title: "Window"
 sidebar_label: "Window"
 ---
 
-## Window (Statement)
+## Window (Opdracht)
 
-### Format
+### Formaat
 
-**window** [x1](../en/numericexpressions.md), [y1](../en/numericexpressions.md), [x2](../en/numericexpressions.md), [y2](../en/numericexpressions.md)\
-**window** ( [x1](../en/numericexpressions.md), [y1](../en/numericexpressions.md), [x2](../en/numericexpressions.md), [y2](../en/numericexpressions.md) )\
+**window** [x1](./numericexpressions.md), [y1](./numericexpressions.md), [x2](./numericexpressions.md), [y2](./numericexpressions.md)\
+**window** ( [x1](./numericexpressions.md), [y1](./numericexpressions.md), [x2](./numericexpressions.md), [y2](./numericexpressions.md) )\
 **window**
 
-### Description
+### Beschrijving
 
-Gives the graphics area coordinates of your own choosing. [x1](../en/numericexpressions.md),[y1](../en/numericexpressions.md) becomes the top left corner of the drawing area and [x2](../en/numericexpressions.md),[y2](../en/numericexpressions.md) the bottom right corner. Every drawing statement then works in those units instead of in pixels, so **window -1,-1,1,1** puts 0,0 in the middle of the screen.
+Geeft het grafische venster coördinaten die je zelf kiest. [x1](./numericexpressions.md),[y1](./numericexpressions.md) wordt de hoek linksboven van het tekengebied en [x2](./numericexpressions.md),[y2](./numericexpressions.md) de hoek rechtsonder. Elke tekenopdracht werkt daarna in die eenheden in plaats van in pixels, dus **window -1,-1,1,1** zet 0,0 in het midden van het scherm.
 
-**window** with no arguments goes back to plain pixels. That is the state a program starts in, and it behaves exactly as if you had said **window** 0, 0, [GraphWidth](../en/graphwidth.md), [GraphHeight](../en/graphheight.md).
+**window** zonder argumenten gaat terug naar gewone pixels. Zo begint een programma ook, en het werkt precies alsof je **window** 0, 0, [GraphWidth](./graphwidth.md), [GraphHeight](./graphheight.md) gezegd had.
 
-The order of the arguments chooses which way each axis runs, because y1 is always at the top and y2 always at the bottom:
+De volgorde van de argumenten bepaalt in welke richting elke as loopt, want y1 is altijd boven en y2 altijd onder:
 
-|                        |                                                         |
-|------------------------|---------------------------------------------------------|
-| **window** -1,-1,1,1   | y increases downwards, the way the screen normally works |
-| **window** -1,1,1,-1   | y increases upwards, the way graph paper works           |
+|                      |                                                             |
+|----------------------|-------------------------------------------------------------|
+| **window** -1,-1,1,1 | y wordt groter naar beneden, zoals het scherm normaal werkt |
+| **window** -1,1,1,-1 | y wordt groter naar boven, zoals op ruitjespapier           |
 
-The same is true of x, so **window** 1,-1,-1,1 runs x from right to left.
+Voor x geldt hetzelfde, dus met **window** 1,-1,-1,1 loopt x van rechts naar links.
 
-[Pixel](../en/pixel.md), [MouseX](../en/mousex.md), [MouseY](../en/mousey.md), [ClickX](../en/clickx.md) and [ClickY](../en/clicky.md) read back in the same units, so you can find again what you drew.
+[Pixel](./pixel.md), [MouseX](./mousex.md), [MouseY](./mousey.md), [ClickX](./clickx.md) en [ClickY](./clicky.md) lezen in dezelfde eenheden, zodat je terugvindt wat je getekend hebt.
 
-[PenWidth](../en/penwidth.md) and [Font](../en/font.md) keep their sizes in pixels. A line does not become thicker, and lettering does not become larger, just because the window makes a unit big.
+[PenWidth](./penwidth.md) en [Font](./font.md) houden hun grootte in pixels. Een lijn wordt niet dikker en letters worden niet groter, alleen maar omdat het venster een eenheid groot maakt.
 
-A picture keeps its size in pixels for the same reason. [Imgload](../en/imgload.md), [GetSlice](../en/getslice.md) and [PutSlice](../en/putslice.md) take their position in window units, but the image or the slice is painted at the size it really is. Use the scale argument of [Imgload](../en/imgload.md) to paint a picture larger or smaller.
+Om dezelfde reden houdt een afbeelding haar grootte in pixels. [Imgload](./imgload.md), [GetSlice](./getslice.md) en [PutSlice](./putslice.md) krijgen hun positie in venstereenheden, maar de afbeelding of het stuk wordt getekend op de grootte die het echt heeft. Gebruik het schaalargument van [Imgload](./imgload.md) om een afbeelding groter of kleiner te tekenen.
 
-The window belongs to whatever you are drawing on, so it follows [SetGraph](../en/setgraph.md) onto an image and back again. The same **window** -1,-1,1,1 covers a small image and the whole graphics area alike.
+Het venster hoort bij datgene waarop je tekent, dus het volgt [SetGraph](./setgraph.md) naar een afbeelding en weer terug. Dezelfde **window** -1,-1,1,1 bedekt een kleine afbeelding net zo goed als het hele grafische venster.
 
-A window that is not the same shape as the graphics area stretches what you draw, so a [Circle](../en/circle.md) comes out as an oval. A window with no width or no height is an error.
+Een venster dat niet dezelfde vorm heeft als het grafische venster, rekt uit wat je tekent, zodat een [Circle](./circle.md) een ovaal wordt. Een venster zonder breedte of zonder hoogte geeft een fout.
 
-### Example
+### Voorbeeld
 
     graphsize 300,300
     clg
@@ -56,18 +56,18 @@ A window that is not the same shape as the graphics area stretches what you draw
        plot a, sin(a * 3) * 0.7
     next a
 
-draws\
+tekent\
 ![Window](@site/static/img/wiki/window.png)
 
-The circle has a radius of 1 and the curve runs from -1.5 to 1.5, with 0,0 in the middle and y increasing upwards. Nothing in the program needs to know how many pixels wide the graphics area is.
+De cirkel heeft een straal van 1 en de kromme loopt van -1.5 tot 1.5, met 0,0 in het midden en y die naar boven groter wordt. Niets in het programma hoeft te weten hoeveel pixels breed het grafische venster is.
 
-### See Also
+### Zie ook
 
-[Arc](../en/arc.md), [Chord](../en/chord.md), [Circle](../en/circle.md), [ClickX](../en/clickx.md), [ClickY](../en/clicky.md), [Font](../en/font.md), [GetSlice](../en/getslice.md), [GraphSize](../en/graphsize.md), [Imgload](../en/imgload.md), [Line](../en/line.md), [MouseX](../en/mousex.md), [MouseY](../en/mousey.md), [PenWidth](../en/penwidth.md), [Pie](../en/pie.md), [Pixel](../en/pixel.md), [Plot](../en/plot.md), [Poly](../en/poly.md), [PutSlice](../en/putslice.md), [Rect](../en/rect.md), [SetGraph](../en/setgraph.md), [Stamp](../en/stamp.md), [Text](../en/text.md)
+[Arc](./arc.md), [Chord](./chord.md), [Circle](./circle.md), [ClickX](./clickx.md), [ClickY](./clicky.md), [Font](./font.md), [GetSlice](./getslice.md), [GraphSize](./graphsize.md), [Imgload](./imgload.md), [Line](./line.md), [MouseX](./mousex.md), [MouseY](./mousey.md), [PenWidth](./penwidth.md), [Pie](./pie.md), [Pixel](./pixel.md), [Plot](./plot.md), [Poly](./poly.md), [PutSlice](./putslice.md), [Rect](./rect.md), [SetGraph](./setgraph.md), [Stamp](./stamp.md), [Text](./text.md)
 
-### History
+### Geschiedenis
 
-|         |                                                                                                   |
-|---------|---------------------------------------------------------------------------------------------------|
-| 2.1.2   | New To Version                                                                                    |
-| 2.3     | [Imgload](../en/imgload.md), [GetSlice](../en/getslice.md) and [PutSlice](../en/putslice.md) follow the window |
+|       |                                                                                                    |
+|-------|----------------------------------------------------------------------------------------------------|
+| 2.1.2 | Nieuw in deze versie                                                                               |
+| 2.3   | [Imgload](./imgload.md), [GetSlice](./getslice.md) en [PutSlice](./putslice.md) volgen het venster |

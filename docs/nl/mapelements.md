@@ -1,23 +1,23 @@
 ---
-title: "Map Elements"
-sidebar_label: "Map Elements"
+title: "Elementen van een map"
+sidebar_label: "Elementen van een map"
 ---
 
 ## Map Elements
 
-### Format
+### Formaat
 
-**map** \[ [key](../en/stringexpressions.md) \]
+**map** \[ [sleutel](./stringexpressions.md) \]
 
-### Description
+### Beschrijving
 
-After you specify that a variable is a map, by using the [Map](../en/map.md) statement, you can set and retrieve values from the map using square braces containing the key.
+Als je met de opdracht [Map](./map.md) gezegd hebt dat een variabele een map is, kan je waarden in de map zetten en ophalen met vierkante haken waarin de sleutel staat.
 
-Keys should be string values/expressions. If you use an integer or a float as the key, it will be converted to a string. Keys are case-sensitive: "Ann" and "ann" are two different keys.
+Sleutels zijn strings (waarden of uitdrukkingen). Gebruik je een geheel of decimaal getal als sleutel, dan wordt het omgezet naar een string. Hoofdletters en kleine letters zijn verschillend: "Ann" en "ann" zijn twee verschillende sleutels.
 
-Reading a key that is not in the map is error 126, "Map key has not been assigned a value", the same as reading a variable that was never assigned (how it is reported follows the "Runtime handling of unassigned variables" preference). To ask whether a key is there, use **in**: *key* **in** *map* is true when the map has that key and false when it has not, and never stops the program. [Assigned](../en/assigned.md) gives the same answer.
+Een sleutel lezen die niet in de map zit geeft fout 126, "Map key has not been assigned a value", net als een variabele lezen die nooit een waarde gekregen heeft (hoe dat gemeld wordt, hangt af van de voorkeur "Afhandeling van niet-toegewezen variabelen tijdens uitvoering"). Wil je weten of een sleutel erin zit, gebruik dan **in**: *sleutel* **in** *map* is waar als de map die sleutel heeft en onwaar als dat niet zo is, en het programma stopt er nooit door. [Assigned](./assigned.md) geeft hetzelfde antwoord.
 
-### Example
+### Voorbeeld
 
     map ages
     ages["Ann"] = 12
@@ -25,17 +25,17 @@ Reading a key that is not in the map is error 126, "Map key has not been assigne
     if "Bob" in ages then
         print "Bob is " + ages["Bob"]
     else
-        print "Bob is not in the map"
+        print "Bob zit niet in de map"
     end if
     print "Ann" in ages
 
-displays
+toont
 
     Bob is not in the map
     1
 
-Before BASIC256 2.3.2, **in** and **assigned** also raised error 126 for a missing key.
+Vóór BASIC256 2.3.2 gaven ook **in** en **assigned** fout 126 bij een sleutel die ontbrak.
 
-### See Also
+### Zie ook
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)

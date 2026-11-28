@@ -17,7 +17,7 @@ New to BASIC-256? Read the [Introduction to BASIC256](/introduction) first, or [
 |----|----|----|
 | ![en](@site/static/img/wiki/en.png) | [English](./en/start.md) | The reference: complete for BASIC-256 2.3 |
 | ![fr](@site/static/img/wiki/fr.png) | [Français](./fr/start.md) | Complete for BASIC-256 2.3 |
-| ![nl](@site/static/img/wiki/nl.png) | [Nederlands](./nl/start.md) | About half |
+| ![nl](@site/static/img/wiki/nl.png) | [Nederlands](./nl/start.md) | Complete for BASIC-256 2.3 |
 | ![ru](@site/static/img/wiki/ru.png) | [Русский](./ru/start.md) | Just under half |
 | ![de](@site/static/img/wiki/de.png) | [Deutsch](./de/start.md) | About one page in five |
 
@@ -27,8 +27,8 @@ Every language has every page: a page that has not been translated yet is shown 
 
 - The **English** documentation is the reference and the most complete. It covers every statement and function in BASIC-256 2.3.
 - The **French** translation is complete: every page, including everything added up to BASIC-256 2.3, has been translated. It was first written in August 2013 and brought up to date in November 2026.
+- The **Dutch** translation is complete as well: every page, including everything added up to BASIC-256 2.3, has been translated. It was first written in January 2012 for young readers from the age of 10, and brought up to date in November 2026.
 - The other translations cover part of the language. Statements and functions added since version 2.1 are documented in English only in those languages for now.
-- The **Dutch** documentation was completed in January 2012 and is written for young readers from the age of 10.
 - The **Russian** translation was made on the old wiki and is the third largest.
 - The **German** translation is the oldest and the least complete.
 - Spanish, Portuguese, Romanian and Greek were listed on the old wiki but were never written. A translation into any language is welcome: see [Contributing](#contributing) below.
@@ -39,7 +39,7 @@ La documentation en anglais est la référence. La traduction française est com
 
 ### Opmerkingen
 
-De Engelse documentatie is de basisdocumentatie en is altijd de meest complete: ze beschrijft alle opdrachten en functies van BASIC-256 2.3. De vertalingen behandelen een deel van de taal; een pagina die nog niet vertaald is, wordt in het Engels getoond. Opdrachten die sinds versie 2.1 zijn toegevoegd, zijn voorlopig alleen in het Engels beschreven. De documentatie in het Nederlands werd in januari 2012 volledig bijgewerkt en is geschreven voor jonge lezers vanaf 10 jaar. Wil je helpen met vertalen of aanvullen? Dat is van harte welkom.
+De Engelse documentatie is de basisdocumentatie. De Nederlandse vertaling is volledig: alle pagina's zijn vertaald, ook alles wat er tot en met BASIC-256 2.3 bijgekomen is. De documentatie in het Nederlands werd in januari 2012 geschreven voor jonge lezers vanaf 10 jaar en in november 2026 bijgewerkt. Vind je een fout of een zin die beter kan? Laat het ons weten (zie Contributing hieronder).
 
 ### Заметка
 

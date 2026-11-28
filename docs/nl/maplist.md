@@ -1,17 +1,17 @@
 ---
-title: "Maplist"
-sidebar_label: "Maplist"
+title: "Maplijsten"
+sidebar_label: "Maplijsten"
 ---
 
-## Map List - Keys and Values
+## Maplijsten - sleutels en waarden
 
-A Map List is a connection of string keys and associated values. The key and value are separated by **‘-\>’** and key value pairs are separated by commas **‘,’**. Remember, maps are automatically sorted by their keys and a Map List will sort automatically at run-time.
+Een maplijst is een verzameling string-sleutels met de waarden die erbij horen. Tussen sleutel en waarde staat **‘-\>’** en de paren sleutel-waarde worden gescheiden door komma's **‘,’**. Onthoud dat maps automatisch op hun sleutels gesorteerd worden; ook een maplijst wordt automatisch gesorteerd terwijl het programma loopt.
 
-You may use Map Lists in many statements that are expecting maps and can be used to create a map without the [map](../en/map.md) statement.
+Je kan maplijsten gebruiken in veel opdrachten die een map verwachten, en je kan er een map mee maken zonder de opdracht [map](./map.md).
 
-A Map List may be written over as many lines as it needs, one pair to a line, with a [remark](../en/rem.md) inside the braces. See [Lists](../en/lists.md).
+Een maplijst mag over zoveel regels lopen als nodig is, één paar per regel, met een [opmerking](./rem.md) tussen de accolades. Zie [Lijsten](./lists.md).
 
-### Example
+### Voorbeeld
 
     inventory = {"apple"->.27,"bananna"->.18,"orange"->.43, "grapefruit"->1.02}
     print "fruit","price"
@@ -19,9 +19,9 @@ A Map List may be written over as many lines as it needs, one pair to a line, wi
         ? f,p
     next
 
-### History
+### Geschiedenis
 
-|         |                 |
-|---------|-----------------|
-| 2.0.0.0 | Added Map Lists |
-| 2.1.2 | Map Lists may be written over several lines, with remarks inside the braces |
+|         |                                                                                  |
+|---------|----------------------------------------------------------------------------------|
+| 2.0.0.0 | Maplijsten toegevoegd                                                            |
+| 2.1.2   | Maplijsten mogen over meerdere regels lopen, met opmerkingen tussen de accolades |

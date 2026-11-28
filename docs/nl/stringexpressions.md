@@ -1,81 +1,81 @@
 ---
-title: "String Expressions"
-sidebar_label: "String Expressions"
+title: "Stringuitdrukkingen"
+sidebar_label: "Stringuitdrukkingen"
 ---
 
-## String Expressions
+## Stringuitdrukkingen
 
-A string expression is an expression whose value is text. It is built from [String Constants](../en/stringconstants.md), [Variables](../en/variables.md), the [String Operators](../en/stringoperators.md), and the many functions that return text.
+Een stringuitdrukking is een uitdrukking waarvan de waarde tekst is. Je bouwt ze uit [stringconstanten](./stringconstants.md), [variabelen](./variables.md), de [stringoperatoren](./stringoperators.md) en de vele functies die tekst teruggeven.
 
-### Writing the Text Itself
+### De tekst zelf schrijven
 
-A string constant may be written between double quotes or between single quotes. A constant cannot contain the quote character that opened it and cannot run past the end of the line, so the second pair of quotes is what lets a quote character appear inside the text:
+Een stringconstante mag je tussen dubbele aanhalingstekens of tussen enkele aanhalingstekens schrijven. Een constante kan het aanhalingsteken waarmee ze begon niet zelf bevatten en kan niet voorbij het einde van de regel lopen; met de andere soort aanhalingstekens kan je dus een aanhalingsteken in de tekst zetten:
 
     print "it's a nice day"
     print 'she said "hello"'
 
-displays
+toont
 
     it's a nice day
     she said "hello"
 
-### Joining Text Together
+### Tekst aan elkaar plakken
 
-Four operators build longer strings. The full table is on the [String Operators](../en/stringoperators.md) page; what matters when reading an expression is that three of them do two different jobs:
+Vier operatoren maken langere strings. De volledige tabel staat op de pagina [Stringoperatoren](./stringoperators.md); als je een uitdrukking leest, is het belangrijk dat drie ervan twee verschillende dingen doen:
 
-|  |  |
-|----|----|
-| Operator | What it does |
-| ; | Always joins. Numbers are turned into text first. |
-| \+ | Joins when either side is a string, adds when both sides are numbers. |
-| & | Joins when either side is a string, ANDs the bits when both sides are numbers. |
-| \* | Repeats a string a given number of times. |
+|          |                                                                                                                  |
+|----------|------------------------------------------------------------------------------------------------------------------|
+| Operator | Wat hij doet                                                                                                     |
+| ;        | Plakt altijd aan elkaar. Getallen worden eerst tekst.                                                            |
+| \+       | Plakt aan elkaar als een van beide kanten een string is, telt op als beide kanten getallen zijn.                 |
+| &        | Plakt aan elkaar als een van beide kanten een string is, doet een bitsgewijze EN als beide kanten getallen zijn. |
+| \*       | Herhaalt een string een aantal keer.                                                                             |
 
-The decision is made on the **type** of each value, not on what it looks like. A string of digits is still a string:
+De keuze wordt gemaakt op het **type** van elke waarde, niet op hoe ze eruitziet. Een string met cijfers is nog altijd een string:
 
     print 12 + 3
     print "12" + 3
     a = "12" ; 3
     print a
 
-displays
+toont
 
     15
     123
     123
 
-Repeating works with the string on the left and the count on the right. Written the other way round it is a multiplication, and the text counts as zero:
+Herhalen werkt met de string links en het aantal rechts. Andersom geschreven is het een vermenigvuldiging, en telt de tekst als nul:
 
     print "ab" * 3
 
-displays
+toont
 
     ababab
 
-A repeat count of zero or less produces an empty string.
+Een aantal herhalingen van nul of minder geeft een lege string.
 
-### Numbers Turned into Text
+### Getallen die tekst worden
 
-When a number is joined to a string it is converted exactly as [String](../en/string.md) would convert it, honouring the number of decimal digits set in Options (twelve by default), so a calculated value may not appear with all of the digits it holds.
+Als je een getal aan een string plakt, wordt het precies zo omgezet als [String](./string.md) het zou doen, met het aantal cijfers na de komma dat in de Voorkeuren ingesteld is (standaard twaalf). Een berekende waarde verschijnt dus misschien niet met alle cijfers die ze bevat.
 
-### How Long a String May Be
+### Hoe lang een string mag zijn
 
-A string may hold up to 16777216 characters. An operation that would produce a longer one reports an error and the result is cut to that length.
+Een string kan tot 16777216 tekens bevatten. Een bewerking die een langere string zou maken, meldt een fout, en het resultaat wordt afgekapt tot die lengte.
 
-### Comparing Text
+### Tekst vergelijken
 
-Comparing two strings with =, \<\>, \<, \>, \<= or \>= produces a true or false answer rather than text; the rules, including what happens when a string is compared against a number, are on the [Boolean Expressions](../en/booleanexpressions.md) page.
+Als je twee strings vergelijkt met =, \<\>, \<, \>, \<= of \>=, krijg je waar of onwaar terug in plaats van tekst; de regels, ook voor wat er gebeurt als je een string met een getal vergelijkt, staan op de pagina [Booleaanse uitdrukkingen](./booleanexpressions.md).
 
-### Functions That Return Text
+### Functies die tekst teruggeven
 
-[Chr](../en/chr.md), [Implode](../en/implode.md), [Left](../en/left.md), [Lower](../en/lower.md), [Ltrim](../en/ltrim.md), [Mid](../en/mid.md), [Replace](../en/replace.md), [Right](../en/right.md), [Rtrim](../en/rtrim.md), [String](../en/string.md), [ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToRadix](../en/toradix.md), [Trim](../en/trim.md) and [Upper](../en/upper.md) all return a string. [Instr](../en/instr.md), [Length](../en/length.md) and [Asc](../en/asc.md) take strings but return a number.
+[Chr](./chr.md), [Implode](./implode.md), [Left](./left.md), [Lower](./lower.md), [Ltrim](./ltrim.md), [Mid](./mid.md), [Replace](./replace.md), [Right](./right.md), [Rtrim](./rtrim.md), [String](./string.md), [ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToRadix](./toradix.md), [Trim](./trim.md) en [Upper](./upper.md) geven allemaal een string terug. [Instr](./instr.md), [Length](./length.md) en [Asc](./asc.md) krijgen strings, maar geven een getal terug.
 
-Some string functions accept a [Regular Expression](../en/regularexpressions.md) instead of plain text to search for.
+Sommige stringfuncties aanvaarden een [reguliere uitdrukking](./regularexpressions.md) in plaats van gewone tekst om naar te zoeken.
 
-### See Also
+### Zie ook
 
-[Asc](../en/asc.md), [Boolean Expressions](../en/booleanexpressions.md), [Chr](../en/chr.md), [Expressions](../en/expressions.md), [Explode](../en/explode.md), [Instr](../en/instr.md), [IsNumeric](../en/isnumeric.md), [Left](../en/left.md), [Length](../en/length.md), [Mid](../en/mid.md), [Print](../en/print.md), [Regular Expressions](../en/regularexpressions.md), [Right](../en/right.md), [String](../en/string.md), [String Constants](../en/stringconstants.md), [String Operators](../en/stringoperators.md), [Variables](../en/variables.md)
+[Asc](./asc.md), [Boolean Expressions](./booleanexpressions.md), [Chr](./chr.md), [Expressions](./expressions.md), [Explode](./explode.md), [Instr](./instr.md), [IsNumeric](./isnumeric.md), [Left](./left.md), [Length](./length.md), [Mid](./mid.md), [Print](./print.md), [Regular Expressions](./regularexpressions.md), [Right](./right.md), [String](./string.md), [String Constants](./stringconstants.md), [String Operators](./stringoperators.md), [Variables](./variables.md)
 
-### Availability
+### Beschikbaarheid
 
-Present in BASIC-256 but never described — this page was empty. Written from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256) source.
+Bestond al in BASIC-256, maar was nooit beschreven — deze pagina was leeg. Geschreven aan de hand van de broncode van het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

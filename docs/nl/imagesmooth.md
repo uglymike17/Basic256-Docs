@@ -3,29 +3,29 @@ title: "ImageSmooth"
 sidebar_label: "ImageSmooth"
 ---
 
-## ImageSmooth (Statement)
+## ImageSmooth (Opdracht)
 
-### Format
+### Formaat
 
-**imagesmooth** [on](../en/booleanexpressions.md)
+**imagesmooth** [aan](./booleanexpressions.md)
 
-### Description
+### Beschrijving
 
-Turns smoothing on or off for image transformations performed afterwards. When *on* is true, operations that scale or rotate an image use smooth (anti-aliased, bilinear) sampling; when false, they use fast nearest-neighbor sampling, which is quicker and keeps hard pixel edges.
+Zet het vloeiend maken aan of uit voor de bewerkingen op afbeeldingen die daarna komen. Is *on* waar, dan gebruiken het schalen en draaien vloeiende (anti-aliased, bilineaire) bemonstering; is het onwaar, dan gebruiken ze de snelle 'dichtstbijzijnde buur'-methode, die sneller is en de scherpe pixelranden houdt.
 
-This one setting affects [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageCentered](../en/imagecentered.md), [ImageTransformed](../en/imagetransformed.md), and the scaled form of [ImageDraw](../en/imagedraw.md). It stays in effect until changed again.
+Deze ene instelling geldt voor [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageCentered](./imagecentered.md), [ImageTransformed](./imagetransformed.md) en de geschaalde vorm van [ImageDraw](./imagedraw.md). Ze blijft gelden tot je ze weer verandert.
 
-### Example
+### Voorbeeld
 
-    imagesmooth false        # keep pixel art crisp when scaling
+    imagesmooth false        # houd pixelkunst scherp bij het schalen
     a = imageload("pixels.png")
     imageresize a, 4.0
     imagedraw a, 0, 0
 
-### See Also
+### Zie ook
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Beschikbaarheid
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 en later. Gedocumenteerd vanuit het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

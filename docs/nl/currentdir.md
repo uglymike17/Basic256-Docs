@@ -10,7 +10,7 @@ sidebar_label: "Currentdir"
 **currentdir**\
 **currentdir** ( )
 
-### Description
+### Beschrijving
 
 Geeft het volledig gekwalificeerd pad naar de werking directory van BASIC-256
 

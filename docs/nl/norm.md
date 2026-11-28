@@ -3,25 +3,25 @@ title: "Norm"
 sidebar_label: "Norm"
 ---
 
-## Norm (Function)
+## Norm (Functie)
 
-### Format
+### Formaat
 
-**norm** ( [vector](../en/arrays.md) )
+**norm** ( [vector](./arrays.md) )
 
-returns [float_expression](../en/floatexpressions.md).
+geeft [decimale_uitdrukking](./floatexpressions.md) terug.
 
-### Description
+### Beschrijving
 
-Returns the length of a vector held in an [array](../en/arrays.md) — the square root of the sum of the squares of its elements, which is the same as the square root of **v [dot](../en/dot.md) v**.
+Geeft de lengte terug van een vector in een [tabel](./arrays.md) — de vierkantswortel van de som van de kwadraten van de elementen. Dat is hetzelfde als de vierkantswortel van **v [dot](./dot.md) v**.
 
-Any number of elements will do, and the shape does not matter: the elements are read in the order they are stored, so a row, a column, or whatever [Mat Trn](../en/mat.md) hands back all count as vectors.
+Het aantal elementen maakt niet uit, en de vorm ook niet: de elementen worden gelezen in de volgorde waarin ze bewaard zijn, dus een rij, een kolom of wat [Mat Trn](./mat.md) teruggeeft, telt allemaal als vector.
 
-The answer is always a decimal number, even where it comes out whole, because a square root is not a whole number except by accident.
+Het antwoord is altijd een decimaal getal, ook als het een geheel getal lijkt, want een vierkantswortel is alleen bij toeval een geheel getal.
 
-**norm** gives the length; **[unit](../en/unit.md)** gives the direction.
+**norm** geeft de lengte; **[unit](./unit.md)** geeft de richting.
 
-### Example
+### Voorbeeld
 
     print norm({3,4})
     print norm({2,3,6})
@@ -32,7 +32,7 @@ The answer is always a decimal number, even where it comes out whole, because a 
     print norm(v)
     print sqr(v dot v)
 
-will print
+toont
 
     5.0
     7.0
@@ -40,19 +40,19 @@ will print
     3.74165738677
     3.74165738677
 
-### Errors
+### Fouten
 
-| Error | Cause |
-|----|----|
-| 136 | The value passed is not an array. |
-| 139 | An element of the vector has never been given a value. |
+| Fout | Oorzaak                                                    |
+|------|------------------------------------------------------------|
+| 136  | De waarde die je meegeeft is geen tabel.                   |
+| 139  | Een element van de vector heeft nooit een waarde gekregen. |
 
-### See Also
+### Zie ook
 
-[Arrays](../en/arrays.md), [Cross](../en/cross.md), [Dot](../en/dot.md), [Sqr](../en/sqr.md), [Unit](../en/unit.md), [Vector Operators](../en/vectoroperators.md)
+[Arrays](./arrays.md), [Cross](./cross.md), [Dot](./dot.md), [Sqr](./sqr.md), [Unit](./unit.md), [Vector Operators](./vectoroperators.md)
 
-### History
+### Geschiedenis
 
-|         |                |
-|---------|----------------|
-| 2.2     | New To Version |
+|     |                      |
+|-----|----------------------|
+| 2.2 | Nieuw in deze versie |

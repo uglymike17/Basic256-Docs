@@ -1,32 +1,32 @@
 ---
-title: "Logical Operators"
-sidebar_label: "Logical Operators"
+title: "Logische operatoren"
+sidebar_label: "Logische operatoren"
 ---
 
-#### Logical Operators
+#### Logische operatoren
 
-Logical operators work on Boolean (true/false) values. These values often come as [Boolean Constants](../en/booleanconstants.md) and [Comparison Operators](../en/comparisonoperators.md).
+Logische operatoren werken met booleaanse waarden (waar/onwaar). Die waarden komen vaak van [booleaanse constanten](./booleanconstants.md) en [vergelijkingsoperatoren](./comparisonoperators.md).
 
-| Logical Operators |                               |         |          |
-|-------------------|-------------------------------|---------|----------|
-| Operator          | Name                          | Example | Comments |
-| NOT               | Logical Negation              | NOT a   |          |
-| AND               | Logical Conjunction           | a AND b |          |
-| OR                | Logical Disjunction           | a OR b  |          |
-| XOR               | Logical Exclusive Disjunction | a XOR b |          |
+| Logische operatoren |                                                |           |             |
+|---------------------|------------------------------------------------|-----------|-------------|
+| Operator            | Naam                                           | Voorbeeld | Opmerkingen |
+| NOT                 | Logische negatie (niet)                        | NOT a     |             |
+| AND                 | Logische conjunctie (en)                       | a AND b   |             |
+| OR                  | Logische disjunctie (of)                       | a OR b    |             |
+| XOR                 | Logische exclusieve disjunctie (exclusieve of) | a XOR b   |             |
 
-##### Not
+##### Not (niet)
 
-Also known as Boolean negation.
+Ook booleaanse negatie genoemd.
 
 |           |       |
 |-----------|-------|
 | not true  | false |
 | not false | true  |
 
-##### And
+##### And (en)
 
-Also known as a Boolean product.
+Ook booleaans product genoemd.
 
 |                 |       |
 |-----------------|-------|
@@ -35,9 +35,9 @@ Also known as a Boolean product.
 | true and false  | false |
 | true and true   | true  |
 
-##### Or
+##### Or (of)
 
-Also known as Boolean addition.
+Ook booleaanse optelling genoemd.
 
 |                |       |
 |----------------|-------|
@@ -46,9 +46,9 @@ Also known as Boolean addition.
 | true or false  | true  |
 | true or true   | true  |
 
-##### Xor
+##### Xor (exclusieve of)
 
-The exclusive or. “You can have you cake XOR you can eat it.”
+De exclusieve of. “Je kan je taart hebben XOR je kan ze opeten.”
 
 |                 |       |
 |-----------------|-------|

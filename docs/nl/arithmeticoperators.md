@@ -1,26 +1,26 @@
 ---
-title: "Arithmetic Operators"
-sidebar_label: "Arithmetic Operators"
+title: "Rekenkundige operatoren"
+sidebar_label: "Rekenkundige operatoren"
 ---
 
-#### Arithmetic Operators
+#### Rekenkundige operatoren
 
-Arithmetic operators are simply the operations of simple math with integer and floating point numbers.
+Rekenkundige operatoren zijn gewoon de bewerkingen van het eenvoudige rekenen, met gehele en decimale getallen.
 
-| Arithmetic Operators |  |  |  |
-|----|----|----|----|
-| Operator | Name | Example | Comments |
-| \+ | Addition | a + b | Add two numeric values. If both are an integer, then the result will be an integer. If one or both are floating point numbers then the result will be floating point. If one or both values are strings the plus operator will concatenate the strings. |
-| \- | Subtraction | a - b | Subtract two numeric values. If both were integer and the operation did not overflow then an integer will be returned else a floating point number will be the result. |
-| \* | Multiplication | a \* b | Multiply the two numbers. If both were integer and the operation did not overflow then an integer will be returned else a floating point number will be the result. |
-| / | Division | a / b | Returns a floating point number of times that b goes into a. |
-| \\ | Integer Division | a \\ b | Returns the number of whole times that b goes into a. |
-| % | Modulo | a % b | Returns the remainder of the integer division of a and b. |
-| mod | Modulo | a mod b | Returns the remainder of the integer division of a and b. Word form of `%`. |
+| Rekenkundige operatoren |                  |           |                                                                                                                                                                                                                                            |
+|-------------------------|------------------|-----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Operator                | Naam             | Voorbeeld | Opmerkingen                                                                                                                                                                                                                                |
+| \+                      | Optellen         | a + b     | Telt twee getallen op. Zijn ze allebei geheel, dan is het resultaat ook geheel. Is een van beide (of zijn ze allebei) decimaal, dan is het resultaat decimaal. Zijn een of beide waarden strings, dan plakt de plus de strings aan elkaar. |
+| \-                      | Aftrekken        | a - b     | Trekt twee getallen van elkaar af. Waren ze allebei geheel en liep de bewerking niet over, dan krijg je een geheel getal terug; anders is het resultaat een decimaal getal.                                                                |
+| \*                      | Vermenigvuldigen | a \* b    | Vermenigvuldigt de twee getallen. Waren ze allebei geheel en liep de bewerking niet over, dan krijg je een geheel getal terug; anders is het resultaat een decimaal getal.                                                                 |
+| /                       | Delen            | a / b     | Geeft als decimaal getal terug hoeveel keer b in a gaat.                                                                                                                                                                                   |
+| \\                      | Gehele deling    | a \\ b    | Geeft terug hoeveel hele keren b in a gaat.                                                                                                                                                                                                |
+| %                       | Modulo           | a % b     | Geeft de rest terug van de gehele deling van a door b.                                                                                                                                                                                     |
+| mod                     | Modulo           | a mod b   | Geeft de rest terug van de gehele deling van a door b. Het woord voor `%`.                                                                                                                                                                 |
 
-### History
+### Geschiedenis
 
-|         |                                             |
-|---------|---------------------------------------------|
-| 2.0.0.0 | Added ‘mod’ alias for modulo.               |
-| 2.2     | ‘mod’ may be written in any capitalisation. |
+|         |                                                            |
+|---------|------------------------------------------------------------|
+| 2.0.0.0 | ‘mod’ toegevoegd als andere naam voor modulo.              |
+| 2.2     | ‘mod’ mag je met hoofdletters of kleine letters schrijven. |

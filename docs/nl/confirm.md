@@ -3,38 +3,38 @@ title: "Confirm"
 sidebar_label: "Confirm"
 ---
 
-## Confirm (Function)
+## Confirm (Functie)
 
-### Format
+### Formaat
 
-**confirm** ( [prompt](../en/expressions.md) )\
-**confirm** ( [prompt](../en/expressions.md), [boolean_expression](../en/booleanexpressions.md))
+**confirm** ( [vraag](./expressions.md) )\
+**confirm** ( [vraag](./expressions.md), [booleaanse_uitdrukking](./booleanexpressions.md))
 
-returns [boolean_expression](../en/booleanexpressions.md)
+geeft [booleaanse_uitdrukking](./booleanexpressions.md) terug
 
-### Description
+### Beschrijving
 
-This function displays a message box with “Yes” and “No” buttons. A true value will be returned when the user selects “Yes” and false will be returned when “No” is selected. You may set the default button by setting a second argument to true or false.
+Deze functie toont een berichtvenster met de knoppen “Ja” en “Nee”. Kiest de gebruiker “Ja”, dan krijg je waar (true) terug; kiest hij “Nee”, dan krijg je onwaar (false). Met een tweede argument (true of false) kan je de standaardknop instellen.
 
-### Example
+### Voorbeeld
 
-    ans = confirm("Do you wish to continue")
+    ans = confirm("Wil je verder gaan?")
     if ans then
-       print "continue on"
+       print "we gaan verder"
     else
-       print "end everything"
+       print "alles stoppen"
        end
     end if
 
-draws\
+tekent\
 ![Confirm](@site/static/img/wiki/confirm.png)
 
-### See Also
+### Zie ook
 
-[Alert](../en/alert.md), [Confirm](../en/confirm.md), [Input](../en/input.md), [Input Float](../en/input.md), [Input Integer](../en/input.md), [Input String](../en/input.md), [Key](../en/key.md), [Keypressed](../en/keypressed.md), [Prompt](../en/prompt.md)
+[Alert](./alert.md), [Confirm](./confirm.md), [Input](./input.md), [Input Float](./input.md), [Input Integer](./input.md), [Input String](./input.md), [Key](./key.md), [Keypressed](./keypressed.md), [Prompt](./prompt.md)
 
-### History
+### Geschiedenis
 
-|          |                |
-|----------|----------------|
-| 0.9.9.42 | New to Version |
+|          |                      |
+|----------|----------------------|
+| 0.9.9.42 | Nieuw in deze versie |

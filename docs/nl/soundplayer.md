@@ -3,37 +3,37 @@ title: "SoundPlayer"
 sidebar_label: "SoundPlayer"
 ---
 
-## SoundPlayer (Function)
+## SoundPlayer (Functie)
 
-### Format
+### Formaat
 
-**soundplayer** ( *filename* )\
+**soundplayer** ( *bestandsnaam* )\
 **soundplayer** ( *url* )\
-**soundplayer** ( *resource* )\
-**soundplayer** ( [array\[](../en/arrays.md)\] )
+**soundplayer** ( *bron* )\
+**soundplayer** ( [tabel\[](./arrays.md)\] )
 
-returns [integer_expression](../en/integerexpressions.md)
+geeft [gehele_uitdrukking](./integerexpressions.md) terug
 
-### Description
+### Beschrijving
 
-Builds a sound instance **without starting it** and returns its *player#*. This is the id you need whenever you want to address a specific sound later — [SoundPlay](../en/soundplay.md), [SoundLength](../en/soundlength.md), [SoundSeek](../en/soundseek.md), [SoundPause](../en/soundpause.md) and friends all take this integer id.
+Maakt een geluid klaar **zonder het te starten** en geeft zijn *speler#* terug. Dat id heb je nodig als je later een bepaald geluid wilt aanspreken — [SoundPlay](./soundplay.md), [SoundLength](./soundlength.md), [SoundSeek](./soundseek.md), [SoundPause](./soundpause.md) en hun vrienden gebruiken allemaal dit gehele id.
 
-Unlike [SoundPlay](../en/soundplay.md) with a string argument (which creates a fresh instance on every call), a player is a single reusable instance: starting, pausing, and stopping it always addresses the same sound.
+Anders dan [SoundPlay](./soundplay.md) met een string (die bij elke aanroep een nieuw geluid maakt) is een speler één geluid dat je opnieuw kan gebruiken: starten, pauzeren en stoppen gaat altijd over hetzelfde geluid.
 
-### Example
+### Voorbeeld
 
     music = soundplayer("song.mp3")
-    soundplay music         # start it
+    soundplay music         # start het
     pause 2.0
-    soundpause music        # pause it
+    soundpause music        # pauzeer het
     pause 1.0
-    soundplay music         # resume from where it paused
-    soundwait music         # wait for the end
+    soundplay music         # speel verder waar het gepauzeerd was
+    soundwait music         # wacht tot het einde
 
-### See Also
+### Zie ook
 
-[Sound](../en/sound.md), [SoundLength](../en/soundlength.md), [SoundLoad](../en/soundload.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md), [SoundVolume](../en/soundvolume.md), [SoundWait](../en/soundwait.md)
+[Sound](./sound.md), [SoundLength](./soundlength.md), [SoundLoad](./soundload.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundVolume](./soundvolume.md), [SoundWait](./soundwait.md)
 
-### Availability
+### Beschikbaarheid
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 en later. Gedocumenteerd vanuit het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

@@ -1,22 +1,22 @@
 ---
-title: "String Operators"
-sidebar_label: "String Operators"
+title: "Stringoperatoren"
+sidebar_label: "Stringoperatoren"
 ---
 
-#### String Operators
+#### Stringoperatoren
 
-String operators perform an operation called concatenation. Concatenation is joining two or more strings together to make a longer string.
+Stringoperatoren voeren een bewerking uit die concatenatie (aaneenschakelen) heet. Bij concatenatie plak je twee of meer strings aan elkaar tot een langere string.
 
-| String Operators |  |  |  |
-|----|----|----|----|
-| Operator | Name | Example | Comments |
-| ; | Concatenation | a ; b | Always concatenates (converts numbers to strings) |
-| \+ | Concatenation | a + b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](./isnumeric.md)). |
-| & | Concatenation | a & b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](./isnumeric.md)). |
-| \* | Repeat | a \* i | Repeats string a, integer i times. If i \<= 0 an empty string will be returned. |
+| Stringoperatoren |                 |           |                                                                                                    |
+|------------------|-----------------|-----------|----------------------------------------------------------------------------------------------------|
+| Operator         | Naam            | Voorbeeld | Opmerkingen                                                                                        |
+| ;                | Aaneenschakelen | a ; b     | Plakt altijd aan elkaar (zet getallen om naar strings)                                             |
+| \+               | Aaneenschakelen | a + b     | Plakt b achter a (als a of b, of allebei, geen getal zijn; zie [IsNumeric](./isnumeric.md)).       |
+| &                | Aaneenschakelen | a & b     | Plakt b achter a (als a of b, of allebei, geen getal zijn; zie [IsNumeric](./isnumeric.md)).       |
+| \*               | Herhalen        | a \* i    | Herhaalt string a, i keer (i is een geheel getal). Is i \<= 0, dan krijg je een lege string terug. |
 
-### History
+### Geschiedenis
 
-|         |                                              |
-|---------|----------------------------------------------|
-| 2.0.0.0 | Added string repeat using the ‘\*’ operator. |
+|         |                                                       |
+|---------|-------------------------------------------------------|
+| 2.0.0.0 | Herhalen van strings met de operator ‘\*’ toegevoegd. |

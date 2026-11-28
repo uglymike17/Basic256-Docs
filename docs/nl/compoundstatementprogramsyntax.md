@@ -1,12 +1,12 @@
 ---
-title: "Compound Statement Program Syntax"
-sidebar_label: "Compound Statement Program Syntax"
+title: "Samengestelde opdrachten"
+sidebar_label: "Samengestelde opdrachten"
 ---
 
-#### Compound Statement
+#### Samengestelde opdracht
 
-Multiple statements may be included on a single line by separating then with a : (colon), this is called a compound statement. In the context of the language a single statement is also considered a “compound statement”.
+Je kan meerdere opdrachten op één regel zetten als je ze scheidt met een : (dubbelepunt). Dat noemen we een samengestelde opdracht. Voor de taal is een enkele opdracht ook een “samengestelde opdracht”.
 
-    total= 0: for t=1 to 10: total = total + t: next t: print "the total of 1 to 10 is " + total
+    total= 0: for t=1 to 10: total = total + t: next t: print "het totaal van 1 tot 10 is " + total
 
-Special care should be taken when including [if/then](../en/if.md) statements in a compound line:
+Let goed op als je een [if/then](./if.md)-opdracht in een samengestelde regel zet: alles wat na de **then** op die regel staat, wordt alleen uitgevoerd als de voorwaarde waar is.

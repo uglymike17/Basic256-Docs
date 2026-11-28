@@ -3,28 +3,28 @@ title: "Readbyte"
 sidebar_label: "Readbyte"
 ---
 
-## ReadByte (Function)
+## ReadByte (Functie)
 
-### Format
+### Formaat
 
 **readbyte**\
 **readbyte** ( )\
-**readbyte** ( [open_file_number](../en/integerexpressions.md) )
+**readbyte** ( [open_file_number](./integerexpressions.md) )
 
-returns [integer_expression](../en/integerexpressions.md)
+geeft [gehele_uitdrukking](./integerexpressions.md) terug
 
-### Description
+### Beschrijving
 
-Reads and returns the next byte (8 bits) as a number 0-255 from an open file. If the file number is not specified file number zero (0) will be used.\
-File should be opened with the [Openb](../en/open.md) statement so that ASCII CR/LF translation does not happen.\
-In you are reading a serial port opened with [OpenSerial](../en/openserial.md) no translation will happen. Additionally a -1 will be returned if there was no data in the receive buffer.
+Leest de volgende byte (8 bits) uit een open bestand en geeft die terug als een getal van 0 tot 255. Geef je geen bestandsnummer op, dan wordt bestandsnummer nul (0) gebruikt.\
+Open het bestand met de opdracht [Openb](./open.md), zodat er geen ASCII CR/LF-omzetting gebeurt.\
+Lees je een seriële poort die met [OpenSerial](./openserial.md) geopend werd, dan wordt er nooit iets omgezet. Daarnaast krijg je -1 terug als er geen gegevens in de ontvangstbuffer zaten.
 
-### Example
+### Voorbeeld
 
     cls
     f$ = "binary.dat"
 
-    print "new file"
+    print "nieuw bestand"
     openb f$
     reset
     for t = 1 to 20
@@ -35,14 +35,14 @@ In you are reading a serial port opened with [OpenSerial](../en/openserial.md) n
     print
     close
 
-    print "open and read"
+    print "openen en lezen"
     openb f$
     while not eof
        print readbyte()+" ";
     end while
     print
 
-    print "position to 10 and read"
+    print "naar positie 10 en lezen"
     seek 10
     while not eof
        print readbyte()+" ";
@@ -57,7 +57,7 @@ In you are reading a serial port opened with [OpenSerial](../en/openserial.md) n
        r = int(rand*256)
     end function
 
-will display something like
+toont iets als
 
     new file
     181 163 155 23 46 93 122 212 178 225 1 62 113 130 202 52 185 51 37 165 
@@ -66,12 +66,12 @@ will display something like
     position to 10 and read
     1 62 113 130 202 52 185 51 37 165 
 
-### See Also
+### Zie ook
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### History
+### Geschiedenis
 
-|         |                   |
-|---------|-------------------|
-| 1.1.4.0 | Added Serial Port |
+|         |                          |
+|---------|--------------------------|
+| 1.1.4.0 | Seriële poort toegevoegd |

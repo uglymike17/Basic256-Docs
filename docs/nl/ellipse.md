@@ -3,24 +3,24 @@ title: "Ellipse"
 sidebar_label: "Ellipse"
 ---
 
-## Ellipse (Statement)
+## Ellipse (Opdracht)
 
-### Format
+### Formaat
 
-**ellipse** [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), [height](../en/numericexpressions.md)\
-**ellipse** ( [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), [height](../en/numericexpressions.md) )
+**ellipse** [x_position](./numericexpressions.md), [y_position](./numericexpressions.md), [breedte](./numericexpressions.md), [hoogte](./numericexpressions.md)\
+**ellipse** ( [x_position](./numericexpressions.md), [y_position](./numericexpressions.md), [breedte](./numericexpressions.md), [hoogte](./numericexpressions.md) )
 
-### Description
+### Beschrijving
 
-Draws an ellipse using the current pen and brush colors. The ellipse fills the [width](../en/numericexpressions.md) x [height](../en/numericexpressions.md) pixel rectangle whose top left corner is at [x_position](../en/numericexpressions.md),[y_position](../en/numericexpressions.md) — the same bounding box that [Rect](../en/rect.md) would draw.
+Tekent een ellips met de huidige pen- en penseelkleur. De ellips vult de rechthoek van [breedte](./numericexpressions.md) x [hoogte](./numericexpressions.md) pixels waarvan de hoek linksboven op [x_positie](./numericexpressions.md),[y_positie](./numericexpressions.md) ligt — dezelfde rechthoek die [Rect](./rect.md) zou tekenen.
 
-The outline is drawn in the current pen color and thickness (see [PenWidth](../en/penwidth.md)) and the interior is filled with the current brush color (see [Color](../en/color.md)). Use a brush color of CLEAR to draw an un-filled ellipse.
+De rand wordt getekend in de huidige penkleur en -breedte (zie [PenWidth](./penwidth.md)) en de binnenkant wordt gevuld met de huidige penseelkleur (zie [Color](./color.md)). Gebruik CLEAR als penseelkleur voor een ellips zonder vulling.
 
-When [width](../en/numericexpressions.md) and [height](../en/numericexpressions.md) are equal the result is a circle. Note that [Circle](../en/circle.md) is positioned by its center point and radius, while **ellipse** is positioned by the top left corner of a bounding box.
+Zijn [breedte](./numericexpressions.md) en [hoogte](./numericexpressions.md) gelijk, dan krijg je een cirkel. Let op: [Circle](./circle.md) plaats je met het middelpunt en de straal, maar **ellipse** met de hoek linksboven van de omringende rechthoek.
 
-The coordinates may be whole numbers or fractions. They are measured in pixels unless a [Window](../en/window.md) has been set, in which case they are in the units that window defines.
+De coördinaten mogen gehele getallen of breuken zijn. Ze zijn in pixels, tenzij er een [Window](./window.md) ingesteld is; dan zijn ze in de eenheden van dat venster.
 
-### Example
+### Voorbeeld
 
     clg
 
@@ -35,13 +35,13 @@ The coordinates may be whole numbers or fractions. They are measured in pixels u
     color blue, clear
     ellipse 200,200,120,60
 
-draws\
+tekent\
 ![Ellipse](@site/static/img/wiki/ellipse.png)
 
-### See Also
+### Zie ook
 
-[Arc](../en/arc.md), [Chord](../en/chord.md), [Circle](../en/circle.md), [GetPenWidth](../en/getpenwidth.md), [Line](../en/line.md), [PenWidth](../en/penwidth.md), [Pie](../en/pie.md), [Plot](../en/plot.md), [Poly](../en/poly.md), [Rect](../en/rect.md), [Stamp](../en/stamp.md), [Window](../en/window.md)
+[Arc](./arc.md), [Chord](./chord.md), [Circle](./circle.md), [GetPenWidth](./getpenwidth.md), [Line](./line.md), [PenWidth](./penwidth.md), [Pie](./pie.md), [Plot](./plot.md), [Poly](./poly.md), [Rect](./rect.md), [Stamp](./stamp.md), [Window](./window.md)
 
-### Availability
+### Beschikbaarheid
 
-Present in BASIC-256 but not previously documented. Described here from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256) source.
+Bestond al in BASIC-256, maar was nog niet gedocumenteerd. Hier beschreven aan de hand van de broncode van het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

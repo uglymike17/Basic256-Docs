@@ -3,28 +3,28 @@ title: "Spritepoly"
 sidebar_label: "Spritepoly"
 ---
 
-## Spritepoly (Statement)
+## Spritepoly (Opdracht)
 
-### Format
+### Formaat
 
-**spritepoly** *sprite_number*, [variable\[](../en/arrays.md)\]\
-**spritepoly** ( *sprite_number*, [variable\[](../en/arrays.md)\] )\
-**spritepoly** *sprite_number*, [{ x1, y1, x2, y2, x3, y3 ... }](../en/lists.md)\
-**spritepoly** ( *sprite_number*, [{ x1, y1, x2, y2, x3, y3 ... }](../en/lists.md) )\
-**spritepoly** *sprite_number*, [{ {x1, y1}, {x2, y2}, {x3, y3} ... }](../en/lists.md)\
-**spritepoly** ( *sprite_number*, [{ {x1, y1}, {x2, y2}, {x3, y3} ... }](../en/lists.md) )
+**spritepoly** *spritenummer*, [variabele\[](./arrays.md)\]\
+**spritepoly** ( *spritenummer*, [variabele\[](./arrays.md)\] )\
+**spritepoly** *spritenummer*, [{ x1, y1, x2, y2, x3, y3 ... }](./lists.md)\
+**spritepoly** ( *spritenummer*, [{ x1, y1, x2, y2, x3, y3 ... }](./lists.md) )\
+**spritepoly** *spritenummer*, [{ {x1, y1}, {x2, y2}, {x3, y3} ... }](./lists.md)\
+**spritepoly** ( *spritenummer*, [{ {x1, y1}, {x2, y2}, {x3, y3} ... }](./lists.md) )
 
-### Description
+### Beschrijving
 
-Create a sprite from a list of points that represent a polygon. The sides of the polygon are defined by the values stored in the array, which should be stored as x,y pairs, sequentially. The length of a one dimensional array/2 or the number of rows on a two dimensional array will define the number of points.
+Maakt een sprite uit een lijst met punten die samen een veelhoek vormen. De zijden van de veelhoek worden bepaald door de waarden in de tabel, die na elkaar als paren x,y bewaard zijn. Het aantal punten is de lengte van een eendimensionale tabel gedeeld door 2, of het aantal rijen van een tweedimensionale tabel.
 
-The polygon is moved into the top left corner of the sprite for you, so it does not matter whereabouts it is drawn — negative coordinates are fine. The sprite is made just big enough to hold the polygon and the [penwidth](../en/penwidth.md) it is drawn with, since half of a line's thickness falls outside the shape it outlines.
+De veelhoek wordt vanzelf in de hoek linksboven van de sprite gezet, dus het maakt niet uit waar hij getekend is — negatieve coördinaten mogen ook. De sprite is net groot genoeg voor de veelhoek en de [penbreedte](./penwidth.md) waarmee hij getekend wordt, want de helft van de dikte van een lijn valt buiten de figuur die ze omlijnt.
 
-One dimensional arrays and lists must have at least six values and an even number of values. A two dimensional array may have 3 or more rows but must have two columns.
+Eendimensionale tabellen en lijsten moeten minstens zes waarden hebben, en een even aantal. Een tweedimensionale tabel mag 3 of meer rijen hebben, maar moet twee kolommen hebben.
 
-### Example
+### Voorbeeld
 
-    # create an arrow that spins and follows the mouse
+    # maak een pijl die draait en de muis volgt
     spritedim 1
     color darkblue, blue
     penwidth 2
@@ -44,15 +44,15 @@ One dimensional arrays and lists must have at least six values and an even numbe
        pause .1
     end while
 
-### See Also
+### Zie ook
 
-[Poly](../en/poly.md), [Spritecollide](../en/spritecollide.md), [Spritedim](../en/spritedim.md), [Spriteh](../en/spriteh.md), [Spritehide](../en/spritehide.md), [Spriteload](../en/spriteload.md), [Spritemove](../en/spritemove.md), [Spriteo](../en/spriteo.md), [Spritepoly](../en/spritepoly.md), [Spriteplace](../en/spriteplace.md), [Spriter](../en/spriter.md), [Sprites](../en/sprites.md), [Spriteshow](../en/spriteshow.md), [Spriteslice](../en/spriteslice.md), [Spritetext](../en/spritetext.md), [Spritev](../en/spritev.md), [Spritew](../en/spritew.md), [Spritex](../en/spritex.md), [Spritey](../en/spritey.md)
+[Poly](./poly.md), [Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteo](./spriteo.md), [Spritepoly](./spritepoly.md), [Spriteplace](./spriteplace.md), [Spriter](./spriter.md), [Sprites](./sprites.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritetext](./spritetext.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
 
-### History
+### Geschiedenis
 
-|            |                                               |
-|------------|-----------------------------------------------|
-| 0.9.9.70   | New To Version                                |
-| 1.99.99.55 | two dimensional list support was added        |
-| 1.99.99.72 | added required \[\] to passing variable array |
-| 2.1.2      | the polygon is now placed correctly wherever it is drawn, and the sprite allows for the pen width |
+|            |                                                                                                              |
+|------------|--------------------------------------------------------------------------------------------------------------|
+| 0.9.9.70   | Nieuw in deze versie                                                                                         |
+| 1.99.99.55 | tweedimensionale lijsten worden ondersteund                                                                  |
+| 1.99.99.72 | de \[\] zijn nu verplicht als je een tabelvariabele doorgeeft                                                |
+| 2.1.2      | de veelhoek wordt nu juist geplaatst waar hij ook getekend is, en de sprite houdt rekening met de penbreedte |

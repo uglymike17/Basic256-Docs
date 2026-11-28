@@ -3,41 +3,41 @@ title: "SoundPlay"
 sidebar_label: "SoundPlay"
 ---
 
-## SoundPlay (Statement)
+## SoundPlay (Opdracht)
 
-### Format
+### Formaat
 
-**soundplay** *filename*\
+**soundplay** *bestandsnaam*\
 **soundplay** *url*\
-**soundplay** *resource*\
-**soundplay** *player#*\
-**soundplay** [array\[](../en/arrays.md)\]\
-**soundplay** [{ frequency1, duration1, frequency2, duration2, ... }](../en/lists.md)
+**soundplay** *bron*\
+**soundplay** *speler#*\
+**soundplay** [tabel\[](./arrays.md)\]\
+**soundplay** [{ frequentie1, duur1, frequentie2, duur2, ... }](./lists.md)
 
-### Description
+### Beschrijving
 
-Creates a sound instance, starts it, and returns immediately without waiting for playback to finish. It accepts four different argument types:
+Maakt een geluid, start het en gaat meteen verder zonder te wachten tot het uitgespeeld is. Je kan vier soorten argumenten gebruiken:
 
-1. a *resource* string from [SoundLoad](../en/soundload.md) — plays from the in-memory bytes
-2. a plain *filename* or *url* — the media is read directly from disk or the network
-3. a *player#* from [SoundPlayer](../en/soundplayer.md) — starts (or resumes, if paused) that existing instance
-4. an array or list of frequency/duration pairs — plays generated tones (see [Sound](../en/sound.md))
+1. een *bron*-string uit [SoundLoad](./soundload.md) — speelt af vanuit de bytes in het geheugen
+2. een gewone *bestandsnaam* of *url* — de media worden rechtstreeks van de schijf of het netwerk gelezen
+3. een *speler#* uit [SoundPlayer](./soundplayer.md) — start dat bestaande geluid (of speelt het verder als het gepauzeerd was)
+4. een tabel of lijst met paren frequentie/duur — speelt gemaakte tonen (zie [Sound](./sound.md))
 
-[Sound](../en/sound.md) is the blocking twin of **soundplay** — same arguments, but it waits for playback to finish before the next line runs.
+[Sound](./sound.md) is de tweelingbroer van **soundplay** die wacht — dezelfde argumenten, maar het programma wacht tot het geluid gedaan is voordat de volgende regel uitgevoerd wordt.
 
-**Note:** each **soundplay** with a string argument creates a *new* sound instance with a new id. Fire it in a loop and instances will stack up — up to 100, after which ERROR_TOOMANYSOUNDS is thrown. Playing via a [SoundPlayer](../en/soundplayer.md) *player#* reuses the one instance instead.
+**Let op:** elke **soundplay** met een string maakt een *nieuw* geluid met een nieuw id. Gebruik je het in een lus, dan stapelen de geluiden zich op — tot 100, daarna krijg je de fout ERROR_TOOMANYSOUNDS. Speel je af via een *speler#* van [SoundPlayer](./soundplayer.md), dan wordt steeds hetzelfde geluid opnieuw gebruikt.
 
-### Example
+### Voorbeeld
 
     res$ = soundload("bounce.mp3")
-    soundplay res$          # returns immediately
+    soundplay res$          # gaat meteen verder
     print "playing..."
-    soundwait               # block until it finishes
+    soundwait               # wacht tot het gedaan is
 
-### See Also
+### Zie ook
 
-[Sound](../en/sound.md), [SoundLength](../en/soundlength.md), [SoundLoad](../en/soundload.md), [SoundPause](../en/soundpause.md), [SoundPlayer](../en/soundplayer.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md), [SoundVolume](../en/soundvolume.md), [SoundWait](../en/soundwait.md)
+[Sound](./sound.md), [SoundLength](./soundlength.md), [SoundLoad](./soundload.md), [SoundPause](./soundpause.md), [SoundPlayer](./soundplayer.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundVolume](./soundvolume.md), [SoundWait](./soundwait.md)
 
-### Availability
+### Beschikbaarheid
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 en later. Gedocumenteerd vanuit het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256).

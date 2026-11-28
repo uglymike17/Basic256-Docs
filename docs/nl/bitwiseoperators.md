@@ -1,23 +1,23 @@
 ---
-title: "Bitwise Operators"
-sidebar_label: "Bitwise Operators"
+title: "Bitsgewijze operatoren"
+sidebar_label: "Bitsgewijze operatoren"
 ---
 
-#### Bitwise Operators
+#### Bitsgewijze operatoren
 
-Bitwise operators only work with long integer values (since 1.99.99.19) in the range of −9,223,372,036,854,775,808 to 9,223,372,036,854,775,807. Any attempt to use a number outside this range will produce warnings, errors, and/or unexpected results.
+Bitsgewijze operatoren werken alleen met lange gehele getallen (sinds 1.99.99.19) tussen −9.223.372.036.854.775.808 en 9.223.372.036.854.775.807. Gebruik je een getal buiten dat bereik, dan krijg je waarschuwingen, fouten of onverwachte resultaten.
 
-| Bitwise Operators |  |  |  |
-|----|----|----|----|
-| Operator | Name | Example | Comments |
-| ~ | Bitwise Negation | ~a |  |
-| & | Bitwise Conjunction | a & b | Returns the bits set in both integer a and integer b. If one or both values are strings the ampersand operator will concatenate the strings into a single string. |
-| \| | Bitwise Disjunction | a \| b | Returns the bits of integer a or integer b. |
-| \<\< | Bitwise Shift Left | a \<\< b | Returns the bits of integer a moved b places to the left. Each place doubles the value. |
-| \>\> | Bitwise Shift Right | a \>\> b | Returns the bits of integer a moved b places to the right. Each place halves the value, discarding the bits shifted off the end. |
+| Bitsgewijze operatoren |                           |           |                                                                                                                                                                                  |
+|------------------------|---------------------------|-----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Operator               | Naam                      | Voorbeeld | Opmerkingen                                                                                                                                                                      |
+| ~                      | Bitsgewijze negatie       | ~a        |                                                                                                                                                                                  |
+| &                      | Bitsgewijze En            | a & b     | Geeft de bits terug die zowel in geheel getal a als in geheel getal b aan staan. Zijn een of beide waarden strings, dan plakt de ampersand de strings aan elkaar tot één string. |
+| \|                     | Bitsgewijze Of            | a \| b    | Geeft de bits terug van geheel getal a of geheel getal b.                                                                                                                        |
+| \<\<                   | Bits naar links schuiven  | a \<\< b  | Geeft de bits van geheel getal a terug, b plaatsen naar links geschoven. Elke plaats verdubbelt de waarde.                                                                       |
+| \>\>                   | Bits naar rechts schuiven | a \>\> b  | Geeft de bits van geheel getal a terug, b plaatsen naar rechts geschoven. Elke plaats halveert de waarde; de bits die er aan het einde afvallen, gaan verloren.                  |
 
-The two shift operators bind more tightly than `&` and `|` but less tightly than `+` and `-`, so `a + b << c` means `(a + b) << c`. See [Order Of Operations](./orderofoperators.md).
+De twee schuifoperatoren hebben meer voorrang dan `&` en `|`, maar minder dan `+` en `-`: `a + b << c` betekent dus `(a + b) << c`. Zie [Volgorde van de bewerkingen](./orderofoperators.md).
 
-A negative shift count shifts in the opposite direction, so `a << -2` gives the same result as `a >> 2`. Shifting by 64 or more places returns 0.
+Een negatief aantal plaatsen schuift de andere kant op: `a << -2` geeft hetzelfde als `a >> 2`. Schuiven over 64 plaatsen of meer geeft 0.
 
-Shifting works on the bit pattern of the value and does not sign extend. A right shift never carries the sign bit down, so `-8 >> 1` returns a large positive number rather than -4 — use `\` ([integer division](./arithmeticoperators.md)) when you want a halving that keeps the sign. A left shift can move a bit into the sign position and produce a negative result.
+Schuiven werkt op het bitpatroon van de waarde, zonder het teken uit te breiden. Een schuif naar rechts neemt het tekenbit nooit mee naar beneden, dus `-8 >> 1` geeft een groot positief getal in plaats van -4 — gebruik `\` ([gehele deling](./arithmeticoperators.md)) als je wilt halveren en het teken wilt houden. Een schuif naar links kan een bit op de plaats van het teken zetten en zo een negatief resultaat geven.

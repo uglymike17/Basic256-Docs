@@ -3,38 +3,38 @@ title: "Locate"
 sidebar_label: "Locate"
 ---
 
-## Locate (Statement)
+## Locate (Opdracht)
 
-### Format
+### Formaat
 
-**locate** [column](../en/integerexpressions.md), [row](../en/integerexpressions.md)\
-**locate** ( [column](../en/integerexpressions.md), [row](../en/integerexpressions.md) )
+**locate** [kolom](./integerexpressions.md), [rij](./integerexpressions.md)\
+**locate** ( [kolom](./integerexpressions.md), [rij](./integerexpressions.md) )
 
-### Description
+### Beschrijving
 
-Moves the text cursor in the text output window, so that the next [Print](../en/print.md) puts its characters where you say rather than at the end of what is already there.
+Verplaatst de tekstcursor in het tekstuitvoervenster, zodat de volgende [Print](./print.md) haar tekens zet waar jij het zegt, in plaats van achter wat er al staat.
 
-Columns and rows are counted **from zero**, the same way round and the same way up as the graphics window: **locate** 0, 0 is the top left corner, the first number is across and the second is down.
+Kolommen en rijen tel je **vanaf nul**, op dezelfde manier als in het grafische venster: **locate** 0, 0 is de hoek linksboven, het eerste getal gaat naar rechts en het tweede naar beneden.
 
-What is printed after a **locate** *replaces* the characters it lands on instead of pushing them along. That is what lets a program rewrite one spot over and over -- a score, a clock, a counter -- without having to redraw everything around it:
+Wat je na een **locate** print, *vervangt* de tekens waar het terechtkomt, in plaats van ze op te schuiven. Zo kan een programma steeds opnieuw op één plek schrijven -- een score, een klok, een teller -- zonder alles eromheen opnieuw te tekenen:
 
     for n = 1 to 10
        locate 10, 5
-       print "tick " + n + "   ";
+       print "tik " + n + "   ";
        pause 0.2
     next n
 
-Rows and columns that do not exist yet are filled in with blanks, so **locate** always lands where it was asked to even on an empty window. In a window fixed by [TextScreen](../en/textscreen.md) there is nothing to fill in and nothing to grow into, so a column or row outside the screen is moved to the nearest one that is on it.
+Rijen en kolommen die nog niet bestaan, worden opgevuld met spaties, zodat **locate** altijd terechtkomt waar je vroeg, ook in een leeg venster. In een venster dat met [TextScreen](./textscreen.md) vastgelegd is, valt er niets op te vullen en niets te groeien, dus een kolom of rij buiten het scherm wordt verplaatst naar de dichtstbijzijnde die er wel op ligt.
 
-[Print](../en/print.md) on its own is unaffected. With the cursor at the end of the text, which is where [Print](../en/print.md) leaves it, there is nothing to replace and nothing to notice.
+[Print](./print.md) alleen verandert niet. Staat de cursor aan het einde van de tekst, waar [Print](./print.md) hem achterlaat, dan is er niets te vervangen en merk je niets.
 
-[TextCol](../en/textcol.md) and [TextRow](../en/textrow.md) read the position back.
+[TextCol](./textcol.md) en [TextRow](./textrow.md) lezen de positie terug.
 
 :::note
-In the ordinary text window a column is one *character* and not a fixed distance across the window, so a box drawn with **locate**, or columns of figures lined up with it, only come out straight in a fixed-width font -- [TextFont](../en/textfont.md) "Courier New", say. Use [TextScreen](../en/textscreen.md) if you want a column to be a column whatever the font is.
+In het gewone tekstvenster is een kolom één *teken* en geen vaste afstand in het venster, dus een kader dat je met **locate** tekent, of kolommen met getallen die je ermee onder elkaar zet, staan alleen mooi recht in een lettertype met vaste breedte -- bijvoorbeeld [TextFont](./textfont.md) "Courier New". Gebruik [TextScreen](./textscreen.md) als je wilt dat een kolom altijd een kolom is, welk lettertype het ook is.
 :::
 
-### Example
+### Voorbeeld
 
     textfont "Courier New", 12
     cls
@@ -50,17 +50,17 @@ In the ordinary text window a column is one *character* and not a fixed distance
     print "+--------------+";
 
     locate 6, 4
-    print "hello there";
+    print "hallo daar";
 
     locate 0, 9
-    print "the box was drawn by position alone"
+    print "het kader werd getekend met alleen posities"
 
-### See Also
+### Zie ook
 
-[Cls](../en/cls.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextFont](../en/textfont.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Cls](./cls.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextFont](./textfont.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### Geschiedenis
 
-|         |                |
-|---------|----------------|
-| 2.3     | New To Version |
+|     |                      |
+|-----|----------------------|
+| 2.3 | Nieuw in deze versie |

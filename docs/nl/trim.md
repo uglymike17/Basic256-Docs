@@ -3,28 +3,28 @@ title: "Trim"
 sidebar_label: "Trim"
 ---
 
-## Trim (Function)
+## Trim (Functie)
 
-### Format
+### Formaat
 
-**trim** ( [string_expression](../en/stringexpressions.md) )\
-return [string_expression](../en/stringexpressions.md)
+**trim** ( [tekst_uitdrukking](./stringexpressions.md) )\
+geeft [tekst_uitdrukking](./stringexpressions.md) terug
 
-### Description
+### Beschrijving
 
-The **Trim** function removes all whitespace characters from both the beginning and ending of a string.\
-[RTrim](../en/rtrim.md) trims only the right end and [LTrim](../en/ltrim.md) only trims the left end of the string.
+De functie **Trim** haalt alle witruimte weg aan het begin en aan het einde van een string.\
+[RTrim](./rtrim.md) haalt alleen witruimte weg aan de rechterkant en [LTrim](./ltrim.md) alleen aan de linkerkant van de string.
 
-### Notes
+### Opmerkingen
 
-Whitespace means the ASCII characters chr(9) - Horizontal Tab, chr(10) - Newline, chr(11) - Vertical Tab, chr(12) - Formfeed, chr(13) - Carriage Return, ’ ’ - Space, and many others characetrs from UNICODE like: chr(0xA0) - No-break space, chr(0x2009) - Thin Space, and others.
+Witruimte zijn de ASCII-tekens chr(9) - horizontale tab, chr(10) - nieuwe regel, chr(11) - verticale tab, chr(12) - nieuwe pagina, chr(13) - regelterugloop, ’ ’ - spatie, en nog veel andere tekens uit UNICODE, zoals chr(0xA0) - harde spatie, chr(0x2009) - smalle spatie, en andere.
 
-### See Also
+### Zie ook
 
-[Asc](../en/asc.md), [Chr](../en/chr.md), [Count](../en/count.md), [Countx](../en/countx.md), [Explode](../en/explode.md), [Explodex](../en/explodex.md), [Implode](../en/implode.md), [Instr](../en/instr.md), [Instrx](../en/instrx.md), [Left](../en/left.md), [Length](../en/length.md), [Ljust](../en/ljust.md), [Lower](../en/lower.md), [LTrim](../en/ltrim.md), [MD5](../en/md5.md), [Mid](../en/mid.md), [Midx](../en/midx.md), [Replace](../en/replace.md), [Replacex](../en/replacex.md), [Right](../en/right.md), [Rjust](../en/rjust.md), [RTrim](../en/rtrim.md), [Serialize](../en/serialize.md), [String](../en/string.md), [Trim](../en/trim.md), [Unserialize](../en/unserialize.md), [Upper](../en/upper.md), [Zfill](../en/zfill.md)
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
-### History
+### Geschiedenis
 
-|            |                |
-|------------|----------------|
-| 1.99.99.20 | New To Version |
+|            |                      |
+|------------|----------------------|
+| 1.99.99.20 | Nieuw in deze versie |

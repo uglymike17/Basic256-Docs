@@ -1,63 +1,63 @@
 ---
-title: "Expressions"
-sidebar_label: "Expressions"
+title: "Uitdrukkingen"
+sidebar_label: "Uitdrukkingen"
 ---
 
-## Expressions
+## Uitdrukkingen
 
-An expression can be thought of as as a combination of constants (integer, floating point, and string), functions (built in and user defined), and operators that create a single value when the expression is evaluated.
+Een uitdrukking kan je zien als een combinatie van constanten (gehele getallen, decimale getallen en strings), functies (ingebouwd of zelf gemaakt) en operatoren, die één enkele waarde oplevert als de uitdrukking uitgerekend wordt.
 
-### Numeric Expressions
+### Numerieke uitdrukkingen
 
-Numeric expressions in BASIC-256 come in two varieties; 1) integer, and 2) floating point numbers. They are created by using [Arithmetic Operators](../en/arithmeticoperators.md) and functions with [Numeric Constants](../en/numericconstants.md) and [Variables](../en/variables.md).
+Numerieke uitdrukkingen zijn in BASIC-256 van twee soorten: 1) gehele getallen en 2) decimale getallen (met drijvende komma). Je maakt ze met [rekenkundige operatoren](./arithmeticoperators.md) en functies, uit [numerieke constanten](./numericconstants.md) en [variabelen](./variables.md).
 
-#### Integer Expressions
+#### Gehele uitdrukkingen
 
-Integer Expressions are expressions that return a whole number.
+Gehele uitdrukkingen zijn uitdrukkingen die een geheel getal teruggeven.
 
-Examples include:
+Enkele voorbeelden:
 
-| Integer Expressions |
-|---------------------|
-| 10                  |
-| ABS(-2345)          |
-| int(9.987)          |
-| 5\*8                |
+| Gehele uitdrukkingen |
+|----------------------|
+| 10                   |
+| ABS(-2345)           |
+| int(9.987)           |
+| 5\*8                 |
 
-Positive integer values may also be expressed in binary (base 2), octal (base 8), and hexadecimal (base 16). Precede binary values with 0b (0b1110 = 14), octal with 0o (0o177 = 127), and hexadecimal with 0x (0xff = 255).
+Positieve gehele getallen kan je ook schrijven in het binair (grondtal 2), het octaal (grondtal 8) en het hexadecimaal (grondtal 16). Zet 0b voor een binaire waarde (0b1110 = 14), 0o voor een octale waarde (0o177 = 127) en 0x voor een hexadecimale waarde (0xff = 255).
 
-#### Floating Point Expressions
+#### Decimale uitdrukkingen
 
-Expressions that return a decimal number, even if it ends in .0, are known as floating point expressions.
+Uitdrukkingen die een decimaal getal teruggeven, ook als het eindigt op .0, noemen we decimale uitdrukkingen (met drijvende komma).
 
-Examples include:
+Enkele voorbeelden:
 
-| Floating Point Expressions |
-|----------------------------|
-| 3/7                        |
-| float(56)                  |
-| sin(2\*pi)                 |
+| Decimale uitdrukkingen |
+|------------------------|
+| 3/7                    |
+| float(56)              |
+| sin(2\*pi)             |
 
-Very large and small floating point numbers may also be represented in scientific E notation (added in version 0.9.9.46). <http://en.wikipedia.org/wiki/Scientific_notation>
+Heel grote en heel kleine decimale getallen kan je ook schrijven in de wetenschappelijke E-notatie (toegevoegd in versie 0.9.9.46). <https://nl.wikipedia.org/wiki/Wetenschappelijke_notatie>
 
-| Scientific E Notation |                |
-|-----------------------|----------------|
-| E Notation            | Decimal Number |
-| 2e0                   | 2              |
-| 3e2                   | 300            |
-| 1.234e10              | 12340000000    |
-| -5.3e4                | -53000         |
-| 2e-1                  | 0.2            |
-| 5.12e-9               | 0.00000000512  |
+| Wetenschappelijke E-notatie |                |
+|-----------------------------|----------------|
+| E-notatie                   | Decimaal getal |
+| 2e0                         | 2              |
+| 3e2                         | 300            |
+| 1.234e10                    | 12340000000    |
+| -5.3e4                      | -53000         |
+| 2e-1                        | 0.2            |
+| 5.12e-9                     | 0.00000000512  |
 
-### String Expressions
+### Stringuitdrukkingen
 
-String expressions return text. They are created with the [String Operators](../en/stringoperators.md) and the functions that return text, working on [String Constants](../en/stringconstants.md) and [Variables](../en/variables.md). See [String Expressions](../en/stringexpressions.md).
+Stringuitdrukkingen geven tekst terug. Je maakt ze met de [stringoperatoren](./stringoperators.md) en de functies die tekst teruggeven, uit [stringconstanten](./stringconstants.md) en [variabelen](./variables.md). Zie [Stringuitdrukkingen](./stringexpressions.md).
 
-### Boolean Expressions
+### Booleaanse uitdrukkingen
 
-Boolean expressions answer a true or false question. They are created with the [Comparison Operators](../en/comparisonoperators.md) and the [Logical Operators](../en/logicaloperators.md). There is no separate Boolean type: true is the number 1 and false is the number 0. See [Boolean Expressions](../en/booleanexpressions.md).
+Booleaanse uitdrukkingen beantwoorden een vraag met waar of onwaar. Je maakt ze met de [vergelijkingsoperatoren](./comparisonoperators.md) en de [logische operatoren](./logicaloperators.md). Er is geen apart booleaans type: waar is het getal 1 en onwaar het getal 0. Zie [Booleaanse uitdrukkingen](./booleanexpressions.md).
 
-### Regular Expressions
+### Reguliere uitdrukkingen
 
-Regular Expressions are just normal strings but have a specific format used in searching and replacing text.
+[Reguliere uitdrukkingen](./regularexpressions.md) zijn gewone strings, maar ze hebben een speciale vorm die je gebruikt om tekst te zoeken en te vervangen.

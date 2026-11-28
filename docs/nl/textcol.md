@@ -3,54 +3,54 @@ title: "TextCol"
 sidebar_label: "TextCol"
 ---
 
-## TextCol (Function)
+## TextCol (Functie)
 
-### Format
+### Formaat
 
 **textcol**\
 **textcol** ( )
 
-### Description
+### Beschrijving
 
-Returns the column the next [Print](../en/print.md) will write in, counting from zero.
+Geeft de kolom terug waarin de volgende [Print](./print.md) zal schrijven, geteld vanaf nul.
 
-It reports where the *program* is about to print, not wherever you may have clicked in the window with the mouse. That is what makes
+Het vertelt waar het *programma* gaat printen, niet waar jij misschien met de muis in het venster geklikt hebt. Daardoor is
 
     locate textcol, textrow
 
-a statement that does nothing at all: it puts the cursor back exactly where it already was.
+een opdracht die helemaal niets doet: ze zet de cursor terug precies waar hij al stond.
 
-Read together with [TextRow](../en/textrow.md) it lets a program note a spot, print somewhere else, and come back to it:
+Samen met [TextRow](./textrow.md) kan een programma een plek onthouden, ergens anders iets printen en dan terugkomen:
 
     c = textcol
     r = textrow
     locate 0, 20
-    print "a message at the foot of the window";
+    print "een bericht onderaan in het venster";
     locate c, r
 
 :::note
-All the arguments of a [Print](../en/print.md) are worked out before any of them reach the window, so **textcol** inside a [Print](../en/print.md) reports the position as it was *before* that [Print](../en/print.md) began, not as it moves along the line. If you want to report where a line ended, read **textcol** on the line after it.
+Alle argumenten van een [Print](./print.md) worden uitgerekend voordat er iets in het venster komt. **textcol** binnen een [Print](./print.md) geeft dus de positie zoals ze was *voordat* die [Print](./print.md) begon, niet terwijl ze over de regel opschuift. Wil je weten waar een regel eindigde, lees **textcol** dan op de regel daarna.
 :::
 
-### Example
+### Voorbeeld
 
     textfont "Courier New", 12
     cls
 
     locate 12, 3
-    print "some text";
+    print "wat tekst";
     print
-    print "that print started at column " + textcol + " ... "
+    print "die print begon in kolom " + textcol + " ... "
 
     locate 12, 3
-    print "and textcol now reads " + textcol + " after locate"
+    print "en textcol is nu " + textcol + " na locate"
 
-### See Also
+### Zie ook
 
-[Locate](../en/locate.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextColor](../en/textcolor.md), [TextFont](../en/textfont.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Locate](./locate.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextColor](./textcolor.md), [TextFont](./textfont.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### Geschiedenis
 
-|         |                |
-|---------|----------------|
-| 2.3     | New To Version |
+|     |                      |
+|-----|----------------------|
+| 2.3 | Nieuw in deze versie |

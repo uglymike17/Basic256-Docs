@@ -3,23 +3,23 @@ title: "Printerpage"
 sidebar_label: "Printerpage"
 ---
 
-## PrinterPage (Statement)
+## PrinterPage (Opdracht)
 
-### Format
+### Formaat
 
 **printerpage**\
 **printer page**
 
-### Description
+### Beschrijving
 
-Closes the current printer page and starts a new blank page. You do not need to execute a [printerpage](../en/printerpage.md) before the first page or after the last page.
+Sluit de huidige printerpagina af en begint een nieuwe, lege pagina. Je hoeft geen [printerpage](./printerpage.md) te geven vóór de eerste pagina of na de laatste pagina.
 
-### See Also
+### Zie ook
 
-[Printercancel](../en/printercancel.md), [Printeroff](../en/printeroff.md), [Printeron](../en/printeron.md), [Printerpage](../en/printerpage.md)
+[Printercancel](./printercancel.md), [Printeroff](./printeroff.md), [Printeron](./printeron.md), [Printerpage](./printerpage.md)
 
-### History
+### Geschiedenis
 
-|          |                |
-|----------|----------------|
-| 0.9.9.70 | New To Version |
+|          |                      |
+|----------|----------------------|
+| 0.9.9.70 | Nieuw in deze versie |

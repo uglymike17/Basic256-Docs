@@ -3,22 +3,22 @@ title: "Freefile"
 sidebar_label: "Freefile"
 ---
 
-## Freefile (Function)
+## Freefile (Functie)
 
-### Format
+### Formaat
 
 **freefile**\
 **freefile** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+geeft [gehele_uitdrukking](./integerexpressions.md) terug
 
-### Description
+### Beschrijving
 
-BASIC256 allows for multiple files to be opened at a single time. The **freefile** function returns a free [open_file_number](../en/integerexpressions.md) that you can use in your next [Open](../en/open.md) or [Openb](../en/open.md). Once a file is closed, **freefile** will return that [open_file_number](../en/integerexpressions.md) to the list of available file numbers and may reissue that number.
+Met BASIC256 kan je meerdere bestanden tegelijk openen. De functie **freefile** geeft een vrij [open_bestandsnummer](./integerexpressions.md) terug dat je bij je volgende [Open](./open.md) of [Openb](./open.md) kan gebruiken. Zodra een bestand gesloten is, zet **freefile** dat [open_bestandsnummer](./integerexpressions.md) terug in de lijst van vrije bestandsnummers en kan het opnieuw uitgeven.
 
-### Example
+### Voorbeeld
 
-    # copy one binary file to another
+    # kopieer een binair bestand naar een ander
     k = 0
     source = freefile
     openb source,"file.pdf"
@@ -31,14 +31,14 @@ BASIC256 allows for multiple files to be opened at a single time. The **freefile
     end while
     close dest
     close source
-    print k + " bytes copied."
+    print k + " bytes gekopieerd."
 
-### See Also
+### Zie ook
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### History
+### Geschiedenis
 
-|          |                |
-|----------|----------------|
-| 0.9.9.17 | New to Version |
+|          |                      |
+|----------|----------------------|
+| 0.9.9.17 | Nieuw in deze versie |
