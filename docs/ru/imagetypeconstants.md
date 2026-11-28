@@ -8,4 +8,4 @@ sidebar_label: "Image Type Constants"
 | Constant      | Value |
 | IMAGETYPE_BMP | “BMP” |
 | IMAGETYPE_JPG | “JPG” |
-| IMAGETYPE_PNG | “BMP” |
+| IMAGETYPE_PNG | “PNG” |

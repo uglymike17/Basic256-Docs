@@ -3,56 +3,56 @@ title: "TextScreen"
 sidebar_label: "TextScreen"
 ---
 
-## TextScreen (Statement)
+## TextScreen (Instruction)
 
 ### Format
 
-**textscreen** [columns](../en/integerexpressions.md), [rows](../en/integerexpressions.md)\
-**textscreen** ( [columns](../en/integerexpressions.md), [rows](../en/integerexpressions.md) )\
-**textscreen** [columns](../en/integerexpressions.md), [rows](../en/integerexpressions.md), [square](../en/integerexpressions.md)\
-**textscreen** ( [columns](../en/integerexpressions.md), [rows](../en/integerexpressions.md), [square](../en/integerexpressions.md) )\
+**textscreen** [colonnes](./integerexpressions.md), [lignes](./integerexpressions.md)\
+**textscreen** ( [colonnes](./integerexpressions.md), [lignes](./integerexpressions.md) )\
+**textscreen** [colonnes](./integerexpressions.md), [lignes](./integerexpressions.md), [carré](./integerexpressions.md)\
+**textscreen** ( [colonnes](./integerexpressions.md), [lignes](./integerexpressions.md), [carré](./integerexpressions.md) )\
 **textscreen**
 
 ### Description
 
-Turns the text output window into a fixed character screen of the size you ask for -- the kind of screen the home computers of the eighties printed on.
+Transforme la fenêtre de sortie texte en un écran de caractères fixe, de la taille demandée — le genre d’écran sur lequel écrivaient les ordinateurs familiaux des années quatre-vingt.
 
-The columns come first and the rows second, the same way round as [Locate](../en/locate.md) and the graphics window: across, then down.
+Les colonnes viennent en premier et les lignes en second, dans le même ordre que pour [Locate](./locate.md) et la fenêtre graphique : vers la droite, puis vers le bas.
 
-On a fixed screen **a column really is a column**. The characters are laid out on a grid rather than by the widths of the letters, so a box drawn with `+`, `-` and `|` closes up, and columns of figures line up underneath each other, whatever font the editor happens to be set to. That is the one thing [Locate](../en/locate.md) cannot promise in the ordinary window, and the reason a fixed-width font has to be asked for there by hand.
+Sur un écran fixe, **une colonne est vraiment une colonne**. Les caractères sont disposés sur une grille et non selon la largeur des lettres : un cadre dessiné avec `+`, `-` et `|` se referme, et des colonnes de chiffres s’alignent les unes sous les autres, quelle que soit la police réglée dans l’éditeur. C’est précisément ce que [Locate](./locate.md) ne peut pas garantir dans la fenêtre ordinaire, et la raison pour laquelle il faut y demander soi-même une police à chasse fixe.
 
-The screen is fitted into the window and centred there, so the letters grow and shrink as the window is resized and a program does not have to care how big it has been made. The character cells keep the shape the font gives them however the window is dragged -- so a circle stays a circle and a square a square, rather than being stretched with the frame -- and whatever is left over at the sides, or above and below, is coloured like the rest of the screen. [TextFont](../en/textfont.md) still chooses the family, the weight and the slant, but **the size it is given is ignored** while a screen is set -- there being only one size that fits.
+L’écran est ajusté à la fenêtre et centré dans celle-ci : les lettres grandissent et rétrécissent quand on redimensionne la fenêtre, et un programme n’a pas à se soucier de sa taille. Les cellules de caractères gardent la forme que leur donne la police, quelle que soit la façon dont on étire la fenêtre — un cercle reste un cercle et un carré un carré, au lieu d’être déformés avec le cadre — et l’espace restant sur les côtés, ou en haut et en bas, prend la couleur du reste de l’écran. [TextFont](./textfont.md) choisit toujours la famille, la graisse et l’inclinaison, mais **la taille indiquée est ignorée** tant qu’un écran est défini — une seule taille pouvant convenir.
 
-### Square cells
+### Cellules carrées
 
-A third argument asks for **square cells**: cells as tall as they are wide. `true`, or any value that is not zero, turns them on; `false` or nothing at all leaves them off, which is how a screen starts.
+Un troisième argument demande des **cellules carrées** : des cellules aussi hautes que larges. `true`, ou toute valeur non nulle, les active ; `false`, ou l’absence d’argument, les laisse désactivées, ce qui est l’état initial d’un écran.
 
-Without it a cell is the shape the font makes it -- one character wide and one whole line tall. A line has to hold capitals, ascenders and descenders, so for a typewriter face like Courier New the cell comes out nearly twice as tall as it is wide, exactly as it does in a terminal. That suits writing: the letters of a word sit close together and the lines are comfortably apart.
+Sans cet argument, une cellule a la forme que lui donne la police — un caractère de large et une ligne entière de haut. Une ligne doit contenir les majuscules, les hampes et les jambages : avec une police de machine à écrire comme Courier New, la cellule est donc presque deux fois plus haute que large, exactement comme dans un terminal. Cela convient à l’écriture : les lettres d’un mot sont proches les unes des autres et les lignes sont confortablement espacées.
 
-It does not suit *drawing*. A character used as a dot, a brick or a counter -- `chr(9679)`, a letter standing for a piece, a digit standing for a tile -- is inked at roughly the same size across as it is down, so in a cell twice as tall as it is wide the rows look far more spread out than the columns. With square cells the spacing matches: the character below is as far away as the character beside, which is the arrangement the eighties machines had, their cell being a square of 8 by 8 pixels.
+Cela ne convient pas au *dessin*. Un caractère utilisé comme point, brique ou pion — `chr(9679)`, une lettre représentant une pièce, un chiffre représentant une case — est tracé à peu près aussi large que haut : dans une cellule deux fois plus haute que large, les lignes paraissent donc bien plus espacées que les colonnes. Avec des cellules carrées, l’espacement est le même : le caractère du dessous est aussi éloigné que celui d’à côté, comme sur les machines des années quatre-vingt, dont la cellule était un carré de 8 pixels sur 8.
 
-The font is never stretched to fill a square cell -- that would pull the letters out of shape, which is the very thing the grid is careful not to do. The character keeps its own proportions and is centred in the square. It is condensed only if the family is wider than the cell, so that no glyph spills into the square beside it.
+La police n’est jamais étirée pour remplir une cellule carrée — cela déformerait les lettres, ce que la grille s’attache justement à éviter. Le caractère garde ses propres proportions et il est centré dans le carré. Il n’est resserré que si la famille est plus large que la cellule, afin qu’aucun glyphe ne déborde sur le carré voisin.
 
-Square cells usually mean **smaller characters**, since a square cell is wider than a text cell and fewer of them fit across the window: the width, rather than the height, decides how big the letters can be. Text on a square screen also reads as widely spaced, letters having a square each. Use them for boards, grids and pictures, and leave them off for anything mostly made of words.
+Les cellules carrées donnent en général des **caractères plus petits**, car une cellule carrée est plus large qu’une cellule de texte et il en tient moins dans la largeur de la fenêtre : c’est la largeur, et non la hauteur, qui détermine la taille possible des lettres. Le texte d’un écran carré paraît aussi très espacé, chaque lettre ayant son propre carré. Utilisez-les pour les plateaux, les grilles et les images, et laissez-les désactivées pour ce qui est surtout composé de mots.
 
-Printing past the last column carries on at the start of the next row. Printing past the last row scrolls the screen up a line. A character that merely fills the last square of the last row does not scroll it by itself: the screen moves when the *next* character arrives, so a program that paints the whole screen has the whole screen to show for it.
+Écrire au-delà de la dernière colonne continue au début de la ligne suivante. Écrire au-delà de la dernière ligne fait défiler l’écran d’une ligne vers le haut. Un caractère qui se contente de remplir la dernière case de la dernière ligne ne le fait pas défiler à lui seul : l’écran se déplace à l’arrivée du caractère *suivant*, si bien qu’un programme qui remplit tout l’écran peut l’afficher en entier.
 
 :::warning
-**What scrolls off the top is gone.** A screen is a screen and not a scroll -- exactly as it was on the machines this recreates -- so there is nothing to scroll back to and no history kept. A program that wants to keep something on view should print it somewhere it will not be scrolled over, or use the ordinary window.
+**Ce qui sort par le haut est perdu.** Un écran est un écran et non un rouleau — exactement comme sur les machines qu’il reproduit — : il n’y a donc rien vers quoi revenir et aucun historique n’est conservé. Un programme qui veut garder quelque chose à l’écran doit l’écrire à un endroit où il ne sera pas recouvert par le défilement, ou utiliser la fenêtre ordinaire.
 :::
 
-**textscreen** on its own, with no arguments, hands the window back to the ordinary scrolling one, with everything printed before the switch still in it. A screen is also given up when a program starts, so one program can never hand the next one a window the wrong shape.
+**textscreen** seul, sans argument, rend la fenêtre ordinaire à défilement, avec tout ce qui avait été écrit avant le changement. L’écran est aussi abandonné au démarrage d’un programme, si bien qu’un programme ne peut jamais transmettre au suivant une fenêtre de la mauvaise forme.
 
-Everything you already know still works and means the same thing: [Locate](../en/locate.md), [TextColor](../en/textcolor.md), [TextBackground](../en/textbackground.md), [Cls](../en/cls.md), [Input](../en/input.md) and [Print](../en/print.md), and Copy, Paste and Print from the toolbar.
+Tout ce que vous connaissez déjà fonctionne toujours et garde le même sens : [Locate](./locate.md), [TextColor](./textcolor.md), [TextBackground](./textbackground.md), [Cls](./cls.md), [Input](./input.md) et [Print](./print.md), ainsi que Copier, Coller et Imprimer dans la barre d’outils.
 
-Two things are worth knowing about using the screen by hand:
+Deux choses sont bonnes à savoir quand on utilise l’écran à la main :
 
-- Dragging with the mouse selects text to copy, and **holding Alt while dragging selects a rectangle** instead -- which is what is wanted for lifting a box, or one column, out of a picture.
-- **Tab reaches the program** rather than moving to the next window, so a program can read it with [Key](../en/key.md) and use it to step between the fields of a form it has drawn with [Locate](../en/locate.md).
+- Faire glisser la souris sélectionne du texte à copier, et **faire glisser en maintenant Alt sélectionne un rectangle** — ce qu’il faut pour extraire un cadre, ou une seule colonne, d’une image.
+- **La touche Tab parvient au programme** au lieu de passer à la fenêtre suivante : un programme peut donc la lire avec [Key](./key.md) et s’en servir pour passer d’un champ à l’autre d’un formulaire qu’il a dessiné avec [Locate](./locate.md).
 
-[TextChar](../en/textchar.md) reads a character back off the screen.
+[TextChar](./textchar.md) relit un caractère à l’écran.
 
-### Example
+### Exemple
 
     textscreen 40, 25
     textbackground rgb(0,0,60)
@@ -61,7 +61,7 @@ Two things are worth knowing about using the screen by hand:
     locate 8, 0
     print "BASIC-256 TEXTSCREEN 40x25";
 
-    # the box closes up because a column is a column
+    # le cadre se referme car une colonne est une colonne
     textcolor rgb(0,255,128)
     locate 2, 2
     print "+----------------------------+";
@@ -74,9 +74,9 @@ Two things are worth knowing about using the screen by hand:
 
     textcolor rgb(255,255,255), rgb(128,0,0)
     locate 5, 5
-    print " columns really are columns ";
+    print " colonnes bien alignées ";
 
-    # even a proportional family lands on the grid
+    # même une famille proportionnelle tombe sur la grille
     textfont "Segoe UI"
     textcolor rgb(120,200,255)
     locate 4, 7
@@ -85,15 +85,15 @@ Two things are worth knowing about using the screen by hand:
 
     locate 0, 12
     textcolor rgb(200,200,200)
-    print "press a key to go back to the ordinary window";
+    print "appuyez sur une touche pour revenir à la fenêtre ordinaire";
     while key = 0
     end while
 
     textscreen
 
-### Example -- square cells for a board
+### Exemple — cellules carrées pour un plateau
 
-    # a checkerboard of dots: with square cells the gaps match in both directions
+    # un damier de points : avec des cellules carrées, les écarts sont égaux dans les deux sens
     textscreen 8, 8, true
     textbackground rgb(30,30,60)
     ball$ = chr(9679)
@@ -110,15 +110,15 @@ Two things are worth knowing about using the screen by hand:
        next c
     next r
 
-    # the same board without the flag shows the difference: the rows fall far
-    # further apart than the columns, because a text cell is a line tall
+    # le même plateau sans l’option montre la différence : les lignes sont bien
+    # plus espacées que les colonnes, car une cellule de texte a la hauteur d’une ligne
 
-### See Also
+### Voir Aussi
 
-[Cls](../en/cls.md), [Input](../en/input.md), [Key](../en/key.md), [KeyPressed](../en/keypressed.md), [Locate](../en/locate.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextFont](../en/textfont.md), [TextRow](../en/textrow.md)
+[Cls](./cls.md), [Input](./input.md), [Key](./key.md), [KeyPressed](./keypressed.md), [Locate](./locate.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextFont](./textfont.md), [TextRow](./textrow.md)
 
-### History
+### Historique
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Nouveau dans la version |

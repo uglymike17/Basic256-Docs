@@ -3,24 +3,24 @@ title: "Map"
 sidebar_label: "Map"
 ---
 
-## Map (Statement)
+## Map (Instruction)
 
 ### Format
 
-**map** [global_variable_list](../en/variables.md)\
+**map** [liste_de_variables](./variables.md)
 
 ### Description
 
-Defines one or more variables to be a “map” type. A map is an associated array that uses strings instead of numbers to access data stores in it.
+Déclare une ou plusieurs variables de type « map ». Une map est un tableau associatif qui utilise des chaînes au lieu de nombres pour accéder aux données qu’il contient.
 
-### Example
+### Exemple
 
-displays\
+Voir l’exemple de la page [Maps](./maps.md).
 
-### See Also
+### Voir Aussi
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Maps](./maps.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)
 
-### New To Version
+### Nouveau dans la version
 
 2.0.0.0

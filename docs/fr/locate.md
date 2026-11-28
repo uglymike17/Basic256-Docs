@@ -3,43 +3,43 @@ title: "Locate"
 sidebar_label: "Locate"
 ---
 
-## Locate (Statement)
+## Locate (Instruction)
 
 ### Format
 
-**locate** [column](../en/integerexpressions.md), [row](../en/integerexpressions.md)\
-**locate** ( [column](../en/integerexpressions.md), [row](../en/integerexpressions.md) )
+**locate** [colonne](./integerexpressions.md), [ligne](./integerexpressions.md)\
+**locate** ( [colonne](./integerexpressions.md), [ligne](./integerexpressions.md) )
 
 ### Description
 
-Moves the text cursor in the text output window, so that the next [Print](../en/print.md) puts its characters where you say rather than at the end of what is already there.
+Déplace le curseur texte dans la fenêtre de sortie texte, de sorte que le prochain [Print](./print.md) écrive ses caractères à l’endroit indiqué plutôt qu’à la suite de ce qui s’y trouve déjà.
 
-Columns and rows are counted **from zero**, the same way round and the same way up as the graphics window: **locate** 0, 0 is the top left corner, the first number is across and the second is down.
+Les colonnes et les lignes sont comptées **à partir de zéro**, dans le même ordre et dans le même sens que la fenêtre graphique : **locate** 0, 0 est le coin supérieur gauche, le premier nombre va vers la droite et le second vers le bas.
 
-What is printed after a **locate** *replaces* the characters it lands on instead of pushing them along. That is what lets a program rewrite one spot over and over -- a score, a clock, a counter -- without having to redraw everything around it:
+Ce qui est écrit après un **locate** *remplace* les caractères sur lesquels il tombe au lieu de les décaler. C’est ce qui permet à un programme de réécrire sans cesse un même endroit — un score, une horloge, un compteur — sans avoir à redessiner tout ce qui l’entoure :
 
     for n = 1 to 10
        locate 10, 5
-       print "tick " + n + "   ";
+       print "tic " + n + "   ";
        pause 0.2
     next n
 
-Rows and columns that do not exist yet are filled in with blanks, so **locate** always lands where it was asked to even on an empty window. In a window fixed by [TextScreen](../en/textscreen.md) there is nothing to fill in and nothing to grow into, so a column or row outside the screen is moved to the nearest one that is on it.
+Les lignes et les colonnes qui n’existent pas encore sont remplies d’espaces, si bien que **locate** arrive toujours là où on le lui a demandé, même dans une fenêtre vide. Dans une fenêtre fixée par [TextScreen](./textscreen.md), il n’y a rien à remplir et nulle part où s’agrandir : une colonne ou une ligne située hors de l’écran est ramenée à la plus proche qui s’y trouve.
 
-[Print](../en/print.md) on its own is unaffected. With the cursor at the end of the text, which is where [Print](../en/print.md) leaves it, there is nothing to replace and nothing to notice.
+[Print](./print.md) seul n’est pas concerné. Avec le curseur à la fin du texte, là où [Print](./print.md) le laisse, il n’y a rien à remplacer et rien à remarquer.
 
-[TextCol](../en/textcol.md) and [TextRow](../en/textrow.md) read the position back.
+[TextCol](./textcol.md) et [TextRow](./textrow.md) permettent de relire la position.
 
 :::note
-In the ordinary text window a column is one *character* and not a fixed distance across the window, so a box drawn with **locate**, or columns of figures lined up with it, only come out straight in a fixed-width font -- [TextFont](../en/textfont.md) "Courier New", say. Use [TextScreen](../en/textscreen.md) if you want a column to be a column whatever the font is.
+Dans la fenêtre de texte ordinaire, une colonne correspond à un *caractère* et non à une distance fixe dans la fenêtre : un cadre dessiné avec **locate**, ou des colonnes de chiffres alignées avec lui, ne sont droits qu’avec une police à chasse fixe — [TextFont](./textfont.md) "Courier New", par exemple. Utilisez [TextScreen](./textscreen.md) si vous voulez qu’une colonne soit une colonne quelle que soit la police.
 :::
 
-### Example
+### Exemple
 
     textfont "Courier New", 12
     cls
 
-    # a box drawn by moving the cursor, not by padding out strings
+    # un cadre dessiné en déplaçant le curseur, sans compléter des chaînes
     locate 4, 2
     print "+--------------+";
     for r = 3 to 6
@@ -50,17 +50,17 @@ In the ordinary text window a column is one *character* and not a fixed distance
     print "+--------------+";
 
     locate 6, 4
-    print "hello there";
+    print "bonjour !";
 
     locate 0, 9
-    print "the box was drawn by position alone"
+    print "le cadre a été dessiné uniquement par positionnement"
 
-### See Also
+### Voir Aussi
 
-[Cls](../en/cls.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextFont](../en/textfont.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Cls](./cls.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextFont](./textfont.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### Historique
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Nouveau dans la version |

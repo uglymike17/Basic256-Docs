@@ -3,33 +3,33 @@ title: "ImageSetPixel"
 sidebar_label: "ImageSetPixel"
 ---
 
-## ImageSetPixel (Statement)
+## ImageSetPixel (Instruction)
 
 ### Format
 
-**imagesetpixel** [image](../en/stringexpressions.md), [x](../en/integerexpressions.md), [y](../en/integerexpressions.md), [color](../en/integerexpressions.md)\
-**imagesetpixel** [image](../en/stringexpressions.md), [x](../en/integerexpressions.md), [y](../en/integerexpressions.md)
+**imagesetpixel** [image](./stringexpressions.md), [x](./integerexpressions.md), [y](./integerexpressions.md), [couleur](./integerexpressions.md)\
+**imagesetpixel** [image](./stringexpressions.md), [x](./integerexpressions.md), [y](./integerexpressions.md)
 
 ### Description
 
-Sets the single pixel at (*x*, *y*) in an image held in memory to *color* (see [Rgb](../en/rgb.md)). *image* is the identifier returned by [ImageNew](../en/imagenew.md), [ImageLoad](../en/imageload.md), or [ImageCopy](../en/imagecopy.md).
+Donne la couleur *couleur* (voir [Rgb](./rgb.md)) au pixel situé en (*x*, *y*) dans une image en mémoire. *image* est l’identifiant retourné par [ImageNew](./imagenew.md), [ImageLoad](./imageload.md) ou [ImageCopy](./imagecopy.md).
 
-If *color* is omitted, the current pen color (as set by [Color](../en/color.md)) is used.
+Si *couleur* est omise, c’est la couleur courante du crayon (définie par [Color](./color.md)) qui est utilisée.
 
-Read a pixel back with [ImagePixel](../en/imagepixel.md).
+Pour lire un pixel, utilisez [ImagePixel](./imagepixel.md).
 
-### Example
+### Exemple
 
     a = imagenew(50, 50, rgb(0,0,0))
     for x = 0 to 49
-        imagesetpixel a, x, x, rgb(255,255,0)   # yellow diagonal
+        imagesetpixel a, x, x, rgb(255,255,0)   # diagonale jaune
     next x
     imagedraw a, 0, 0
 
-### See Also
+### Voir Aussi
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 et versions ultérieures. Documenté par le [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256).

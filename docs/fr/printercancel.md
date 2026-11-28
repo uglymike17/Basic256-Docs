@@ -3,7 +3,7 @@ title: "Printercancel"
 sidebar_label: "Printercancel"
 ---
 
-## PrinterCancel (Statement)
+## PrinterCancel (Instruction)
 
 ### Format
 
@@ -12,14 +12,14 @@ sidebar_label: "Printercancel"
 
 ### Description
 
-Cancels the current print document started with [printeron](../en/printeron.md). Graphics statements will return to drawing on the graphics area.
+Annule le document en cours d’impression commencé avec [printeron](./printeron.md). Les instructions graphiques dessinent de nouveau dans la zone graphique.
 
-### See Also
+### Voir Aussi
 
-[Printercancel](../en/printercancel.md), [Printeroff](../en/printeroff.md), [Printeron](../en/printeron.md), [Printerpage](../en/printerpage.md)
+[Printercancel](./printercancel.md), [Printeroff](./printeroff.md), [Printeron](./printeron.md), [Printerpage](./printerpage.md)
 
-### History
+### Historique
 
 |          |                |
 |----------|----------------|
-| 0.9.9.70 | New To Version |
+| 0.9.9.70 | Nouveau dans la version |

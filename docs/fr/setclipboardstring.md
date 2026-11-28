@@ -1,33 +1,33 @@
 ---
-title: "Setclipboardstring"
-sidebar_label: "Setclipboardstring"
+title: "SetClipboardString"
+sidebar_label: "SetClipboardString"
 ---
 
-## SetClipboardString (Statement)
+## SetClipboardString (Instruction)
 
 ### Format
 
-**SetClipboardString** ( [string](../en/stringexpressions.md) )
+**SetClipboardString** ( [chaîne](./stringexpressions.md) )
 
 ### Description
 
-Copies the string to the system clipboard.
+Copie la chaîne dans le presse-papiers du système.
 
-### Example
+### Exemple
 
     password = "kjjhJHK678."
     setclipboardstring password
-    print "paste password now"
+    print "collez le mot de passe maintenant"
     pause 10
     setclipboardstring ""
-    print "clipboard cleared"
+    print "presse-papiers vidé"
 
-### See Also
+### Voir Aussi
 
-[GetClipboardImage](../en/getclipboardimage.md), [GetClipboardString](../en/getclipboardstring.md), [SetClipboardImage](../en/setclipboardimage.md), [SetClipboardString](../en/setclipboardstring.md)
+[GetClipboardImage](./getclipboardimage.md), [GetClipboardString](./getclipboardstring.md), [SetClipboardImage](./setclipboardimage.md), [SetClipboardString](./setclipboardstring.md)
 
-### History
+### Historique
 
 |         |                |
 |---------|----------------|
-| 2.0.0.8 | New to Version |
+| 2.0.0.8 | Nouveau dans la version |

@@ -3,48 +3,48 @@ title: "SoundWaveform"
 sidebar_label: "SoundWaveform"
 ---
 
-## SoundWaveform (Statement)
+## SoundWaveform (Instruction)
 
 ### Format
 
-**soundwaveform** *number*\
-**soundwaveform** [array\[](../en/arrays.md)\]\
-**soundwaveform** [array\[](../en/arrays.md)\], *logic*
+**soundwaveform** *numéro*\
+**soundwaveform** [tableau\[](./arrays.md)\]\
+**soundwaveform** [tableau\[](./arrays.md)\], *logique*
 
 ### Description
 
-Chooses the shape of the wave used to generate tones by [Sound](../en/sound.md), [SoundPlay](../en/soundplay.md), and [SoundLoad](../en/soundload.md). It affects tones generated *after* it is called; it has no effect on media files or raw sounds.
+Choisit la forme de l’onde utilisée pour générer les sons de [Sound](./sound.md), [SoundPlay](./soundplay.md) et [SoundLoad](./soundload.md). Elle s’applique aux sons générés *après* son appel ; elle n’a aucun effet sur les fichiers médias ni sur les sons bruts.
 
-**Built-in waveforms** — pass a *number*:
+**Formes d’onde intégrées** — passez un *numéro* :
 
-| Number | Waveform |
+| Numéro | Forme d’onde |
 |--------|----------|
-| 0 | Sine (the default) |
-| 1 | Square |
-| 2 | Triangle |
-| 3 | Sawtooth |
-| 4 | Pulse |
+| 0 | Sinusoïdale (par défaut) |
+| 1 | Carrée |
+| 2 | Triangulaire |
+| 3 | Dent de scie |
+| 4 | Impulsion |
 
-**Custom waveform** — pass a one-dimensional array describing one full cycle of the wave. There are two interpretations, selected by the optional *logic* flag (default false / off):
+**Forme d’onde personnalisée** — passez un tableau à une dimension qui décrit un cycle complet de l’onde. Il existe deux interprétations, choisies par l’option facultative *logique* (faux / désactivée par défaut) :
 
-- *logic* off — the array is a list of raw amplitude values (each -1.0 to 1.0) sampled evenly across one cycle. Passing exactly [SoundSampleRate](../en/soundsamplerate.md) values defines the cycle sample-for-sample.
-- *logic* on — the array is a list of *amplitude, length* breakpoints (`a1, len1, a2, len2, ...`); the wave is drawn by interpolating straight lines between the amplitudes, with each segment given its relative length.
+- *logique* désactivée — le tableau est une liste de valeurs d’amplitude brutes (chacune de -1.0 à 1.0) réparties uniformément sur un cycle. Passer exactement [SoundSampleRate](./soundsamplerate.md) valeurs définit le cycle échantillon par échantillon.
+- *logique* activée — le tableau est une liste de points *amplitude, longueur* (`a1, long1, a2, long2, ...`) ; l’onde est tracée par des lignes droites entre les amplitudes, chaque segment ayant la longueur relative indiquée.
 
-### Example
+### Exemple
 
-    soundwaveform 1        # square wave
+    soundwaveform 1        # onde carrée
     sound 440, 500
 
-    rem custom triangle from breakpoints (logic form)
+    rem triangle personnalisé à partir de points (forme logique)
     soundwaveform {-1, 1, 1, 1, -1, 0}, true
     sound 440, 500
 
-    soundwaveform 0        # back to the default sine
+    soundwaveform 0        # retour à la sinusoïde par défaut
 
-### See Also
+### Voir Aussi
 
-[Sound](../en/sound.md), [SoundEnvelope](../en/soundenvelope.md), [SoundHarmonics](../en/soundharmonics.md), [SoundLoadRaw](../en/soundloadraw.md), [SoundSampleRate](../en/soundsamplerate.md)
+[Sound](./sound.md), [SoundEnvelope](./soundenvelope.md), [SoundHarmonics](./soundharmonics.md), [SoundLoadRaw](./soundloadraw.md), [SoundSampleRate](./soundsamplerate.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 et versions ultérieures. Documenté par le [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256).

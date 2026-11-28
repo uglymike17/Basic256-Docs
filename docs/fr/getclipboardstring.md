@@ -1,31 +1,31 @@
 ---
-title: "Getclipboardstring"
-sidebar_label: "Getclipboardstring"
+title: "GetClipboardString"
+sidebar_label: "GetClipboardString"
 ---
 
-## GetClipboardString (Function)
+## GetClipboardString (Fonction)
 
 ### Format
 
 **GetClipboardString** ( )
 
-returns [string](../en/stringexpressions.md)
+retourne une [chaîne](./stringexpressions.md)
 
 ### Description
 
-Returns the string on the system system clipboard. If there is not a string on the clipboard it will return an empty string ’’.
+Retourne la chaîne contenue dans le presse-papiers du système. S’il n’y a pas de chaîne dans le presse-papiers, une chaîne vide "" est retournée.
 
-### Example
+### Exemple
 
     a = GetClipboardString()
-    print("the clipboard contains '"; a; "'")
+    print("le presse-papiers contient '"; a; "'")
 
-### See Also
+### Voir Aussi
 
-[GetClipboardImage](../en/getclipboardimage.md), [GetClipboardString](../en/getclipboardstring.md), [SetClipboardImage](../en/setclipboardimage.md), [SetClipboardString](../en/setclipboardstring.md)
+[GetClipboardImage](./getclipboardimage.md), [GetClipboardString](./getclipboardstring.md), [SetClipboardImage](./setclipboardimage.md), [SetClipboardString](./setclipboardstring.md)
 
-### History
+### Historique
 
 |         |                |
 |---------|----------------|
-| 2.0.0.8 | New to Version |
+| 2.0.0.8 | Nouveau dans la version |

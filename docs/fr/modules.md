@@ -5,103 +5,103 @@ sidebar_label: "Modules"
 
 ## Modules
 
-A **module** is an ordinary BASIC-256 source file (`.kbs`) containing functions and subroutines that you pull into a program with the [Include](../en/include.md) statement. Instead of copying the same helper routines into every program, you keep them in one file and include it:
+Un **module** est un fichier source BASIC-256 ordinaire (`.kbs`) contenant des fonctions et des sous-programmes que l’on intègre à un programme avec l’instruction [Include](./include.md). Au lieu de recopier les mêmes routines utilitaires dans chaque programme, on les garde dans un seul fichier que l’on inclut :
 
     include "math.kbs"
 
-The `include` happens at **compile time** — when you press Run, the module's text is inserted into your program before it executes, exactly as if you had typed it yourself. Everything the module defines (functions, subroutines, and any variables it sets) becomes available to the rest of your program.
+L’`include` a lieu **à la compilation** — quand vous appuyez sur Exécuter, le texte du module est inséré dans votre programme avant son exécution, exactement comme si vous l’aviez tapé vous-même. Tout ce que le module définit (fonctions, sous-programmes et variables qu’il initialise) devient disponible pour le reste du programme.
 
-### Where modules are found
+### Où les modules sont recherchés
 
-When you write `include "math.kbs"`, BASIC-256 looks for the file in three places, in order:
+Quand vous écrivez `include "math.kbs"`, BASIC-256 cherche le fichier à trois endroits, dans cet ordre :
 
-1. The path exactly as written (relative to the program, or an absolute path).
-2. Next to the BASIC-256 program (the executable folder).
-3. The bundled **Modules** folder that ships with BASIC-256.
+1. Le chemin exactement tel qu’il est écrit (relatif au programme, ou chemin absolu).
+2. À côté du programme BASIC-256 (le dossier de l’exécutable).
+3. Le dossier **Modules** fourni avec BASIC-256.
 
-Because of the third step, the modules shipped with BASIC-256 — `math.kbs`, `turtle.kbs` and `toolkit.kbs` — can be included by their bare name from any program, wherever that program is saved. Your own module files can be dropped into that folder, or kept beside your program and included with a relative path.
+Grâce à la troisième étape, les modules fournis avec BASIC-256 — `math.kbs`, `turtle.kbs` et `toolkit.kbs` — peuvent être inclus par leur simple nom depuis n’importe quel programme, où qu’il soit enregistré. Vos propres modules peuvent être placés dans ce dossier, ou gardés à côté de votre programme et inclus avec un chemin relatif.
 
-An `include` statement must be alone on its line, and programs may nest includes up to ten levels deep.
+Une instruction `include` doit être seule sur sa ligne, et les inclusions peuvent être imbriquées jusqu’à dix niveaux.
 
-### Why every name has a prefix
+### Pourquoi chaque nom a un préfixe {#why-every-name-has-a-prefix}
 
-Every function and subroutine in a bundled module starts with two letters and an underscore that name the module it comes from:
+Chaque fonction et chaque sous-programme d’un module fourni commence par deux lettres et un tiret bas qui désignent le module d’où il vient :
 
-| Prefix | Module | Example |
+| Préfixe | Module | Exemple |
 |--------|--------|---------|
 | `ma_` | `math.kbs` | `ma_clamp(x, 0, 255)` |
 | `tu_` | `turtle.kbs` | `call tu_forward(100)` |
 | `tk_` | `toolkit.kbs` | `call tk_button(10, 10, 80, 24, "OK", 0)` |
 
-The reason is that an included module has no namespace of its own. Its text is pasted into your program, so its routines and yours all live in **one shared list of names** — and in BASIC-256 that list holds your variables too, since a function and a variable cannot share a name. Without a prefix, every routine a module adds takes a name away from you:
+La raison en est qu’un module inclus n’a pas d’espace de noms propre. Son texte est collé dans votre programme : ses routines et les vôtres partagent donc **une seule liste de noms** — et dans BASIC-256 cette liste contient aussi vos variables, car une fonction et une variable ne peuvent pas porter le même nom. Sans préfixe, chaque routine ajoutée par un module vous prendrait un nom :
 
-- a program that included a module defining `max` could not write its own `max`, nor use `max` as a variable;
-- two modules that both wanted a `help` or a `reset` routine could never be included in the same program;
-- each new module shipped with BASIC-256 would risk breaking programs that already used one of its names.
+- un programme qui inclurait un module définissant `max` ne pourrait pas écrire son propre `max`, ni utiliser `max` comme variable ;
+- deux modules voulant chacun une routine `help` ou `reset` ne pourraient jamais être inclus dans le même programme ;
+- chaque nouveau module fourni avec BASIC-256 risquerait de casser les programmes qui utilisaient déjà l’un de ses noms.
 
-A prefix fixes all three at once. Names such as `ma_max` or `tu_reset` are unlikely to turn up in a program by accident, the modules cannot collide with each other, and new modules can be added later — each with its own two letters — without touching the names of the old ones. It also makes a program easier to read: `ma_lerp` tells you at a glance that the routine is not part of the language, and which `include` it comes from.
+Un préfixe règle les trois problèmes à la fois. Des noms comme `ma_max` ou `tu_reset` ont peu de chances d’apparaître par hasard dans un programme, les modules ne peuvent pas entrer en conflit entre eux, et de nouveaux modules peuvent être ajoutés plus tard — chacun avec ses deux lettres — sans toucher aux noms des anciens. Cela rend aussi un programme plus lisible : `ma_lerp` indique d’un coup d’œil que la routine ne fait pas partie du langage, et de quel `include` elle vient.
 
-If you write modules of your own, follow the same rule: pick a short prefix that no bundled module uses, and put it in front of every routine and every global variable the module defines.
+Si vous écrivez vos propres modules, suivez la même règle : choisissez un préfixe court qu’aucun module fourni n’utilise, et placez-le devant chaque routine et chaque variable globale que le module définit.
 
-### Asking a module what it contains
+### Demander à un module ce qu’il contient
 
-Each bundled module has a help routine that prints its contents in the [Text Output](../en/textoutputwindow.md) window:
+Chaque module fourni a une routine d’aide qui affiche son contenu dans la fenêtre de [sortie texte](./textoutputwindow.md) :
 
     include "math.kbs"
     call ma_help()
 
-| Module | Help routine |
+| Module | Routine d’aide |
 |--------|--------------|
 | `math.kbs` | `call ma_help()` |
 | `turtle.kbs` | `call tu_help()` |
 | `toolkit.kbs` | `call tk_help()` |
 
-### The math module
+### Le module math
 
-`math.kbs` adds common math helpers that build on the language's own built-ins ([Abs](../en/abs.md), [Atan](../en/atan.md), [Sqr](../en/sqr.md), [Rand](../en/rand.md), and the rest). Including it makes all of its functions available:
+`math.kbs` ajoute des utilitaires mathématiques courants qui s’appuient sur les fonctions intégrées du langage ([Abs](./abs.md), [Atan](./atan.md), [Sqr](./sqr.md), [Rand](./rand.md) et les autres). L’inclure rend toutes ses fonctions disponibles :
 
     include "math.kbs"
 
-    print ma_hypot(3, 4)            # 5  -- length of the hypotenuse
-    print ma_clamp(15, 0, 10)       # 10 -- constrain to a range
-    print ma_randint(1, 6)          # a random dice roll, 1 to 6
-    print ma_map(5, 0, 10, 0, 100)  # 50 -- rescale from 0..10 to 0..100
+    print ma_hypot(3, 4)            # 5  -- longueur de l’hypoténuse
+    print ma_clamp(15, 0, 10)       # 10 -- limiter à un intervalle
+    print ma_randint(1, 6)          # un lancer de dé au hasard, de 1 à 6
+    print ma_map(5, 0, 10, 0, 100)  # 50 -- passer de 0..10 à 0..100
 
-**Array helpers**
+**Utilitaires pour les tableaux**
 
-| Function | Purpose |
+| Fonction | Rôle |
 |-----------------------------|-----------------------------------------------|
-| `ma_sumarr(a)` | total of every element of array *a* |
-| `ma_avgarr(a)` | arithmetic mean of array *a* |
-| `ma_minarr(a)` | smallest element of array *a* |
-| `ma_maxarr(a)` | largest element of array *a* |
+| `ma_sumarr(a)` | somme de tous les éléments du tableau *a* |
+| `ma_avgarr(a)` | moyenne arithmétique du tableau *a* |
+| `ma_minarr(a)` | plus petit élément du tableau *a* |
+| `ma_maxarr(a)` | plus grand élément du tableau *a* |
 
-**Scalar helpers**
+**Utilitaires pour les valeurs simples**
 
-| Function | Purpose |
+| Fonction | Rôle |
 |-----------------------------|-----------------------------------------------|
-| `ma_min(a, b)`, `ma_max(a, b)` | smaller / larger of two values |
-| `ma_hypot(a, b)` | length of the hypotenuse, `sqrt(a*a + b*b)` |
-| `ma_dist(x1, y1, x2, y2)` | distance between the points (*x1*, *y1*) and (*x2*, *y2*) |
-| `ma_clamp(x, lo, hi)` | *x* constrained to the range *lo* .. *hi* |
-| `ma_wrap(x, lo, hi)` | *x* wrapped cyclically into *lo* <= *x* < *hi*, e.g. `ma_wrap(angle, 0, 2 * pi)` |
-| `ma_lerp(a, b, t)` | linear interpolation: *a* at *t* = 0, *b* at *t* = 1 |
-| `ma_map(x, a1, a2, b1, b2)` | *x* rescaled from the range *a1* .. *a2* to *b1* .. *b2* |
-| `ma_sign(x)` | -1, 0, or 1 as *x* is negative, zero, or positive |
-| `ma_fmod(a, b)` | floating-point remainder of *a* / *b*; keeps the fraction, has the sign of *a* |
-| `ma_cbrt(x)` | cube root, defined for negative *x* too |
-| `ma_atan2(y, x)` | angle of the point (*x*, *y*) in radians, from just above -pi to pi — note the (*y*, *x*) order |
+| `ma_min(a, b)`, `ma_max(a, b)` | la plus petite / la plus grande de deux valeurs |
+| `ma_hypot(a, b)` | longueur de l’hypoténuse, `sqrt(a*a + b*b)` |
+| `ma_dist(x1, y1, x2, y2)` | distance entre les points (*x1*, *y1*) et (*x2*, *y2*) |
+| `ma_clamp(x, lo, hi)` | *x* limité à l’intervalle *lo* .. *hi* |
+| `ma_wrap(x, lo, hi)` | *x* ramené cycliquement dans *lo* <= *x* < *hi*, par exemple `ma_wrap(angle, 0, 2 * pi)` |
+| `ma_lerp(a, b, t)` | interpolation linéaire : *a* pour *t* = 0, *b* pour *t* = 1 |
+| `ma_map(x, a1, a2, b1, b2)` | *x* converti de l’intervalle *a1* .. *a2* vers *b1* .. *b2* |
+| `ma_sign(x)` | -1, 0 ou 1 selon que *x* est négatif, nul ou positif |
+| `ma_fmod(a, b)` | reste décimal de *a* / *b* ; garde la partie fractionnaire, a le signe de *a* |
+| `ma_cbrt(x)` | racine cubique, définie aussi pour *x* négatif |
+| `ma_atan2(y, x)` | angle du point (*x*, *y*) en radians, d’un peu plus de -pi à pi — attention à l’ordre (*y*, *x*) |
 
-**Random numbers**
+**Nombres aléatoires**
 
-| Function | Purpose |
+| Fonction | Rôle |
 |-----------------------------|-----------------------------------------------|
-| `ma_randint(lo, hi)` | random integer from *lo* to *hi* inclusive |
-| `ma_gaussian(mean, sd)` | normally distributed random number with the given mean and standard deviation |
+| `ma_randint(lo, hi)` | entier aléatoire de *lo* à *hi* inclus |
+| `ma_gaussian(mean, sd)` | nombre aléatoire suivant une loi normale de moyenne et d’écart type donnés |
 
-### The turtle module
+### Le module turtle
 
-`turtle.kbs` adds a turtle: an imaginary pen steered with instructions like *go forward* and *turn right*, rather than by working out coordinates.
+`turtle.kbs` ajoute une tortue : un crayon imaginaire que l’on dirige avec des instructions comme *avance* et *tourne à droite*, plutôt qu’en calculant des coordonnées.
 
     include "turtle.kbs"
 
@@ -110,27 +110,27 @@ Each bundled module has a help routine that prints its contents in the [Text Out
        call tu_right(90)
     next n
 
-Its commands all begin with `tu_`. See [Turtle Graphics](../en/turtle.md) for the full list.
+Toutes ses commandes commencent par `tu_`. Voir [Graphisme tortue](./turtle.md) pour la liste complète.
 
-### The toolkit module
+### Le module toolkit
 
-`toolkit.kbs` draws classic-style user-interface elements on the graphics output — push buttons, checkboxes, radio buttons, sliders, spin boxes, tabs, group boxes, drawing fields and single-line text fields — each with a matching hit-test function that tells your program whether a mouse click landed on it.
+`toolkit.kbs` dessine sur la sortie graphique des éléments d’interface au style classique — boutons, cases à cocher, boutons radio, curseurs, champs à flèches, onglets, cadres de groupe, zones de dessin et champs de texte d’une ligne — chacun accompagné d’une fonction de test qui indique à votre programme si un clic de souris l’a touché.
 
     include "toolkit.kbs"
 
     clg rgb(192,192,192)
     call tk_button(20, 20, 80, 24, "Click me", 0)
 
-Its routines all begin with `tk_`. See [GUI Toolkit](../en/toolkit.md) for the full list and a worked example.
+Toutes ses routines commencent par `tk_`. Voir [Boîte à outils d’interface](./toolkit.md) pour la liste complète et un exemple détaillé.
 
-### Programs written for 2.3.0
+### Programmes écrits pour la 2.3.0
 
-In BASIC-256 2.3.0 the module routines had no prefix (`clamp`, `hypot`, `randint`) or a one-letter one (`t_forward`, `t_right`). A program written for that version stops with an error on the first old name it calls. To bring it up to date, put `ma_` in front of the math names and change `t_` to `tu_` for the turtle. Two math names changed beyond the prefix: `remap` is now `ma_map`, and `fround` is gone — the built-in [Round](../en/round.md) does the same job, `round(x, 2)`.
+Dans BASIC-256 2.3.0, les routines des modules n’avaient pas de préfixe (`clamp`, `hypot`, `randint`) ou un préfixe d’une seule lettre (`t_forward`, `t_right`). Un programme écrit pour cette version s’arrête sur une erreur au premier ancien nom qu’il appelle. Pour le mettre à jour, placez `ma_` devant les noms du module math et remplacez `t_` par `tu_` pour la tortue. Deux noms du module math ont changé au-delà du préfixe : `remap` s’appelle désormais `ma_map`, et `fround` a disparu — la fonction intégrée [Round](./round.md) fait le même travail, `round(x, 2)`.
 
-### See Also
+### Voir Aussi
 
-[Turtle Graphics](../en/turtle.md), [GUI Toolkit](../en/toolkit.md), [Include](../en/include.md), [Function](../en/function.md), [Subroutine](../en/subroutine.md), [Call](../en/call.md), [Global](../en/global.md), [Program Syntax](../en/programsyntax.md)
+[Graphisme tortue](./turtle.md), [Boîte à outils d’interface](./toolkit.md), [Include](./include.md), [Function](./function.md), [Subroutine](./subroutine.md), [Call](./call.md), [Global](./global.md), [Program Syntax](./programsyntax.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. The bundled module library is part of the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256). The module prefixes, the help routines and `toolkit.kbs` were added in BASIC-256 2.3.1.
+BASIC-256 2.0 et versions ultérieures. La bibliothèque de modules fournie fait partie du [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256). Les préfixes des modules, les routines d’aide et `toolkit.kbs` ont été ajoutés dans BASIC-256 2.3.1.

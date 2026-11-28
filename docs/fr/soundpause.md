@@ -3,31 +3,31 @@ title: "SoundPause"
 sidebar_label: "SoundPause"
 ---
 
-## SoundPause (Statement)
+## SoundPause (Instruction)
 
 ### Format
 
-**soundpause** *player#*
+**soundpause** *lecteur#*
 
 ### Description
 
-Pauses playback of a sound instance, where *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md). The playback position is kept; resume from the same spot with **soundplay** *player#*.
+Met en pause la lecture d’une instance de son, *lecteur#* étant l’identifiant entier retourné par [SoundPlayer](./soundplayer.md). La position de lecture est conservée ; la lecture reprend au même endroit avec **soundplay** *lecteur#*.
 
-There is no separate "resume" statement — [SoundPlay](../en/soundplay.md) with a *player#* starts a stopped player or resumes a paused one.
+Il n’existe pas d’instruction « reprendre » séparée — [SoundPlay](./soundplay.md) avec un *lecteur#* démarre un lecteur arrêté ou relance un lecteur en pause.
 
-### Example
+### Exemple
 
     music = soundplayer("song.mp3")
     soundplay music
     pause 2.0
-    soundpause music     # freeze playback
+    soundpause music     # fige la lecture
     pause 1.0
-    soundplay music      # resume where it left off
+    soundplay music      # reprend là où elle s’était arrêtée
 
-### See Also
+### Voir Aussi
 
-[Sound](../en/sound.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md)
+[Sound](./sound.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 et versions ultérieures. Documenté par le [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256).

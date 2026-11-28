@@ -3,30 +3,30 @@ title: "ImageFlip"
 sidebar_label: "ImageFlip"
 ---
 
-## ImageFlip (Statement)
+## ImageFlip (Instruction)
 
 ### Format
 
-**imageflip** [image](../en/stringexpressions.md), [horizontal](../en/booleanexpressions.md)\
-**imageflip** [image](../en/stringexpressions.md), [horizontal](../en/booleanexpressions.md), [vertical](../en/booleanexpressions.md)
+**imageflip** [image](./stringexpressions.md), [horizontal](./booleanexpressions.md)\
+**imageflip** [image](./stringexpressions.md), [horizontal](./booleanexpressions.md), [vertical](./booleanexpressions.md)
 
 ### Description
 
-Mirrors an image held in memory, in place. *image* is the identifier returned by [ImageNew](../en/imagenew.md), [ImageLoad](../en/imageload.md), or [ImageCopy](../en/imagecopy.md).
+Retourne une image en mémoire en miroir ; l’image elle-même est modifiée. *image* est l’identifiant retourné par [ImageNew](./imagenew.md), [ImageLoad](./imageload.md) ou [ImageCopy](./imagecopy.md).
 
-- *horizontal* — if true, the image is mirrored left-to-right.
-- *vertical* — if true, the image is mirrored top-to-bottom. If omitted, no vertical flip is applied.
+- *horizontal* — si vrai, l’image est retournée de gauche à droite.
+- *vertical* — si vrai, l’image est retournée de haut en bas. S’il est omis, aucun retournement vertical n’est appliqué.
 
-### Example
+### Exemple
 
     a = imageload("arrow.png")
-    imageflip a, true        # point the other way
+    imageflip a, true        # pointe dans l’autre sens
     imagedraw a, 0, 0
 
-### See Also
+### Voir Aussi
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 et versions ultérieures. Documenté par le [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256).

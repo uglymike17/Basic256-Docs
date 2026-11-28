@@ -3,29 +3,29 @@ title: "SoundSeek"
 sidebar_label: "SoundSeek"
 ---
 
-## SoundSeek (Statement)
+## SoundSeek (Instruction)
 
 ### Format
 
-**soundseek** *player#*, *position*
+**soundseek** *lecteur#*, *position*
 
 ### Description
 
-Moves the playback position of a sound instance to *position* seconds from the start. *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md); *position* is a [numeric_expression](../en/numericexpressions.md) in seconds (fractions allowed).
+Déplace la position de lecture d’une instance de son à *position* secondes du début. *lecteur#* est l’identifiant entier retourné par [SoundPlayer](./soundplayer.md) ; *position* est une [expression_numérique](./numericexpressions.md) en secondes (les fractions sont permises).
 
-For some media the sound may not be seekable at the very moment playback starts; in that case the interpreter waits briefly (up to two seconds) for it to become seekable.
+Pour certains médias, il n’est pas possible de se déplacer dans le son dès le début de la lecture ; dans ce cas, l’interpréteur attend un court instant (jusqu’à deux secondes) que ce soit possible.
 
-### Example
+### Exemple
 
     music = soundplayer("song.mp3")
     soundplay music
-    soundseek music, 30.0    # jump 30 seconds in
+    soundseek music, 30.0    # saute à 30 secondes
     print soundposition(music)
 
-### See Also
+### Voir Aussi
 
-[Sound](../en/sound.md), [SoundLength](../en/soundlength.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundPosition](../en/soundposition.md), [SoundStop](../en/soundstop.md)
+[Sound](./sound.md), [SoundLength](./soundlength.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundPosition](./soundposition.md), [SoundStop](./soundstop.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 et versions ultérieures. Documenté par le [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256).

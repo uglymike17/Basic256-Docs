@@ -3,58 +3,58 @@ title: "TextFont"
 sidebar_label: "TextFont"
 ---
 
-## TextFont (Statement)
+## TextFont (Instruction)
 
 ### Format
 
-**textfont** [font_name](../en/stringexpressions.md)\
-**textfont** [font_name](../en/stringexpressions.md), [font_size_in_point](../en/floatexpressions.md)\
-**textfont** [font_name](../en/stringexpressions.md), [font_size_in_point](../en/floatexpressions.md), [font_weight](../en/floatexpressions.md)\
-**textfont** [font_name](../en/stringexpressions.md), [font_size_in_point](../en/floatexpressions.md), [font_weight](../en/floatexpressions.md), [italic](../en/booleanexpressions.md)
+**textfont** [nom_police](./stringexpressions.md)\
+**textfont** [nom_police](./stringexpressions.md), [taille_en_points](./floatexpressions.md)\
+**textfont** [nom_police](./stringexpressions.md), [taille_en_points](./floatexpressions.md), [graisse](./floatexpressions.md)\
+**textfont** [nom_police](./stringexpressions.md), [taille_en_points](./floatexpressions.md), [graisse](./floatexpressions.md), [italique](./booleanexpressions.md)
 
-Any of the forms above may also be written with the arguments in brackets.
+Chacune des formes ci-dessus peut aussi s’écrire avec les arguments entre parenthèses.
 
 ### Description
 
-Sets the font that [Print](../en/print.md) writes with in the text output window. The arguments are the same ones the graphics [Font](../en/font.md) statement takes.
+Définit la police avec laquelle [Print](./print.md) écrit dans la fenêtre de sortie texte. Les arguments sont les mêmes que ceux de l’instruction graphique [Font](./font.md).
 
-The size is in points (1/72"). The weight runs from 1 to 100 -- Light is about 25, Normal 50 and Bold 75. The fourth argument is true for italic. Arguments left off keep their ordinary values.
+La taille est en points (1/72 de pouce). La graisse va de 1 à 100 — Light vaut environ 25, Normal 50 et Bold 75. Le quatrième argument vaut vrai pour l’italique. Les arguments omis gardent leur valeur ordinaire.
 
-**textfont ""** -- an empty name -- goes back to the font chosen in Preferences, which is what the window starts with.
+**textfont ""** — un nom vide — revient à la police choisie dans les Préférences, celle avec laquelle la fenêtre démarre.
 
-[Cls](../en/cls.md) keeps the font, and the font goes back to the Preferences one when a program starts.
+[Cls](./cls.md) conserve la police, et la police revient à celle des Préférences au démarrage d’un programme.
 
 :::warning
-**textfont "monospace" does not work on Windows.** The generic family names are not resolved there and a *proportional* face is handed back instead, so `iiii` and `MMMM` come out different widths and nothing lines up. Ask for a real family by name: **"Courier New"** is present on Windows and macOS and is mapped to a fixed-width face on Linux.
+**textfont "monospace" ne fonctionne pas sous Windows.** Les noms de familles génériques n’y sont pas reconnus et une police *proportionnelle* est fournie à la place : `iiii` et `MMMM` n’ont alors pas la même largeur et rien ne s’aligne. Demandez une vraie famille par son nom : **"Courier New"** est présente sous Windows et macOS, et elle est associée à une police à chasse fixe sous Linux.
 :::
 
 :::note
-In the ordinary text window a column is one *character*, so lining columns up or drawing a box with [Locate](../en/locate.md) needs a fixed-width font. [TextScreen](../en/textscreen.md) removes the problem altogether -- on a fixed screen the characters are laid out on a grid whatever font is chosen, and **textfont** then sets only the family, the weight and the slant, its size being ignored because only one size fits.
+Dans la fenêtre de texte ordinaire, une colonne correspond à un *caractère* : aligner des colonnes ou dessiner un cadre avec [Locate](./locate.md) demande donc une police à chasse fixe. [TextScreen](./textscreen.md) supprime complètement le problème — sur un écran fixe, les caractères sont disposés sur une grille quelle que soit la police choisie, et **textfont** ne règle plus alors que la famille, la graisse et l’inclinaison ; la taille est ignorée, car une seule taille convient.
 :::
 
-### Example
+### Exemple
 
     textfont "Courier New", 12
-    print "fixed width, so these line up:"
+    print "chasse fixe, donc ces lignes s’alignent :"
     print "iiii MMMM"
     print "MMMM iiii"
     print
 
     textfont "Times New Roman", 16, 75
-    print "bold serif at 16 point"
+    print "empattements en gras, 16 points"
 
     textfont "Courier New", 12, 50, true
-    print "italic again"
+    print "de nouveau en italique"
 
     textfont ""
-    print "and back to the font set in Preferences"
+    print "et retour à la police définie dans les Préférences"
 
-### See Also
+### Voir Aussi
 
-[Cls](../en/cls.md), [Font](../en/font.md), [Locate](../en/locate.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Cls](./cls.md), [Font](./font.md), [Locate](./locate.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### Historique
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Nouveau dans la version |

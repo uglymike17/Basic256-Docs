@@ -3,7 +3,7 @@ title: "TextRow"
 sidebar_label: "TextRow"
 ---
 
-## TextRow (Function)
+## TextRow (Fonction)
 
 ### Format
 
@@ -12,44 +12,44 @@ sidebar_label: "TextRow"
 
 ### Description
 
-Returns the row the next [Print](../en/print.md) will write in, counting from zero.
+Retourne la ligne dans laquelle le prochain [Print](./print.md) écrira, en comptant à partir de zéro.
 
-Like [TextCol](../en/textcol.md) it reports where the *program* is about to print, not wherever you may have clicked in the window, so
+Comme [TextCol](./textcol.md), elle indique l’endroit où le *programme* s’apprête à écrire, et non l’endroit où vous avez pu cliquer dans la fenêtre ; ainsi
 
     locate textcol, textrow
 
-leaves the cursor exactly where it already was.
+laisse le curseur exactement là où il était déjà.
 
-In the ordinary text window the row number grows as the window fills, and a row is a printed line -- what you get from a [Print](../en/print.md) that ends without a semicolon -- and not a line that has been wrapped to fit the width. The number therefore means the same thing whether or not word wrap is switched on.
+Dans la fenêtre de texte ordinaire, le numéro de ligne augmente à mesure que la fenêtre se remplit, et une ligne est une ligne écrite — ce que produit un [Print](./print.md) qui ne se termine pas par un point-virgule — et non une ligne coupée pour tenir dans la largeur. Le numéro a donc le même sens, que le retour à la ligne automatique soit activé ou non.
 
-In a window fixed by [TextScreen](../en/textscreen.md) the row can never be more than one less than the height of the screen. Once the screen is full it stays on the last row and the screen scrolls up underneath it.
+Dans une fenêtre fixée par [TextScreen](./textscreen.md), la ligne ne peut jamais dépasser la hauteur de l’écran moins un. Une fois l’écran plein, elle reste sur la dernière ligne et l’écran défile vers le haut en dessous.
 
-### Example
+### Exemple
 
     textfont "Courier New", 12
     cls
 
-    print "line one"
-    print "line two"
-    print "the next print will go on row " + textrow
+    print "ligne un"
+    print "ligne deux"
+    print "le prochain print ira sur la ligne " + textrow
 
     locate 0, 10
-    print "after locate 0,10 textrow is " + textrow
+    print "après locate 0,10 textrow vaut " + textrow
 
-    # note a spot, go away, and come back to it
+    # noter un emplacement, aller ailleurs, puis y revenir
     c = textcol
     r = textrow
     locate 0, 15
-    print "away down here";
+    print "tout en bas ici";
     locate c, r
-    print "...back where we were"
+    print "...de retour où nous étions"
 
-### See Also
+### Voir Aussi
 
-[Locate](../en/locate.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextFont](../en/textfont.md), [TextScreen](../en/textscreen.md)
+[Locate](./locate.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextFont](./textfont.md), [TextScreen](./textscreen.md)
 
-### History
+### Historique
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Nouveau dans la version |

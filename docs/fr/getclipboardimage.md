@@ -1,21 +1,21 @@
 ---
-title: "Getclipboardimage"
-sidebar_label: "Getclipboardimage"
+title: "GetClipboardImage"
+sidebar_label: "GetClipboardImage"
 ---
 
-## GetClipboardImage (Function)
+## GetClipboardImage (Fonction)
 
 ### Format
 
 **GetClipboardImage** ( )
 
-returns [internal_image_identifier](../en/stringexpressions.md)
+retourne un [identifiant_image_interne](./stringexpressions.md)
 
 ### Description
 
-Gets the image data on the system clipboard and creates a new memory image. Returns a string with an identifier for use with the other Image\* functions and statements.
+Récupère l’image contenue dans le presse-papiers du système et crée une nouvelle image en mémoire. Retourne une chaîne contenant un identifiant, à utiliser avec les autres fonctions et instructions Image\*.
 
-### Example
+### Exemple
 
     clg
     color blue
@@ -30,13 +30,13 @@ Gets the image data on the system clipboard and creates a new memory image. Retu
     imagedraw b, 0,0
     imagedraw b, 100,100
 
-### See Also
+### Voir Aussi
 
-[GetClipboardImage](../en/getclipboardimage.md), [GetClipboardString](../en/getclipboardstring.md), [SetClipboardImage](../en/setclipboardimage.md), [SetClipboardString](../en/setclipboardstring.md)
-ImageAutoCrop, ImageCentered, [ImageCopy](../en/imagecopy.md), ImageCrop, [ImageDraw](../en/imagedraw.md), ImageFlip, [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), ImageNew, ImagePixel, [ImageResize](../en/imageresize.md), ImageRotate, ImageSetPixel, ImageSmooth, ImageTransformed, [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[GetClipboardImage](./getclipboardimage.md), [GetClipboardString](./getclipboardstring.md), [SetClipboardImage](./setclipboardimage.md), [SetClipboardString](./setclipboardstring.md)\
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### History
+### Historique
 
 |         |                |
 |---------|----------------|
-| 2.0.0.8 | New to Version |
+| 2.0.0.8 | Nouveau dans la version |

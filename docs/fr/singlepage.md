@@ -871,7 +871,7 @@ Exécute en boucle la ou les *Instruction(s)* jusqu‘à ce que l’*ExpressionB
 
 ### Voir Aussi
 
-[For / Next](./fornext.md), [While / End While](./whileendwhile.md)
+[For / Next](./for.md), [While / End While](./while.md)
 
 ### Exemple
 
@@ -1040,7 +1040,7 @@ Après chaque **NEXT**, la *variable* est incrémentée de 1 (par défaut), ou d
 
 ### Voir Aussi
 
-[Do / Until](./dountil.md), [While / End While](./whileendwhile.md)
+[Do / Until](./do.md), [While / End While](./while.md)
 ## GetColor
 
 ### Format
@@ -2938,7 +2938,7 @@ Exécute les *instruction(s)* dans la boucle **while** tant que *expression_bool
 
 ### Voir Aussi
 
-[Do / Until](./dountil.md), [For / Next](./fornext.md)
+[Do / Until](./do.md), [For / Next](./for.md)
 
 ### Exemple
 

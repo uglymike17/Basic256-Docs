@@ -3,45 +3,45 @@ title: "Maximize"
 sidebar_label: "Maximize"
 ---
 
-## Maximize (Statement)
+## Maximize (Instruction)
 
 ### Format
 
-**maximize** ( [boolean_expression](../en/booleanexpressions.md) )\
-**maximize** [boolean_expression](../en/booleanexpressions.md)
+**maximize** ( [expression_booléenne](./booleanexpressions.md) )\
+**maximize** [expression_booléenne](./booleanexpressions.md)
 
 ### Description
 
-Maximizes or restores the main BASIC-256 window — the one that holds the Edit, Text Output and Graphics Output windows — from inside a program.
+Agrandit ou restaure, depuis un programme, la fenêtre principale de BASIC-256 — celle qui contient les fenêtres d’édition, de sortie texte et de sortie graphique.
 
-**maximize 1** does exactly what the window's own maximize button does, and **maximize 0** does what the restore button does, putting the window back to the size and position it had before it was maximized.
+**maximize 1** fait exactement ce que fait le bouton d’agrandissement de la fenêtre, et **maximize 0** ce que fait le bouton de restauration : la fenêtre reprend la taille et la position qu’elle avait avant d’être agrandie.
 
-The windows inside share the extra room the same way they do when you maximize by hand: the Edit window keeps at most two thirds of the width and the Graphics and Text Output windows share the rest.
+Les fenêtres intérieures se partagent l’espace supplémentaire comme lorsqu’on agrandit à la main : la fenêtre d’édition garde au plus les deux tiers de la largeur, et les fenêtres de sortie graphique et texte se partagent le reste.
 
-Because this is the ordinary window state and not a setting of its own, it is remembered with the rest of the window geometry when BASIC-256 closes, just as it is when you press those buttons yourself. A program that maximizes the window therefore leaves it maximized the next time BASIC-256 starts. Add a **maximize 0** at the end of the program if that is not what you want.
+Comme il s’agit de l’état ordinaire de la fenêtre et non d’un réglage à part, il est mémorisé avec le reste de la géométrie de la fenêtre à la fermeture de BASIC-256, exactement comme lorsque vous appuyez vous-même sur ces boutons. Un programme qui agrandit la fenêtre la laisse donc agrandie au prochain démarrage de BASIC-256. Ajoutez un **maximize 0** à la fin du programme si ce n’est pas ce que vous voulez.
 
-Unlike [EditVisible](../en/editvisible.md), [GraphVisible](../en/graphvisible.md) and [OutputVisible](../en/outputvisible.md), which show and hide the panes inside the main window, **maximize** changes the main window itself. The two can be combined — hide the panes you do not need, then maximize what is left.
+Contrairement à [EditVisible](./editvisible.md), [GraphVisible](./graphvisible.md) et [OutputVisible](./outputvisible.md), qui affichent et masquent les panneaux à l’intérieur de la fenêtre principale, **maximize** agit sur la fenêtre principale elle-même. Les deux peuvent se combiner — masquez les panneaux inutiles, puis agrandissez ce qui reste.
 
-Two cases where the statement does nothing:
+Deux cas où l’instruction ne fait rien :
 
-- A program started with the **-f** (**--full**) [command line option](../en/commandline.md) is resized to fill the available screen without ever being maximized, so **maximize 0** finds nothing to restore there. **maximize 1** still works.
-- A program started with **-s** (**--silent**) has no window on the screen at all, so neither value has anything to act on.
+- Un programme lancé avec l’[option de ligne de commande](./commandline.md) **-f** (**--full**) est redimensionné pour remplir l’écran disponible sans jamais être agrandi : **maximize 0** n’y trouve donc rien à restaurer. **maximize 1** fonctionne toujours.
+- Un programme lancé avec **-s** (**--silent**) n’a aucune fenêtre à l’écran : aucune des deux valeurs n’a donc d’effet.
 
-### Example
+### Exemple
 
-    print "filling the screen"
+    print "plein écran"
     editvisible 0
     maximize 1
     pause 2
 
-    print "and back the way it was found"
+    print "et retour à l’état initial"
     maximize 0
     editvisible 1
 
-### See Also
+### Voir Aussi
 
-[Command Line Options](../en/commandline.md), [EditVisible](../en/editvisible.md), [Graphsize](../en/graphsize.md), [GraphToolBarVisible](../en/graphtoolbarvisible.md), [GraphVisible](../en/graphvisible.md), [Include](../en/include.md), [MainToolbarVisible](../en/maintoolbarvisible.md), [Ostype](../en/ostype.md), [OutputToolBarVisible](../en/outputtoolbarvisible.md), [OutputVisible](../en/outputvisible.md), [RegexMinimal](../en/regexminimal.md), [System](../en/system.md), [Version](../en/version.md)
+[Command Line Options](./commandline.md), [EditVisible](./editvisible.md), [Graphsize](./graphsize.md), [GraphToolBarVisible](./graphtoolbarvisible.md), [GraphVisible](./graphvisible.md), [Include](./include.md), [MainToolbarVisible](./maintoolbarvisible.md), [Ostype](./ostype.md), [OutputToolBarVisible](./outputtoolbarvisible.md), [OutputVisible](./outputvisible.md), [RegexMinimal](./regexminimal.md), [System](./system.md), [Version](./version.md)
 
-### New To Version
+### Nouveau dans la version
 
 2.1.0.0

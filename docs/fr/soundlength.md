@@ -3,33 +3,33 @@ title: "SoundLength"
 sidebar_label: "SoundLength"
 ---
 
-## SoundLength (Function)
+## SoundLength (Fonction)
 
 ### Format
 
 **soundlength**\
-**soundlength** ( *player#* )
+**soundlength** ( *lecteur#* )
 
-returns [float_expression](../en/floatexpressions.md)
+retourne une [expression_décimale](./floatexpressions.md)
 
 ### Description
 
-Returns the length (duration) in seconds of a sound.
+Retourne la longueur (durée) d’un son, en secondes.
 
-- **soundlength** with no argument returns the length of the most recently played sound.
-- **soundlength(** *player#* **)** returns the length of a specific sound instance, where *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md).
+- **soundlength** sans argument retourne la longueur du dernier son joué.
+- **soundlength(** *lecteur#* **)** retourne la longueur d’une instance de son précise, *lecteur#* étant l’identifiant entier retourné par [SoundPlayer](./soundplayer.md).
 
-For some media the duration may not be available the instant playback begins; in that case the interpreter waits briefly (up to two seconds) for the media to report it.
+Pour certains médias, la durée n’est pas disponible dès le début de la lecture ; dans ce cas, l’interpréteur attend un court instant (jusqu’à deux secondes) que le média la fournisse.
 
-### Example
+### Exemple
 
     soundplay "song.mp3"
-    print "this song is " + soundlength + " seconds long"
+    print "ce morceau dure " + soundlength + " secondes"
 
-### See Also
+### Voir Aussi
 
-[Sound](../en/sound.md), [SoundLoad](../en/soundload.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundWait](../en/soundwait.md)
+[Sound](./sound.md), [SoundLoad](./soundload.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundWait](./soundwait.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 et versions ultérieures. Documenté par le [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256).

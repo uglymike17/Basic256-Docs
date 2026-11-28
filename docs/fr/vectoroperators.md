@@ -1,168 +1,168 @@
 ---
-title: "Vector Operators"
-sidebar_label: "Vector Operators"
+title: "Opérateurs vectoriels"
+sidebar_label: "Opérateurs vectoriels"
 ---
 
 ## Dot, Cross, Norm, Unit
 
 ### Format
 
-[vectorA](../en/arrays.md) **dot** [vectorB](../en/arrays.md)\
-[vectorA](../en/arrays.md) **cross** [vectorB](../en/arrays.md)\
-**norm** ( [vector](../en/arrays.md) )\
-**unit** ( [vector](../en/arrays.md) )
+[vecteurA](./arrays.md) **dot** [vecteurB](./arrays.md)\
+[vecteurA](./arrays.md) **cross** [vecteurB](./arrays.md)\
+**norm** ( [vecteur](./arrays.md) )\
+**unit** ( [vecteur](./arrays.md) )
 
 ### Description
 
-The vector operators do the arithmetic of vectors on ordinary BASIC-256 [arrays](../en/arrays.md). They are not a new kind of variable — a vector is just an array holding the numbers of the vector, made with [Dim](../en/dim.md) or written out as an [array literal](../en/arrays.md).
+Les opérateurs vectoriels effectuent le calcul vectoriel sur des [tableaux](./arrays.md) BASIC-256 ordinaires. Ce n’est pas un nouveau type de variable — un vecteur est simplement un tableau contenant les composantes du vecteur, créé avec [Dim](./dim.md) ou écrit sous forme de [tableau littéral](./arrays.md).
 
-    Velocity = {3, 4}          # a two dimensional vector
-    Facing = {0, 0, 1}         # a three dimensional one
+    Velocity = {3, 4}          # un vecteur à deux dimensions
+    Facing = {0, 0, 1}         # un vecteur à trois dimensions
 
-An array is read as a plain list of its elements, in the order they are stored, so a row, a column, and whatever [Mat Trn](../en/mat.md) hands back all work as vectors. Only the **number** of elements has to agree between the two sides — not the shape.
+Un tableau est lu comme une simple liste de ses éléments, dans l’ordre où ils sont stockés : une ligne, une colonne et ce que retourne [Mat Trn](./mat.md) servent donc tous de vecteurs. Seul le **nombre** d’éléments doit concorder entre les deux côtés — pas la forme.
 
-| Operator | Gives | Description |
+| Opérateur | Donne | Description |
 |----|----|----|
-| a **dot** b | a number | The dot product. How much the two vectors point the same way. |
-| a **cross** b | a vector, or a number | The cross product. A vector when both sides have three elements; the single turning number when both have two. |
-| **norm**(v) | a number | The length of the vector. |
-| **unit**(v) | a vector | The same vector scaled to length one. |
+| a **dot** b | un nombre | Le produit scalaire. Dans quelle mesure les deux vecteurs pointent dans la même direction. |
+| a **cross** b | un vecteur, ou un nombre | Le produit vectoriel. Un vecteur quand les deux côtés ont trois éléments ; le nombre de rotation quand les deux en ont deux. |
+| **norm**(v) | un nombre | La longueur du vecteur. |
+| **unit**(v) | un vecteur | Le même vecteur ramené à une longueur de un. |
 
-Whole numbers stay whole numbers. The dot product of two vectors of integers is an integer, exactly as **a \* b** is for two single values, and a fraction anywhere makes the answer a fraction. **norm** and **unit** are the exception — a square root is not a whole number except by accident, so their answers are always decimal numbers.
+Les entiers restent des entiers. Le produit scalaire de deux vecteurs d’entiers est un entier, exactement comme **a \* b** pour deux valeurs simples, et une fraction n’importe où rend le résultat décimal. **norm** et **unit** font exception — une racine carrée n’est un entier que par hasard, leurs résultats sont donc toujours des nombres décimaux.
 
 #### Dot
 
-**a dot b** multiplies the two vectors element by element and adds up the results.
+**a dot b** multiplie les deux vecteurs élément par élément et additionne les résultats.
 
     print {1,2,3} dot {4,5,6}
 
-prints
+affiche
 
     32
 
-because 1×4 + 2×5 + 3×6 is 32.
+car 1×4 + 2×5 + 3×6 vaut 32.
 
-The dot product is the same whichever way round it is written, and it is zero exactly when the two vectors are at right angles to each other. It is also **norm**(a) × **norm**(b) × the cosine of the angle between them, which is the usual way to get that angle:
+Le produit scalaire est le même quel que soit l’ordre des deux vecteurs, et il est nul exactement quand les deux vecteurs sont perpendiculaires. C’est aussi **norm**(a) × **norm**(b) × le cosinus de l’angle qui les sépare, ce qui est la façon habituelle d’obtenir cet angle :
 
     cosine = (a dot b) / (norm(a) * norm(b))
     print degrees(acos(cosine))
 
-Both vectors must have the same number of elements. Any number of elements will do — two, three, or a hundred.
+Les deux vecteurs doivent avoir le même nombre d’éléments. N’importe quel nombre d’éléments convient — deux, trois ou cent.
 
 #### Cross
 
-**a cross b** in three dimensions gives the vector at right angles to both of them:
+**a cross b** en trois dimensions donne le vecteur perpendiculaire aux deux :
 
     c = {1,2,3} cross {4,5,6}
     print c[0,0]; ","; c[0,1]; ","; c[0,2]
 
-prints
+affiche
 
     -3,6,-3
 
-The answer takes the shape of the left hand vector, so a row crossed with anything gives a row and a column gives a column.
+Le résultat prend la forme du vecteur de gauche : une ligne multipliée par n’importe quoi donne une ligne, et une colonne donne une colonne.
 
-**a cross b** in two dimensions gives a single number instead of a vector — the number that would be the third element of the three dimensional answer:
+**a cross b** en deux dimensions donne un seul nombre au lieu d’un vecteur — le nombre qui serait le troisième élément du résultat en trois dimensions :
 
     print {3,4} cross {5,6}
 
-prints
+affiche
 
     -2
 
-The sign of that number says which way round the two vectors turn, which is how a two dimensional program finds a torque, a winding order, or which side of a line a point falls on. It is zero when the two vectors are parallel.
+Le signe de ce nombre indique dans quel sens tournent les deux vecteurs, ce qui permet à un programme en deux dimensions de calculer un couple, un sens de parcours, ou de quel côté d’une droite se trouve un point. Il est nul quand les deux vecteurs sont parallèles.
 
-A cross product of anything but two or three elements is an error.
+Un produit vectoriel sur autre chose que deux ou trois éléments est une erreur.
 
 #### Norm
 
-**norm**(v) is the length of the vector — the square root of the sum of the squares of its elements, which is the same as the square root of **v dot v**.
+**norm**(v) est la longueur du vecteur — la racine carrée de la somme des carrés de ses éléments, ce qui revient à la racine carrée de **v dot v**.
 
     print norm({3,4})
 
-prints
+affiche
 
     5.0
 
-It works for any number of elements, and the answer is always a decimal number.
+Elle fonctionne pour n’importe quel nombre d’éléments, et le résultat est toujours un nombre décimal.
 
 #### Unit
 
-**unit**(v) is the same vector scaled to length one, in the shape it came in. It is a direction with the distance taken out of it, which is what a program wants whenever something should move at a set speed however far away its target is.
+**unit**(v) est le même vecteur ramené à une longueur de un, sous la forme qu’il avait. C’est une direction dont on a retiré la distance, ce dont un programme a besoin chaque fois qu’un objet doit se déplacer à une vitesse fixe, quelle que soit la distance de sa cible.
 
     u = unit({3,4})
     print u[0,0]; ","; u[0,1]
 
-prints
+affiche
 
     0.6,0.8
 
-Every element of the answer is a decimal number. **unit** of a vector with no length — one whose elements are all zero — is an error, because there is no direction to give back.
+Chaque élément du résultat est un nombre décimal. **unit** d’un vecteur de longueur nulle — dont tous les éléments sont nuls — est une erreur, car il n’y a aucune direction à retourner.
 
-#### Order of Operations
+#### Ordre des opérations
 
-**cross** binds more tightly than **dot**, and both bind more tightly than a comparison, so the two triple products read the way they are written on paper and a dot product may be compared without brackets:
+**cross** est prioritaire sur **dot**, et tous deux sont prioritaires sur les comparaisons : les deux produits mixtes se lisent donc comme ils s’écrivent sur le papier, et un produit scalaire peut être comparé sans parenthèses :
 
-    a dot b cross c        is    a dot (b cross c)
-    a cross b dot c        is    (a cross b) dot c
-    if a dot b = 0 then    is    if (a dot b) = 0 then
+    a dot b cross c        équivaut à    a dot (b cross c)
+    a cross b dot c        équivaut à    (a cross b) dot c
+    if a dot b = 0 then    équivaut à    if (a dot b) = 0 then
 
-See [Order of Operations](../en/orderofoperators.md) for where they sit among the rest.
+Voir [Ordre des opérations](./orderofoperators.md) pour leur place parmi les autres.
 
-### Example
+### Exemple
 
-    # the angle between two vectors, and the direction at right angles to both
+    # l’angle entre deux vecteurs, et la direction perpendiculaire aux deux
 
     a = {1, 0, 0}
     b = {0, 1, 0}
 
     print "a dot b       = "; a dot b
-    print "angle         = "; degrees(acos((a dot b) / (norm(a) * norm(b)))); " degrees"
+    print "angle         = "; degrees(acos((a dot b) / (norm(a) * norm(b)))); " degrés"
 
     c = a cross b
     print "a cross b     = "; c[0,0]; ","; c[0,1]; ","; c[0,2]
-    print "at right angles to a  "; (c dot a) = 0
-    print "at right angles to b  "; (c dot b) = 0
+    print "perpendiculaire à a  "; (c dot a) = 0
+    print "perpendiculaire à b  "; (c dot b) = 0
 
-    print "length of {3,4,12} = "; norm({3,4,12})
+    print "longueur de {3,4,12} = "; norm({3,4,12})
 
     u = unit({3, 4})
-    print "unit of {3,4} = "; u[0,0]; ","; u[0,1]
-    print "and its length = "; norm(u)
+    print "unit de {3,4} = "; u[0,0]; ","; u[0,1]
+    print "et sa longueur = "; norm(u)
 
-will print
+affichera
 
     a dot b       = 0
-    angle         = 90 degrees
+    angle         = 90 degrés
     a cross b     = 0,0,1
-    at right angles to a  1
-    at right angles to b  1
-    length of {3,4,12} = 13.0
-    unit of {3,4} = 0.6,0.8
-    and its length = 1.0
+    perpendiculaire à a  1
+    perpendiculaire à b  1
+    longueur de {3,4,12} = 13.0
+    unit de {3,4} = 0.6,0.8
+    et sa longueur = 1.0
 
-### Errors
+### Erreurs
 
-All of these may be caught with [Try](../en/try.md) or [OnError](../en/onerror.md).
+Toutes ces erreurs peuvent être interceptées avec [Try](./try.md) ou [OnError](./onerror.md).
 
-| Error | Cause |
+| Erreur | Cause |
 |----|----|
-| 136 | An operand is not an array. |
-| 137 | **dot** or **cross** was given two vectors with different numbers of elements. |
-| 138 | **cross** was given vectors of anything but two or three elements. |
-| 139 | An element of the vector has never been given a value. |
-| 140 | **unit** was given a vector of length zero. |
+| 136 | Un opérande n’est pas un tableau. |
+| 137 | **dot** ou **cross** a reçu deux vecteurs dont le nombre d’éléments diffère. |
+| 138 | **cross** a reçu des vecteurs d’un nombre d’éléments autre que deux ou trois. |
+| 139 | Un élément du vecteur n’a jamais reçu de valeur. |
+| 140 | **unit** a reçu un vecteur de longueur nulle. |
 
-### A Longer Example
+### Un exemple plus long
 
-The program **Examples/Physics/VectorProducts.kbs**, included with BASIC-256, takes each of the four operators in turn: the angle between two arrows with **dot**, which side of a line a point falls on with the two dimensional **cross**, a ball that chases the mouse at a steady speed with **unit**, and a turning triangle lit by the direction it faces — which is **unit** of the **cross** product of two of its edges, shaded by its **dot** product with the light.
+Le programme **Examples/Physics/VectorProducts.kbs**, fourni avec BASIC-256, présente tour à tour les quatre opérateurs : l’angle entre deux flèches avec **dot**, de quel côté d’une droite se trouve un point avec le **cross** à deux dimensions, une balle qui poursuit la souris à vitesse constante avec **unit**, et un triangle en rotation éclairé selon la direction vers laquelle il est tourné — c’est-à-dire le **unit** du produit **cross** de deux de ses côtés, ombré selon son produit **dot** avec la lumière.
 
-### See Also
+### Voir Aussi
 
-[Array Lengths](../en/arraylength.md), [Arrays](../en/arrays.md), [Dim](../en/dim.md), [Mat](../en/mat.md), [OnError](../en/onerror.md), [Operators](../en/operators.md), [Order Of Operations](../en/orderofoperators.md), [Sqr](../en/sqr.md), [Try](../en/try.md)
+[Array Lengths](./arraylength.md), [Arrays](./arrays.md), [Dim](./dim.md), [Mat](./mat.md), [OnError](./onerror.md), [Operators](./operators.md), [Order Of Operations](./orderofoperators.md), [Sqr](./sqr.md), [Try](./try.md)
 
-### History
+### Historique
 
 |         |                |
 |---------|----------------|
-| 2.2     | New To Version |
+| 2.2     | Nouveau dans la version |

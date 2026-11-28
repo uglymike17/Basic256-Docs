@@ -3,63 +3,63 @@ title: "TextChar"
 sidebar_label: "TextChar"
 ---
 
-## TextChar (Function)
+## TextChar (Fonction)
 
 ### Format
 
-**textchar** ( [column](../en/integerexpressions.md), [row](../en/integerexpressions.md) )
+**textchar** ( [colonne](./integerexpressions.md), [ligne](./integerexpressions.md) )
 
 ### Description
 
-Returns the single character standing at a square of the character screen, as a string. Columns and rows are counted from zero, the same way round as [Locate](../en/locate.md).
+Retourne, sous forme de chaîne, le caractère unique qui se trouve dans une case de l’écran de caractères. Les colonnes et les lignes sont comptées à partir de zéro, dans le même ordre que pour [Locate](./locate.md).
 
-This is how a program reads back what is already drawn -- useful for a game that needs to know what is in the square it is about to move into, and the same idea as `SCREEN$` on the ZX Spectrum or reading the screen memory on a Commodore 64. A square nothing has been printed to holds a space.
+C’est ainsi qu’un programme relit ce qui est déjà affiché — utile pour un jeu qui doit savoir ce qui se trouve dans la case où il va se déplacer ; c’est la même idée que `SCREEN$` sur le ZX Spectrum ou la lecture de la mémoire écran sur un Commodore 64. Une case dans laquelle rien n’a été écrit contient un espace.
 
-An **empty string** is returned when there is nothing to read:
+Une **chaîne vide** est retournée quand il n’y a rien à lire :
 
-- when the column or row is off the edge of the screen;
-- when the window is not a fixed screen, that is when [TextScreen](../en/textscreen.md) has not been used, because the ordinary scrolling window has no squares to read;
-- when the program is being run with `--silent`, which has no window at all.
+- quand la colonne ou la ligne est hors de l’écran ;
+- quand la fenêtre n’est pas un écran fixe, c’est-à-dire quand [TextScreen](./textscreen.md) n’a pas été utilisée, car la fenêtre ordinaire à défilement n’a pas de cases à lire ;
+- quand le programme est exécuté avec `--silent`, qui n’a pas de fenêtre du tout.
 
-**textchar** reads the screen as it is *now*. After the screen has scrolled it reports what has moved into the square, not what was printed there to begin with.
+**textchar** lit l’écran tel qu’il est *maintenant*. Après un défilement, elle indique ce qui est arrivé dans la case, et non ce qui y avait été écrit au départ.
 
-### Example
+### Exemple
 
     textscreen 20, 8
     textcolor rgb(255,220,0)
 
     locate 4, 2
-    print "HELLO";
+    print "SALUT";
 
     print
     textcolor rgb(0,255,128)
     locate 0, 4
-    print "the square at 4,2 holds [" + textchar(4,2) + "]"
-    print "the square at 8,2 holds [" + textchar(8,2) + "]"
-    print "a square that was never printed to holds [" + textchar(0,7) + "]"
-    print "off the screen gives [" + textchar(99,99) + "]"
+    print "la case 4,2 contient [" + textchar(4,2) + "]"
+    print "la case 8,2 contient [" + textchar(8,2) + "]"
+    print "une case jamais écrite contient [" + textchar(0,7) + "]"
+    print "hors de l’écran on obtient [" + textchar(99,99) + "]"
 
-will print
+affichera
 
-    the square at 4,2 holds [H]
-    the square at 8,2 holds [O]
-    a square that was never printed to holds [ ]
-    off the screen gives []
+    la case 4,2 contient [S]
+    la case 8,2 contient [T]
+    une case jamais écrite contient [ ]
+    hors de l’écran on obtient []
 
-Reading a whole row back is a loop over the columns:
+Pour relire une ligne entière, on parcourt les colonnes dans une boucle :
 
     row$ = ""
     for c = 0 to 19
        row$ = row$ + textchar(c, 2)
     next c
-    print "row 2 reads: " + row$
+    print "la ligne 2 contient : " + row$
 
-### See Also
+### Voir Aussi
 
-[Chr](../en/chr.md), [Locate](../en/locate.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextFont](../en/textfont.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Chr](./chr.md), [Locate](./locate.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextFont](./textfont.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### Historique
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Nouveau dans la version |

@@ -3,30 +3,30 @@ title: "Noise"
 sidebar_label: "Noise"
 ---
 
-## Noise (Function)
+## Noise (Fonction)
 
 ### Format
 
-**noise** ( [x](../en/numericexpressions.md) )\
-**noise** ( [x](../en/numericexpressions.md) , [y](../en/numericexpressions.md) )
+**noise** ( [x](./numericexpressions.md) )\
+**noise** ( [x](./numericexpressions.md) , [y](./numericexpressions.md) )
 
 ### Description
 
-Returns a smooth, repeatable value between -1 and 1 taken from an OpenSimplex noise field. Give it one number for a value taken along a line, or two for a value taken from a plane.
+Retourne une valeur lisse et reproductible comprise entre -1 et 1, tirée d’un champ de bruit OpenSimplex. Donnez-lui un nombre pour une valeur prise le long d’une ligne, ou deux pour une valeur prise sur un plan.
 
-Noise is not [rand](../en/rand.md). Rand hands you an unrelated value every time you call it, and never the same one twice in a row by design. Noise is a landscape that is already there: the same coordinate always gives the same value, and nearby coordinates give nearby values. That is what makes it useful for terrain, clouds, textures, wandering paths and anything else that should look natural rather than jumbled.
+Noise n’est pas [rand](./rand.md). Rand donne une valeur sans rapport avec la précédente à chaque appel, et par principe jamais deux fois la même à la suite. Noise est un paysage qui existe déjà : la même coordonnée donne toujours la même valeur, et des coordonnées voisines donnent des valeurs voisines. C’est ce qui le rend utile pour les reliefs, les nuages, les textures, les chemins sinueux et tout ce qui doit paraître naturel plutôt que désordonné.
 
-The step you take between coordinates decides how quickly the value changes. Small steps such as 0.01 wander slowly and give broad, rolling shapes; large steps such as 5 land far apart in the field and give values with no visible relation to each other.
+Le pas entre deux coordonnées détermine la vitesse à laquelle la valeur change. De petits pas comme 0.01 varient lentement et donnent des formes larges et ondulantes ; de grands pas comme 5 tombent loin les uns des autres dans le champ et donnent des valeurs sans lien visible entre elles.
 
-The field is fixed by [seed](../en/seed.md). Seeding with the same number gives you the same landscape every run, which is what you want while you are still working on a program. Without a seed you get a different landscape each run, exactly as [rand](../en/rand.md) does.
+Le champ est fixé par [seed](./seed.md). Avec la même graine, vous obtenez le même paysage à chaque exécution, ce qui est utile tant que vous travaillez encore sur un programme. Sans graine, le paysage change à chaque exécution, exactement comme avec [rand](./rand.md).
 
-The value approaches -1 and 1 without ever quite reaching them, so a short sample will not span the whole range. If you need a value from 0 to 1 use `(noise(x)+1)/2`.
+La valeur s’approche de -1 et de 1 sans jamais tout à fait les atteindre : un court échantillon ne couvrira donc pas tout l’intervalle. Pour une valeur de 0 à 1, utilisez `(noise(x)+1)/2`.
 
-The one dimensional form is not the two dimensional field read along y=0. OpenSimplex has no one dimensional form of its own, so **noise(x)** walks a line through the plane that is deliberately turned off the grid — reading straight along an axis would cross the field at a repeating angle and the regularity would show.
+La forme à une dimension n’est pas le champ à deux dimensions lu le long de y=0. OpenSimplex n’a pas de forme à une dimension propre : **noise(x)** parcourt donc une ligne du plan volontairement inclinée par rapport à la grille — lire en suivant exactement un axe traverserait le champ selon un angle répétitif, et la régularité se verrait.
 
-### Example
+### Exemple
 
-    # a rolling landscape drawn across the graphics window
+    # un paysage ondulant dessiné sur toute la fenêtre graphique
     seed 42
     graphsize 300, 300
     clg
@@ -37,26 +37,26 @@ The one dimensional form is not the two dimensional field read along y=0. OpenSi
     next x
     refresh
 
-### Example Two
+### Exemple deux
 
-    # the same coordinate always gives the same value
+    # la même coordonnée donne toujours la même valeur
     seed 42
     print noise(3.75)
     print noise(3.75)
     print noise(3.75, 0)
 
-will print
+affichera
 
     0.06553833932
     0.06553833932
     -0.84611207247
 
-### Example Three - More Detail With Octaves
+### Exemple trois - plus de détails avec les octaves
 
-**noise** gives you one octave: one smooth layer with a single level of detail. Real landscapes have detail at several scales at once — broad hills, smaller mounds on them, and roughness on those. You get that by adding several layers of noise together, each one twice as fine and half as strong as the one before. This is called fractal Brownian motion, and it is a short loop rather than anything built into the language:
+**noise** donne une seule octave : une couche lisse avec un seul niveau de détail. Les vrais paysages ont des détails à plusieurs échelles à la fois — de larges collines, de plus petites bosses dessus, et des aspérités sur celles-ci. On obtient cela en additionnant plusieurs couches de bruit, chacune deux fois plus fine et deux fois moins forte que la précédente. C’est ce qu’on appelle un mouvement brownien fractionnaire, et c’est une courte boucle plutôt qu’une fonction intégrée au langage :
 
     function fbm(x, octaves)
-       # add layers of noise, each half as strong and twice as detailed
+       # additionne des couches de bruit, chacune deux fois moins forte et deux fois plus détaillée
        total = 0
        amplitude = 1
        frequency = 1
@@ -67,7 +67,7 @@ will print
           amplitude = amplitude * 0.5
           frequency = frequency * 2
        next octave
-       # dividing by the total strength keeps the result between -1 and 1
+       # diviser par l’intensité totale garde le résultat entre -1 et 1
        return total / maxvalue
     end function
 
@@ -81,16 +81,16 @@ will print
     next x
     refresh
 
-Two numbers control what you get. **octaves** is how many layers to add — four or five is usually plenty, and each further layer adds less than the one before. The 0.5 is the *persistence*, how much strength each layer keeps of the one before it: lower than 0.5 gives smooth, rounded shapes, higher gives rough, jagged ones.
+Deux nombres déterminent le résultat. **octaves** est le nombre de couches à additionner — quatre ou cinq suffisent en général, et chaque couche supplémentaire apporte moins que la précédente. Le 0.5 est la *persistance*, la part d’intensité que chaque couche garde de la précédente : en dessous de 0.5 on obtient des formes lisses et arrondies, au-dessus des formes rugueuses et déchiquetées.
 
-The same loop works for the two dimensional form — use `noise(x * frequency, y * frequency)` and pass both coordinates through.
+La même boucle fonctionne avec la forme à deux dimensions — utilisez `noise(x * frequency, y * frequency)` et transmettez les deux coordonnées.
 
-### See Also
+### Voir Aussi
 
-[Rand](../en/rand.md), [Seed](../en/seed.md)
+[Rand](./rand.md), [Seed](./seed.md)
 
-### History
+### Historique
 
-|         |                |
-|---------|----------------|
-| 2.1.2   | New To Version |
+|       |                |
+|-------|----------------|
+| 2.1.2 | Nouveau dans la version |

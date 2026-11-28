@@ -3,30 +3,30 @@ title: "ImagePixel"
 sidebar_label: "ImagePixel"
 ---
 
-## ImagePixel (Function)
+## ImagePixel (Fonction)
 
 ### Format
 
-**imagepixel** ( [image](../en/stringexpressions.md), [x](../en/integerexpressions.md), [y](../en/integerexpressions.md) )
+**imagepixel** ( [image](./stringexpressions.md), [x](./integerexpressions.md), [y](./integerexpressions.md) )
 
-returns [integer_expression](../en/integerexpressions.md)
+retourne une [expression_entière](./integerexpressions.md)
 
 ### Description
 
-Returns the color of the pixel at (*x*, *y*) in an image held in memory, as an integer that includes the alpha (transparency) channel. *image* is the identifier returned by [ImageNew](../en/imagenew.md), [ImageLoad](../en/imageload.md), or [ImageCopy](../en/imagecopy.md).
+Retourne la couleur du pixel situé en (*x*, *y*) dans une image en mémoire, sous forme d’un entier qui comprend le canal alpha (transparence). *image* est l’identifiant retourné par [ImageNew](./imagenew.md), [ImageLoad](./imageload.md) ou [ImageCopy](./imagecopy.md).
 
-Set a pixel with [ImageSetPixel](../en/imagesetpixel.md).
+Pour modifier un pixel, utilisez [ImageSetPixel](./imagesetpixel.md).
 
-### Example
+### Exemple
 
     a = imageload("photo.png")
     c = imagepixel(a, 0, 0)
-    print "top-left pixel color value: " + c
+    print "valeur de la couleur du pixel en haut à gauche : " + c
 
-### See Also
+### Voir Aussi
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 et versions ultérieures. Documenté par le [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256).

@@ -3,30 +3,30 @@ title: "ImageRotate"
 sidebar_label: "ImageRotate"
 ---
 
-## ImageRotate (Statement)
+## ImageRotate (Instruction)
 
 ### Format
 
-**imagerotate** [image](../en/stringexpressions.md), [radians](../en/floatexpressions.md)
+**imagerotate** [image](./stringexpressions.md), [radians](./floatexpressions.md)
 
 ### Description
 
-Rotates an image held in memory by *radians* (see [Radians](../en/radians.md) to convert from degrees), in place. *image* is the identifier returned by [ImageNew](../en/imagenew.md), [ImageLoad](../en/imageload.md), or [ImageCopy](../en/imagecopy.md).
+Fait pivoter une image en mémoire de *radians* (voir [Radians](./radians.md) pour convertir des degrés) ; l’image elle-même est modifiée. *image* est l’identifiant retourné par [ImageNew](./imagenew.md), [ImageLoad](./imageload.md) ou [ImageCopy](./imagecopy.md).
 
-The image is enlarged as needed so the rotated picture fits; the newly exposed corners are transparent. Whether the rotation is smoothed or hard-edged is controlled by [ImageSmooth](../en/imagesmooth.md).
+L’image est agrandie autant que nécessaire pour que l’image pivotée y tienne ; les coins ainsi ajoutés sont transparents. Le choix entre une rotation lissée ou à bords nets dépend de [ImageSmooth](./imagesmooth.md).
 
-To draw a rotated copy without altering the stored image, use [ImageCentered](../en/imagecentered.md) or [ImageTransformed](../en/imagetransformed.md).
+Pour dessiner une copie pivotée sans modifier l’image en mémoire, utilisez [ImageCentered](./imagecentered.md) ou [ImageTransformed](./imagetransformed.md).
 
-### Example
+### Exemple
 
     a = imageload("sprite.png")
     imagerotate a, radians(45)
     imagedraw a, 100, 100
 
-### See Also
+### Voir Aussi
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 et versions ultérieures. Documenté par le [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256).

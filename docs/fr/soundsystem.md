@@ -3,7 +3,7 @@ title: "SoundSystem"
 sidebar_label: "SoundSystem"
 ---
 
-## SoundSystem (Statement)
+## SoundSystem (Instruction)
 
 ### Format
 
@@ -11,30 +11,30 @@ sidebar_label: "SoundSystem"
 
 ### Description
 
-Sends a command that affects **all** sounds and players at once. *code* is an integer:
+Envoie une commande qui agit sur **tous** les sons et lecteurs à la fois. *code* est un entier :
 
 | Code | Action |
 |------|-------------------------------------------------------------|
-| 0 | Stop all playing sounds |
-| 1 | Play / resume all sounds paused with code 2 |
-| 2 | Pause all playing sounds |
-| 3 | Stop and delete all sounds and players |
-| 4 | Play / resume all paused sounds |
+| 0 | Arrête tous les sons en cours de lecture |
+| 1 | Joue / relance tous les sons mis en pause avec le code 2 |
+| 2 | Met en pause tous les sons en cours de lecture |
+| 3 | Arrête et supprime tous les sons et lecteurs |
+| 4 | Joue / relance tous les sons en pause |
 
-Code 3 is the most thorough — it releases every sound instance and player, freeing their memory.
+Le code 3 est le plus complet — il libère toutes les instances de son et tous les lecteurs, ainsi que leur mémoire.
 
-### Example
+### Exemple
 
-    soundsystem 2      # pause everything
+    soundsystem 2      # met tout en pause
     pause 1.0
-    soundsystem 1      # resume everything
-    # ... on shutdown ...
-    soundsystem 3      # stop and free all sounds
+    soundsystem 1      # relance tout
+    # ... à la fermeture ...
+    soundsystem 3      # arrête et libère tous les sons
 
-### See Also
+### Voir Aussi
 
-[Sound](../en/sound.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPlayerOff](../en/soundplayeroff.md), [SoundStop](../en/soundstop.md)
+[Sound](./sound.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPlayerOff](./soundplayeroff.md), [SoundStop](./soundstop.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 et versions ultérieures. Documenté par le [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256).

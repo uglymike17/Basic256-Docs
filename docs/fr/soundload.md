@@ -3,41 +3,41 @@ title: "SoundLoad"
 sidebar_label: "SoundLoad"
 ---
 
-## SoundLoad (Function)
+## SoundLoad (Fonction)
 
 ### Format
 
-**soundload** ( *filename* )\
+**soundload** ( *nom_fichier* )\
 **soundload** ( *url* )\
-**soundload** ( *frequency*, *duration* )\
-**soundload** ( [array\[](../en/arrays.md)\] )
+**soundload** ( *fréquence*, *durée* )\
+**soundload** ( [tableau\[](./arrays.md)\] )
 
-returns [string_expression](../en/stringexpressions.md)
+retourne une [expression_chaîne](./stringexpressions.md)
 
 ### Description
 
-Creates a reusable sound resource ahead of time, without playing it. The file is read fully into memory (or the URL is downloaded) **once**, the bytes are stored under a handle, and that handle is returned as a string. Nothing is played and no player instance is created.
+Crée à l’avance une ressource sonore réutilisable, sans la jouer. Le fichier est lu entièrement en mémoire (ou l’URL est téléchargée) **une seule fois**, les données sont stockées sous un identifiant, et cet identifiant est retourné sous forme de chaîne. Rien n’est joué et aucune instance de lecteur n’est créée.
 
-The returned resource string can be passed to [Sound](../en/sound.md), [SoundPlay](../en/soundplay.md), or [SoundPlayer](../en/soundplayer.md) so the same sound does not have to be re-read or re-fetched each time. This is the right tool for a sound effect fired repeatedly in a game loop, or for a URL you don't want to download again. The cost is that the bytes stay resident in memory.
+La chaîne de ressource retournée peut être passée à [Sound](./sound.md), [SoundPlay](./soundplay.md) ou [SoundPlayer](./soundplayer.md), ce qui évite de relire ou de retélécharger le même son à chaque fois. C’est l’outil idéal pour un effet sonore déclenché sans cesse dans la boucle d’un jeu, ou pour une URL qu’on ne veut pas télécharger de nouveau. En contrepartie, les données restent en mémoire.
 
-- **soundload(** *filename* **)** — loads from a local file path.
-- **soundload(** *url* **)** — loads from an http, https, or ftp URL.
-- **soundload(** *frequency*, *duration* **)** — generates a tone resource (frequency in Hz, duration in milliseconds). An array of frequency/duration pairs is likewise accepted.
+- **soundload(** *nom_fichier* **)** — charge depuis un chemin de fichier local.
+- **soundload(** *url* **)** — charge depuis une URL http, https ou ftp.
+- **soundload(** *fréquence*, *durée* **)** — génère une ressource contenant un son (fréquence en Hz, durée en millisecondes). Un tableau de paires fréquence/durée est également accepté.
 
-If the file cannot be found or fetched, an empty string is returned and ERROR_SOUNDFILE is thrown.
+Si le fichier est introuvable ou ne peut pas être téléchargé, une chaîne vide est retournée et l’erreur ERROR_SOUNDFILE est déclenchée.
 
-### Example
+### Exemple
 
     boing$ = soundload("bounce.mp3")
     for n = 1 to 3
-        soundplay boing$    # plays straight from RAM each time
+        soundplay boing$    # joué directement depuis la mémoire à chaque fois
         pause 1.0
     next n
 
-### See Also
+### Voir Aussi
 
-[Sound](../en/sound.md), [SoundLength](../en/soundlength.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundVolume](../en/soundvolume.md), [SoundWait](../en/soundwait.md)
+[Sound](./sound.md), [SoundLength](./soundlength.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundVolume](./soundvolume.md), [SoundWait](./soundwait.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 et versions ultérieures. Documenté par le [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256).

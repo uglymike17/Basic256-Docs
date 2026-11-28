@@ -33,7 +33,7 @@ En temps normal, chaque instruction se trouve sur sa propre ligne. Vous pouvez c
 
     ? "x est " ; x        # équivalent à : print "x est " ; x
 
-Faites attention lorsque vous mélangez un [if](./ifthen.md) sur une seule ligne dans une ligne composée. La forme sur une ligne `if condition then instruction` traite le reste de la ligne comme la partie *then*, de sorte que les instructions que vous souhaitiez exécuter de manière inconditionnelle après un `:` peuvent se retrouver englobées dans le `if`. En cas de doute, utilisez la forme en bloc sur ses propres lignes :
+Faites attention lorsque vous mélangez un [if](./if.md) sur une seule ligne dans une ligne composée. La forme sur une ligne `if condition then instruction` traite le reste de la ligne comme la partie *then*, de sorte que les instructions que vous souhaitiez exécuter de manière inconditionnelle après un `:` peuvent se retrouver englobées dans le `if`. En cas de doute, utilisez la forme en bloc sur ses propres lignes :
 
     if score > 100 then
         print "vous avez gagné"
@@ -126,7 +126,7 @@ continue sans appliquer la couleur voulue.
 
 Pour les lecteurs venant d'un autre BASIC, voici les autres points qui méritent d'être connus :
 
-- **Pas de numéros de ligne.** Le contrôle du flux utilise des étiquettes avec [goto](./goto.md)/[gosub](./gosub.md), et des instructions structurées comme [for](./fornext.md) et [if](./ifthen.md).
+- **Pas de numéros de ligne.** Le contrôle du flux utilise des étiquettes avec [goto](./goto.md)/[gosub](./gosub.md), et des instructions structurées comme [for](./for.md) et [if](./if.md).
 - **Les variables de type chaîne se terminent par `$`** (`name$`), et les noms de variables sont **sensibles à la casse**.
 - **Les littéraux de chaîne** peuvent être écrits avec des guillemets doubles *ou* simples : `"text"` et `'text'` sont identiques.
 - **Les littéraux entiers** peuvent être écrits en binaire (`0b1110`), en octal (`0o177`) ou en hexadécimal (`0xff`) ainsi qu'en décimal.
@@ -134,4 +134,4 @@ Pour les lecteurs venant d'un autre BASIC, voici les autres points qui méritent
 
 ## Voir aussi
 
-[Rem](./rem.md), [Print](./print.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./ifthen.md), [For / Next](./fornext.md), [For Each / Next](../en/foreach.md), [Map](../en/map.md), [Dim](./dim.md), [Color](./color.md), [Rgb](./rgb.md), [Variables](./variables.md)
+[Rem](./rem.md), [Print](./print.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [For / Next](./for.md), [For Each / Next](../en/foreach.md), [Map](../en/map.md), [Dim](./dim.md), [Color](./color.md), [Rgb](./rgb.md), [Variables](./variables.md)

@@ -3,56 +3,56 @@ title: "TextColor"
 sidebar_label: "TextColor"
 ---
 
-## TextColor (Statement)
+## TextColor (Instruction)
 
 ### Format
 
-**textcolor** color\
-**textcolor** ( color )\
-**textcolor** text_color, background_color\
-**textcolor** ( text_color, background_color )\
+**textcolor** *couleur*\
+**textcolor** ( *couleur* )\
+**textcolor** *couleur_texte*, *couleur_fond*\
+**textcolor** ( *couleur_texte*, *couleur_fond* )\
 **textcolor**
 
 ### Description
 
-Sets the colour that [Print](../en/print.md) writes in, in the text output window.
+Définit la couleur dans laquelle [Print](./print.md) écrit, dans la fenêtre de sortie texte.
 
-The colours are given exactly as they are to the graphics [Color](../en/color.md) statement: a colour constant, an integer ARGB value, the [Rgb](../en/rgb.md) function, an SVG colour name in a string, or a string of hexadecimal digits beginning with "\#". So **textcolor** "yellow", "blue" reads as it sounds.
+Les couleurs s’indiquent exactement comme pour l’instruction graphique [Color](./color.md) : une constante de couleur, une valeur ARGB entière, la fonction [Rgb](./rgb.md), un nom de couleur SVG dans une chaîne, ou une chaîne de chiffres hexadécimaux commençant par "\#". Ainsi **textcolor** "yellow", "blue" se lit comme on l’entend : jaune sur bleu.
 
-With two arguments the second colour is painted **behind the characters**, a strip only as wide as the text itself. With one argument any background set earlier is cleared again, and the characters are drawn on whatever is behind them.
+Avec deux arguments, la seconde couleur est peinte **derrière les caractères**, sur une bande aussi large que le texte lui-même. Avec un seul argument, tout fond défini auparavant est effacé, et les caractères sont dessinés sur ce qui se trouve derrière eux.
 
-To colour the *whole* window rather than the strip behind the characters, use [TextBackground](../en/textbackground.md).
+Pour colorer la fenêtre *entière* plutôt que la bande derrière les caractères, utilisez [TextBackground](./textbackground.md).
 
-Text already on the screen keeps the colour it was written in -- **textcolor** applies to what is printed after it, not to what is there already.
+Le texte déjà affiché garde la couleur dans laquelle il a été écrit — **textcolor** s’applique à ce qui est écrit ensuite, pas à ce qui est déjà là.
 
-[Cls](../en/cls.md) clears the text and **keeps** the colours, the way a console always did, so a program may clear the screen as often as it likes without saying again what it wants. Everything goes back to normal when a program starts, so one program can never hand the window on to the next in a state where the text is invisible.
+[Cls](./cls.md) efface le texte et **conserve** les couleurs, comme l’a toujours fait une console : un programme peut donc effacer l’écran aussi souvent qu’il le veut sans redire ce qu’il souhaite. Tout revient à la normale au démarrage d’un programme, si bien qu’un programme ne peut jamais transmettre la fenêtre au suivant dans un état où le texte serait invisible.
 
-A program that never calls **textcolor** prints in the ordinary text colour, which follows the light or dark theme.
+Un programme qui n’appelle jamais **textcolor** écrit dans la couleur de texte ordinaire, qui suit le thème clair ou sombre.
 
-**textcolor** on its own, with no arguments at all, hands the colour back to that theme -- black on a light theme and white on a dark one -- and clears any background with it. It is the counterpart of [TextBackground](../en/textbackground.md) written on its own, and it is what a program should use to finish with: naming a colour such as `black` only suits one of the two themes, and would be invisible on the other.
+**textcolor** seul, sans aucun argument, rend la couleur à ce thème — noir sur un thème clair et blanc sur un thème sombre — et efface du même coup tout fond. C’est le pendant de [TextBackground](./textbackground.md) écrit seul, et c’est ce qu’un programme devrait utiliser pour terminer : nommer une couleur comme `black` ne convient qu’à l’un des deux thèmes et serait invisible sur l’autre.
 
-### Example
+### Exemple
 
     textcolor rgb(255,220,0), rgb(20,20,90)
-    print " a yellow warning on navy "
+    print " un avertissement jaune sur bleu marine "
     textcolor rgb(255,220,0)
-    print "the background is cleared again by the one argument form"
+    print "la forme à un argument efface de nouveau le fond"
 
     textcolor "white", "darkred"
-    print " names work too "
+    print " les noms fonctionnent aussi "
 
     textcolor rgb(120,200,255)
-    print "and the text already printed keeps its own colours"
+    print "et le texte déjà écrit garde ses propres couleurs"
 
     textcolor
-    print "and this line is back to the theme's own colour"
+    print "et cette ligne retrouve la couleur du thème"
 
-### See Also
+### Voir Aussi
 
-[Cls](../en/cls.md), [Color](../en/color.md), [Locate](../en/locate.md), [Print](../en/print.md), [Rgb](../en/rgb.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextFont](../en/textfont.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Cls](./cls.md), [Color](./color.md), [Locate](./locate.md), [Print](./print.md), [Rgb](./rgb.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextFont](./textfont.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### Historique
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Nouveau dans la version |

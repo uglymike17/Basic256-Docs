@@ -3,52 +3,52 @@ title: "TextBackground"
 sidebar_label: "TextBackground"
 ---
 
-## TextBackground (Statement)
+## TextBackground (Instruction)
 
 ### Format
 
-**textbackground** color\
-**textbackground** ( color )\
+**textbackground** *couleur*\
+**textbackground** ( *couleur* )\
 **textbackground**
 
 ### Description
 
-Colours the **whole** text output window, rather than only the strip behind the characters.
+Colore la fenêtre de sortie texte **tout entière**, et pas seulement la bande derrière les caractères.
 
-The colour is given exactly as it is to the graphics [Color](../en/color.md) statement: a colour constant, an integer ARGB value, the [Rgb](../en/rgb.md) function, an SVG colour name in a string, or a string of hexadecimal digits beginning with "\#".
+La couleur s’indique exactement comme pour l’instruction graphique [Color](./color.md) : une constante de couleur, une valeur ARGB entière, la fonction [Rgb](./rgb.md), un nom de couleur SVG dans une chaîne, ou une chaîne de chiffres hexadécimaux commençant par "\#".
 
-This is what recreates the look of an old console -- white on dark green, amber on black, white on orange. Rows that nothing has been printed to are coloured too, and the text cursor follows the text colour so that it stays visible on a dark one.
+C’est ce qui permet de retrouver l’allure d’une ancienne console — blanc sur vert foncé, ambre sur noir, blanc sur orange. Les lignes dans lesquelles rien n’a été écrit sont colorées elles aussi, et le curseur texte prend la couleur du texte pour rester visible sur un fond sombre.
 
-**textbackground** on its own, with no colour, hands the window back to the theme.
+**textbackground** seul, sans couleur, rend la fenêtre au thème.
 
-The difference from the two-argument [TextColor](../en/textcolor.md) is worth being clear about:
+La différence avec [TextColor](./textcolor.md) à deux arguments mérite d’être bien comprise :
 
-    textcolor "white", "darkblue"     # a blue strip behind the characters only
-    textbackground "darkblue"         # the entire window is blue
+    textcolor "white", "darkblue"     # une bande bleue derrière les caractères seulement
+    textbackground "darkblue"         # toute la fenêtre est bleue
 
-[Cls](../en/cls.md) clears the text and keeps the colour, so a program may clear the screen as often as it likes without saying again what it wants. The window goes back to the theme when a program starts, so one program can never hand it on to the next in a state where the text is invisible.
+[Cls](./cls.md) efface le texte et conserve la couleur : un programme peut donc effacer l’écran aussi souvent qu’il le veut sans redire ce qu’il souhaite. La fenêtre revient au thème au démarrage d’un programme, si bien qu’un programme ne peut jamais la transmettre au suivant dans un état où le texte serait invisible.
 
-### Example
+### Exemple
 
     textbackground rgb(0,40,0)
     textcolor rgb(120,255,120)
     textfont "Courier New", 14
     cls
 
-    print "BASIC-256 TERMINAL"
+    print "TERMINAL BASIC-256"
     print "=================="
     print
-    print "the whole window is green on black,"
-    print "including the rows nothing was printed to."
+    print "toute la fenêtre est en vert sur noir,"
+    print "y compris les lignes où rien n’a été écrit."
     print
-    print "cls keeps the colours."
+    print "cls conserve les couleurs."
 
-### See Also
+### Voir Aussi
 
-[Cls](../en/cls.md), [Color](../en/color.md), [Locate](../en/locate.md), [Print](../en/print.md), [Rgb](../en/rgb.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextFont](../en/textfont.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Cls](./cls.md), [Color](./color.md), [Locate](./locate.md), [Print](./print.md), [Rgb](./rgb.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextFont](./textfont.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### Historique
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Nouveau dans la version |

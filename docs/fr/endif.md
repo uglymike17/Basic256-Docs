@@ -4,4 +4,4 @@ sidebar_label: "Endif"
 ---
 
 **End If**\
-Voir [If / Then](./ifthen.md)
+Voir [If / Then](./if.md)

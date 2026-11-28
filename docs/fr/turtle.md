@@ -1,90 +1,90 @@
 ---
-title: "Turtle Graphics"
-sidebar_label: "Turtle Graphics"
+title: "Graphisme tortue"
+sidebar_label: "Graphisme tortue"
 ---
 
-## Turtle Graphics
+## Graphisme tortue
 
-`turtle.kbs` is a [module](../en/modules.md) shipped with BASIC-256. It adds a **turtle**: an imaginary pen that you steer with instructions like *go forward* and *turn right*, rather than by working out coordinates. Drawing a square becomes four repetitions of one instruction instead of four sets of endpoints.
+`turtle.kbs` est un [module](./modules.md) fourni avec BASIC-256. Il ajoute une **tortue** : un crayon imaginaire que l’on dirige avec des instructions comme *avance* et *tourne à droite*, plutôt qu’en calculant des coordonnées. Dessiner un carré revient alors à répéter quatre fois une même instruction, au lieu de donner quatre paires d’extrémités.
 
-Pull it into a program with a single line:
+On l’intègre à un programme avec une seule ligne :
 
     include "turtle.kbs"
 
-Every command it adds begins with `tu_`, so the turtle's vocabulary never collides with the language's own, with your program's, or with another module's (see [why every name has a prefix](../en/modules.md#why-every-name-has-a-prefix)). Because it is a module and not part of the language, these names only exist in programs that include the file.
+Chaque commande qu’il ajoute commence par `tu_`, si bien que le vocabulaire de la tortue n’entre jamais en conflit avec celui du langage, de votre programme ou d’un autre module (voir [pourquoi chaque nom a un préfixe](./modules.md#why-every-name-has-a-prefix)). Comme il s’agit d’un module et non d’une partie du langage, ces noms n’existent que dans les programmes qui incluent le fichier.
 
 ### Conventions
 
-Angles are in **degrees**, measured **clockwise from north**, which is what turtle graphics has always used:
+Les angles sont en **degrés**, mesurés **dans le sens des aiguilles d’une montre à partir du nord**, comme le veut depuis toujours le graphisme tortue :
 
 |     |     |
 |-----|-----|
-| 0 | north / up |
-| 90 | east / right |
-| 180 | south / down |
-| 270 | west / left |
+| 0 | nord / haut |
+| 90 | est / droite |
+| 180 | sud / bas |
+| 270 | ouest / gauche |
 
-The language's own [Sin](../en/sin.md) and [Cos](../en/cos.md) take radians, but the turtle does not — if you are already holding an angle in radians, convert it with [Degrees](../en/degrees.md):
+Les fonctions [Sin](./sin.md) et [Cos](./cos.md) du langage utilisent des radians, mais pas la tortue — si vous avez déjà un angle en radians, convertissez-le avec [Degrees](./degrees.md) :
 
     call tu_right(degrees(a))
 
-The turtle starts **in the middle of the graphics window, facing north, with its pen down**. Nothing draws the turtle itself: it leaves a trail, it is not a cursor on screen.
+La tortue démarre **au milieu de la fenêtre graphique, tournée vers le nord, crayon baissé**. Rien ne dessine la tortue elle-même : elle laisse une trace, ce n’est pas un curseur à l’écran.
 
-### Moving the turtle
+### Déplacer la tortue
 
-| Command | Effect |
+| Commande | Effet |
 |-------------------------|--------------------------------------------------|
-| `call tu_forward(d)` | move *d* pixels along the current heading |
-| `call tu_backward(d)` | move *d* pixels opposite the current heading |
-| `call tu_goto(x, y)` | move to the point (*x*, *y*) |
-| `call tu_home()` | move back to the middle of the graphics window |
-| `call tu_reset()` | back to the start: centred, facing north, pen down |
+| `call tu_forward(d)` | avance de *d* pixels dans la direction actuelle |
+| `call tu_backward(d)` | recule de *d* pixels, à l’opposé de la direction actuelle |
+| `call tu_goto(x, y)` | va au point (*x*, *y*) |
+| `call tu_home()` | revient au milieu de la fenêtre graphique |
+| `call tu_reset()` | revient à l’état de départ : centrée, tournée vers le nord, crayon baissé |
 
-Each of these draws a line if the pen is down, and moves silently if it is up — except `tu_reset`, which never draws.
+Chacune de ces commandes trace un trait si le crayon est baissé, et se déplace sans rien dessiner s’il est levé — sauf `tu_reset`, qui ne dessine jamais.
 
-`tu_backward` reverses the turtle; it does not turn it round, so the heading is unchanged. `tu_goto` likewise carries the turtle to the new point without turning it to face that way. `tu_home` restores the position only, leaving the heading and the pen as they are; `tu_reset` is the one that puts everything back.
+`tu_backward` fait reculer la tortue ; elle ne la fait pas se retourner, la direction reste donc la même. De même, `tu_goto` emmène la tortue au nouveau point sans la tourner dans cette direction. `tu_home` ne rétablit que la position, en laissant la direction et le crayon tels quels ; c’est `tu_reset` qui remet tout en place.
 
-### Turning
+### Tourner
 
-| Command | Effect |
+| Commande | Effet |
 |-------------------------|--------------------------------------------------|
-| `call tu_right(a)` | turn *a* degrees clockwise, without moving |
-| `call tu_left(a)` | turn *a* degrees anticlockwise, without moving |
-| `call tu_setheading(a)` | face *a* degrees clockwise from north |
+| `call tu_right(a)` | tourne de *a* degrés dans le sens des aiguilles d’une montre, sans avancer |
+| `call tu_left(a)` | tourne de *a* degrés dans le sens inverse, sans avancer |
+| `call tu_setheading(a)` | s’oriente à *a* degrés du nord, dans le sens des aiguilles d’une montre |
 
-`tu_right` and `tu_left` are relative — they turn the turtle from wherever it is already pointing. `tu_setheading` is absolute, and ignores the previous heading entirely.
+`tu_right` et `tu_left` sont relatives — elles font tourner la tortue à partir de la direction qu’elle a déjà. `tu_setheading` est absolue, et ignore complètement la direction précédente.
 
-### The pen
+### Le crayon
 
-| Command | Effect |
+| Commande | Effet |
 |-------------------------|--------------------------------------------------|
-| `call tu_pendown()` | the turtle leaves a trail from here on |
-| `call tu_penup()` | the turtle moves without drawing from here on |
+| `call tu_pendown()` | à partir de maintenant, la tortue laisse une trace |
+| `call tu_penup()` | à partir de maintenant, la tortue se déplace sans dessiner |
 
-Only *whether* the pen draws lives in the module. What it draws *with* stays with the language's own statements, and they apply to the turtle's lines exactly as they do to anything else: [Color](../en/color.md) sets the pen colour, [PenWidth](../en/penwidth.md) its width, and [Clg](../en/clg.md) clears the canvas.
+Seul le fait *que* le crayon dessine relève du module. Ce *avec quoi* il dessine reste du ressort des instructions du langage, qui s’appliquent aux traits de la tortue exactement comme à tout le reste : [Color](./color.md) règle la couleur du crayon, [PenWidth](./penwidth.md) son épaisseur, et [Clg](./clg.md) efface le dessin.
 
-### Reading the turtle back
+### Interroger la tortue
 
-| Function | Returns |
+| Fonction | Retourne |
 |-------------------------|--------------------------------------------------|
-| `tu_x()` | the turtle's x position |
-| `tu_y()` | the turtle's y position |
-| `tu_getheading()` | the heading in degrees, 0 to just under 360 |
-| `tu_getpen()` | 1 if the pen is down, 0 if it is up |
+| `tu_x()` | la position x de la tortue |
+| `tu_y()` | la position y de la tortue |
+| `tu_getheading()` | la direction en degrés, de 0 à un peu moins de 360 |
+| `tu_getpen()` | 1 si le crayon est baissé, 0 s’il est levé |
 
-These let a program do arithmetic against the turtle, mix turtle drawing with ordinary coordinate drawing, or put the turtle back where it found it. To drop a circle where the turtle is standing:
+Elles permettent à un programme de faire des calculs à partir de la tortue, de mélanger le dessin à la tortue et le dessin par coordonnées, ou de remettre la tortue là où il l’avait trouvée. Pour poser un cercle là où se trouve la tortue :
 
     circle tu_x(), tu_y(), 5
 
-They are also what makes branching figures possible: a routine that draws a branch can note the position and heading it started from, and restore them before the next branch begins.
+C’est aussi ce qui rend possibles les figures ramifiées : une routine qui dessine une branche peut noter la position et la direction de départ, et les rétablir avant de commencer la branche suivante.
 
-### Help
+### Aide
 
-`call tu_help()` prints a summary of every command in the Text Output window.
+`call tu_help()` affiche un résumé de toutes les commandes dans la fenêtre de sortie texte.
 
-### Short aliases
+### Alias courts
 
-| Alias | Same as |
+| Alias | Équivalent à |
 |-------------------------|--------------------------------------------------|
 | `tu_fw(d)` | `tu_forward(d)` |
 | `tu_bw(d)` | `tu_backward(d)` |
@@ -93,11 +93,11 @@ They are also what makes branching figures possible: a routine that draws a bran
 | `tu_pd()` | `tu_pendown()` |
 | `tu_pu()` | `tu_penup()` |
 
-These are plain forwarders, so anything true of the long name is true of the short one. Note that they take those names away from your own program: a program that includes `turtle.kbs` cannot also use `tu_r` or `tu_l` as a variable.
+Ce sont de simples relais : tout ce qui vaut pour le nom long vaut pour le nom court. Notez qu’ils retirent ces noms à votre propre programme : un programme qui inclut `turtle.kbs` ne peut pas aussi utiliser `tu_r` ou `tu_l` comme variable.
 
-### Example
+### Exemple
 
-Twelve squares, each turned a little further round than the last:
+Douze carrés, chacun tourné un peu plus que le précédent :
 
     include "turtle.kbs"
 
@@ -112,29 +112,29 @@ Twelve squares, each turned a little further round than the last:
        call tu_right(30)
     next n
 
-draws\
-![Turtle Graphics](@site/static/img/wiki/turtle.png)
+dessine\
+![Graphisme tortue](@site/static/img/wiki/turtle.png)
 
-The inner loop draws a square — forward and turn, four times, the turn being 360 / 4. The outer loop turns 30 degrees between squares, which is 360 / 12. No coordinate is worked out anywhere in the program.
+La boucle intérieure dessine un carré — avancer et tourner, quatre fois, l’angle étant 360 / 4. La boucle extérieure tourne de 30 degrés entre deux carrés, soit 360 / 12. Aucune coordonnée n’est calculée nulle part dans le programme.
 
-A longer tour of the module, including a recursive tree, ships as `Examples/Turtle/turtle_demo.kbs`.
+Une présentation plus complète du module, avec un arbre récursif, est fournie dans `Examples/Turtle/turtle_demo.kbs`.
 
-### When the turtle is placed
+### Quand la tortue est placée
 
-The turtle is placed on the **first `tu_` command the program issues**, not when the file is included. This matters because the starting point is the middle of the graphics window, and [GraphSize](../en/graphsize.md) is usually called after the include. Placing the turtle on first use means the two can come in either order and the turtle still starts in the middle of the canvas you actually draw on.
+La tortue est placée à la **première commande `tu_` exécutée par le programme**, et non à l’inclusion du fichier. C’est important, car le point de départ est le milieu de la fenêtre graphique et [GraphSize](./graphsize.md) est généralement appelée après l’include. Placer la tortue à sa première utilisation permet d’écrire les deux dans n’importe quel ordre : la tortue démarre toujours au milieu du dessin sur lequel vous travaillez réellement.
 
-If you resize the graphics window *after* the turtle has already moved, call `tu_reset()` to re-centre it on the new size.
+Si vous redimensionnez la fenêtre graphique *après* que la tortue s’est déjà déplacée, appelez `tu_reset()` pour la recentrer selon la nouvelle taille.
 
-### Notes
+### Remarques
 
-Screen y grows **downward** in BASIC-256, as it does for [Line](../en/line.md) and every other graphics statement, so north is the direction in which y decreases. The module accounts for this; programs using the turtle do not have to.
+Dans BASIC-256, le y de l’écran augmente **vers le bas**, comme pour [Line](./line.md) et toutes les autres instructions graphiques : le nord est donc la direction dans laquelle y diminue. Le module en tient compte ; les programmes qui utilisent la tortue n’ont pas à s’en soucier.
 
-The turtle's state is held in variables named `tu_state_x`, `tu_state_y`, `tu_state_h`, `tu_state_pen` and `tu_state_ready`. They are [Global](../en/global.md), so avoid those five names in a program that includes the module, and change them only through the commands above.
+L’état de la tortue est conservé dans des variables nommées `tu_state_x`, `tu_state_y`, `tu_state_h`, `tu_state_pen` et `tu_state_ready`. Elles sont [Global](./global.md) : évitez ces cinq noms dans un programme qui inclut le module, et ne les modifiez qu’au moyen des commandes ci-dessus.
 
-### See Also
+### Voir Aussi
 
-[Modules](../en/modules.md), [Include](../en/include.md), [Call](../en/call.md), [Subroutine](../en/subroutine.md), [Color](../en/color.md), [PenWidth](../en/penwidth.md), [Clg](../en/clg.md), [GraphSize](../en/graphsize.md), [Line](../en/line.md), [Degrees](../en/degrees.md)
+[Modules](./modules.md), [Include](./include.md), [Call](./call.md), [Subroutine](./subroutine.md), [Color](./color.md), [PenWidth](./penwidth.md), [Clg](./clg.md), [GraphSize](./graphsize.md), [Line](./line.md), [Degrees](./degrees.md)
 
-### Availability
+### Disponibilité
 
-The bundled module library is part of the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256). `turtle.kbs` was added in BASIC-256 2.2. In 2.3.1 its commands were renamed from `t_` to `tu_` and `tu_help` was added; programs written for an earlier version need the new names.
+La bibliothèque de modules fournie fait partie du [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256). `turtle.kbs` a été ajouté dans BASIC-256 2.2. Dans la 2.3.1, ses commandes ont été renommées de `t_` en `tu_` et `tu_help` a été ajoutée ; les programmes écrits pour une version antérieure doivent utiliser les nouveaux noms.

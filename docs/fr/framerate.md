@@ -1,22 +1,22 @@
 ---
-title: "Framerate"
-sidebar_label: "Framerate"
+title: "FrameRate"
+sidebar_label: "FrameRate"
 ---
 
-## FrameRate (Statement)
+## FrameRate (Instruction)
 
 ### Format
 
-**framerate** [numeric_expression](../en/numericexpressions.md)\
-**framerate** ( [numeric_expression](../en/numericexpressions.md) )
+**framerate** [expression_numérique](./numericexpressions.md)\
+**framerate** ( [expression_numérique](./numericexpressions.md) )
 
 ### Description
 
-Holds the loop it is written in to a steady number of frames a second.
+Maintient la boucle dans laquelle elle est écrite à un nombre régulier d’images par seconde.
 
-**framerate** waits until the next frame is *due*, not for a fixed length of time. Whatever the loop has already spent drawing comes out of the wait instead of being added to it, so the rate you ask for is the rate you get however heavy the scene is and however fast the computer is. A program written on a fast machine keeps its speed on a slow one, and runs slower only when a single frame genuinely takes longer than its share of a second.
+**framerate** attend que la prochaine image soit *due*, et non pendant une durée fixe. Le temps que la boucle a déjà passé à dessiner est retiré de l’attente au lieu de s’y ajouter : la cadence demandée est donc la cadence obtenue, quelle que soit la complexité de la scène et quelle que soit la vitesse de l’ordinateur. Un programme écrit sur une machine rapide garde sa vitesse sur une machine lente, et ne ralentit que lorsqu’une seule image prend réellement plus que sa part de seconde.
 
-Write it once in the loop, usually next to [Refresh](../en/refresh.md):
+Écrivez-la une seule fois dans la boucle, en général à côté de [Refresh](./refresh.md) :
 
     fastgraphics
     while true
@@ -26,59 +26,59 @@ Write it once in the loop, usually next to [Refresh](../en/refresh.md):
        framerate 60
     end while
 
-The first **framerate** of a run does not wait -- it starts the clock. Every one after it waits for its turn.
+Le premier **framerate** d’une exécution n’attend pas — il démarre l’horloge. Chacun des suivants attend son tour.
 
-If a frame overruns, which is to say it took longer than one over the rate, **framerate** does not try to win the time back by running a burst of short frames afterwards. It starts counting afresh from the moment the slow frame ended, so one heavy frame costs one heavy frame and nothing more.
+Si une image déborde, c’est-à-dire si elle a pris plus d’un sur la cadence, **framerate** n’essaie pas de rattraper le temps perdu en enchaînant ensuite des images courtes. Il recommence à compter à partir du moment où l’image lente s’est terminée : une image lourde ne coûte donc qu’une image lourde, rien de plus.
 
-**framerate 0** takes the cap off and forgets the timing, so a later **framerate** *n* begins again from that point. A rate of zero or less always means no cap.
+**framerate 0** supprime la limite et oublie la mesure du temps : un **framerate** *n* ultérieur repart de ce point. Une cadence nulle ou négative signifie toujours aucune limite.
 
-The rate need not be a whole number and may be changed while the program runs. A rate higher than the loop can manage simply has no effect: **framerate** sets a maximum, it cannot make a slow loop fast.
+La cadence n’a pas besoin d’être un nombre entier et peut être modifiée pendant l’exécution du programme. Une cadence plus élevée que ce que la boucle peut atteindre n’a tout simplement aucun effet : **framerate** fixe un maximum, elle ne peut pas rendre rapide une boucle lente.
 
-Like [Pause](../en/pause.md), the wait ends at once if you press the Stop button.
+Comme pour [Pause](./pause.md), l’attente s’interrompt immédiatement si vous appuyez sur le bouton Arrêter.
 
-**framerate** is not limited to drawing. Any loop that should run at a steady rate -- reading a port, stepping a simulation, printing a display -- can use it.
+**framerate** ne se limite pas au dessin. Toute boucle qui doit tourner à une cadence régulière — lire un port, faire avancer une simulation, mettre à jour un affichage — peut l’utiliser.
 
-### FrameRate or Pause?
+### FrameRate ou Pause ?
 
-[Pause](../en/pause.md) waits **for** a length of time. **framerate** waits **until** a moment. In a loop that is the whole difference:
+[Pause](./pause.md) attend **pendant** une durée. **framerate** attend **jusqu’à** un instant. Dans une boucle, toute la différence est là :
 
-    pause 1/60          # one frame's drawing PLUS a sixtieth of a second
-    framerate 60        # a sixtieth of a second COUNTING the drawing
+    pause 1/60          # le dessin d’une image PLUS un soixantième de seconde
+    framerate 60        # un soixantième de seconde EN COMPTANT le dessin
 
-So a loop ended with **pause** 1/60 always runs slower than sixty a second, and slower still as the drawing grows. Use [Pause](../en/pause.md) when you want to wait a set time, and **framerate** when you want a loop to run at a set rate.
+Une boucle terminée par **pause** 1/60 tourne donc toujours à moins de soixante fois par seconde, et de plus en plus lentement à mesure que le dessin s’alourdit. Utilisez [Pause](./pause.md) pour attendre une durée donnée, et **framerate** pour faire tourner une boucle à une cadence donnée.
 
-### Example
+### Exemple
 
-    # sixty frames at thirty a second should take two seconds,
-    # even though every frame has work in it
+    # soixante images à trente par seconde devraient prendre deux secondes,
+    # même si chaque image contient du travail
     framerate 30
     start = msec
     for frame = 1 to 60
-       pause 0.005                  # stand in for the drawing
+       pause 0.005                  # remplace le dessin
        framerate 30
     next frame
-    print "60 frames took " + ((msec - start) / 1000) + " seconds"
+    print "60 images ont pris " + ((msec - start) / 1000) + " secondes"
 
     start = msec
     for frame = 1 to 60
        pause 0.005
-       pause 1 / 30                 # the same loop paced with pause
+       pause 1 / 30                 # la même boucle cadencée avec pause
     next frame
-    print "with pause 1/30 instead: " + ((msec - start) / 1000) + " seconds"
+    print "avec pause 1/30 à la place : " + ((msec - start) / 1000) + " secondes"
 
-will print something close to
+affichera quelque chose d’approchant
 
-    60 frames took 2.0 seconds
-    with pause 1/30 instead: 2.384 seconds
+    60 images ont pris 2.0 secondes
+    avec pause 1/30 à la place : 2.384 secondes
 
-The five milliseconds of work in each frame come out of the wait in the first loop and are added to it in the second.
+Les cinq millisecondes de travail de chaque image sont retirées de l’attente dans la première boucle et s’y ajoutent dans la seconde.
 
-### See Also
+### Voir Aussi
 
-[Clg](../en/clg.md), [FastGraphics](../en/fastgraphics.md), [Graphsize](../en/graphsize.md), [Msec](../en/msec.md), [Pause](../en/pause.md), [Refresh](../en/refresh.md)
+[Clg](./clg.md), [FastGraphics](./fastgraphics.md), [Graphsize](./graphsize.md), [Msec](./msec.md), [Pause](./pause.md), [Refresh](./refresh.md)
 
-### History
+### Historique
 
-|         |                |
-|---------|----------------|
-| 2.2     | New To Version |
+|     |                |
+|-----|----------------|
+| 2.2 | Nouveau dans la version |

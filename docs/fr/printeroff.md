@@ -3,7 +3,7 @@ title: "Printeroff"
 sidebar_label: "Printeroff"
 ---
 
-## PrinterOff (Statement)
+## PrinterOff (Instruction)
 
 ### Format
 
@@ -12,14 +12,14 @@ sidebar_label: "Printeroff"
 
 ### Description
 
-Turns printing off. Completes the current print document and sends it to the print device or PDF file.
+Désactive l’impression. Termine le document en cours d’impression et l’envoie au périphérique d’impression ou dans le fichier PDF.
 
-### See Also
+### Voir Aussi
 
-[Printercancel](../en/printercancel.md), [Printeroff](../en/printeroff.md), [Printeron](../en/printeron.md), [Printerpage](../en/printerpage.md)
+[Printercancel](./printercancel.md), [Printeroff](./printeroff.md), [Printeron](./printeron.md), [Printerpage](./printerpage.md)
 
-### History
+### Historique
 
 |          |                |
 |----------|----------------|
-| 0.9.9.70 | New To Version |
+| 0.9.9.70 | Nouveau dans la version |

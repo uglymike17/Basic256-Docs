@@ -3,33 +3,33 @@ title: "SoundWait"
 sidebar_label: "SoundWait"
 ---
 
-## SoundWait (Statement)
+## SoundWait (Instruction)
 
 ### Format
 
 **soundwait**\
-**soundwait** *player#*
+**soundwait** *lecteur#*
 
 ### Description
 
-Blocks the program until the sound has finished playing, while keeping the application (and the sound system's event loop) alive — so you will hear the sound through to the end.
+Bloque le programme jusqu’à la fin de la lecture du son, tout en maintenant l’application (et la boucle d’événements du système sonore) active — vous entendez donc le son jusqu’au bout.
 
-- **soundwait** with no argument waits for the most recently played sound.
-- **soundwait** *player#* waits for a specific sound instance, where *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md).
+- **soundwait** sans argument attend la fin du dernier son joué.
+- **soundwait** *lecteur#* attend la fin d’une instance de son précise, *lecteur#* étant l’identifiant entier retourné par [SoundPlayer](./soundplayer.md).
 
-A backend-independent fallback is `pause soundlength`, which parks the program for the clip's length while the background player renders.
+Une solution de repli indépendante du moteur audio est `pause soundlength`, qui suspend le programme pendant la durée de l’extrait pendant que le lecteur le joue en arrière-plan.
 
-### Example
+### Exemple
 
     soundplay "song.mp3"
-    print "waiting for the song to finish..."
+    print "en attente de la fin du morceau..."
     soundwait
-    print "done."
+    print "terminé."
 
-### See Also
+### Voir Aussi
 
-[Pause](../en/pause.md), [Sound](../en/sound.md), [SoundLength](../en/soundlength.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md)
+[Pause](./pause.md), [Sound](./sound.md), [SoundLength](./soundlength.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 et versions ultérieures. Documenté par le [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256).

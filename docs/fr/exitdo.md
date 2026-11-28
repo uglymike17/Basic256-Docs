@@ -3,26 +3,26 @@ title: "Exitdo"
 sidebar_label: "Exitdo"
 ---
 
-## Exit Do (Statement)
+## Exit Do (Instruction)
 
 ### Format
 
 *do*\
-(tab)[statement(s)](../en/programsyntax.md)\
+(tab)[instruction(s)](./programsyntax.md)\
 (tab)**exit do**\
-(tab)[statement(s)](../en/programsyntax.md)\
-*until boolean_expr*
+(tab)[instruction(s)](./programsyntax.md)\
+*until expression_booléenne*
 
 ### Description
 
-Causes program execution to jump to the first statement following the until statement.
+Fait sauter l’exécution du programme à la première instruction qui suit l’instruction until.
 
-### See Also
+### Voir Aussi
 
-[Begin Case / Case / End Case](../en/case.md), [Call](../en/call.md), [Continue Do](../en/continuedo.md), [Continue For](../en/continuefor.md), [Continue While](../en/continuewhile.md), [Do / Until](../en/do.md), [End](../en/end.md), [Exit Do](../en/exitdo.md), [Exit For](../en/exitfor.md), [Exit While](../en/exitwhile.md), [For / Next](../en/for.md), [For Each / Next](../en/foreach.md), [Function](../en/function.md), [Global](../en/global.md), [Goto](../en/goto.md), [Gosub](../en/gosub.md), [If Then](../en/if.md), [Pause](../en/pause.md), [Ref](../en/ref.md), [Rem](../en/rem.md), [Return](../en/return.md), [Subroutine](../en/subroutine.md), [While / End While](../en/while.md)
+[Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
-### History
+### Historique
 
 |          |                |
 |----------|----------------|
-| 0.9.9.68 | New To Version |
+| 0.9.9.68 | Nouveau dans la version |

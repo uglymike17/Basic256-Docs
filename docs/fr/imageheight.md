@@ -3,31 +3,31 @@ title: "ImageHeight"
 sidebar_label: "ImageHeight"
 ---
 
-## ImageHeight (Function)
+## ImageHeight (Fonction)
 
 ### Format
 
-**imageheight** ( [internal_image_identifier](../en/stringexpressions.md))
+**imageheight** ( [identifiant_image_interne](./stringexpressions.md) )
 
-returns [height](../en/integerexpressions.md)
+retourne la [hauteur](./integerexpressions.md)
 
 ### Description
 
-Returns the height of an image in memory.
+Retourne la hauteur d’une image en mémoire.
 
-### Example
+### Exemple
 
-    # shows the size of a selected image file (does not display)
-    f = openfiledialog("","","Image Files (*.png *.jpg *.bmp)")
+    # affiche la taille d’un fichier image choisi (sans l’afficher)
+    f = openfiledialog("","","Fichiers image (*.png *.jpg *.bmp)")
     a = imageload(f)
     print imagewidth(a), imageheight(a)
 
-### See Also
+### Voir Aussi
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### History
+### Historique
 
 |      |                |
 |------|----------------|
-| 1.99 | New to Version |
+| 1.99 | Nouveau dans la version |

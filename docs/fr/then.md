@@ -4,4 +4,4 @@ sidebar_label: "Then"
 ---
 
 **Then**\
-Voir [If / Then](./ifthen.md)
+Voir [If / Then](./if.md)

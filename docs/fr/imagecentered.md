@@ -3,26 +3,26 @@ title: "ImageCentered"
 sidebar_label: "ImageCentered"
 ---
 
-## ImageCentered (Statement)
+## ImageCentered (Instruction)
 
 ### Format
 
-**imagecentered** [image](../en/stringexpressions.md), [x](../en/integerexpressions.md), [y](../en/integerexpressions.md)\
-**imagecentered** [image](../en/stringexpressions.md), [x](../en/integerexpressions.md), [y](../en/integerexpressions.md), [scale](../en/floatexpressions.md)\
-**imagecentered** [image](../en/stringexpressions.md), [x](../en/integerexpressions.md), [y](../en/integerexpressions.md), [scale](../en/floatexpressions.md), [radians](../en/floatexpressions.md)\
-**imagecentered** [image](../en/stringexpressions.md), [x](../en/integerexpressions.md), [y](../en/integerexpressions.md), [scale](../en/floatexpressions.md), [radians](../en/floatexpressions.md), [opacity](../en/floatexpressions.md)
+**imagecentered** [image](./stringexpressions.md), [x](./integerexpressions.md), [y](./integerexpressions.md)\
+**imagecentered** [image](./stringexpressions.md), [x](./integerexpressions.md), [y](./integerexpressions.md), [échelle](./floatexpressions.md)\
+**imagecentered** [image](./stringexpressions.md), [x](./integerexpressions.md), [y](./integerexpressions.md), [échelle](./floatexpressions.md), [radians](./floatexpressions.md)\
+**imagecentered** [image](./stringexpressions.md), [x](./integerexpressions.md), [y](./integerexpressions.md), [échelle](./floatexpressions.md), [radians](./floatexpressions.md), [opacité](./floatexpressions.md)
 
 ### Description
 
-Draws an image held in memory onto the graphics output so that its center is at (*x*, *y*), optionally scaled, rotated, and made partly transparent. Unlike [ImageDraw](../en/imagedraw.md) (which positions by the top-left corner and alters nothing), this centers the picture on the point — convenient for sprites, dials, and anything you rotate about its middle. The stored image is not changed.
+Dessine une image en mémoire sur la sortie graphique de façon que son centre soit en (*x*, *y*), en la redimensionnant, en la faisant pivoter et en la rendant partiellement transparente si on le souhaite. Contrairement à [ImageDraw](./imagedraw.md) (qui place l’image par son coin supérieur gauche et ne la modifie pas), cette instruction centre l’image sur le point — pratique pour les sprites, les cadrans et tout ce que l’on fait tourner autour de son milieu. L’image en mémoire n’est pas modifiée.
 
-- *scale* — size multiplier (1.0 = original size). Defaults to 1.0.
-- *radians* — rotation about the center, in radians (see [Radians](../en/radians.md)). Defaults to 0.
-- *opacity* — 0.0 (invisible) to 1.0 (opaque). Defaults to 1.0.
+- *échelle* — facteur de taille (1.0 = taille d’origine). Vaut 1.0 par défaut.
+- *radians* — rotation autour du centre, en radians (voir [Radians](./radians.md)). Vaut 0 par défaut.
+- *opacité* — de 0.0 (invisible) à 1.0 (opaque). Vaut 1.0 par défaut.
 
-Smoothing of the scaled/rotated result follows [ImageSmooth](../en/imagesmooth.md).
+Le lissage du résultat redimensionné ou pivoté dépend de [ImageSmooth](./imagesmooth.md).
 
-### Example
+### Exemple
 
     a = imageload("wheel.png")
     for angle = 0 to 350 step 10
@@ -32,10 +32,10 @@ Smoothing of the scaled/rotated result follows [ImageSmooth](../en/imagesmooth.m
         pause 0.05
     next angle
 
-### See Also
+### Voir Aussi
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 et versions ultérieures. Documenté par le [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256).

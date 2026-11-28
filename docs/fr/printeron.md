@@ -3,7 +3,7 @@ title: "Printeron"
 sidebar_label: "Printeron"
 ---
 
-## PrinterOn (Statement)
+## PrinterOn (Instruction)
 
 ### Format
 
@@ -12,25 +12,25 @@ sidebar_label: "Printeron"
 
 ### Description
 
-Turns printing on. Once printing is on the graphics commands [Arc](../en/arc.md), [Chord](../en/chord.md), [Circle](../en/circle.md), [Color](../en/color.md), [Imgload](../en/imgload.md), [Line](../en/line.md), [PenWidth](../en/penwidth.md), [Pie](../en/pie.md), [Plot](../en/plot.md), [Poly](../en/poly.md), [Rect](../en/rect.md), [Stamp](../en/stamp.md), and [Text](../en/text.md) will draw on the printer page and not the graphics area of the screen. [Graphheight](../en/graphheight.md), [Graphwidth](../en/graphwidth.md), [TextHeight](../en/textheight.md), and [TextWidth](../en/textwidth.md) also reports information about the printer graphical page.
+Active l’impression. Une fois l’impression activée, les commandes graphiques [Arc](./arc.md), [Chord](./chord.md), [Circle](./circle.md), [Color](./color.md), [Imgload](./imgload.md), [Line](./line.md), [PenWidth](./penwidth.md), [Pie](./pie.md), [Plot](./plot.md), [Poly](./poly.md), [Rect](./rect.md), [Stamp](./stamp.md) et [Text](./text.md) dessinent sur la page de l’imprimante et non dans la zone graphique de l’écran. [Graphheight](./graphheight.md), [Graphwidth](./graphwidth.md), [TextHeight](./textheight.md) et [TextWidth](./textwidth.md) donnent elles aussi des informations sur la page graphique de l’imprimante.
 
-Once the printer pages are rendered the [printeroff](../en/printeroff.md) statement sends the print document to the selected printer or to a PDF file. The device and device options can be setup from the Edit/Printer Preferences menu option.
+Une fois les pages de l’imprimante dessinées, l’instruction [printeroff](./printeroff.md) envoie le document à l’imprimante choisie ou dans un fichier PDF. Le périphérique et ses options se règlent dans le menu Édition/Préférences de l’imprimante.
 
-### Example
+### Exemple
 
     printer on
     font "Arial", 20, 50
     for l = 0 to 10
-       text 0,l*textheight(), "line " + l
+       text 0,l*textheight(), "ligne " + l
     next l
     printer off
 
-### See Also
+### Voir Aussi
 
-[Printercancel](../en/printercancel.md), [Printeroff](../en/printeroff.md), [Printeron](../en/printeron.md), [Printerpage](../en/printerpage.md)
+[Printercancel](./printercancel.md), [Printeroff](./printeroff.md), [Printeron](./printeron.md), [Printerpage](./printerpage.md)
 
-### History
+### Historique
 
 |          |                |
 |----------|----------------|
-| 0.9.9.70 | New To Version |
+| 0.9.9.70 | Nouveau dans la version |

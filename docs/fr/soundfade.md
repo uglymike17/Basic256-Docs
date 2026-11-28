@@ -3,37 +3,37 @@ title: "SoundFade"
 sidebar_label: "SoundFade"
 ---
 
-## SoundFade (Statement)
+## SoundFade (Instruction)
 
 ### Format
 
-**soundfade** *player#*, *volume*, *seconds*\
-**soundfade** *player#*, *volume*, *seconds*, *delay*\
-**soundfade** *resource*, *volume*, *seconds*, *delay*
+**soundfade** *lecteur#*, *volume*, *secondes*\
+**soundfade** *lecteur#*, *volume*, *secondes*, *délai*\
+**soundfade** *ressource*, *volume*, *secondes*, *délai*
 
 ### Description
 
-Gradually changes the volume of a sound to a new target *volume* over *seconds*, optionally waiting *delay* seconds before the fade begins. Both *seconds* and *delay* are in seconds and may be fractional.
+Modifie progressivement le volume d’un son jusqu’à un nouveau *volume* cible en *secondes* secondes, en attendant éventuellement *délai* secondes avant le début du fondu. *secondes* et *délai* sont exprimés en secondes et peuvent être fractionnaires.
 
-- *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md).
-- *resource* is a handle from [SoundLoad](../en/soundload.md); the fade is scheduled and applied the next time that resource is played.
-- *volume* is the target level, 0 (silent) to 10 (full); values outside that range are clamped.
+- *lecteur#* est l’identifiant entier retourné par [SoundPlayer](./soundplayer.md).
+- *ressource* est un identifiant obtenu avec [SoundLoad](./soundload.md) ; le fondu est programmé et appliqué la prochaine fois que cette ressource est jouée.
+- *volume* est le niveau cible, de 0 (silence) à 10 (maximum) ; les valeurs hors de cet intervalle sont ramenées à ses bornes.
 
-If both *seconds* and *delay* are shorter than about 25 ms the change is applied immediately, exactly like [SoundVolume](../en/soundvolume.md). When the three-argument form is used, the fade starts with no delay.
+Si *secondes* et *délai* sont tous deux inférieurs à environ 25 ms, le changement est appliqué immédiatement, exactement comme avec [SoundVolume](./soundvolume.md). Avec la forme à trois arguments, le fondu commence sans délai.
 
-### Example
+### Exemple
 
     music = soundplayer("song.mp3")
     soundvolume music, 0
     soundplay music
-    soundfade music, 10, 3.0        # fade up to full over 3 seconds
-    # ... later ...
-    soundfade music, 0, 2.0, 5.0    # after 5s, fade out over 2s
+    soundfade music, 10, 3.0        # monte au maximum en 3 secondes
+    # ... plus tard ...
+    soundfade music, 0, 2.0, 5.0    # après 5 s, s’éteint en 2 s
 
-### See Also
+### Voir Aussi
 
-[Sound](../en/sound.md), [SoundLoad](../en/soundload.md), [SoundLoop](../en/soundloop.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundVolume](../en/soundvolume.md), [Volume](../en/volume.md)
+[Sound](./sound.md), [SoundLoad](./soundload.md), [SoundLoop](./soundloop.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundVolume](./soundvolume.md), [Volume](./volume.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 et versions ultérieures. Documenté par le [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256).

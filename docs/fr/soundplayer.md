@@ -3,37 +3,37 @@ title: "SoundPlayer"
 sidebar_label: "SoundPlayer"
 ---
 
-## SoundPlayer (Function)
+## SoundPlayer (Fonction)
 
 ### Format
 
-**soundplayer** ( *filename* )\
+**soundplayer** ( *nom_fichier* )\
 **soundplayer** ( *url* )\
-**soundplayer** ( *resource* )\
-**soundplayer** ( [array\[](../en/arrays.md)\] )
+**soundplayer** ( *ressource* )\
+**soundplayer** ( [tableau\[](./arrays.md)\] )
 
-returns [integer_expression](../en/integerexpressions.md)
+retourne une [expression_entière](./integerexpressions.md)
 
 ### Description
 
-Builds a sound instance **without starting it** and returns its *player#*. This is the id you need whenever you want to address a specific sound later — [SoundPlay](../en/soundplay.md), [SoundLength](../en/soundlength.md), [SoundSeek](../en/soundseek.md), [SoundPause](../en/soundpause.md) and friends all take this integer id.
+Construit une instance de son **sans la démarrer** et retourne son *lecteur#*. C’est l’identifiant nécessaire chaque fois que l’on veut désigner un son précis par la suite — [SoundPlay](./soundplay.md), [SoundLength](./soundlength.md), [SoundSeek](./soundseek.md), [SoundPause](./soundpause.md) et les autres prennent toutes cet identifiant entier.
 
-Unlike [SoundPlay](../en/soundplay.md) with a string argument (which creates a fresh instance on every call), a player is a single reusable instance: starting, pausing, and stopping it always addresses the same sound.
+Contrairement à [SoundPlay](./soundplay.md) avec un argument chaîne (qui crée une nouvelle instance à chaque appel), un lecteur est une instance unique et réutilisable : le démarrer, le mettre en pause ou l’arrêter concerne toujours le même son.
 
-### Example
+### Exemple
 
     music = soundplayer("song.mp3")
-    soundplay music         # start it
+    soundplay music         # le démarre
     pause 2.0
-    soundpause music        # pause it
+    soundpause music        # le met en pause
     pause 1.0
-    soundplay music         # resume from where it paused
-    soundwait music         # wait for the end
+    soundplay music         # reprend là où il s’était arrêté
+    soundwait music         # attend la fin
 
-### See Also
+### Voir Aussi
 
-[Sound](../en/sound.md), [SoundLength](../en/soundlength.md), [SoundLoad](../en/soundload.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md), [SoundVolume](../en/soundvolume.md), [SoundWait](../en/soundwait.md)
+[Sound](./sound.md), [SoundLength](./soundlength.md), [SoundLoad](./soundload.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundVolume](./soundvolume.md), [SoundWait](./soundwait.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 et versions ultérieures. Documenté par le [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256).

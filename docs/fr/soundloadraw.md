@@ -3,25 +3,25 @@ title: "SoundLoadRaw"
 sidebar_label: "SoundLoadRaw"
 ---
 
-## SoundLoadRaw (Function)
+## SoundLoadRaw (Fonction)
 
 ### Format
 
-**soundloadraw** ( [array\[](../en/arrays.md)\] )
+**soundloadraw** ( [tableau\[](./arrays.md)\] )
 
-returns [string_expression](../en/stringexpressions.md)
+retourne une [expression_chaîne](./stringexpressions.md)
 
 ### Description
 
-Builds a sound resource directly from raw audio samples and returns its resource handle (a string), which can then be passed to [Sound](../en/sound.md), [SoundPlay](../en/soundplay.md), or [SoundPlayer](../en/soundplayer.md).
+Construit une ressource sonore directement à partir d’échantillons audio bruts et retourne son identifiant de ressource (une chaîne), qui peut ensuite être passé à [Sound](./sound.md), [SoundPlay](./soundplay.md) ou [SoundPlayer](./soundplayer.md).
 
-The argument is a one-dimensional array of sample amplitudes. Each value should be between **-1.0 and 1.0** (values outside that range are clamped). The samples are played back at the rate reported by [SoundSampleRate](../en/soundsamplerate.md) — so *N* samples produce *N* / soundsamplerate seconds of audio.
+L’argument est un tableau à une dimension d’amplitudes d’échantillons. Chaque valeur doit être comprise entre **-1.0 et 1.0** (les valeurs hors de cet intervalle sont ramenées à ses bornes). Les échantillons sont joués à la fréquence indiquée par [SoundSampleRate](./soundsamplerate.md) — *N* échantillons produisent donc *N* / soundsamplerate secondes de son.
 
-This is the lowest-level way to make a sound: you supply the exact waveform, sample by sample. For shaping generated *tones* instead, see [SoundWaveform](../en/soundwaveform.md), [SoundEnvelope](../en/soundenvelope.md), and [SoundHarmonics](../en/soundharmonics.md).
+C’est la façon la plus bas niveau de créer un son : vous fournissez la forme d’onde exacte, échantillon par échantillon. Pour façonner plutôt des *sons* générés, voir [SoundWaveform](./soundwaveform.md), [SoundEnvelope](./soundenvelope.md) et [SoundHarmonics](./soundharmonics.md).
 
-### Example
+### Exemple
 
-    rem a half-second 440 Hz sine tone
+    rem un son sinusoïdal de 440 Hz d’une demi-seconde
     sr = soundsamplerate
     n = sr / 2
     dim wave(n)
@@ -31,10 +31,10 @@ This is the lowest-level way to make a sound: you supply the exact waveform, sam
     tone$ = soundloadraw(wave[])
     sound tone$
 
-### See Also
+### Voir Aussi
 
-[Sound](../en/sound.md), [SoundLoad](../en/soundload.md), [SoundPlay](../en/soundplay.md), [SoundSampleRate](../en/soundsamplerate.md), [SoundWaveform](../en/soundwaveform.md)
+[Sound](./sound.md), [SoundLoad](./soundload.md), [SoundPlay](./soundplay.md), [SoundSampleRate](./soundsamplerate.md), [SoundWaveform](./soundwaveform.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 et versions ultérieures. Documenté par le [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256).

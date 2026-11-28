@@ -3,32 +3,32 @@ title: "ImageAutoCrop"
 sidebar_label: "ImageAutoCrop"
 ---
 
-## ImageAutoCrop (Statement)
+## ImageAutoCrop (Instruction)
 
 ### Format
 
-**imageautocrop** [image](../en/stringexpressions.md)\
-**imageautocrop** [image](../en/stringexpressions.md), [color](../en/integerexpressions.md)
+**imageautocrop** [image](./stringexpressions.md)\
+**imageautocrop** [image](./stringexpressions.md), [couleur](./integerexpressions.md)
 
 ### Description
 
-Trims a uniform border away from an image held in memory, shrinking it to the smallest rectangle that contains the interesting content. The change is made to the image in place — *image* is the identifier returned by [ImageNew](../en/imagenew.md), [ImageLoad](../en/imageload.md), or [ImageCopy](../en/imagecopy.md).
+Supprime une bordure uniforme autour d’une image en mémoire, en la réduisant au plus petit rectangle qui contient le contenu utile. L’image elle-même est modifiée — *image* est l’identifiant retourné par [ImageNew](./imagenew.md), [ImageLoad](./imageload.md) ou [ImageCopy](./imagecopy.md).
 
-- With no *color*, the fully transparent edges of the image are removed.
-- With a *color* (see [Rgb](../en/rgb.md)), edges made entirely of that color are removed instead.
+- Sans *couleur*, ce sont les bords entièrement transparents de l’image qui sont supprimés.
+- Avec une *couleur* (voir [Rgb](./rgb.md)), ce sont les bords entièrement de cette couleur qui sont supprimés.
 
-To crop to an exact rectangle rather than by content, use [ImageCrop](../en/imagecrop.md).
+Pour recadrer selon un rectangle précis plutôt que selon le contenu, utilisez [ImageCrop](./imagecrop.md).
 
-### Example
+### Exemple
 
     a = imageload("scan.png")
-    imageautocrop a, rgb(255,255,255)   # trim the white margins
+    imageautocrop a, rgb(255,255,255)   # supprime les marges blanches
     print imagewidth(a) + " x " + imageheight(a)
 
-### See Also
+### Voir Aussi
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 et versions ultérieures. Documenté par le [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256).

@@ -3,30 +3,30 @@ title: "SoundPlayerOff"
 sidebar_label: "SoundPlayerOff"
 ---
 
-## SoundPlayerOff (Statement)
+## SoundPlayerOff (Instruction)
 
 ### Format
 
-**soundplayeroff** *player#*\
+**soundplayeroff** *lecteur#*\
 **soundplayeroff**
 
 ### Description
 
-Turns a player created with [SoundPlayer](../en/soundplayer.md) back into an ordinary sound: it is stopped and then released so it is cleaned up automatically like any finished sound, instead of being kept alive for later reuse. *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md); with no argument the most recently played sound is used.
+Transforme un lecteur créé avec [SoundPlayer](./soundplayer.md) en son ordinaire : il est arrêté puis libéré, et il est donc nettoyé automatiquement comme n’importe quel son terminé, au lieu d’être conservé pour être réutilisé. *lecteur#* est l’identifiant entier retourné par [SoundPlayer](./soundplayer.md) ; sans argument, c’est le dernier son joué qui est utilisé.
 
-Use this to free a player you no longer need without shutting down the whole sound system (compare [SoundSystem](../en/soundsystem.md) code 3, which releases everything).
+Utilisez cette instruction pour libérer un lecteur dont vous n’avez plus besoin sans arrêter tout le système sonore (à comparer avec le code 3 de [SoundSystem](./soundsystem.md), qui libère tout).
 
-### Example
+### Exemple
 
     music = soundplayer("song.mp3")
     soundplay music
     pause 2.0
-    soundplayeroff music     # stop and release this player
+    soundplayeroff music     # arrête et libère ce lecteur
 
-### See Also
+### Voir Aussi
 
-[Sound](../en/sound.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundStop](../en/soundstop.md), [SoundSystem](../en/soundsystem.md)
+[Sound](./sound.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundStop](./soundstop.md), [SoundSystem](./soundsystem.md)
 
-### Availability
+### Disponibilité
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 et versions ultérieures. Documenté par le [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256).

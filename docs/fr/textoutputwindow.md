@@ -1,101 +1,101 @@
 ---
-title: "Text Output Window"
-sidebar_label: "Text Output Window"
+title: "Fenêtre de sortie texte"
+sidebar_label: "Fenêtre de sortie texte"
 ---
 
-## Text Output Window
+## Fenêtre de sortie texte
 
-The text output window is the panel [Print](../en/print.md) writes into and [Input](../en/input.md) asks its questions in. For most of the language's life a program could do exactly two things with it: print to the end of it, and empty it with [Cls](../en/cls.md). Version 2.3 gives the program the rest — where on the panel the text lands, what colour it is, what font it is set in, and, if the program asks for it, a fixed character screen of the kind the home computers of the eighties printed on.
+La fenêtre de sortie texte est le panneau dans lequel [Print](./print.md) écrit et dans lequel [Input](./input.md) pose ses questions. Pendant la plus grande partie de l’histoire du langage, un programme ne pouvait en faire que deux choses : écrire à la fin, et la vider avec [Cls](./cls.md). La version 2.3 donne au programme tout le reste — l’endroit du panneau où le texte s’inscrit, sa couleur, sa police et, si le programme le demande, un écran de caractères fixe comme ceux sur lesquels écrivaient les ordinateurs familiaux des années quatre-vingt.
 
-Eight new words do all of it:
+Huit nouveaux mots font tout cela :
 
-| Word | Kind | What it does |
+| Mot | Type | Ce qu’il fait |
 |---------------------------------------|-----------|------------------------------------------------------------|
-| [Locate](../en/locate.md) | statement | put the cursor at a column and row |
-| [TextCol](../en/textcol.md) | function | the column the next print will write in |
-| [TextRow](../en/textrow.md) | function | the row the next print will write in |
-| [TextColor](../en/textcolor.md) | statement | the colour of the characters, and of the strip behind them |
-| [TextBackground](../en/textbackground.md) | statement | the colour of the whole window |
-| [TextFont](../en/textfont.md) | statement | the family, size, weight and slant |
-| [TextScreen](../en/textscreen.md) | statement | turn the window into a fixed character screen |
-| [TextChar](../en/textchar.md) | function | read a character back off that screen |
+| [Locate](./locate.md) | instruction | place le curseur à une colonne et une ligne |
+| [TextCol](./textcol.md) | fonction | la colonne dans laquelle le prochain print écrira |
+| [TextRow](./textrow.md) | fonction | la ligne dans laquelle le prochain print écrira |
+| [TextColor](./textcolor.md) | instruction | la couleur des caractères, et de la bande derrière eux |
+| [TextBackground](./textbackground.md) | instruction | la couleur de toute la fenêtre |
+| [TextFont](./textfont.md) | instruction | la famille, la taille, la graisse et l’inclinaison |
+| [TextScreen](./textscreen.md) | instruction | transforme la fenêtre en écran de caractères fixe |
+| [TextChar](./textchar.md) | fonction | relit un caractère sur cet écran |
 
-### Where the next character goes
+### Où va le prochain caractère
 
-[Locate](../en/locate.md) moves the text cursor, so that the next [Print](../en/print.md) puts its characters where you say rather than at the end of what is already there. Columns and rows count **from zero**, and go the same way round as the graphics window: across first, then down, with 0, 0 at the top left.
+[Locate](./locate.md) déplace le curseur texte, de sorte que le prochain [Print](./print.md) écrive ses caractères à l’endroit indiqué plutôt qu’à la suite de ce qui s’y trouve déjà. Les colonnes et les lignes sont comptées **à partir de zéro**, dans le même ordre que la fenêtre graphique : d’abord vers la droite, puis vers le bas, avec 0, 0 en haut à gauche.
 
-What is printed after a **locate** *replaces* the characters it lands on rather than pushing them along, which is what lets a program rewrite one spot over and over — a score, a clock, a counter — without redrawing anything around it:
+Ce qui est écrit après un **locate** *remplace* les caractères sur lesquels il tombe au lieu de les décaler, ce qui permet à un programme de réécrire sans cesse un même endroit — un score, une horloge, un compteur — sans redessiner ce qui l’entoure :
 
     for n = 1 to 10
        locate 10, 5
-       print "tick " + n + "   ";
+       print "tic " + n + "   ";
        pause 0.2
     next n
 
-Rows and columns that do not exist yet are filled in with blanks, so **locate** always lands where it was asked to, even on an empty window. A plain [Print](../en/print.md) is unaffected: it leaves the cursor at the end of the text, where there is nothing to replace.
+Les lignes et les colonnes qui n’existent pas encore sont remplies d’espaces, si bien que **locate** arrive toujours là où on le lui a demandé, même dans une fenêtre vide. Un simple [Print](./print.md) n’est pas concerné : il laisse le curseur à la fin du texte, où il n’y a rien à remplacer.
 
-[TextCol](../en/textcol.md) and [TextRow](../en/textrow.md) read the position back, which lets a program note a spot, print somewhere else, and come back to it:
+[TextCol](./textcol.md) et [TextRow](./textrow.md) relisent la position, ce qui permet à un programme de noter un emplacement, d’écrire ailleurs, puis d’y revenir :
 
     c = textcol
     r = textrow
     locate 0, 20
-    print "a message at the foot of the window";
+    print "un message en bas de la fenêtre";
     locate c, r
 
-Both report where the *program* is about to print, and not wherever you may have clicked with the mouse, so `locate textcol, textrow` is a statement that does nothing at all. One subtlety is worth knowing: every argument of a [Print](../en/print.md) is worked out before any of it reaches the window, so **textcol** read inside a [Print](../en/print.md) reports the position as it was *before* that print began, not as it travels along the line. Read it on the line after if you want to know where a line ended.
+Toutes deux indiquent l’endroit où le *programme* s’apprête à écrire, et non l’endroit où vous avez pu cliquer avec la souris : `locate textcol, textrow` est donc une instruction qui ne fait rien du tout. Une subtilité mérite d’être connue : tous les arguments d’un [Print](./print.md) sont évalués avant que quoi que ce soit n’atteigne la fenêtre, si bien que **textcol** lu à l’intérieur d’un [Print](./print.md) indique la position telle qu’elle était *avant* le début de ce print, et non au fur et à mesure qu’il avance sur la ligne. Lisez-le à la ligne suivante si vous voulez savoir où une ligne s’est terminée.
 
-### Colour
+### La couleur
 
-[TextColor](../en/textcolor.md) sets the colour [Print](../en/print.md) writes in. Given two colours, the second is painted **behind the characters** — a strip only as wide as the text itself; given one, any such strip set earlier is cleared again. [TextBackground](../en/textbackground.md) colours the **whole window** instead, rows that nothing has been printed to included, and the text cursor follows the text colour so that it stays visible on a dark one. That is the pair that recreates the look of an old console:
+[TextColor](./textcolor.md) définit la couleur dans laquelle [Print](./print.md) écrit. Avec deux couleurs, la seconde est peinte **derrière les caractères** — une bande aussi large que le texte lui-même ; avec une seule, toute bande de ce genre définie auparavant est effacée. [TextBackground](./textbackground.md) colore au contraire **toute la fenêtre**, y compris les lignes où rien n’a été écrit, et le curseur texte prend la couleur du texte pour rester visible sur un fond sombre. C’est la paire qui permet de retrouver l’allure d’une ancienne console :
 
-    textcolor "white", "darkblue"     # a blue strip behind the characters only
-    textbackground "darkblue"         # the entire window is blue
+    textcolor "white", "darkblue"     # une bande bleue derrière les caractères seulement
+    textbackground "darkblue"         # toute la fenêtre est bleue
 
-Colours are given exactly as they are to the graphics [Color](../en/color.md) statement: a colour constant, an integer ARGB value, the [Rgb](../en/rgb.md) function, an SVG colour name in a string, or a string of hexadecimal digits beginning with "\#". So `textcolor "yellow", "blue"` reads as it sounds. Text already on the screen keeps the colour it was written in — these statements apply to what is printed after them, not to what is there already.
+Les couleurs s’indiquent exactement comme pour l’instruction graphique [Color](./color.md) : une constante de couleur, une valeur ARGB entière, la fonction [Rgb](./rgb.md), un nom de couleur SVG dans une chaîne, ou une chaîne de chiffres hexadécimaux commençant par "\#". Ainsi `textcolor "yellow", "blue"` se lit comme on l’entend : jaune sur bleu. Le texte déjà affiché garde la couleur dans laquelle il a été écrit — ces instructions s’appliquent à ce qui est écrit ensuite, pas à ce qui est déjà là.
 
-Either statement written on its own, with no colour at all, hands that part of the window back to the theme.
+Chacune de ces instructions écrite seule, sans couleur, rend cette partie de la fenêtre au thème.
 
-### Clearing
+### L’effacement
 
-[Cls](../en/cls.md) clears the text and **keeps** the colours and the font, the way a console always did, so a program may clear the screen as often as it likes without saying again what it wants. The cursor is left at the top left corner.
+[Cls](./cls.md) efface le texte et **conserve** les couleurs et la police, comme l’a toujours fait une console : un programme peut donc effacer l’écran aussi souvent qu’il le veut sans redire ce qu’il souhaite. Le curseur est placé dans le coin supérieur gauche.
 
-All of it — colours, font and screen shape alike — goes back to normal when a program starts, so one program can never hand the window on to the next in a state where the text is invisible or the shape is wrong.
+Tout cela — couleurs, police et forme de l’écran — revient à la normale au démarrage d’un programme, si bien qu’un programme ne peut jamais transmettre la fenêtre au suivant dans un état où le texte serait invisible ou la forme incorrecte.
 
-### The font
+### La police
 
-[TextFont](../en/textfont.md) takes the same arguments as the graphics [Font](../en/font.md) statement: a family name, a size in points, a weight from 1 to 100 (Light is about 25, Normal 50, Bold 75) and a flag for italic. Arguments left off keep their ordinary values, and `textfont ""` goes back to the font chosen in Preferences.
+[TextFont](./textfont.md) prend les mêmes arguments que l’instruction graphique [Font](./font.md) : un nom de famille, une taille en points, une graisse de 1 à 100 (Light vaut environ 25, Normal 50, Bold 75) et un indicateur pour l’italique. Les arguments omis gardent leur valeur ordinaire, et `textfont ""` revient à la police choisie dans les Préférences.
 
 :::warning
-**textfont "monospace" does not work on Windows.** The generic family names are not resolved there and a *proportional* face is handed back instead, so `iiii` and `MMMM` come out different widths and nothing lines up. Ask for a real family by name — **"Courier New"** is present on Windows and macOS, and is mapped to a fixed-width face on Linux.
+**textfont "monospace" ne fonctionne pas sous Windows.** Les noms de familles génériques n’y sont pas reconnus et une police *proportionnelle* est fournie à la place : `iiii` et `MMMM` n’ont alors pas la même largeur et rien ne s’aligne. Demandez une vraie famille par son nom — **"Courier New"** est présente sous Windows et macOS, et elle est associée à une police à chasse fixe sous Linux.
 :::
 
-The font matters more here than it looks, because in the ordinary window a column is one *character* and not a fixed distance across the window. A box drawn with [Locate](../en/locate.md), or columns of figures lined up with it, only comes out straight in a fixed-width font. The fixed screen removes the problem altogether.
+La police compte ici plus qu’il n’y paraît, car dans la fenêtre ordinaire une colonne correspond à un *caractère* et non à une distance fixe dans la fenêtre. Un cadre dessiné avec [Locate](./locate.md), ou des colonnes de chiffres alignées avec lui, ne sont droits qu’avec une police à chasse fixe. L’écran fixe supprime complètement le problème.
 
-### A real character screen
+### Un véritable écran de caractères
 
-[TextScreen](../en/textscreen.md) turns the window into a fixed screen of the size asked for, the columns first and the rows second:
+[TextScreen](./textscreen.md) transforme la fenêtre en un écran fixe de la taille demandée, les colonnes d’abord et les lignes ensuite :
 
     textscreen 40, 25
 
-On a fixed screen **a column really is a column**. The characters are laid out on a grid rather than by the widths of the letters, so a box drawn with `+`, `-` and `|` closes up, and columns of figures line up underneath each other, whatever font is set. The screen is fitted into the window and centred there, so the letters grow and shrink as the window is resized and a program does not have to care how big it has been made, while the cells keep the shape the font gives them however the window is dragged -- a third argument, `textscreen 8, 8, true`, makes the cells square instead, which is what a board or a picture drawn out of characters wants; [TextFont](../en/textfont.md) still chooses the family, the weight and the slant, but the size it is given is ignored, there being only one size that fits.
+Sur un écran fixe, **une colonne est vraiment une colonne**. Les caractères sont disposés sur une grille et non selon la largeur des lettres : un cadre dessiné avec `+`, `-` et `|` se referme, et des colonnes de chiffres s’alignent les unes sous les autres, quelle que soit la police. L’écran est ajusté à la fenêtre et centré dans celle-ci : les lettres grandissent et rétrécissent quand on redimensionne la fenêtre et un programme n’a pas à se soucier de sa taille, tandis que les cellules gardent la forme que leur donne la police, quelle que soit la façon dont on étire la fenêtre — un troisième argument, `textscreen 8, 8, true`, rend les cellules carrées, ce qui convient à un plateau ou à une image faite de caractères ; [TextFont](./textfont.md) choisit toujours la famille, la graisse et l’inclinaison, mais la taille indiquée est ignorée, une seule taille pouvant convenir.
 
-Printing past the last column carries on at the start of the next row, and printing past the last row scrolls the screen up a line. A character that merely fills the last square of the last row does not scroll it by itself -- the screen moves when the next character arrives.
+Écrire au-delà de la dernière colonne continue au début de la ligne suivante, et écrire au-delà de la dernière ligne fait défiler l’écran d’une ligne vers le haut. Un caractère qui se contente de remplir la dernière case de la dernière ligne ne le fait pas défiler à lui seul — l’écran se déplace à l’arrivée du caractère suivant.
 
 :::warning
-**What scrolls off the top is gone.** A screen is a screen and not a scroll — exactly as it was on the machines this recreates — so there is nothing to scroll back to and no history kept. A program that wants to keep something on view should print it somewhere it will not be scrolled over, or use the ordinary window.
+**Ce qui sort par le haut est perdu.** Un écran est un écran et non un rouleau — exactement comme sur les machines qu’il reproduit — : il n’y a donc rien vers quoi revenir et aucun historique n’est conservé. Un programme qui veut garder quelque chose à l’écran doit l’écrire à un endroit où il ne sera pas recouvert par le défilement, ou utiliser la fenêtre ordinaire.
 :::
 
-Everything else means the same thing on a fixed screen as it does in the ordinary window: [Locate](../en/locate.md), [TextColor](../en/textcolor.md), [TextBackground](../en/textbackground.md), [Cls](../en/cls.md), [Input](../en/input.md) and [Print](../en/print.md), and Copy, Paste and Print from the toolbar. Two things about handling the screen by hand are worth knowing. **Holding Alt while dragging** selects a rectangle rather than a run of text, which is what is wanted for lifting a box, or one column, out of a picture. And **Tab reaches the program** rather than moving to the next window, so a program can read it with [Key](../en/key.md) and use it to step between the fields of a form it has drawn with [Locate](../en/locate.md).
+Tout le reste a le même sens sur un écran fixe que dans la fenêtre ordinaire : [Locate](./locate.md), [TextColor](./textcolor.md), [TextBackground](./textbackground.md), [Cls](./cls.md), [Input](./input.md) et [Print](./print.md), ainsi que Copier, Coller et Imprimer dans la barre d’outils. Deux choses sont bonnes à savoir quand on manipule l’écran à la main. **Faire glisser en maintenant Alt** sélectionne un rectangle plutôt qu’une suite de texte, ce qu’il faut pour extraire un cadre, ou une seule colonne, d’une image. Et **la touche Tab parvient au programme** au lieu de passer à la fenêtre suivante : un programme peut donc la lire avec [Key](./key.md) et s’en servir pour passer d’un champ à l’autre d’un formulaire qu’il a dessiné avec [Locate](./locate.md).
 
-[TextChar](../en/textchar.md) reads a single character back off the screen — `textchar(column, row)`, counted from zero like everything else here. It is the same idea as `SCREEN$` on the ZX Spectrum, or reading the screen memory on a Commodore 64, and it is how a game finds out what is in the square it is about to move into. A square nothing has been printed to holds a space. An empty string comes back when there is nothing to read at all: off the edge of the screen, in the ordinary scrolling window, which has no squares to read, or under `--silent`, which has no window at all. It reports the screen as it is *now*, so after a scroll it returns what has moved into the square rather than what was printed there to begin with.
+[TextChar](./textchar.md) relit un caractère unique à l’écran — `textchar(colonne, ligne)`, comptés à partir de zéro comme tout le reste ici. C’est la même idée que `SCREEN$` sur le ZX Spectrum, ou la lecture de la mémoire écran sur un Commodore 64, et c’est ainsi qu’un jeu découvre ce qui se trouve dans la case où il va se déplacer. Une case dans laquelle rien n’a été écrit contient un espace. Une chaîne vide est retournée quand il n’y a rien à lire du tout : hors de l’écran, dans la fenêtre ordinaire à défilement, qui n’a pas de cases à lire, ou avec `--silent`, qui n’a pas de fenêtre du tout. Elle lit l’écran tel qu’il est *maintenant* : après un défilement, elle retourne ce qui est arrivé dans la case et non ce qui y avait été écrit au départ.
 
-**textscreen** written on its own hands the window back to the ordinary scrolling one, with everything printed before the switch still in it.
+**textscreen** écrit seul rend la fenêtre ordinaire à défilement, avec tout ce qui avait été écrit avant le changement.
 
-### Which of the two to use
+### Laquelle des deux utiliser
 
-The ordinary window suits output that grows: transcripts, lists, answers — anything a reader will want to scroll back through. The fixed screen suits anything that is *laid out*: forms, boards, dashboards, games, tables of figures, where a column has to be a column and the program would rather overwrite a square than add a line.
+La fenêtre ordinaire convient à une sortie qui s’allonge : transcriptions, listes, réponses — tout ce que le lecteur voudra faire défiler pour le relire. L’écran fixe convient à tout ce qui est *mis en page* : formulaires, plateaux, tableaux de bord, jeux, tableaux de chiffres, où une colonne doit être une colonne et où le programme préfère réécrire une case plutôt qu’ajouter une ligne.
 
-### Example
+### Exemple
 
     textscreen 40, 12
     textbackground rgb(0,40,0)
@@ -103,7 +103,7 @@ The ordinary window suits output that grows: transcripts, lists, answers — any
     cls
 
     locate 6, 0
-    print "BASIC-256 TERMINAL 40x12";
+    print "TERMINAL BASIC-256 40x12";
 
     locate 2, 2
     print "+----------------------------+";
@@ -116,22 +116,22 @@ The ordinary window suits output that grows: transcripts, lists, answers — any
 
     textcolor rgb(255,255,255), rgb(128,0,0)
     locate 5, 4
-    print " columns really are columns ";
+    print " colonnes bien alignées ";
 
     textcolor rgb(200,200,200)
     locate 2, 9
-    print "the square at 5,4 holds [" + textchar(5,4) + "]";
+    print "la case 5,4 contient [" + textchar(5,4) + "]";
     locate 2, 10
-    print "press a key for the ordinary window";
+    print "une touche : fenêtre ordinaire";
     while key = 0
     end while
 
     textscreen
 
-### See Also
+### Voir Aussi
 
-[Cls](../en/cls.md), [Color](../en/color.md), [Font](../en/font.md), [Input](../en/input.md), [Key](../en/key.md), [Locate](../en/locate.md), [Print](../en/print.md), [Rgb](../en/rgb.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextFont](../en/textfont.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Cls](./cls.md), [Color](./color.md), [Font](./font.md), [Input](./input.md), [Key](./key.md), [Locate](./locate.md), [Print](./print.md), [Rgb](./rgb.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextFont](./textfont.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### Availability
+### Disponibilité
 
-The text output window statements are part of the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256), and were added in BASIC-256 2.3.
+Les instructions de la fenêtre de sortie texte font partie du [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256) et ont été ajoutées dans BASIC-256 2.3.

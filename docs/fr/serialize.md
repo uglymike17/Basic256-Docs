@@ -3,28 +3,28 @@ title: "Serialize"
 sidebar_label: "Serialize"
 ---
 
-## Serialize (Function)
+## Serialize (Fonction)
 
 ### Format
 
-**serialize** ( [variable\[](../en/arrays.md)\] )\
-**serialize** ( [{ x1, y1, x2, y2, x3, y3 ... }](../en/lists.md) )
+**serialize** ( [variable\[](./arrays.md)\] )\
+**serialize** ( [{ x1, y1, x2, y2, x3, y3 ... }](./lists.md) )
 
-returns [string_expression](../en/stringexpressions.md)
+retourne une [expression_chaîne](./stringexpressions.md)
 
 ### Description
 
-The serialize statement creates a string that encodes the dimensions, types, and values in an array. The [Unserialize](../en/unserialize.md) function will take a “serialized” string and return an array or list.
+La fonction serialize crée une chaîne qui encode les dimensions, les types et les valeurs d’un tableau. La fonction [Unserialize](./unserialize.md) prend une chaîne « sérialisée » et retourne un tableau ou une liste.
 
-Often developers will create a serialized string so that they may save the values in an array into a data file or a database table.
+On crée souvent une chaîne sérialisée pour enregistrer les valeurs d’un tableau dans un fichier de données ou dans une table de base de données.
 
-#### Format of the Serialized Array
+#### Format du tableau sérialisé
 
-The string representing the array‘s data is a series of values separated by a colon ’:‘. The first value represents the number of rows and the second the number of columns. A one dimensional array will have a single row (1), with the length in the second value. The elements of the array follow. The first character of each value contains a marker byte defining the data type (’0’-unassigned, ‘1’-integer, ‘2’-float, and ‘3’-string). The actual array data follows. Strings are converted to hexadecimal so that any Unicode or special characters will be stored without change. The strings returned will contain ONLY ‘:’, ‘.’, ‘0’-‘9’, and ‘a’-‘f’.
+La chaîne qui représente les données du tableau est une suite de valeurs séparées par des deux-points « : ». La première valeur est le nombre de lignes et la deuxième le nombre de colonnes. Un tableau à une dimension a une seule ligne (1), sa longueur figurant dans la deuxième valeur. Viennent ensuite les éléments du tableau. Le premier caractère de chaque valeur est un marqueur qui indique le type de donnée (« 0 » non assigné, « 1 » entier, « 2 » décimal et « 3 » chaîne), suivi des données elles-mêmes. Les chaînes sont converties en hexadécimal, si bien que tout caractère Unicode ou spécial est conservé sans modification. Les chaînes retournées ne contiennent QUE « : », « . », « 0 » à « 9 » et « a » à « f ».
 
-The array {1,2,3,4,5.555,“six”} would be serialized to “1:6:11:12:13:14:25.555:3736978” and the array {{1,2},{3,4}} would be serialized to “2:2:11:12:13:14”.
+Le tableau {1,2,3,4,5.555,"six"} serait sérialisé en « 1:6:11:12:13:14:25.555:3736978 » et le tableau {{1,2},{3,4}} en « 2:2:11:12:13:14 ».
 
-### Example
+### Exemple
 
     dim a(3,4)
     a[0,0] = 0
@@ -37,19 +37,19 @@ The array {1,2,3,4,5.555,“six”} would be serialized to “1:6:11:12:13:14:25
     print stuff
 
     dim c = unserialize(stuff)
-    # the array c is an exact copy of the array a
+    # le tableau c est une copie exacte du tableau a
 
-will display
+affichera
 
     3:4:10:3737472696e672077697468202271756f74657322:0:0:0:11:21.234:0:0:0:12:0
 
-### See Also
+### Voir Aussi
 
-[Asc](../en/asc.md), [Chr](../en/chr.md), [Count](../en/count.md), [Countx](../en/countx.md), [Explode](../en/explode.md), [Explodex](../en/explodex.md), [Implode](../en/implode.md), [Instr](../en/instr.md), [Instrx](../en/instrx.md), [Left](../en/left.md), [Length](../en/length.md), [Ljust](../en/ljust.md), [Lower](../en/lower.md), [LTrim](../en/ltrim.md), [MD5](../en/md5.md), [Mid](../en/mid.md), [Midx](../en/midx.md), [Replace](../en/replace.md), [Replacex](../en/replacex.md), [Right](../en/right.md), [Rjust](../en/rjust.md), [RTrim](../en/rtrim.md), [Serialize](../en/serialize.md), [String](../en/string.md), [Trim](../en/trim.md), [Unserialize](../en/unserialize.md), [Upper](../en/upper.md), [Zfill](../en/zfill.md)
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
-### History
+### Historique
 
-|            |                                               |
-|------------|-----------------------------------------------|
-| 1.99.99.66 | New to Version                                |
-| 1.99.99.72 | added required \[\] to passing variable array |
+|            |                |
+|------------|----------------|
+| 1.99.99.66 | Nouveau dans la version |
+| 1.99.99.72 | ajout des \[\] obligatoires pour passer un tableau |
