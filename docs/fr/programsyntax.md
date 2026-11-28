@@ -53,7 +53,7 @@ Une ligne peut commencer par une *étiquette* : un nom suivi immédiatement (san
 
 ## Maps (tableaux associatifs)
 
-C'est la différence la plus susceptible de surprendre les programmeurs arrivant d'autres langages. Dans de nombreux langages, `map` signifie "appliquer une fonction à chaque élément d'une liste". Dans BASIC256, [map](../en/map.md) est une **instruction qui déclare un tableau associatif** — un dictionnaire/clé-valeur dont les éléments sont recherchés par une clé *chaîne de caractères* au lieu d'un index numérique.
+C'est la différence la plus susceptible de surprendre les programmeurs arrivant d'autres langages. Dans de nombreux langages, `map` signifie "appliquer une fonction à chaque élément d'une liste". Dans BASIC256, [map](./map.md) est une **instruction qui déclare un tableau associatif** — un dictionnaire/clé-valeur dont les éléments sont recherchés par une clé *chaîne de caractères* au lieu d'un index numérique.
 
 Déclarez la variable avec `map`, puis attribuez et lisez les éléments avec un indice de type chaîne :
 
@@ -64,13 +64,13 @@ Déclarez la variable avec `map`, puis attribuez et lisez les éléments avec un
     print ages["alice"]        # 30
     print length(ages)         # nombre de clés -> 2
 
-Parcourez-le avec [for each](../en/foreach.md). La variable de boucle reçoit chaque **clé**, et les clés sont parcourues par ordre trié :
+Parcourez-le avec [for each](./foreach.md). La variable de boucle reçoit chaque **clé**, et les clés sont parcourues par ordre trié :
 
     for each name in ages
         print name + " a " + ages[name] + " ans"
     next name
 
-Lire une clé qui n'a jamais été définie renvoie *unassigned* (non assigné) ; testez cela avec [assigned](../en/assigned.md) ou [typeof](../en/typeof.md), et supprimez une clé avec `unassign` :
+Lire une clé qui n'a jamais été définie renvoie *unassigned* (non assigné) ; testez cela avec [assigned](./assigned.md) ou [typeof](./typeof.md), et supprimez une clé avec `unassign` :
 
     if assigned(ages["carol"]) then print ages["carol"]
     unassign ages["bob"]
@@ -134,4 +134,4 @@ Pour les lecteurs venant d'un autre BASIC, voici les autres points qui méritent
 
 ## Voir aussi
 
-[Rem](./rem.md), [Print](./print.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [For / Next](./for.md), [For Each / Next](../en/foreach.md), [Map](../en/map.md), [Dim](./dim.md), [Color](./color.md), [Rgb](./rgb.md), [Variables](./variables.md)
+[Rem](./rem.md), [Print](./print.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Map](./map.md), [Dim](./dim.md), [Color](./color.md), [Rgb](./rgb.md), [Variables](./variables.md)

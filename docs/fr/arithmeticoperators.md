@@ -1,26 +1,26 @@
 ---
-title: "Arithmetic Operators"
-sidebar_label: "Arithmetic Operators"
+title: "Opérateurs arithmétiques"
+sidebar_label: "Opérateurs arithmétiques"
 ---
 
-#### Arithmetic Operators
+#### Opérateurs arithmétiques
 
-Arithmetic operators are simply the operations of simple math with integer and floating point numbers.
+Les opérateurs arithmétiques sont tout simplement les opérations du calcul élémentaire sur les nombres entiers et à virgule flottante.
 
-| Arithmetic Operators |  |  |  |
-|----|----|----|----|
-| Operator | Name | Example | Comments |
-| \+ | Addition | a + b | Add two numeric values. If both are an integer, then the result will be an integer. If one or both are floating point numbers then the result will be floating point. If one or both values are strings the plus operator will concatenate the strings.<sup>2</sup> |
-| \- | Subtraction | a - b | Subtract two numeric values. If both were integer and the operation did not overflow then an integer will be returned else a floating point number will be the result. |
-| \* | Multiplication | a \* b | Multiply the two numbers. If both were integer and the operation did not overflow then an integer will be returned else a floating point number will be the result. |
-| / | Division | a / b | Returns a floating point number of times that b goes into a. |
-| \\ | Integer Division | a \\ b | Returns the number of whole times that b goes into a. |
-| % | Modulo | a % b | Returns the remainder of the integer division of a and b. |
-| mod | Modulo | a mod b | Returns the remainder of the integer division of a and b. Word form of `%`. |
+| Opérateurs arithmétiques |                  |         |                                                                                                                                                                                                                                                                                              |
+|--------------------------|------------------|---------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Opérateur                | Nom              | Exemple | Commentaires                                                                                                                                                                                                                                                                                 |
+| \+                       | Addition         | a + b   | Additionne deux valeurs numériques. Si les deux sont entières, le résultat est un entier. Si l’une ou les deux sont des nombres à virgule flottante, le résultat est à virgule flottante. Si l’une ou les deux valeurs sont des chaînes, l’opérateur plus concatène les chaînes.<sup>2</sup> |
+| \-                       | Soustraction     | a - b   | Soustrait deux valeurs numériques. Si les deux sont entiers et que l’opération ne déborde pas, le résultat est un entier ; sinon, le résultat est un nombre à virgule flottante.                                                                                                             |
+| \*                       | Multiplication   | a \* b  | Multiplie les deux nombres. Si les deux sont entiers et que l’opération ne déborde pas, le résultat est un entier ; sinon, le résultat est un nombre à virgule flottante.                                                                                                                    |
+| /                        | Division         | a / b   | Retourne, sous forme de nombre à virgule flottante, le nombre de fois que b est contenu dans a.                                                                                                                                                                                              |
+| \\                       | Division entière | a \\ b  | Retourne le nombre entier de fois que b est contenu dans a.                                                                                                                                                                                                                                  |
+| %                        | Modulo           | a % b   | Retourne le reste de la division entière de a par b.                                                                                                                                                                                                                                         |
+| mod                      | Modulo           | a mod b | Retourne le reste de la division entière de a par b. Forme en toutes lettres de `%`.                                                                                                                                                                                                         |
 
-### History
+### Historique
 
-|         |                                             |
-|---------|---------------------------------------------|
-| 2.0.0.0 | Added ‘mod’ alias for modulo.               |
-| 2.2     | ‘mod’ may be written in any capitalisation. |
+|         |                                                     |
+|---------|-----------------------------------------------------|
+| 2.0.0.0 | Ajout de ‘mod’ comme synonyme de modulo.            |
+| 2.2     | ‘mod’ peut s’écrire en majuscules ou en minuscules. |

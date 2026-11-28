@@ -5,7 +5,7 @@ sidebar_label: "Référence en une page"
 
 \~~ODT\~~
 
-### BASIC-256 Syntax Reference
+### Référence syntaxique BASIC-256
 
 ## Syntaxe du programme
 
@@ -466,7 +466,7 @@ Dessinera un rectangle gris avec dedans un cercle rouge et un centre rose.\
 
 Calcule le cosinus de l‘*expression*. L’*expression* doit être exprimé en radians.
 
-### Note
+### Remarque
 
 La fonction cos ne retourne pas un résultat exact (mais une valur approchée).
 
@@ -1121,7 +1121,7 @@ Affichera :
 
 [Gosub](./gosub.md), [Return](./return.md)
 
-### Notes
+### Remarques
 
 Les instruction [Goto](./goto.md), [Gosub](./gosub.md), et “labels” de la version 0.9.9.2, ne peuvent pas être utilisées dans les définitions des [Function](./function.md) et [Subroutine](./subroutine.md).
 ## Gosub / Return
@@ -1271,7 +1271,7 @@ instr( *string1*, *string2* )
 
 Vérifie si *string2* est inclus dans *sting1*. Si c’est le cas cette fonction retourne la position du premier caractère de *string2* dans *string1*. Sinon cette fonction retourne zéro (0).
 
-### Note
+### Remarque
 
 La position commence à l’indice 1.
 
@@ -1587,7 +1587,7 @@ Retourne le logarithme décimal (base *10*) de l’*expression*.
 
 Retourne la chaîne de caractère *string* avec tous les caractères alphabétiques convertis en minuscule.
 
-### See Also
+### Voir Aussi
 
 [Upper](./upper.md)
 
@@ -2164,7 +2164,7 @@ Retourne la conversion en radians de l’angle *expression* donné en degrés.\
 
 Retourne un nombre au hasard entre 0 et 1. La distribution des valeurs est uniforme.
 
-### Note
+### Remarque
 
 Pour faire un nombre au hasard entre d’autre nombres, il faut multiplier ou ajouter des nombres appropriés. Example: Pour generer un nombre entier entre 0 et 10, utiliser: int(rand \* 10).
 ## Read
@@ -2208,7 +2208,7 @@ Lit et retourne une ligne entière depuis un fichier ouvert. Si le *numerofichie
 
 Dessine un rectangle de dimensions *largeur* x *hauteur* pixels en utilisant la couleur en cours. Le sommet en haut à gauche du rectangle sera positionné aux coordonnées *x*,*y*.
 
-### Example
+### Exemple
 
     color white
     rect 0,0,500,500
@@ -2404,7 +2404,7 @@ Déplace l’emplacement de lecture/écriture dans un fichier ouvert vers la *po
 
 Calcul et retourne le sinus de *expression*. *Expression* doit être exprimé en radians.
 
-### Note
+### Remarque
 
 La fonction sinus ne produit pas un résultat exacte.
 
@@ -2605,11 +2605,11 @@ Place le centre du “sprite” *numerosprite* à la position de coordonnées *x
 
 Show a hidden sprite.
 
-### See Also
+### Voir Aussi
 
 [Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteplace](./spriteplace.md), [Spriteslice](./spriteslice.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
 
-### New To Version
+### Nouveau dans la version
 
 0.9.6n
 ## Spriteslice
@@ -2759,7 +2759,7 @@ Le réultat sera:\
 
 Returns the string representation of a number.
 
-### See Also
+### Voir Aussi
 
 [Decimal](./decimal.md)
 ## System
@@ -2794,7 +2794,7 @@ La fonction tangente ne produit pas un résultat exacte.
 
 [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Sin](./sin.md), [Cos](./cos.md), [Degrees](./degrees.md), [Radians](./radians.md)
 
-### Example
+### Exemple
 
     clg
     color black
@@ -2825,7 +2825,7 @@ Donnera le résultat suivant:\
 
 Dessine le texte *chainedecaracteres* dans la fenêtre graphique aux coordonnées *x*, *y* en utilisant la couleur courante (définie par [Color](./color.md)), et la police de caractère courante (définie par [Font](./font.md)).
 
-### Example
+### Exemple
 
     color grey
     rect 0,0,graphwidth,graphheight
@@ -2856,11 +2856,11 @@ Affichera:\
 
 Retourne la chaîne de caractère *string* avec tous les caractères alphabétiques convertis en majuscule.
 
-### See Also
+### Voir Aussi
 
 [Lower](./lower.md)
 
-### Example
+### Exemple
 
     print upper("La Plage Et Le Soleil !")
 
@@ -2868,7 +2868,7 @@ Affichera :
 
     LA PLAGE ET LE SOLEIL !
 
-### New To Version
+### Nouveau dans la version
 
 0.9.5e
 ## Volume
@@ -2972,7 +2972,7 @@ Affichera :
 
 Écrit *chainedecaracteres* à la fin d’un fichier ouvert. Si *numerofichier* n’est pas spécifié, zéro (0) est utilisé par défaut.
 
-### See Also
+### Voir Aussi
 
 [Close](./close.md), [Eof](./eof.md), [Open](./open.md), [Read](./read.md), [Readline](./readline.md), [Reset](./reset.md), [Writeline](./writeline.md), [Exists](./exists.md), [Seek](./seek.md), [Size](./size.md)## Writeline
 

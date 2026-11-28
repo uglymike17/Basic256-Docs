@@ -65,7 +65,7 @@ Boolean values represent the two values of True and false. There are defined con
 
 #### Color Constants and RGB values
 
-These values are used by the [Color](../en/color.md) statement, can be created with the [RGB](../en/rgb.md), and are returned by the [GetBrushColor](../en/getbrushcolor.md), [GetColor](../en/getcolor.md), and [pixel](../en/pixel.md) functions.
+These values are used by the [Color](./color.md) statement, can be created with the [RGB](./rgb.md), and are returned by the [GetBrushColor](./getbrushcolor.md), [GetColor](./getcolor.md), and [pixel](./pixel.md) functions.
 
 | Color Constant (Name) | ARGB Values | Integer |  |
 |----|----|----|----|
@@ -91,7 +91,7 @@ These values are used by the [Color](../en/color.md) statement, can be created w
 
 #### Variable and Expression Types
 
-These constants can be used to represent the numeric values returned by the [TypeOf](../en/typeof.md) function.
+These constants can be used to represent the numeric values returned by the [TypeOf](./typeof.md) function.
 
 | Return Values   |       |                     |
 |-----------------|-------|---------------------|
@@ -106,7 +106,7 @@ These constants can be used to represent the numeric values returned by the [Typ
 
 #### Error Codes and Constants
 
-This is a list of runtime error code numbers returned by the [LastError](../en/lasterror.md) function and text error messages returned by the [LastErrorMessage](../en/lasterrormessage.md) function.
+This is a list of runtime error code numbers returned by the [LastError](./lasterror.md) function and text error messages returned by the [LastErrorMessage](./lasterrormessage.md) function.
 
 ##### Non Trappable Errors
 
@@ -210,7 +210,7 @@ This is a list of runtime error code numbers returned by the [LastError](../en/l
 
 #### Mouse Button Constants
 
-These constants can be used to represent the numeric values returned by the [Clickb](../en/clickb.md) and [Mouseb](../en/mouseb.md) functions. If a user has pressed more than one button the values will be added together when returned.
+These constants can be used to represent the numeric values returned by the [Clickb](./clickb.md) and [Mouseb](./mouseb.md) functions. If a user has pressed more than one button the values will be added together when returned.
 
 | Return Values           |       |
 |-------------------------|-------|
@@ -223,7 +223,7 @@ These constants can be used to represent the numeric values returned by the [Cli
 
 #### Image Save Type Constants
 
-These constants can be used to tell the [ImgSave](../en/imgsave.md) statement which format to save the graphics window into.
+These constants can be used to tell the [ImgSave](./imgsave.md) statement which format to save the graphics window into.
 
 | Return Values |       |
 |---------------|-------|
@@ -234,7 +234,7 @@ These constants can be used to tell the [ImgSave](../en/imgsave.md) statement wh
 
 #### Operating System Type Constants
 
-These constants can be used to represent the numeric values returned by the [OsType](../en/ostype.md) function.
+These constants can be used to represent the numeric values returned by the [OsType](./ostype.md) function.
 
 | Return Values    |       |
 |------------------|-------|
@@ -246,7 +246,7 @@ These constants can be used to represent the numeric values returned by the [OsT
 
 #### GetSlice Constants
 
-These constants can be used to specify the action of the [GetSlice](../en/getslice.md) statement.
+These constants can be used to specify the action of the [GetSlice](./getslice.md) statement.
 
 | Graphics Layers Values |       |
 |------------------------|-------|
@@ -257,13 +257,13 @@ These constants can be used to specify the action of the [GetSlice](../en/getsli
 
 #### Links to Separate Pages
 
-- [Numeric Constants](../en/numericconstants.md)
-- [String Constants](../en/stringconstants.md)
-- [Boolean Constants](../en/booleanconstants.md)
-- [Color Constants](../en/colorconstants.md)
-- [Error Codes and Constants](../en/errorcodesconstants.md)
-- [Variable and Expression Types](../en/typeofconstants.md)
-- [Mouse Button Constants](../en/mousebuttonconstants.md)
-- [Image Save Type Constants](../en/imagetypeconstants.md)
-- [Operating System Type Constants](../en/ostypeconstants.md)
-- [GetSlice Constants](../en/sliceconstants.md)
+- [Numeric Constants](./numericconstants.md)
+- [String Constants](./stringconstants.md)
+- [Boolean Constants](./booleanconstants.md)
+- [Color Constants](./colorconstants.md)
+- [Error Codes and Constants](./errorcodesconstants.md)
+- [Variable and Expression Types](./typeofconstants.md)
+- [Mouse Button Constants](./mousebuttonconstants.md)
+- [Image Save Type Constants](./imagetypeconstants.md)
+- [Operating System Type Constants](./ostypeconstants.md)
+- [GetSlice Constants](./sliceconstants.md)

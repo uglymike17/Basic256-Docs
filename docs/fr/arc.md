@@ -16,7 +16,7 @@ Trace un arc de cercle ou d’ellipse (partie de cercle ou d’ellipse) dans le 
 
 Arc peut également être utilisé pour tracer un cercle ou une ellipse non remplie (vide) en passant 2\*pi comme dernier paramètre et ainsi définir un arc faisant un tour complet.
 
-### Example
+### Exemple
 
     # arc_example.kbs
     # 2012-12-29 j.m.reneau
@@ -36,4 +36,4 @@ produira à l’écran:\
 
 0.9.9.25
 
-### See Also
+### Voir Aussi

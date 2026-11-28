@@ -3,25 +3,25 @@ title: "Rjust"
 sidebar_label: "Rjust"
 ---
 
-## Rjust (Function)
+## Rjust (Fonction)
 
 ### Format
 
-**rjust** ( [string_expression](../en/stringexpressions.md), [length_expression](../en/integerexpressions.md))\
-**rjust** ( [string_expression](../en/stringexpressions.md), [length_expression](../en/integerexpressions.md), [fill_character](../en/stringexpressions.md))
+**rjust** ( [expression_chaîne](./stringexpressions.md), [expression_longueur](./integerexpressions.md))\
+**rjust** ( [expression_chaîne](./stringexpressions.md), [expression_longueur](./integerexpressions.md), [caractère_remplissage](./stringexpressions.md))
 
-returns [string_expression](../en/stringexpressions.md)
+retourne une [expression_chaîne](./stringexpressions.md)
 
 ### Description
 
-Return a right justified string of at least [length_expression](../en/integerexpressions.md) with [fill_character](../en/stringexpressions.md) appended to the left. If the [fill_character](../en/stringexpressions.md) is omitted a space will be used.
+Retourne une chaîne justifiée à droite d’au moins [expression_longueur](./integerexpressions.md) caractères, complétée à gauche par le [caractère_remplissage](./stringexpressions.md). Si le [caractère_remplissage](./stringexpressions.md) est omis, un espace est utilisé.
 
-### See Also
+### Voir Aussi
 
-[Asc](../en/asc.md), [Chr](../en/chr.md), [Count](../en/count.md), [Countx](../en/countx.md), [Explode](../en/explode.md), [Explodex](../en/explodex.md), [Implode](../en/implode.md), [Instr](../en/instr.md), [Instrx](../en/instrx.md), [Left](../en/left.md), [Length](../en/length.md), [Ljust](../en/ljust.md), [Lower](../en/lower.md), [LTrim](../en/ltrim.md), [MD5](../en/md5.md), [Mid](../en/mid.md), [Midx](../en/midx.md), [Replace](../en/replace.md), [Replacex](../en/replacex.md), [Right](../en/right.md), [Rjust](../en/rjust.md), [RTrim](../en/rtrim.md), [Serialize](../en/serialize.md), [String](../en/string.md), [Trim](../en/trim.md), [Unserialize](../en/unserialize.md), [Upper](../en/upper.md), [Zfill](../en/zfill.md)
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
-### History
+### Historique
 
-|       |                |
-|-------|----------------|
-| 2.0.0 | New To Version |
+|       |                         |
+|-------|-------------------------|
+| 2.0.0 | Nouveau dans la version |

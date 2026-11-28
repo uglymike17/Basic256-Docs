@@ -3,36 +3,36 @@ title: "Norm"
 sidebar_label: "Norm"
 ---
 
-## Norm (Function)
+## Norm (Fonction)
 
 ### Format
 
-**norm** ( [vector](../en/arrays.md) )
+**norm** ( [vecteur](./arrays.md) )
 
-returns [float_expression](../en/floatexpressions.md).
+retourne une [expression_décimale](./floatexpressions.md).
 
 ### Description
 
-Returns the length of a vector held in an [array](../en/arrays.md) — the square root of the sum of the squares of its elements, which is the same as the square root of **v [dot](../en/dot.md) v**.
+Retourne la longueur d’un vecteur contenu dans un [tableau](./arrays.md) — la racine carrée de la somme des carrés de ses éléments, c’est-à-dire la racine carrée de **v [dot](./dot.md) v**.
 
-Any number of elements will do, and the shape does not matter: the elements are read in the order they are stored, so a row, a column, or whatever [Mat Trn](../en/mat.md) hands back all count as vectors.
+Le nombre d’éléments est libre et la forme n’a pas d’importance : les éléments sont lus dans l’ordre où ils sont stockés, si bien qu’une ligne, une colonne ou ce que retourne [Mat Trn](./mat.md) comptent tous comme des vecteurs.
 
-The answer is always a decimal number, even where it comes out whole, because a square root is not a whole number except by accident.
+Le résultat est toujours un nombre décimal, même quand il tombe juste, car une racine carrée n’est un nombre entier que par hasard.
 
-**norm** gives the length; **[unit](../en/unit.md)** gives the direction.
+**norm** donne la longueur ; **[unit](./unit.md)** donne la direction.
 
-### Example
+### Exemple
 
     print norm({3,4})
     print norm({2,3,6})
     print norm({0,0,0})
 
-    # a length is the square root of the dot product of a vector with itself
+    # une longueur est la racine carrée du produit scalaire d’un vecteur avec lui-même
     v = {1,2,3}
     print norm(v)
     print sqr(v dot v)
 
-will print
+affichera
 
     5.0
     7.0
@@ -40,19 +40,19 @@ will print
     3.74165738677
     3.74165738677
 
-### Errors
+### Erreurs
 
-| Error | Cause |
-|----|----|
-| 136 | The value passed is not an array. |
-| 139 | An element of the vector has never been given a value. |
+| Erreur | Cause                                            |
+|--------|--------------------------------------------------|
+| 136    | La valeur passée n’est pas un tableau.           |
+| 139    | Un élément du vecteur n’a jamais reçu de valeur. |
 
-### See Also
+### Voir Aussi
 
-[Arrays](../en/arrays.md), [Cross](../en/cross.md), [Dot](../en/dot.md), [Sqr](../en/sqr.md), [Unit](../en/unit.md), [Vector Operators](../en/vectoroperators.md)
+[Tableaux](./arrays.md), [Cross](./cross.md), [Dot](./dot.md), [Sqr](./sqr.md), [Unit](./unit.md), [Opérateurs vectoriels](./vectoroperators.md)
 
-### History
+### Historique
 
-|         |                |
-|---------|----------------|
-| 2.2     | New To Version |
+|     |                         |
+|-----|-------------------------|
+| 2.2 | Nouveau dans la version |

@@ -1,81 +1,81 @@
 ---
-title: "String Expressions"
-sidebar_label: "String Expressions"
+title: "Expressions chaînes"
+sidebar_label: "Expressions chaînes"
 ---
 
-## String Expressions
+## Expressions chaînes de caractères
 
-A string expression is an expression whose value is text. It is built from [String Constants](../en/stringconstants.md), [Variables](../en/variables.md), the [String Operators](../en/stringoperators.md), and the many functions that return text.
+Une expression chaîne est une expression dont la valeur est du texte. Elle est construite à partir de [constantes chaînes](./stringconstants.md), de [variables](./variables.md), des [opérateurs de chaînes](./stringoperators.md) et des nombreuses fonctions qui retournent du texte.
 
-### Writing the Text Itself
+### Écrire le texte lui-même
 
-A string constant may be written between double quotes or between single quotes. A constant cannot contain the quote character that opened it and cannot run past the end of the line, so the second pair of quotes is what lets a quote character appear inside the text:
+Une constante chaîne s’écrit entre guillemets doubles ou entre guillemets simples. Une constante ne peut pas contenir le guillemet qui l’a ouverte et ne peut pas dépasser la fin de la ligne : c’est l’autre type de guillemets qui permet de faire figurer un guillemet dans le texte :
 
-    print "it's a nice day"
-    print 'she said "hello"'
+    print "c'est une belle journée"
+    print 'elle a dit "bonjour"'
 
-displays
+affiche
 
-    it's a nice day
-    she said "hello"
+    c'est une belle journée
+    elle a dit "bonjour"
 
-### Joining Text Together
+### Assembler du texte
 
-Four operators build longer strings. The full table is on the [String Operators](../en/stringoperators.md) page; what matters when reading an expression is that three of them do two different jobs:
+Quatre opérateurs construisent des chaînes plus longues. Le tableau complet se trouve sur la page [Opérateurs de chaînes](./stringoperators.md) ; ce qui compte à la lecture d’une expression, c’est que trois d’entre eux ont deux rôles différents :
 
-|  |  |
-|----|----|
-| Operator | What it does |
-| ; | Always joins. Numbers are turned into text first. |
-| \+ | Joins when either side is a string, adds when both sides are numbers. |
-| & | Joins when either side is a string, ANDs the bits when both sides are numbers. |
-| \* | Repeats a string a given number of times. |
+|           |                                                                                                      |
+|-----------|------------------------------------------------------------------------------------------------------|
+| Opérateur | Ce qu’il fait                                                                                        |
+| ;         | Concatène toujours. Les nombres sont d’abord convertis en texte.                                     |
+| \+        | Concatène si l’un des côtés est une chaîne, additionne si les deux côtés sont des nombres.           |
+| &         | Concatène si l’un des côtés est une chaîne, fait un ET bit à bit si les deux côtés sont des nombres. |
+| \*        | Répète une chaîne un nombre donné de fois.                                                           |
 
-The decision is made on the **type** of each value, not on what it looks like. A string of digits is still a string:
+Le choix dépend du **type** de chaque valeur, pas de son apparence. Une chaîne de chiffres reste une chaîne :
 
     print 12 + 3
     print "12" + 3
     a = "12" ; 3
     print a
 
-displays
+affiche
 
     15
     123
     123
 
-Repeating works with the string on the left and the count on the right. Written the other way round it is a multiplication, and the text counts as zero:
+La répétition s’écrit avec la chaîne à gauche et le nombre de répétitions à droite. Écrite dans l’autre sens, c’est une multiplication, et le texte compte pour zéro :
 
     print "ab" * 3
 
-displays
+affiche
 
     ababab
 
-A repeat count of zero or less produces an empty string.
+Un nombre de répétitions inférieur ou égal à zéro donne une chaîne vide.
 
-### Numbers Turned into Text
+### Nombres convertis en texte
 
-When a number is joined to a string it is converted exactly as [String](../en/string.md) would convert it, honouring the number of decimal digits set in Options (twelve by default), so a calculated value may not appear with all of the digits it holds.
+Quand un nombre est concaténé à une chaîne, il est converti exactement comme le ferait [String](./string.md), en respectant le nombre de décimales réglé dans les Options (douze par défaut) : une valeur calculée peut donc ne pas apparaître avec tous ses chiffres.
 
-### How Long a String May Be
+### Longueur maximale d’une chaîne
 
-A string may hold up to 16777216 characters. An operation that would produce a longer one reports an error and the result is cut to that length.
+Une chaîne peut contenir jusqu’à 16777216 caractères. Une opération qui produirait une chaîne plus longue signale une erreur, et le résultat est tronqué à cette longueur.
 
-### Comparing Text
+### Comparer du texte
 
-Comparing two strings with =, \<\>, \<, \>, \<= or \>= produces a true or false answer rather than text; the rules, including what happens when a string is compared against a number, are on the [Boolean Expressions](../en/booleanexpressions.md) page.
+Comparer deux chaînes avec =, \<\>, \<, \>, \<= ou \>= donne une réponse vraie ou fausse plutôt que du texte ; les règles, y compris ce qui se passe quand une chaîne est comparée à un nombre, se trouvent sur la page [Expressions booléennes](./booleanexpressions.md).
 
-### Functions That Return Text
+### Fonctions qui retournent du texte
 
-[Chr](../en/chr.md), [Implode](../en/implode.md), [Left](../en/left.md), [Lower](../en/lower.md), [Ltrim](../en/ltrim.md), [Mid](../en/mid.md), [Replace](../en/replace.md), [Right](../en/right.md), [Rtrim](../en/rtrim.md), [String](../en/string.md), [ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToRadix](../en/toradix.md), [Trim](../en/trim.md) and [Upper](../en/upper.md) all return a string. [Instr](../en/instr.md), [Length](../en/length.md) and [Asc](../en/asc.md) take strings but return a number.
+[Chr](./chr.md), [Implode](./implode.md), [Left](./left.md), [Lower](./lower.md), [Ltrim](./ltrim.md), [Mid](./mid.md), [Replace](./replace.md), [Right](./right.md), [Rtrim](./rtrim.md), [String](./string.md), [ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToRadix](./toradix.md), [Trim](./trim.md) et [Upper](./upper.md) retournent toutes une chaîne. [Instr](./instr.md), [Length](./length.md) et [Asc](./asc.md) prennent des chaînes mais retournent un nombre.
 
-Some string functions accept a [Regular Expression](../en/regularexpressions.md) instead of plain text to search for.
+Certaines fonctions de chaînes acceptent une [expression régulière](./regularexpressions.md) à la place d’un simple texte à rechercher.
 
-### See Also
+### Voir Aussi
 
-[Asc](../en/asc.md), [Boolean Expressions](../en/booleanexpressions.md), [Chr](../en/chr.md), [Expressions](../en/expressions.md), [Explode](../en/explode.md), [Instr](../en/instr.md), [IsNumeric](../en/isnumeric.md), [Left](../en/left.md), [Length](../en/length.md), [Mid](../en/mid.md), [Print](../en/print.md), [Regular Expressions](../en/regularexpressions.md), [Right](../en/right.md), [String](../en/string.md), [String Constants](../en/stringconstants.md), [String Operators](../en/stringoperators.md), [Variables](../en/variables.md)
+[Asc](./asc.md), [Expressions booléennes](./booleanexpressions.md), [Chr](./chr.md), [Expressions](./expressions.md), [Explode](./explode.md), [Instr](./instr.md), [IsNumeric](./isnumeric.md), [Left](./left.md), [Length](./length.md), [Mid](./mid.md), [Print](./print.md), [Expressions régulières](./regularexpressions.md), [Right](./right.md), [String](./string.md), [Constantes chaînes](./stringconstants.md), [Opérateurs de chaînes](./stringoperators.md), [Variables](./variables.md)
 
-### Availability
+### Disponibilité
 
-Present in BASIC-256 but never described — this page was empty. Written from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256) source.
+Présent dans BASIC-256 mais jamais décrit — cette page était vide. Rédigé à partir du code source du [projet de continuation de BASIC-256 v2.1](https://github.com/uglymike17/basic256).

@@ -3,22 +3,22 @@ title: "Assigned"
 sidebar_label: "Assigned"
 ---
 
-## Assigned (Statement)
+## Assigned (Fonction)
 
 ### Format
 
-**assigned**([Variable](../en/variables.md))\
-**assigned**([Array_Variable\[i](../en/arrayelements.md)\])\
-**assigned**([Array_Variable\[row, col](../en/arrayelements.md)\])\
-**assigned**([Map_Variable\[key](../en/mapelements.md)\])
+**assigned**([Variable](./variables.md))\
+**assigned**([Variable_Tableau\[i](./arrayelements.md)\])\
+**assigned**([Variable_Tableau\[ligne, col](./arrayelements.md)\])\
+**assigned**([Variable_Map\[clé](./mapelements.md)\])
 
-returns [boolean_expression](../en/booleanexpressions.md)
+retourne une [expression_booléenne](./booleanexpressions.md)
 
 ### Description
 
-Returns true if this variable, array element, or map element has been assigned a value, and false if it has not or if [Unassign](../en/unassign.md) has cleared it. It never stops the program, so it is the way to check a variable before reading it. For a map it tells whether the key is in the map, as [*key* in *map*](../en/mapelements.md) does. An element of an array made with [Dim](../en/dim.md) is assigned, because DIM fills it with 0.
+Retourne vrai si la variable, l’élément de tableau ou l’élément de map a reçu une valeur, et faux sinon, ou si [Unassign](./unassign.md) l’a effacé. Elle n’arrête jamais le programme : c’est donc le moyen de vérifier une variable avant de la lire. Pour une map, elle indique si la clé est présente dans la map, comme le fait [*clé* in *map*](./mapelements.md). Un élément d’un tableau créé avec [Dim](./dim.md) est affecté, car DIM le remplit avec 0.
 
-### Example
+### Exemple
 
     a = 5
     print assigned(a)
@@ -28,11 +28,11 @@ Returns true if this variable, array element, or map element has been assigned a
     unassign c[1]
     print assigned(c[1])
     map ages
-    ages["Ann"] = 12
-    print assigned(ages["Ann"])
-    print assigned(ages["Bob"])
+    ages["Anne"] = 12
+    print assigned(ages["Anne"])
+    print assigned(ages["Paul"])
 
-displays
+affiche
 
     1
     0
@@ -41,13 +41,13 @@ displays
     1
     0
 
-### See Also
+### Voir Aussi
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Mat](../en/mat.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Mat](./mat.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)
 
-### History
+### Historique
 
-|         |                |
-|---------|----------------|
-| 2.0.0.0 | New To Version |
-| 2.3.2   | A map key that is not in the map returns false instead of raising error 126, "Map key has not been assigned a value" |
+|         |                                                                                                                    |
+|---------|--------------------------------------------------------------------------------------------------------------------|
+| 2.0.0.0 | Nouveau dans la version                                                                                            |
+| 2.3.2   | Une clé absente de la map retourne faux au lieu de provoquer l’erreur 126, "Map key has not been assigned a value" |

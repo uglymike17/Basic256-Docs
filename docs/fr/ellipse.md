@@ -3,24 +3,24 @@ title: "Ellipse"
 sidebar_label: "Ellipse"
 ---
 
-## Ellipse (Statement)
+## Ellipse (Instruction)
 
 ### Format
 
-**ellipse** [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), [height](../en/numericexpressions.md)\
-**ellipse** ( [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), [height](../en/numericexpressions.md) )
+**ellipse** [position_x](./numericexpressions.md), [position_y](./numericexpressions.md), [largeur](./numericexpressions.md), [hauteur](./numericexpressions.md)\
+**ellipse** ( [position_x](./numericexpressions.md), [position_y](./numericexpressions.md), [largeur](./numericexpressions.md), [hauteur](./numericexpressions.md) )
 
 ### Description
 
-Draws an ellipse using the current pen and brush colors. The ellipse fills the [width](../en/numericexpressions.md) x [height](../en/numericexpressions.md) pixel rectangle whose top left corner is at [x_position](../en/numericexpressions.md),[y_position](../en/numericexpressions.md) — the same bounding box that [Rect](../en/rect.md) would draw.
+Dessine une ellipse avec les couleurs de trait et de remplissage courantes. L’ellipse remplit le rectangle de [largeur](./numericexpressions.md) x [hauteur](./numericexpressions.md) pixels dont le coin supérieur gauche est en [position_x](./numericexpressions.md),[position_y](./numericexpressions.md) — le même rectangle englobant que celui que dessinerait [Rect](./rect.md).
 
-The outline is drawn in the current pen color and thickness (see [PenWidth](../en/penwidth.md)) and the interior is filled with the current brush color (see [Color](../en/color.md)). Use a brush color of CLEAR to draw an un-filled ellipse.
+Le contour est dessiné avec la couleur et l’épaisseur de trait courantes (voir [PenWidth](./penwidth.md)) et l’intérieur est rempli avec la couleur de remplissage courante (voir [Color](./color.md)). Utilisez la couleur de remplissage CLEAR pour dessiner une ellipse vide.
 
-When [width](../en/numericexpressions.md) and [height](../en/numericexpressions.md) are equal the result is a circle. Note that [Circle](../en/circle.md) is positioned by its center point and radius, while **ellipse** is positioned by the top left corner of a bounding box.
+Quand [largeur](./numericexpressions.md) et [hauteur](./numericexpressions.md) sont égales, le résultat est un cercle. Notez que [Circle](./circle.md) se positionne par son centre et son rayon, alors qu’**ellipse** se positionne par le coin supérieur gauche d’un rectangle englobant.
 
-The coordinates may be whole numbers or fractions. They are measured in pixels unless a [Window](../en/window.md) has been set, in which case they are in the units that window defines.
+Les coordonnées peuvent être des nombres entiers ou décimaux. Elles sont exprimées en pixels, sauf si une fenêtre [Window](./window.md) a été définie : elles sont alors dans les unités de cette fenêtre.
 
-### Example
+### Exemple
 
     clg
 
@@ -35,13 +35,13 @@ The coordinates may be whole numbers or fractions. They are measured in pixels u
     color blue, clear
     ellipse 200,200,120,60
 
-draws\
+dessine\
 ![Ellipse](@site/static/img/wiki/ellipse.png)
 
-### See Also
+### Voir Aussi
 
-[Arc](../en/arc.md), [Chord](../en/chord.md), [Circle](../en/circle.md), [GetPenWidth](../en/getpenwidth.md), [Line](../en/line.md), [PenWidth](../en/penwidth.md), [Pie](../en/pie.md), [Plot](../en/plot.md), [Poly](../en/poly.md), [Rect](../en/rect.md), [Stamp](../en/stamp.md), [Window](../en/window.md)
+[Arc](./arc.md), [Chord](./chord.md), [Circle](./circle.md), [GetPenWidth](./getpenwidth.md), [Line](./line.md), [PenWidth](./penwidth.md), [Pie](./pie.md), [Plot](./plot.md), [Poly](./poly.md), [Rect](./rect.md), [Stamp](./stamp.md), [Window](./window.md)
 
-### Availability
+### Disponibilité
 
-Present in BASIC-256 but not previously documented. Described here from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256) source.
+Présent dans BASIC-256 mais non documenté jusqu’ici. Décrit ici à partir du code source du [projet de continuation de BASIC-256 v2.1](https://github.com/uglymike17/basic256).

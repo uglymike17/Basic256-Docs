@@ -5,7 +5,7 @@ sidebar_label: "Comparison Operators"
 
 #### Comparison Operators
 
-Comparison operators compare two values and return a [Boolen](../en/booleanconstants.md) (true/false) value. These Operators are most commonly used in statements like [If](../en/if.md), [Case](../en/case.md) and [While](../en/while.md).
+Comparison operators compare two values and return a [Boolen](./booleanconstants.md) (true/false) value. These Operators are most commonly used in statements like [If](./if.md), [Case](./case.md) and [While](./while.md).
 
 | Comparison Operators |  |  |  |
 |----|----|----|----|

@@ -3,26 +3,26 @@ title: "Seed"
 sidebar_label: "Seed"
 ---
 
-## Seed (Statement)
+## Seed (Instruction)
 
 ### Format
 
-**seed** [start_value](../en/numericexpressions.md)\
-**seed** ( [start_value](../en/numericexpressions.md) )
+**seed** [valeur_initiale](./numericexpressions.md)\
+**seed** ( [valeur_initiale](./numericexpressions.md) )
 
 ### Description
 
-Initializes the random number generator [rand](../en/rand.md) to start a specific sequence of pseudo-random numbers.
+Initialise le générateur de nombres aléatoires [rand](./rand.md) pour qu’il démarre une séquence précise de nombres pseudo-aléatoires.
 
-The same statement also fixes the [noise](../en/noise.md) field, so a program that seeds gets both the same sequence of random numbers and the same noise landscape every time it runs. Without a **seed** statement both differ from run to run.
+La même instruction fixe aussi le champ de [noise](./noise.md) : un programme qui utilise seed obtient à chaque exécution la même séquence de nombres aléatoires et le même paysage de bruit. Sans instruction **seed**, les deux changent d’une exécution à l’autre.
 
-### See Also
+### Voir Aussi
 
-[Abs](../en/abs.md), [Acos](../en/acos.md), [Asin](../en/asin.md), [Atan](../en/atan.md), [Ceil](../en/ceil.md), [Cos](../en/cos.md), [Degrees](../en/degrees.md), [Exp](../en/exp.md), [Float](../en/float.md), [Floor](../en/floor.md), [Int](../en/int.md), [IsNumeric](../en/isnumeric.md), [Log](../en/log.md), [Log10](../en/log10.md), [Noise](../en/noise.md), [Radians](../en/radians.md), [Rand](../en/rand.md), [Round](../en/round.md), [Seed](../en/seed.md), [Sin](../en/sin.md), [Sqr](../en/sqr.md), [Tan](../en/tan.md)
+[Abs](./abs.md), [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Ceil](./ceil.md), [Cos](./cos.md), [Degrees](./degrees.md), [Exp](./exp.md), [Float](./float.md), [Floor](./floor.md), [Int](./int.md), [IsNumeric](./isnumeric.md), [Log](./log.md), [Log10](./log10.md), [Noise](./noise.md), [Radians](./radians.md), [Rand](./rand.md), [Round](./round.md), [Seed](./seed.md), [Sin](./sin.md), [Sqr](./sqr.md), [Tan](./tan.md)
 
-### History
+### Historique
 
-|            |                |
-|------------|----------------|
-| 1.99.99.65 | New to Version |
-| 2.1.2      | also seeds the noise field |
+|            |                                    |
+|------------|------------------------------------|
+| 1.99.99.65 | Nouveau dans la version            |
+| 2.1.2      | initialise aussi le champ de bruit |

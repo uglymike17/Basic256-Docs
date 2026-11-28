@@ -30,7 +30,7 @@ BASIC256 peut ouvrir jusqu’à 8 fichiers en même temps. Les fichiers peuvent 
 Un programme peut utiliser librement les fichiers de son propre dossier. Pour
 tout ce qui se trouve en dehors de ce dossier, l'autorisation de l'utilisateur
 est demandée ; si elle est refusée, l'instruction échoue avec
-`ERROR_PERMISSION`. Voir [File and Folder Permissions](../en/filepermissions.md).
+`ERROR_PERMISSION`. Voir [File and Folder Permissions](./filepermissions.md).
 
 ### Voir Aussi
 

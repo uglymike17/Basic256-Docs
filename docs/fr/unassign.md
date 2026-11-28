@@ -3,26 +3,26 @@ title: "Unassign"
 sidebar_label: "Unassign"
 ---
 
-## Unassign (Statement)
+## Unassign (Instruction)
 
 ### Format
 
-**unassign** [Variable](../en/variables.md)\
-**unassign** [Array_Variable\[i](../en/arrayelements.md)\]\
-**unassign** [Array_Variable\[row, col](../en/arrayelements.md)\]\
-**unassign** [Map_Variable\[key](../en/mapelements.md)\]
+**unassign** [Variable](./variables.md)\
+**unassign** [Variable_Tableau\[i](./arrayelements.md)\]\
+**unassign** [Variable_Tableau\[ligne, col](./arrayelements.md)\]\
+**unassign** [Variable_Map\[clé](./mapelements.md)\]
 
 ### Description
 
-Clears the contents of a variable, an array element, or a map element and sets its type to 0 (see [TypeOf](../en/typeof.md) and [Assigned](../en/assigned.md)).
+Efface le contenu d’une variable, d’un élément de tableau ou d’un élément de map et met son type à 0 (voir [TypeOf](./typeof.md) et [Assigned](./assigned.md)).
 
-### See Also
+### Voir Aussi
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Mat](../en/mat.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Mat](./mat.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)
 
-### History
+### Historique
 
-|            |                 |
-|------------|-----------------|
-| 1.99.99.39 | New to version. |
-| 2.0.0.0    | Added map type  |
+|            |                         |
+|------------|-------------------------|
+| 1.99.99.39 | Nouveau dans la version |
+| 2.0.0.0    | Ajout du type map       |

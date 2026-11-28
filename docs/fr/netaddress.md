@@ -22,7 +22,7 @@ Affichera quelque chose comme :
 
     192.168.150.10
 
-### See Also
+### Voir Aussi
 
 *(See [fr:start](./start.md).)*
 

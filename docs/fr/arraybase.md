@@ -3,18 +3,18 @@ title: "Arraybase"
 sidebar_label: "Arraybase"
 ---
 
-## ArrayBase (Statement)
+## ArrayBase (Instruction)
 
 ### Format
 
-**arraybase** [0 or 1](../en/integerexpressions.md)\
-**array base** [0 or 1](../en/integerexpressions.md)
+**arraybase** [0 ou 1](./integerexpressions.md)\
+**array base** [0 ou 1](./integerexpressions.md)
 
 ### Description
 
-By default an integer from 0 to one less than the length of an array is used to index values within an array. This behavior can be modified with the arraybase statement. You may specify either a zero (for default indexing) or 1 for indexing starting at 1 and going to the length of the array.
+Par défaut, les valeurs d’un tableau sont indexées par un entier allant de 0 à la longueur du tableau moins un. Ce comportement peut être modifié avec l’instruction arraybase. Vous pouvez indiquer soit zéro (pour l’indexation par défaut), soit 1 pour une indexation qui commence à 1 et va jusqu’à la longueur du tableau.
 
-### Example
+### Exemple
 
     arraybase 1
     ar = {44,55,66,77,88}
@@ -28,40 +28,40 @@ By default an integer from 0 to one less than the length of an array is used to 
     4            77
     5            88
 
-## GetArrayBase (Function)
+## GetArrayBase (Fonction)
 
 ### Format
 
 **getarraybase**\
 **getarraybase** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+retourne une [expression_entière](./integerexpressions.md)
 
 ### Description
 
-Returns the array base currently in effect — 0 or 1 — as set by the [ArrayBase](../en/arraybase.md) statement. The default is 0.
+Retourne la base de tableau actuellement en vigueur — 0 ou 1 — telle que fixée par l’instruction [ArrayBase](./arraybase.md). La valeur par défaut est 0.
 
-This is useful in a [Function](../en/function.md), [Subroutine](../en/subroutine.md), or [Module](../en/modules.md) that must index arrays correctly no matter which base the calling program has chosen.
+C’est utile dans une [Function](./function.md), une [Subroutine](./subroutine.md) ou un [Module](./modules.md) qui doit indexer correctement les tableaux quelle que soit la base choisie par le programme appelant.
 
-### Example
+### Exemple
 
     b = getarraybase
-    print "indexing starts at " + b
+    print "l’indexation commence à " + b
 
     arraybase 1
-    print "indexing starts at " + getarraybase()
+    print "l’indexation commence à " + getarraybase()
 
-will print
+affichera
 
-    indexing starts at 0
-    indexing starts at 1
+    l’indexation commence à 0
+    l’indexation commence à 1
 
-### See Also
+### Voir Aussi
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [GetArrayBase](../en/arraybase.md), [Map](../en/map.md), [Mat](../en/mat.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [GetArrayBase](./arraybase.md), [Map](./map.md), [Mat](./mat.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)
 
-### History
+### Historique
 
-|         |                |
-|---------|----------------|
-| 2.0.0.0 | New To Version |
+|         |                         |
+|---------|-------------------------|
+| 2.0.0.0 | Nouveau dans la version |

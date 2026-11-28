@@ -13,11 +13,11 @@ sidebar_label: "Upper"
 
 Retourne la chaîne de caractère *string* avec tous les caractères alphabétiques convertis en majuscule.
 
-### See Also
+### Voir Aussi
 
 [Lower](./lower.md)
 
-### Example
+### Exemple
 
     print upper("La Plage Et Le Soleil !")
 
@@ -25,6 +25,6 @@ Affichera :
 
     LA PLAGE ET LE SOLEIL !
 
-### New To Version
+### Nouveau dans la version
 
 0.9.5e

@@ -9,7 +9,7 @@ An expression can be thought of as as a combination of constants (integer, float
 
 ### Numeric Expressions
 
-Numeric expressions in BASIC-256 come in two varieties; 1) integer, and 2) floating point numbers. They are created by using [Arithmetic Operators](../en/arithmeticoperators.md) and functions with [Numeric Constants](../en/numericconstants.md) and [Variables](../en/variables.md).
+Numeric expressions in BASIC-256 come in two varieties; 1) integer, and 2) floating point numbers. They are created by using [Arithmetic Operators](./arithmeticoperators.md) and functions with [Numeric Constants](./numericconstants.md) and [Variables](./variables.md).
 
 #### Integer Expressions
 
@@ -52,11 +52,11 @@ Very large and small floating point numbers may also be represented in scientifi
 
 ### String Expressions
 
-String expressions return text. They are created with the [String Operators](../en/stringoperators.md) and the functions that return text, working on [String Constants](../en/stringconstants.md) and [Variables](../en/variables.md). See [String Expressions](../en/stringexpressions.md).
+String expressions return text. They are created with the [String Operators](./stringoperators.md) and the functions that return text, working on [String Constants](./stringconstants.md) and [Variables](./variables.md). See [String Expressions](./stringexpressions.md).
 
 ### Boolean Expressions
 
-Boolean expressions answer a true or false question. They are created with the [Comparison Operators](../en/comparisonoperators.md) and the [Logical Operators](../en/logicaloperators.md). There is no separate Boolean type: true is the number 1 and false is the number 0. See [Boolean Expressions](../en/booleanexpressions.md).
+Boolean expressions answer a true or false question. They are created with the [Comparison Operators](./comparisonoperators.md) and the [Logical Operators](./logicaloperators.md). There is no separate Boolean type: true is the number 1 and false is the number 0. See [Boolean Expressions](./booleanexpressions.md).
 
 ### Regular Expressions
 

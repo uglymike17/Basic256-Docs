@@ -3,25 +3,25 @@ title: "Wavseek"
 sidebar_label: "Wavseek"
 ---
 
-## WAVseek (Statement)
+## WAVseek (Instruction)
 
-**Obsolete.** The WAV statements are obsolete. Running one prints a warning — `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Use [SoundSeek](../en/soundseek.md) instead.
+**Obsolète.** Les instructions WAV sont obsolètes. À l’exécution, un avertissement s’affiche — `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Utilisez plutôt [SoundSeek](./soundseek.md).
 
 ### Format
 
-**wavseek** ( [numeric_expression](../en/numericexpressions.md) )\
-**wavseek** [numeric_expression](../en/numericexpressions.md)\
+**wavseek** ( [expression_numérique](./numericexpressions.md) )\
+**wavseek** [expression_numérique](./numericexpressions.md)\
 
 ### Description
 
-Moves the output location of the current autio file to a specific location (decimal seconds).
+Déplace la position de lecture du fichier audio en cours à un endroit précis (en secondes décimales).
 
-### See Also
+### Voir Aussi
 
-[Say](../en/say.md), [Sound](../en/sound.md), [Volume](../en/volume.md), [SoundLength](../en/soundlength.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md), [SoundWait](../en/soundwait.md)
+[Say](./say.md), [Sound](./sound.md), [Volume](./volume.md), [SoundLength](./soundlength.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundWait](./soundwait.md)
 
-### History
+### Historique
 
-|         |                 |
-|---------|-----------------|
-| 1.1.1.3 | New to version. |
+|         |                         |
+|---------|-------------------------|
+| 1.1.1.3 | Nouveau dans la version |

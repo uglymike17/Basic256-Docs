@@ -3,21 +3,21 @@ title: "KeyPressed"
 sidebar_label: "KeyPressed"
 ---
 
-## KeyPressed (Function)
+## KeyPressed (Fonction)
 
 ### Format
 
-**keypressed** ( [expression](../en/expressions.md) )
+**keypressed** ( [expression](./expressions.md) )
 
-return [boolean_expression](../en/booleanexpressions.md) or [integer_expression](../en/integerexpressions.md)
+retourne une [expression_booléenne](./booleanexpressions.md) ou une [expression_entière](./integerexpressions.md)
 
 ### Description
 
-The KeyPressed function returns a true or false value if a key is currently pressed, or returns the number of keys that are currently being pressed. Unlike the [key](../en/key.md) function that clears the keyboard buffer, the KeyPressed function does not. This allows for the creation of much more responsive games and other uses of the keyboard.
+La fonction KeyPressed retourne vrai ou faux selon qu’une touche donnée est enfoncée ou non, ou retourne le nombre de touches actuellement enfoncées. Contrairement à la fonction [key](./key.md), qui vide le tampon du clavier, KeyPressed ne le vide pas. Cela permet de créer des jeux beaucoup plus réactifs et d’autres usages du clavier.
 
-See the [key](../en/key.md) function for a list of common key codes or see [here](https://doc.qt.io/qt-6/qt.html#Key-enum) for a complete list codes.
+Voir la fonction [key](./key.md) pour une liste des codes de touches courants, ou [ici](https://doc.qt.io/qt-6/qt.html#Key-enum) pour la liste complète des codes.
 
-### Example
+### Exemple
 
     ar_down=16777237
     ar_up=16777235
@@ -29,28 +29,28 @@ See the [key](../en/key.md) function for a list of common key codes or see [here
     y = 150
     color blue
 
-    print "use arrows to move the ball, space to exit"
+    print "flèches pour déplacer la balle, espace pour quitter"
 
     while not keypressed(32)
        if keypressed(ar_down) then y = y + 1
        if keypressed(ar_up) then y = y - 1
        if keypressed(ar_right) then x = x + 1
        if keypressed(ar_left) then x = x - 1
-       # keep x and y in bounds 0-300
+       # garde x et y entre 0 et 300
        x = (x + 300) % 300
        y = (y + 300) % 300
-       # draw ball
+       # dessine la balle
        clg
        circle x,y,10
        refresh
     end while
 
-### See Also
+### Voir Aussi
 
-[Alert](../en/alert.md), [Confirm](../en/confirm.md), [Input](../en/input.md), [Input Float](../en/input.md), [Input Integer](../en/input.md), [Input String](../en/input.md), [Key](../en/key.md), [Keypressed](../en/keypressed.md), [Prompt](../en/prompt.md)
+[Alert](./alert.md), [Confirm](./confirm.md), [Input](./input.md), [Input Float](./input.md), [Input Integer](./input.md), [Input String](./input.md), [Key](./key.md), [Keypressed](./keypressed.md), [Prompt](./prompt.md)
 
-### History
+### Historique
 
-|            |                |
-|------------|----------------|
-| 1.99.99.26 | New To Version |
+|            |                         |
+|------------|-------------------------|
+| 1.99.99.26 | Nouveau dans la version |

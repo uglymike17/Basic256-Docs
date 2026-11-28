@@ -5,7 +5,7 @@ sidebar_label: "Numeric Expressions"
 
 ### Numeric Expressions
 
-Numeric expressions in BASIC-256 come in two varieties; 1) integer, and 2) floating point numbers. They are created by using [Arithmetic Operators](../en/arithmeticoperators.md) and functions with [Numeric Constants](../en/numericconstants.md) and [Variables](../en/variables.md).
+Numeric expressions in BASIC-256 come in two varieties; 1) integer, and 2) floating point numbers. They are created by using [Arithmetic Operators](./arithmeticoperators.md) and functions with [Numeric Constants](./numericconstants.md) and [Variables](./variables.md).
 
 #### Integer Expressions
 

@@ -14,7 +14,7 @@ sidebar_label: "Rect"
 
 Dessine un rectangle de dimensions *largeur* x *hauteur* pixels en utilisant la couleur en cours. Le sommet en haut à gauche du rectangle sera positionné aux coordonnées *x*,*y*.
 
-### Example
+### Exemple
 
     color white
     rect 0,0,500,500

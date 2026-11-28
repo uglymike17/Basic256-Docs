@@ -3,25 +3,25 @@ title: "Spritetext"
 sidebar_label: "Spritetext"
 ---
 
-## SpriteText (Statement)
+## SpriteText (Instruction)
 
 ### Format
 
-**spritetext** *sprite_number*, [string](../en/stringexpressions.md)\
-**spritetext** ( *sprite_number*, [string](../en/stringexpressions.md) )\
-**spritetext** *sprite_number*, [string](../en/stringexpressions.md), color\
-**spritetext** ( *sprite_number*, [string](../en/stringexpressions.md), color )
+**spritetext** *numéro_sprite*, [chaîne](./stringexpressions.md)\
+**spritetext** ( *numéro_sprite*, [chaîne](./stringexpressions.md) )\
+**spritetext** *numéro_sprite*, [chaîne](./stringexpressions.md), couleur\
+**spritetext** ( *numéro_sprite*, [chaîne](./stringexpressions.md), couleur )
 
 ### Description
 
-Use the current font and pen color to create a sprite with text on it. If a color is passed as the third argument, fill the sprite with that color before drawing the text.
+Crée un sprite portant un texte, avec la police et la couleur de trait courantes. Si une couleur est passée en troisième argument, le sprite est rempli de cette couleur avant que le texte soit dessiné.
 
-### See Also
+### Voir Aussi
 
-[Spritecollide](../en/spritecollide.md), [Spritedim](../en/spritedim.md), [Spriteh](../en/spriteh.md), [Spritehide](../en/spritehide.md), [Spriteload](../en/spriteload.md), [Spritemove](../en/spritemove.md), [Spriteo](../en/spriteo.md), [Spritepoly](../en/spritepoly.md), [Spriteplace](../en/spriteplace.md), [Spriter](../en/spriter.md), [Sprites](../en/sprites.md), [Spriteshow](../en/spriteshow.md), [Spriteslice](../en/spriteslice.md), [Spritetext](../en/spritetext.md), [Spritev](../en/spritev.md), [Spritew](../en/spritew.md), [Spritex](../en/spritex.md), [Spritey](../en/spritey.md)
+[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteo](./spriteo.md), [Spritepoly](./spritepoly.md), [Spriteplace](./spriteplace.md), [Spriter](./spriter.md), [Sprites](./sprites.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritetext](./spritetext.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
 
-### History
+### Historique
 
-|          |                |
-|----------|----------------|
-| 2.0.0.14 | New To Version |
+|          |                         |
+|----------|-------------------------|
+| 2.0.0.14 | Nouveau dans la version |

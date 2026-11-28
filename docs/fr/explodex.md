@@ -15,7 +15,7 @@ arrayvariable\$ = **explodex** ( *string* , *regex* )
 Découpe la chaîne de caractères *string* en sous-chaîne, la séparation des sous-chaînes est détectée par l’expression régulière *regex*. Les sous-chaînes sont renvoyées dans un tableau numérique ou de chaînes de caractères. Le tableau sera automatiquement redimensionné pour loger le nombre exacte de sous-chaînes disponibles.\
 Contrairement à EXPLODE, avec EXPLODEX il est possible d’ignorer la casse sans avoir besoin d’un troisième paramètre. Voir l’exemple ci-dessous ”\[Aa\]\[Nn\]\[Dd\]”.
 
-### Example
+### Exemple
 
     # explode avec regex //[,]* //
     a$ = "We all live in a yellow submarine, yellow submarine, yellow, submarine."

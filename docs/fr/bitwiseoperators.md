@@ -16,8 +16,8 @@ Bitwise operators only work with long integer values (since 1.99.99.19) in the r
 | \<\< | Bitwise Shift Left | a \<\< b | Returns the bits of integer a moved b places to the left. Each place doubles the value. |
 | \>\> | Bitwise Shift Right | a \>\> b | Returns the bits of integer a moved b places to the right. Each place halves the value, discarding the bits shifted off the end. |
 
-The two shift operators bind more tightly than `&` and `|` but less tightly than `+` and `-`, so `a + b << c` means `(a + b) << c`. See [Order Of Operations](../en/orderofoperators.md).
+The two shift operators bind more tightly than `&` and `|` but less tightly than `+` and `-`, so `a + b << c` means `(a + b) << c`. See [Order Of Operations](./orderofoperators.md).
 
 A negative shift count shifts in the opposite direction, so `a << -2` gives the same result as `a >> 2`. Shifting by 64 or more places returns 0.
 
-Shifting works on the bit pattern of the value and does not sign extend. A right shift never carries the sign bit down, so `-8 >> 1` returns a large positive number rather than -4 — use `\` ([integer division](../en/arithmeticoperators.md)) when you want a halving that keeps the sign. A left shift can move a bit into the sign position and produce a negative result.
+Shifting works on the bit pattern of the value and does not sign extend. A right shift never carries the sign bit down, so `-8 >> 1` returns a large positive number rather than -4 — use `\` ([integer division](./arithmeticoperators.md)) when you want a halving that keeps the sign. A left shift can move a bit into the sign position and produce a negative result.

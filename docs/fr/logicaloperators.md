@@ -5,7 +5,7 @@ sidebar_label: "Logical Operators"
 
 #### Logical Operators
 
-Logical operators work on Boolean (true/false) values. These values often come as [Boolean Constants](../en/booleanconstants.md) and [Comparison Operators](../en/comparisonoperators.md).
+Logical operators work on Boolean (true/false) values. These values often come as [Boolean Constants](./booleanconstants.md) and [Comparison Operators](./comparisonoperators.md).
 
 | Logical Operators |                               |         |          |
 |-------------------|-------------------------------|---------|----------|

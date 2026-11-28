@@ -3,27 +3,27 @@ title: "Wavpos"
 sidebar_label: "Wavpos"
 ---
 
-## WAVpos (Function)
+## WAVpos (Fonction)
 
-**Obsolete.** The WAV statements are obsolete. Running one prints a warning — `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Use [SoundPosition](../en/soundposition.md) instead.
+**Obsolète.** Les instructions WAV sont obsolètes. À l’exécution, un avertissement s’affiche — `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Utilisez plutôt [SoundPosition](./soundposition.md).
 
 ### Format
 
 **wavpos**\
 **wavpos** ( )
 
-returns [float_expression](../en/floatexpressions.md)
+retourne une [expression_décimale](./floatexpressions.md)
 
 ### Description
 
-Returns the current playback or paused position in decimal seconds of the current autio file loaded by [WAVplay](../en/wavplay.md).
+Retourne la position actuelle de lecture ou de pause, en secondes décimales, du fichier audio actuellement chargé par [WAVplay](./wavplay.md).
 
-### See Also
+### Voir Aussi
 
-[Say](../en/say.md), [Sound](../en/sound.md), [Volume](../en/volume.md), [SoundLength](../en/soundlength.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md), [SoundWait](../en/soundwait.md)
+[Say](./say.md), [Sound](./sound.md), [Volume](./volume.md), [SoundLength](./soundlength.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundWait](./soundwait.md)
 
-### History
+### Historique
 
-|         |                 |
-|---------|-----------------|
-| 1.1.1.3 | New to version. |
+|         |                         |
+|---------|-------------------------|
+| 1.1.1.3 | Nouveau dans la version |

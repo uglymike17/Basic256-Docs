@@ -16,7 +16,7 @@ sidebar_label: "Readbyte"
 Lit et retourne le prochain octet depuis un fichier. Si le numéro de fichier n’est pas spécifié zéro (0) est utilisé par défaut.\
 Le fichier en question doit avoir été ouvert grâce à la fonction [Openb](./open.md), de cette façon le codes ASCII CR/LF ne seront pas interprétés et traduits.
 
-### Example
+### Exemple
 
     cls
     f$ = "binary.dat"

@@ -1,47 +1,47 @@
 ---
-title: "Lists"
-sidebar_label: "Lists"
+title: "Listes de tableau"
+sidebar_label: "Listes de tableau"
 ---
 
-## Array List - 1 and 2 Dimensional Values
+## Listes de tableau - valeurs à 1 et 2 dimensions
 
-An Array List is either a one dimensional set of values separated by commas and enclosed in braces { }, or a list of Array Lists containing two dimensions of data. You may use Array Lists in many statements that are expecting arrays and can be used to create arrays without the dim statement.
+Une liste de tableau est soit un ensemble de valeurs à une dimension, séparées par des virgules et placées entre accolades { }, soit une liste de listes de tableau contenant des données à deux dimensions. Les listes de tableau s’utilisent dans de nombreuses instructions qui attendent un tableau, et permettent de créer des tableaux sans l’instruction dim.
 
-The [Explode](../en/explode.md) and [Explodex](../en/explodex.md) functions also return a list that may be used wherever lists are allowed.
+Les fonctions [Explode](./explode.md) et [Explodex](./explodex.md) retournent elles aussi une liste, utilisable partout où les listes sont permises.
 
-### Example
+### Exemple
 
-    words = {"how","now","brown","cow"}
+    words = {"le","petit","chat","gris"}
     for n = 0 to words[?]-1
      print words[n]
     next n
 
     sound {{200,200},{400,300},{200,200}}
 
-### Writing a List Over Several Lines
+### Écrire une liste sur plusieurs lignes
 
-A list may be written over as many lines as it needs to read well. Inside the braces { } the end of a line does not end the statement, so the rows of a two dimensional list may be laid out one to a line. The braces themselves may sit on lines of their own, and blank lines between the rows are ignored.
+Une liste peut s’étendre sur autant de lignes qu’il le faut pour rester lisible. Entre les accolades { }, la fin d’une ligne ne termine pas l’instruction : les lignes d’une liste à deux dimensions peuvent donc être écrites une par ligne. Les accolades elles-mêmes peuvent être seules sur leur ligne, et les lignes vides entre les rangées sont ignorées.
 
     level = {{1,1,1,1,1},
              {1,0,0,0,1},
              {1,0,2,0,1},
              {1,1,1,1,1}}
 
-A [remark](../en/rem.md) may also be written inside the braces, so that the rows can be annotated as they are laid out.
+Une [remarque](./rem.md) peut aussi être écrite entre les accolades, pour commenter les rangées au fil de leur écriture.
 
-    grid = {              # the first six whole numbers
-       # the top row
+    grid = {              # les six premiers nombres entiers
+       # la rangée du haut
        {1,2,3},
-       # and the bottom row
+       # et la rangée du bas
        {4,5,6}
     }
 
-The same applies to a [Map List](../en/maplist.md).
+Il en va de même pour une [liste de map](./maplist.md).
 
-### History
+### Historique
 
-|  |  |
-|----|----|
-| 1.99.99.55 | Added two dimensional lists |
-| 2.0.0.0 | Clarified Difference between List of Values (Array) and [Map List - Keys and Values](../en/maplist.md) |
-| 2.1.2 | Lists may be written over several lines, with remarks inside the braces |
+|            |                                                                                                         |
+|------------|---------------------------------------------------------------------------------------------------------|
+| 1.99.99.55 | Ajout des listes à deux dimensions                                                                      |
+| 2.0.0.0    | Distinction précisée entre liste de valeurs (tableau) et [liste de map - clés et valeurs](./maplist.md) |
+| 2.1.2      | Les listes peuvent s’écrire sur plusieurs lignes, avec des remarques entre les accolades                |

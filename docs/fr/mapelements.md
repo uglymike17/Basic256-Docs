@@ -1,41 +1,41 @@
 ---
-title: "Map Elements"
-sidebar_label: "Map Elements"
+title: "Éléments de map"
+sidebar_label: "Éléments de map"
 ---
 
-## Map Elements
+## Éléments de map
 
 ### Format
 
-**map** \[ [key](../en/stringexpressions.md) \]
+**map** \[ [clé](./stringexpressions.md) \]
 
 ### Description
 
-After you specify that a variable is a map, by using the [Map](../en/map.md) statement, you can set and retrieve values from the map using square braces containing the key.
+Une fois une variable déclarée comme map avec l’instruction [Map](./map.md), vous pouvez modifier et lire les valeurs de la map à l’aide de crochets contenant la clé.
 
-Keys should be string values/expressions. If you use an integer or a float as the key, it will be converted to a string. Keys are case-sensitive: "Ann" and "ann" are two different keys.
+Les clés doivent être des valeurs ou expressions de type chaîne. Si vous utilisez un entier ou un nombre décimal comme clé, il est converti en chaîne. Les clés tiennent compte de la casse : "Anne" et "anne" sont deux clés différentes.
 
-Reading a key that is not in the map is error 126, "Map key has not been assigned a value", the same as reading a variable that was never assigned (how it is reported follows the "Runtime handling of unassigned variables" preference). To ask whether a key is there, use **in**: *key* **in** *map* is true when the map has that key and false when it has not, and never stops the program. [Assigned](../en/assigned.md) gives the same answer.
+Lire une clé absente de la map provoque l’erreur 126, "Map key has not been assigned a value", comme la lecture d’une variable qui n’a jamais été affectée (la façon dont elle est signalée dépend de la préférence « Traitement des variables non affectées à l’exécution »). Pour savoir si une clé est présente, utilisez **in** : *clé* **in** *map* est vrai quand la map contient cette clé et faux sinon, et n’arrête jamais le programme. [Assigned](./assigned.md) donne la même réponse.
 
-### Example
+### Exemple
 
     map ages
-    ages["Ann"] = 12
+    ages["Anne"] = 12
     ages["Cy"] = 9
-    if "Bob" in ages then
-        print "Bob is " + ages["Bob"]
+    if "Paul" in ages then
+        print "Paul a " + ages["Paul"] + " ans"
     else
-        print "Bob is not in the map"
+        print "Paul n’est pas dans la map"
     end if
-    print "Ann" in ages
+    print "Anne" in ages
 
-displays
+affiche
 
-    Bob is not in the map
+    Paul n’est pas dans la map
     1
 
-Before BASIC256 2.3.2, **in** and **assigned** also raised error 126 for a missing key.
+Avant BASIC256 2.3.2, **in** et **assigned** provoquaient eux aussi l’erreur 126 pour une clé absente.
 
-### See Also
+### Voir Aussi
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)

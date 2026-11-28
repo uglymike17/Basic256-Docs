@@ -3,76 +3,76 @@ title: "Openserial"
 sidebar_label: "Openserial"
 ---
 
-## OpenSerial (Statement)
+## OpenSerial (Instruction)
 
 ### Format
 
-**openserial** [open_file_number](../en/integerexpressions.md), *port_name*\
-**openserial** [open_file_number](../en/integerexpressions.md), *port_name*, *baud_rate*\
-**openserial** [open_file_number](../en/integerexpressions.md), *port_name*, *baud_rate*, *data_bits*\
-**openserial** [open_file_number](../en/integerexpressions.md), *port_name*, *baud_rate*, *data_bits*, *stop_bits*\
-**openserial** [open_file_number](../en/integerexpressions.md), *port_name*, *baud_rate*, *data_bits*, *stop_bits*, *parity*\
-**openserial** [open_file_number](../en/integerexpressions.md), *port_name*, *baud_rate*, *data_bits*, *stop_bits*, *parity*, *flow_control*\
+**openserial** [numéro_fichier](./integerexpressions.md), *nom_port*\
+**openserial** [numéro_fichier](./integerexpressions.md), *nom_port*, *débit_bauds*\
+**openserial** [numéro_fichier](./integerexpressions.md), *nom_port*, *débit_bauds*, *bits_données*\
+**openserial** [numéro_fichier](./integerexpressions.md), *nom_port*, *débit_bauds*, *bits_données*, *bits_arrêt*\
+**openserial** [numéro_fichier](./integerexpressions.md), *nom_port*, *débit_bauds*, *bits_données*, *bits_arrêt*, *parité*\
+**openserial** [numéro_fichier](./integerexpressions.md), *nom_port*, *débit_bauds*, *bits_données*, *bits_arrêt*, *parité*, *contrôle_flux*\
 
 ### Description
 
-This statement opens a serial port on your computer for inoput and output. It uses the same file numbering as [open](../en/open.md) and [openb](../en/open.md) and most of the file control statements can be used to get and send data to a serial port.
+Cette instruction ouvre un port série de votre ordinateur en entrée et en sortie. Elle utilise la même numérotation des fichiers que [open](./open.md) et [openb](./open.md), et la plupart des instructions de gestion des fichiers peuvent servir à recevoir et envoyer des données sur un port série.
 
-#### Baud Rates
+#### Débits (bauds)
 
-|                     |         |
-|---------------------|---------|
-| 300                 |         |
-| 1200                |         |
-| 9600                | DEFAULT |
-| 19200               |         |
-| 38400               |         |
-| Others are possible |         |
+|                         |            |
+|-------------------------|------------|
+| 300                     |            |
+| 1200                    |            |
+| 9600                    | PAR DÉFAUT |
+| 19200                   |            |
+| 38400                   |            |
+| D’autres sont possibles |            |
 
-#### Data Bits
+#### Bits de données
 
-|     |         |
-|-----|---------|
-| 5   |         |
-| 6   |         |
-| 7   |         |
-| 8   | DEFAULT |
+|     |            |
+|-----|------------|
+| 5   |            |
+| 6   |            |
+| 7   |            |
+| 8   | PAR DÉFAUT |
 
-#### Stop Bits
+#### Bits d’arrêt
 
-|     |         |
-|-----|---------|
-| 1   | DEFAULT |
-| 2   |         |
+|     |            |
+|-----|------------|
+| 1   | PAR DÉFAUT |
+| 2   |            |
 
-#### Parity
+#### Parité
 
-|     |       |         |
-|-----|-------|---------|
-| 0   | None  | DEFAULT |
-| 1   | Odd   |         |
-| 2   | Even  |         |
-| 3   | Space |         |
-| 4   | Mark  |         |
+|     |         |            |
+|-----|---------|------------|
+| 0   | Aucune  | PAR DÉFAUT |
+| 1   | Impaire |            |
+| 2   | Paire   |            |
+| 3   | Espace  |            |
+| 4   | Marque  |            |
 
-#### Flow Control
+#### Contrôle de flux
 
-|     |          |         |
-|-----|----------|---------|
-| 0   | None     | DEFAULT |
-| 1   | Hardware |         |
-| 2   | Software |         |
+|     |          |            |
+|-----|----------|------------|
+| 0   | Aucun    | PAR DÉFAUT |
+| 1   | Matériel |            |
+| 2   | Logiciel |            |
 
-### Note
+### Remarque
 
-BASIC256 may have up to 8 files open at a single time. The files are numbered from 0 to 7. Opening a file to a number while another is already open to that number will close the open file.
+BASIC256 peut avoir jusqu’à 8 fichiers ouverts en même temps. Les fichiers sont numérotés de 0 à 7. Ouvrir un fichier sous un numéro déjà utilisé par un autre fichier ouvert ferme ce dernier.
 
-### See Also
+### Voir Aussi
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### History
+### Historique
 
-|         |     |
-|---------|-----|
-| 1.1.4.0 | New |
+|         |                         |
+|---------|-------------------------|
+| 1.1.4.0 | Nouveau dans la version |

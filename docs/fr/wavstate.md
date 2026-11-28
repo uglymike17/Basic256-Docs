@@ -3,34 +3,34 @@ title: "Wavstate"
 sidebar_label: "Wavstate"
 ---
 
-## WAVstate (Function)
+## WAVstate (Fonction)
 
-**Obsolete.** The WAV statements are obsolete. Running one prints a warning — `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Use [SoundState](../en/soundstate.md) instead.
+**Obsolète.** Les instructions WAV sont obsolètes. À l’exécution, un avertissement s’affiche — `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Utilisez plutôt [SoundState](./soundstate.md).
 
 ### Format
 
 **wavstate**\
 **wavstate** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+retourne une [expression_entière](./integerexpressions.md)
 
 ### Description
 
-Returns the playback status if the current autio file loaded by [WAVplay](../en/wavplay.md).
+Retourne l’état de lecture du fichier audio actuellement chargé par [WAVplay](./wavplay.md).
 
-|       |             |
-|-------|-------------|
-| State | Description |
-| 0     | Stopped     |
-| 1     | Playing     |
-| 2     | Paused      |
+|      |             |
+|------|-------------|
+| État | Description |
+| 0    | Arrêté      |
+| 1    | En lecture  |
+| 2    | En pause    |
 
-### See Also
+### Voir Aussi
 
-[Say](../en/say.md), [Sound](../en/sound.md), [Volume](../en/volume.md), [SoundLength](../en/soundlength.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md), [SoundWait](../en/soundwait.md)
+[Say](./say.md), [Sound](./sound.md), [Volume](./volume.md), [SoundLength](./soundlength.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundWait](./soundwait.md)
 
-### History
+### Historique
 
-|         |                 |
-|---------|-----------------|
-| 1.1.1.3 | New to version. |
+|         |                         |
+|---------|-------------------------|
+| 1.1.1.3 | Nouveau dans la version |

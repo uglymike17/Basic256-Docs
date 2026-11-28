@@ -3,27 +3,27 @@ title: "Graphtoolbarvisible"
 sidebar_label: "Graphtoolbarvisible"
 ---
 
-## GraphToolbarVisible (Statement)
+## GraphToolbarVisible (Instruction)
 
 ### Format
 
-**graphtoolbarvisible** ( [boolean_expression](../en/booleanexpressions.md) )\
-**graphtoolbarvisible** [boolean_expression](../en/booleanexpressions.md)
+**graphtoolbarvisible** ( [expression_booléenne](./booleanexpressions.md) )\
+**graphtoolbarvisible** [expression_booléenne](./booleanexpressions.md)
 
 ### Description
 
-Sets the view option for the tool bar on the Graphics portion of the window.
+Affiche ou masque la barre d’outils de la partie graphique de la fenêtre.
 
-### Example
+### Exemple
 
     graphtoolbarvisible 0
     pause 2
     graphtoolbarvisible 1
 
-### See Also
+### Voir Aussi
 
-[EditVisible](../en/editvisible.md), [GraphToolBarVisible](../en/graphtoolbarvisible.md), [GraphVisible](../en/graphvisible.md), [Include](../en/include.md),[MainToolbarVisible](../en/maintoolbarvisible.md), [Maximize](../en/maximize.md), [OutputToolBarVisible](../en/outputtoolbarvisible.md), [OutputVisible](../en/outputvisible.md), [RegexMinimal](../en/regexminimal.md), [Ostype](../en/ostype.md), [System](../en/system.md), [Version](../en/version.md)
+[EditVisible](./editvisible.md), [GraphToolBarVisible](./graphtoolbarvisible.md), [GraphVisible](./graphvisible.md), [Include](./include.md),[MainToolbarVisible](./maintoolbarvisible.md), [Maximize](./maximize.md), [OutputToolBarVisible](./outputtoolbarvisible.md), [OutputVisible](./outputvisible.md), [RegexMinimal](./regexminimal.md), [Ostype](./ostype.md), [System](./system.md), [Version](./version.md)
 
-### New To Version
+### Nouveau dans la version
 
 2.0.0.4

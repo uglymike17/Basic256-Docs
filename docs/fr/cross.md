@@ -3,27 +3,27 @@ title: "Cross"
 sidebar_label: "Cross"
 ---
 
-## Cross (Operator)
+## Cross (Opérateur)
 
 ### Format
 
-[vectorA](../en/arrays.md) **cross** [vectorB](../en/arrays.md)
+[vecteurA](./arrays.md) **cross** [vecteurB](./arrays.md)
 
-returns an [array](../en/arrays.md) where both vectors have three elements, and a [float_expression](../en/floatexpressions.md) or [integer_expression](../en/integerexpressions.md) where both have two.
+retourne un [tableau](./arrays.md) quand les deux vecteurs ont trois éléments, et une [expression_décimale](./floatexpressions.md) ou une [expression_entière](./integerexpressions.md) quand ils en ont deux.
 
 ### Description
 
-Returns the cross product of two vectors held in [arrays](../en/arrays.md).
+Retourne le produit vectoriel de deux vecteurs contenus dans des [tableaux](./arrays.md).
 
-Where both vectors have **three** elements the answer is the vector at right angles to both of them, and it takes the shape of the left hand vector — a row in gives a row out, a column gives a column.
+Quand les deux vecteurs ont **trois** éléments, le résultat est le vecteur perpendiculaire aux deux, et il prend la forme du vecteur de gauche — une ligne donne une ligne, une colonne donne une colonne.
 
-Where both vectors have **two** elements the answer is a single number: the one that would be the third element of the three dimensional answer. The sign of it says which way round the two vectors turn, which is how a two dimensional program finds a torque, a winding order, or which side of a line a point falls on. It is zero when the two vectors are parallel.
+Quand les deux vecteurs ont **deux** éléments, le résultat est un seul nombre : celui qui serait le troisième élément du résultat en trois dimensions. Son signe indique dans quel sens tournent les deux vecteurs ; c’est ainsi qu’un programme en deux dimensions trouve un moment de force, un sens de parcours, ou de quel côté d’une droite se trouve un point. Il vaut zéro quand les deux vecteurs sont parallèles.
 
-Both vectors must hold the same number of elements, and that number must be two or three. If every element of both is a whole number the answer is made of whole numbers.
+Les deux vecteurs doivent avoir le même nombre d’éléments, et ce nombre doit être deux ou trois. Si tous les éléments des deux vecteurs sont des nombres entiers, le résultat est fait de nombres entiers.
 
-**cross** binds more tightly than **[dot](../en/dot.md)**, so `a cross b dot c` is `(a cross b) dot c` and `a dot b cross c` is `a dot (b cross c)`.
+**cross** est prioritaire sur **[dot](./dot.md)** : `a cross b dot c` vaut `(a cross b) dot c` et `a dot b cross c` vaut `a dot (b cross c)`.
 
-### Example
+### Exemple
 
     c = {1,2,3} cross {4,5,6}
     print c[0,0]; ","; c[0,1]; ","; c[0,2]
@@ -32,30 +32,30 @@ Both vectors must hold the same number of elements, and that number must be two 
     print {3,4} cross {5,6}
     print {2,4} cross {1,2}
 
-will print
+affichera
 
     -3,6,-3
     0
     -2
     0
 
-The zero on the second line is the cross product being at right angles to what made it, and the zero on the last is two parallel vectors.
+Le zéro de la deuxième ligne vient de ce que le produit vectoriel est perpendiculaire aux vecteurs qui l’ont produit, et celui de la dernière ligne de deux vecteurs parallèles.
 
-### Errors
+### Erreurs
 
-| Error | Cause |
-|----|----|
-| 136 | An operand is not an array. |
-| 137 | The two vectors have different numbers of elements. |
-| 138 | The vectors have anything but two or three elements. |
-| 139 | An element of the vector has never been given a value. |
+| Erreur | Cause                                                  |
+|--------|--------------------------------------------------------|
+| 136    | Un opérande n’est pas un tableau.                      |
+| 137    | Les deux vecteurs n’ont pas le même nombre d’éléments. |
+| 138    | Les vecteurs n’ont ni deux ni trois éléments.          |
+| 139    | Un élément du vecteur n’a jamais reçu de valeur.       |
 
-### See Also
+### Voir Aussi
 
-[Arrays](../en/arrays.md), [Dot](../en/dot.md), [Mat](../en/mat.md), [Norm](../en/norm.md), [Unit](../en/unit.md), [Vector Operators](../en/vectoroperators.md)
+[Tableaux](./arrays.md), [Dot](./dot.md), [Mat](./mat.md), [Norm](./norm.md), [Unit](./unit.md), [Opérateurs vectoriels](./vectoroperators.md)
 
-### History
+### Historique
 
-|         |                |
-|---------|----------------|
-| 2.2     | New To Version |
+|     |                         |
+|-----|-------------------------|
+| 2.2 | Nouveau dans la version |

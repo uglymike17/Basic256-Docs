@@ -14,7 +14,7 @@ sidebar_label: "Prompt"
 
 Cette fonction affiche une boîte de dialogue de saisie et retourne une chaîne de caractères contenant ce que l’utilisateur a tapé. Il est possible de spécifier une valeur par défaut sous forme d’un chaîne de caractères en second paramètre.
 
-### Example
+### Exemple
 
     a$ = prompt("Dans quel département habitez vous?","31")
     if a$ = "31" then
@@ -26,7 +26,7 @@ Cette fonction affiche une boîte de dialogue de saisie et retourne une chaîne 
 Affichera :\
 ![Prompt](@site/static/img/wiki/fr/prompt-fr.png)
 
-### See Also
+### Voir Aussi
 
 *(See [fr:start](./start.md).)*
 

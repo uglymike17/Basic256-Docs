@@ -13,7 +13,7 @@ sidebar_label: "Lower"
 
 Retourne la chaîne de caractère *string* avec tous les caractères alphabétiques convertis en minuscule.
 
-### See Also
+### Voir Aussi
 
 [Upper](./upper.md)
 

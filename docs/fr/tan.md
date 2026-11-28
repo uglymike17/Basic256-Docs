@@ -21,7 +21,7 @@ La fonction tangente ne produit pas un résultat exacte.
 
 [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Sin](./sin.md), [Cos](./cos.md), [Degrees](./degrees.md), [Radians](./radians.md)
 
-### Example
+### Exemple
 
     clg
     color black

@@ -24,4 +24,4 @@ Most operators work with one or two expressions (integers, floating point number
 | ++ | Increment Suffix | a++ | Return the value of the variable and then increment the variable by one for the next time it is accessed. (may be applied ONLY to numeric variables or array elements) |
 | – | Decrement Prefix | –a | Decrement (subtract one) the variable and return the value after the decrement. (may be applied ONLY to numeric variables or array elements) |
 | – | Decrement Suffix | a– | Return the value of the variable and then decrement the variable by one for the next time it is accessed. (may be applied ONLY to numeric variables or array elements) |
-| [fill](../en/fill.md) | Array Fill | a fill 99 | Fills an array (that was previously [dim](../en/dim.md)ensioned) with a single value (may be a string or numeric expression) |
+| [fill](./fill.md) | Array Fill | a fill 99 | Fills an array (that was previously [dim](./dim.md)ensioned) with a single value (may be a string or numeric expression) |

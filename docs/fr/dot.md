@@ -3,54 +3,54 @@ title: "Dot"
 sidebar_label: "Dot"
 ---
 
-## Dot (Operator)
+## Dot (Opérateur)
 
 ### Format
 
-[vectorA](../en/arrays.md) **dot** [vectorB](../en/arrays.md)
+[vecteurA](./arrays.md) **dot** [vecteurB](./arrays.md)
 
-returns [float_expression](../en/floatexpressions.md) or [integer_expression](../en/integerexpressions.md) depending on the type of the elements.
+retourne une [expression_décimale](./floatexpressions.md) ou une [expression_entière](./integerexpressions.md) selon le type des éléments.
 
 ### Description
 
-Returns the dot product of two vectors — the two [arrays](../en/arrays.md) multiplied element by element and added up. It is zero exactly when the two vectors are at right angles to each other.
+Retourne le produit scalaire de deux vecteurs — les deux [tableaux](./arrays.md) multipliés élément par élément, puis additionnés. Il vaut zéro exactement quand les deux vecteurs sont perpendiculaires.
 
-Both vectors must hold the same number of elements, but they need not be the same shape: a row, a column, or whatever [Mat Trn](../en/mat.md) hands back all count as vectors, because the elements are read in the order they are stored.
+Les deux vecteurs doivent avoir le même nombre d’éléments, mais pas forcément la même forme : une ligne, une colonne ou ce que retourne [Mat Trn](./mat.md) comptent tous comme des vecteurs, car les éléments sont lus dans l’ordre où ils sont stockés.
 
-If every element of both vectors is a whole number the answer is a whole number, and a fraction anywhere makes the answer a fraction.
+Si tous les éléments des deux vecteurs sont des nombres entiers, le résultat est un entier ; une seule valeur décimale suffit pour que le résultat soit décimal.
 
-**dot** binds more tightly than a comparison and less tightly than **[cross](../en/cross.md)**, so `a dot b cross c` is `a dot (b cross c)` and `a dot b = 0` is `(a dot b) = 0`.
+**dot** est prioritaire sur une comparaison mais pas sur **[cross](./cross.md)** : `a dot b cross c` vaut `a dot (b cross c)` et `a dot b = 0` vaut `(a dot b) = 0`.
 
-### Example
+### Exemple
 
     print {1,2,3} dot {4,5,6}
     print {3,4} dot {3,4}
 
-    # the cosine of the angle between two vectors
+    # le cosinus de l’angle entre deux vecteurs
     a = {1,0}
     b = {0,1}
     print (a dot b) / (norm(a) * norm(b))
 
-will print
+affichera
 
     32
     25
     0
 
-### Errors
+### Erreurs
 
-| Error | Cause |
-|----|----|
-| 136 | An operand is not an array. |
-| 137 | The two vectors have different numbers of elements. |
-| 139 | An element of the vector has never been given a value. |
+| Erreur | Cause                                                  |
+|--------|--------------------------------------------------------|
+| 136    | Un opérande n’est pas un tableau.                      |
+| 137    | Les deux vecteurs n’ont pas le même nombre d’éléments. |
+| 139    | Un élément du vecteur n’a jamais reçu de valeur.       |
 
-### See Also
+### Voir Aussi
 
-[Arrays](../en/arrays.md), [Cross](../en/cross.md), [Mat](../en/mat.md), [Norm](../en/norm.md), [Unit](../en/unit.md), [Vector Operators](../en/vectoroperators.md)
+[Tableaux](./arrays.md), [Cross](./cross.md), [Mat](./mat.md), [Norm](./norm.md), [Unit](./unit.md), [Opérateurs vectoriels](./vectoroperators.md)
 
-### History
+### Historique
 
-|         |                |
-|---------|----------------|
-| 2.2     | New To Version |
+|     |                         |
+|-----|-------------------------|
+| 2.2 | Nouveau dans la version |

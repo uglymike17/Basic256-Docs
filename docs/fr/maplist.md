@@ -1,27 +1,27 @@
 ---
-title: "Maplist"
-sidebar_label: "Maplist"
+title: "Listes de map"
+sidebar_label: "Listes de map"
 ---
 
-## Map List - Keys and Values
+## Listes de map - clés et valeurs
 
-A Map List is a connection of string keys and associated values. The key and value are separated by **‘-\>’** and key value pairs are separated by commas **‘,’**. Remember, maps are automatically sorted by their keys and a Map List will sort automatically at run-time.
+Une liste de map associe des clés de type chaîne à des valeurs. La clé et la valeur sont séparées par **‘-\>’** et les paires clé-valeur sont séparées par des virgules **‘,’**. N’oubliez pas que les maps sont automatiquement triées selon leurs clés : une liste de map est triée automatiquement à l’exécution.
 
-You may use Map Lists in many statements that are expecting maps and can be used to create a map without the [map](../en/map.md) statement.
+Les listes de map s’utilisent dans de nombreuses instructions qui attendent une map, et permettent de créer une map sans l’instruction [map](./map.md).
 
-A Map List may be written over as many lines as it needs, one pair to a line, with a [remark](../en/rem.md) inside the braces. See [Lists](../en/lists.md).
+Une liste de map peut s’étendre sur autant de lignes qu’il le faut, une paire par ligne, avec des [remarques](./rem.md) entre les accolades. Voir [Listes de tableau](./lists.md).
 
-### Example
+### Exemple
 
-    inventory = {"apple"->.27,"bananna"->.18,"orange"->.43, "grapefruit"->1.02}
-    print "fruit","price"
-    foreach f -> p in inventory
+    inventaire = {"pomme"->.27,"banane"->.18,"orange"->.43, "pamplemousse"->1.02}
+    print "fruit","prix"
+    foreach f -> p in inventaire
         ? f,p
     next
 
-### History
+### Historique
 
-|         |                 |
-|---------|-----------------|
-| 2.0.0.0 | Added Map Lists |
-| 2.1.2 | Map Lists may be written over several lines, with remarks inside the braces |
+|         |                                                                                                 |
+|---------|-------------------------------------------------------------------------------------------------|
+| 2.0.0.0 | Ajout des listes de map                                                                         |
+| 2.1.2   | Les listes de map peuvent s’écrire sur plusieurs lignes, avec des remarques entre les accolades |

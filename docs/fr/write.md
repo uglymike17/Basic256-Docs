@@ -16,6 +16,6 @@ sidebar_label: "Write"
 
 Écrit *chainedecaracteres* à la fin d’un fichier ouvert. Si *numerofichier* n’est pas spécifié, zéro (0) est utilisé par défaut.
 
-### See Also
+### Voir Aussi
 
 [Close](./close.md), [Eof](./eof.md), [Open](./open.md), [Read](./read.md), [Readline](./readline.md), [Reset](./reset.md), [Writeline](./writeline.md), [Exists](./exists.md), [Seek](./seek.md), [Size](./size.md)

@@ -1,25 +1,25 @@
 ---
-title: "Array Elements"
-sidebar_label: "Array Elements"
+title: "Éléments de tableau"
+sidebar_label: "Éléments de tableau"
 ---
 
-## Array Elements
+## Éléments de tableau
 
 ### Format
 
-One Dimensional
+À une dimension
 
-**array** \[ [index](../en/integerexpressions.md) \]\
-Two Dimensional
+**array** \[ [indice](./integerexpressions.md) \]\
+À deux dimensions
 
-**array** \[ [row](../en/integerexpressions.md) , [column](../en/integerexpressions.md) \]\
+**array** \[ [ligne](./integerexpressions.md) , [colonne](./integerexpressions.md) \]\
 
 ### Description
 
-After you create an array, you can set and retrieve the values of the array using square braces containing integer index numbers.
+Une fois un tableau créé, vous pouvez modifier et lire ses valeurs à l’aide de crochets contenant des indices entiers.
 
-By default the index is an integer from 0 to one less than the length of an array is used to index values within an array. This behavior can be modified with the arraybase statement.
+Par défaut, l’indice est un entier allant de 0 à la longueur du tableau moins un. Ce comportement peut être modifié avec l’instruction [ArrayBase](./arraybase.md).
 
-### See Also
+### Voir Aussi
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)

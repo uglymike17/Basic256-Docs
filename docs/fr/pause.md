@@ -22,4 +22,4 @@ Stoppe l’exécution pendant un certain nombre de secondes. L’argument *secon
 
 ### Voir aussi
 
-[FrameRate](../en/framerate.md), [Msec](../en/msec.md)
+[FrameRate](./framerate.md), [Msec](./msec.md)

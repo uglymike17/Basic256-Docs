@@ -1,22 +1,22 @@
 ---
-title: "String Operators"
-sidebar_label: "String Operators"
+title: "Opérateurs de chaînes"
+sidebar_label: "Opérateurs de chaînes"
 ---
 
-#### String Operators
+#### Opérateurs de chaînes
 
-String operators perform an operation called concatenation. Concatenation is joining two or more strings together to make a longer string.
+Les opérateurs de chaînes réalisent une opération appelée concaténation. La concaténation consiste à mettre bout à bout deux chaînes ou plus pour former une chaîne plus longue.
 
-| String Operators |  |  |  |
-|----|----|----|----|
-| Operator | Name | Example | Comments |
-| ; | Concatenation | a ; b | Always concatenates (converts numbers to strings)<sup>2</sup> |
-| \+ | Concatenation | a + b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](../en/isnumeric.md)). <sup>2</sup> |
-| & | Concatenation | a & b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](../en/isnumeric.md)). <sup>3</sup> |
-| \* | Repeat | a \* i | Repeats string a, integer i times. If i \<= 0 an empty string will be returned. |
+| Opérateurs de chaînes |               |         |                                                                                                                          |
+|-----------------------|---------------|---------|--------------------------------------------------------------------------------------------------------------------------|
+| Opérateur             | Nom           | Exemple | Commentaires                                                                                                             |
+| ;                     | Concaténation | a ; b   | Concatène toujours (convertit les nombres en chaînes)<sup>2</sup>                                                        |
+| \+                    | Concaténation | a + b   | Ajoute b à la fin de a (si a ou b (ou les deux) ne sont pas des nombres, voir [IsNumeric](./isnumeric.md)). <sup>2</sup> |
+| &                     | Concaténation | a & b   | Ajoute b à la fin de a (si a ou b (ou les deux) ne sont pas des nombres, voir [IsNumeric](./isnumeric.md)). <sup>3</sup> |
+| \*                    | Répétition    | a \* i  | Répète la chaîne a, i fois (i entier). Si i \<= 0, une chaîne vide est retournée.                                        |
 
-### History
+### Historique
 
-|         |                                              |
-|---------|----------------------------------------------|
-| 2.0.0.0 | Added string repeat using the ‘\*’ operator. |
+|         |                                                         |
+|---------|---------------------------------------------------------|
+| 2.0.0.0 | Ajout de la répétition de chaîne avec l’opérateur ‘\*’. |

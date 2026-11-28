@@ -24,7 +24,7 @@ Voir la page [NetConnect](./netconnect.md).
 
 NETLISTEN n'accepte que les connexions provenant de cet ordinateur. Les
 connexions d'autres machines s'autorisent dans les Préférences. Voir
-[NetListen](../en/netlisten.md).
+[NetListen](./netlisten.md).
 
 ### Voir Aussi
 

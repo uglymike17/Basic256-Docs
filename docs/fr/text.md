@@ -14,7 +14,7 @@ sidebar_label: "Text"
 
 Dessine le texte *chainedecaracteres* dans la fenêtre graphique aux coordonnées *x*, *y* en utilisant la couleur courante (définie par [Color](./color.md)), et la police de caractère courante (définie par [Font](./font.md)).
 
-### Example
+### Exemple
 
     color grey
     rect 0,0,graphwidth,graphheight
