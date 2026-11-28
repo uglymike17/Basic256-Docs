@@ -16,7 +16,7 @@ New to BASIC-256? Read the [Introduction to BASIC256](/introduction) first, or [
 |  | Language | Translated |
 |----|----|----|
 | ![en](@site/static/img/wiki/en.png) | [English](./en/start.md) | The reference: complete for BASIC-256 2.3 |
-| ![fr](@site/static/img/wiki/fr.png) | [Français](./fr/start.md) | About three pages in five |
+| ![fr](@site/static/img/wiki/fr.png) | [Français](./fr/start.md) | Complete for BASIC-256 2.3 |
 | ![nl](@site/static/img/wiki/nl.png) | [Nederlands](./nl/start.md) | About half |
 | ![ru](@site/static/img/wiki/ru.png) | [Русский](./ru/start.md) | Just under half |
 | ![de](@site/static/img/wiki/de.png) | [Deutsch](./de/start.md) | About one page in five |
@@ -26,8 +26,8 @@ Every language has every page: a page that has not been translated yet is shown 
 ### Note
 
 - The **English** documentation is the reference and the most complete. It covers every statement and function in BASIC-256 2.3.
-- The translations cover part of the language. Statements and functions added since version 2.1 are documented in English only for now.
-- The **French** translation was completed in August 2013.
+- The **French** translation is complete: every page, including everything added up to BASIC-256 2.3, has been translated. It was first written in August 2013 and brought up to date in November 2026.
+- The other translations cover part of the language. Statements and functions added since version 2.1 are documented in English only in those languages for now.
 - The **Dutch** documentation was completed in January 2012 and is written for young readers from the age of 10.
 - The **Russian** translation was made on the old wiki and is the third largest.
 - The **German** translation is the oldest and the least complete.
@@ -35,7 +35,7 @@ Every language has every page: a page that has not been translated yet is shown 
 
 ### Remarque
 
-La documentation en anglais est la référence et la plus complète : elle décrit toutes les instructions et fonctions de BASIC-256 2.3. Les traductions ne couvrent qu'une partie du langage ; une page qui n'est pas encore traduite s'affiche en anglais. Les instructions ajoutées depuis la version 2.1 ne sont pour l'instant documentées qu'en anglais. La traduction française a été réalisée en août 2013. Toute aide à la traduction est la bienvenue.
+La documentation en anglais est la référence. La traduction française est complète : toutes les pages sont traduites, y compris tout ce qui a été ajouté jusqu'à BASIC-256 2.3. Elle a été réalisée en août 2013 et mise à jour en novembre 2026. Si vous trouvez une erreur ou une tournure maladroite, n'hésitez pas à la signaler (voir Contributing ci-dessous).
 
 ### Opmerkingen
 

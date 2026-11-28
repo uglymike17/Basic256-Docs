@@ -1,28 +1,28 @@
 ---
-title: "Float Expressions"
-sidebar_label: "Float Expressions"
+title: "Expressions décimales"
+sidebar_label: "Expressions décimales"
 ---
 
-#### Floating Point Expressions
+#### Expressions décimales
 
-Expressions that return a decimal number, even if it ends in .0, are known as floating point expressions.
+Les expressions qui retournent un nombre décimal, même s’il se termine par .0, sont appelées expressions décimales (à virgule flottante).
 
-Examples include:
+Quelques exemples :
 
-| Floating Point Expressions |
-|----------------------------|
-| 3/7                        |
-| float(56)                  |
-| sin(2\*pi)                 |
+| Expressions décimales |
+|-----------------------|
+| 3/7                   |
+| float(56)             |
+| sin(2\*pi)            |
 
-Very large and small floating point numbers may also be represented in scientific E notation (added in version 0.9.9.46). <http://en.wikipedia.org/wiki/Scientific_notation>
+Les très grands et très petits nombres décimaux peuvent aussi s’écrire en notation scientifique E (ajoutée dans la version 0.9.9.46). <https://fr.wikipedia.org/wiki/Notation_scientifique>
 
-| Scientific E Notation |                |
-|-----------------------|----------------|
-| E Notation            | Decimal Number |
-| 2e0                   | 2              |
-| 3e2                   | 300            |
-| 1.234e10              | 12340000000    |
-| -5.3e4                | -53000         |
-| 2e-1                  | 0.2            |
-| 5.12e-9               | 0.00000000512  |
+| Notation scientifique E |                |
+|-------------------------|----------------|
+| Notation E              | Nombre décimal |
+| 2e0                     | 2              |
+| 3e2                     | 300            |
+| 1.234e10                | 12340000000    |
+| -5.3e4                  | -53000         |
+| 2e-1                    | 0.2            |
+| 5.12e-9                 | 0.00000000512  |

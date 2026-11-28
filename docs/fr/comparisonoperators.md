@@ -1,18 +1,18 @@
 ---
-title: "Comparison Operators"
-sidebar_label: "Comparison Operators"
+title: "Opérateurs de comparaison"
+sidebar_label: "Opérateurs de comparaison"
 ---
 
-#### Comparison Operators
+#### Opérateurs de comparaison
 
-Comparison operators compare two values and return a [Boolen](./booleanconstants.md) (true/false) value. These Operators are most commonly used in statements like [If](./if.md), [Case](./case.md) and [While](./while.md).
+Les opérateurs de comparaison comparent deux valeurs et retournent une valeur [booléenne](./booleanconstants.md) (vrai/faux). On les utilise le plus souvent dans des instructions comme [If](./if.md), [Case](./case.md) et [While](./while.md).
 
-| Comparison Operators |  |  |  |
-|----|----|----|----|
-| Operator | Name | Example | Comments |
-| = | Equal | a = b | Returns true of two values are equal |
-| \< | Less Than | a \< b |  |
-| \> | Greater Than | a \> b |  |
-| \<= | Less Than or Equal | a \<= b |  |
-| \>= | Greatet Than or Equal | a \>= b |  |
-| \<\> | Not Equal | a \<\> b |  |
+| Opérateurs de comparaison |                     |          |                                               |
+|---------------------------|---------------------|----------|-----------------------------------------------|
+| Opérateur                 | Nom                 | Exemple  | Commentaires                                  |
+| =                         | Égal                | a = b    | Retourne vrai si les deux valeurs sont égales |
+| \<                        | Inférieur à         | a \< b   |                                               |
+| \>                        | Supérieur à         | a \> b   |                                               |
+| \<=                       | Inférieur ou égal à | a \<= b  |                                               |
+| \>=                       | Supérieur ou égal à | a \>= b  |                                               |
+| \<\>                      | Différent de        | a \<\> b |                                               |

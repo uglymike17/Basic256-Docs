@@ -1,47 +1,47 @@
 ---
-title: "Numeric Expressions"
-sidebar_label: "Numeric Expressions"
+title: "Expressions numériques"
+sidebar_label: "Expressions numériques"
 ---
 
-### Numeric Expressions
+### Expressions numériques
 
-Numeric expressions in BASIC-256 come in two varieties; 1) integer, and 2) floating point numbers. They are created by using [Arithmetic Operators](./arithmeticoperators.md) and functions with [Numeric Constants](./numericconstants.md) and [Variables](./variables.md).
+Dans BASIC-256, les expressions numériques sont de deux sortes : 1) les entiers et 2) les nombres décimaux (à virgule flottante). On les construit avec les [opérateurs arithmétiques](./arithmeticoperators.md) et des fonctions, à partir de [constantes numériques](./numericconstants.md) et de [variables](./variables.md).
 
-#### Integer Expressions
+#### Expressions entières
 
-Integer Expressions are expressions that return a whole number.
+Les expressions entières sont les expressions qui retournent un nombre entier.
 
-Examples include:
+Quelques exemples :
 
-| Integer Expressions |
-|---------------------|
-| 10                  |
-| ABS(-2345)          |
-| int(9.987)          |
-| 5\*8                |
+| Expressions entières |
+|----------------------|
+| 10                   |
+| ABS(-2345)           |
+| int(9.987)           |
+| 5\*8                 |
 
-Positive integer values may also be expressed in binary (base 2), octal (base 8), and hexadecimal (base 16). Precede binary values with 0b (0b1110 = 14), octal with 0o (0o177 = 127), and hexadecimal with 0x (0xff = 255).
+Les entiers positifs peuvent aussi s’écrire en binaire (base 2), en octal (base 8) et en hexadécimal (base 16). Faites précéder les valeurs binaires de 0b (0b1110 = 14), les valeurs octales de 0o (0o177 = 127) et les valeurs hexadécimales de 0x (0xff = 255).
 
-#### Floating Point Expressions
+#### Expressions décimales
 
-Expressions that return a decimal number, even if it ends in .0, are known as floating point expressions.
+Les expressions qui retournent un nombre décimal, même s’il se termine par .0, sont appelées expressions décimales (à virgule flottante).
 
-Examples include:
+Quelques exemples :
 
-| Floating Point Expressions |
-|----------------------------|
-| 3/7                        |
-| float(56)                  |
-| sin(2\*pi)                 |
+| Expressions décimales |
+|-----------------------|
+| 3/7                   |
+| float(56)             |
+| sin(2\*pi)            |
 
-Very large and small floating point numbers may also be represented in scientific E notation (added in version 0.9.9.46). <http://en.wikipedia.org/wiki/Scientific_notation>
+Les très grands et très petits nombres décimaux peuvent aussi s’écrire en notation scientifique E (ajoutée dans la version 0.9.9.46). <https://fr.wikipedia.org/wiki/Notation_scientifique>
 
-| Scientific E Notation |                |
-|-----------------------|----------------|
-| E Notation            | Decimal Number |
-| 2e0                   | 2              |
-| 3e2                   | 300            |
-| 1.234e10              | 12340000000    |
-| -5.3e4                | -53000         |
-| 2e-1                  | 0.2            |
-| 5.12e-9               | 0.00000000512  |
+| Notation scientifique E |                |
+|-------------------------|----------------|
+| Notation E              | Nombre décimal |
+| 2e0                     | 2              |
+| 3e2                     | 300            |
+| 1.234e10                | 12340000000    |
+| -5.3e4                  | -53000         |
+| 2e-1                    | 0.2            |
+| 5.12e-9                 | 0.00000000512  |

@@ -1,12 +1,12 @@
 ---
-title: "Compound Statement Program Syntax"
-sidebar_label: "Compound Statement Program Syntax"
+title: "Instructions composées"
+sidebar_label: "Instructions composées"
 ---
 
-#### Compound Statement
+#### Instruction composée
 
-Multiple statements may be included on a single line by separating then with a : (colon), this is called a compound statement. In the context of the language a single statement is also considered a “compound statement”.
+Plusieurs instructions peuvent figurer sur une même ligne si on les sépare par un : (deux-points) ; c’est ce qu’on appelle une instruction composée. Dans le langage, une instruction seule est elle aussi considérée comme une « instruction composée ».
 
-    total= 0: for t=1 to 10: total = total + t: next t: print "the total of 1 to 10 is " + total
+    total= 0: for t=1 to 10: total = total + t: next t: print "le total de 1 à 10 est " + total
 
-Special care should be taken when including [if/then](./if.md) statements in a compound line:
+Faites particulièrement attention quand une ligne composée contient une instruction [if/then](./if.md) : tout ce qui suit le **then** sur la ligne n’est exécuté que si la condition est vraie.

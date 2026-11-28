@@ -1,15 +1,15 @@
 ---
-title: "TypeOf Constants"
-sidebar_label: "TypeOf Constants"
+title: "Constantes de TypeOf"
+sidebar_label: "Constantes de TypeOf"
 ---
 
-| Return Values   |       |                     |
-|-----------------|-------|---------------------|
-| Constant        | Value | Type                |
-| TYPE_UNASSIGNED | 0     | Unassigned Variable |
-| TYPE_INT        | 1     | Integer             |
-| TYPE_FLOAT      | 2     | Decimal Number      |
-| TYPE_STRING     | 3     | String              |
-| TYPE_ARRAY      | 4     | Array Variable      |
-| TYPE_REF        | 5     | Variable Reference  |
-| TYPE_MAP        | 6     | Map                 |
+| Valeurs retournées |        |                          |
+|--------------------|--------|--------------------------|
+| Constante          | Valeur | Type                     |
+| TYPE_UNASSIGNED    | 0      | Variable non affectée    |
+| TYPE_INT           | 1      | Entier                   |
+| TYPE_FLOAT         | 2      | Nombre décimal           |
+| TYPE_STRING        | 3      | Chaîne                   |
+| TYPE_ARRAY         | 4      | Variable tableau         |
+| TYPE_REF           | 5      | Référence de variable    |
+| TYPE_MAP           | 6      | Map (tableau associatif) |

@@ -1,11 +1,11 @@
 ---
-title: "Slice Constants"
-sidebar_label: "Slice Constants"
+title: "Constantes de GetSlice"
+sidebar_label: "Constantes de GetSlice"
 ---
 
-| Graphics Layers Values |       |
-|------------------------|-------|
-| Constant               | Value |
-| SLICE_ALL              | 0     |
-| SLICE_PAINT            | 1     |
-| SLICE_SPRITE           | 2     |
+| Couches graphiques |        |
+|--------------------|--------|
+| Constante          | Valeur |
+| SLICE_ALL          | 0      |
+| SLICE_PAINT        | 1      |
+| SLICE_SPRITE       | 2      |

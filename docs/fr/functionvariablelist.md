@@ -1,10 +1,10 @@
 ---
-title: "Function Variable List"
-sidebar_label: "Function Variable List"
+title: "Liste des variables d’une fonction"
+sidebar_label: "Liste des variables d’une fonction"
 ---
 
-#### Function and Subroutine Variable List
+#### Liste des variables d’une fonction ou d’une sous-routine
 
-When a function or Subroutine is defined a list of variables to “catch” the values being sent from where it is called from. These variables are local, even if they have the same name as other variables (outside the function/subroutine) the outside values will not change.
+Quand on définit une fonction ou une sous-routine, on lui donne une liste de variables qui « reçoivent » les valeurs envoyées par l’endroit d’où elle est appelée. Ces variables sont locales : même si elles portent le même nom que d’autres variables (hors de la fonction ou de la sous-routine), les valeurs extérieures ne changent pas.
 
-Subroutine variables may a list of zero or more, comma separated, variables. Arrays and variables may be passed by reference using the Ref definition.
+La liste peut contenir zéro variable ou plus, séparées par des virgules. Les tableaux et les variables peuvent être passés par référence avec la déclaration [Ref](./ref.md).

@@ -1,16 +1,16 @@
 ---
-title: "Label Program Syntax"
-sidebar_label: "Label Program Syntax"
+title: "Étiquettes"
+sidebar_label: "Étiquettes"
 ---
 
-#### Label
+#### Étiquette
 
-A line may optional begin with a label followed without a space with a colon to be used as a destination of a [goto](./goto.md), [gosub](./gosub.md), or [onerror](./onerror.md).
+Une ligne peut commencer par une étiquette, suivie sans espace d’un deux-points, qui sert de destination à [goto](./goto.md), [gosub](./gosub.md) ou [onerror](./onerror.md).
 
-    print "before"
+    print "avant"
     gosub display
-    print "after"
+    print "après"
     end
 
-    display:  print "in gosub"
+    display:  print "dans le gosub"
     return

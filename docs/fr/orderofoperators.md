@@ -1,28 +1,28 @@
 ---
-title: "Order of Operations"
-sidebar_label: "Order of Operations"
+title: "Ordre des opérations"
+sidebar_label: "Ordre des opérations"
 ---
 
-#### Order of Operations
+#### Ordre des opérations
 
-Operators are evaluated according to a strict set of rules. These rules are called the “Order of Operations”.
+Les opérateurs sont évalués selon un ensemble de règles strictes, appelé « ordre des opérations » (priorité des opérateurs).
 
-| Order of Operations |  |  |
-|----|----|----|
-| Level | Operators | Category/Description |
-| 1 | ( ) | Grouping |
-| 2 | ^ | Exponent |
-| 3 | \- ~ | Unary Minus and Bitwise Negation (NOT) |
-| 4 | \* / \\ % mod | Multiplication, Division, Integer Division, and Remainder (Mod) |
-| 5 | \+ - | Addition/Concatenation, and Subtraction |
-| 6 | \<\< \>\> | Bitwise Shift Left and Right |
-| 7 | & \| | Bitwise And and Bitwise Or |
-| 8 | cross | Vector Cross Product |
-| 9 | dot | Vector Dot Product |
-| 10 | \< \<= \> \>= = \<\> | Comparison (Numeric and String) |
-| 11 | NOT | Not |
-| 12 | AND | Logical And |
-| 13 | OR XOR | Logical Or and Logical Exclusive Or |
-| 14 | ; | Concatenation |
+| Ordre des opérations |                      |                                                           |                              |
+| ----                 | ----                 | ----                                                      |                              |
+| Niveau               | Opérateurs           | Catégorie/Description                                     |                              |
+| 1                    | ( )                  | Regroupement                                              |                              |
+| 2                    | ^                    | Puissance                                                 |                              |
+| 3                    | \- ~                 | Moins unaire et négation bit à bit (NOT)                  |                              |
+| 4                    | \* / \\ % mod        | Multiplication, division, division entière et reste (Mod) |                              |
+| 5                    | \+ -                 | Addition/concaténation et soustraction                    |                              |
+| 6                    | \<\< \>\>            | Décalage à gauche et à droite                             |                              |
+| 7                    | & \                  |                                                           | Et bit à bit et Ou bit à bit |
+| 8                    | cross                | Produit vectoriel                                         |                              |
+| 9                    | dot                  | Produit scalaire                                          |                              |
+| 10                   | \< \<= \> \>= = \<\> | Comparaison (nombres et chaînes)                          |                              |
+| 11                   | NOT                  | Non logique                                               |                              |
+| 12                   | AND                  | Et logique                                                |                              |
+| 13                   | OR XOR               | Ou logique et ou exclusif logique                         |                              |
+| 14                   | ;                    | Concaténation                                             |                              |
 
-The concatenation operator `;` binds more loosely than every other operator, so `a ; b or c` is evaluated as `a ; (b or c)`. Use parentheses when you mean `(a ; b) or c`.
+L’opérateur de concaténation `;` a la priorité la plus faible de tous : `a ; b or c` est donc évalué comme `a ; (b or c)`. Utilisez des parenthèses si vous voulez dire `(a ; b) or c`.

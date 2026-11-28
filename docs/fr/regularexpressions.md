@@ -1,8 +1,8 @@
 ---
-title: "Regular Expressions"
-sidebar_label: "Regular Expressions"
+title: "Expressions régulières"
+sidebar_label: "Expressions régulières"
 ---
 
-### Regular Expressions
+### Expressions régulières
 
-Regular Expressions are just normal strings but have a specific format used in searching and replacing text.
+Les expressions régulières sont de simples chaînes, mais écrites dans un format particulier qui sert à rechercher et à remplacer du texte.

@@ -1,23 +1,23 @@
 ---
-title: "Logical Operators"
-sidebar_label: "Logical Operators"
+title: "Opérateurs logiques"
+sidebar_label: "Opérateurs logiques"
 ---
 
-#### Logical Operators
+#### Opérateurs logiques
 
-Logical operators work on Boolean (true/false) values. These values often come as [Boolean Constants](./booleanconstants.md) and [Comparison Operators](./comparisonoperators.md).
+Les opérateurs logiques travaillent sur des valeurs booléennes (vrai/faux). Ces valeurs proviennent souvent de [constantes booléennes](./booleanconstants.md) et d’[opérateurs de comparaison](./comparisonoperators.md).
 
-| Logical Operators |                               |         |          |
-|-------------------|-------------------------------|---------|----------|
-| Operator          | Name                          | Example | Comments |
-| NOT               | Logical Negation              | NOT a   |          |
-| AND               | Logical Conjunction           | a AND b |          |
-| OR                | Logical Disjunction           | a OR b  |          |
-| XOR               | Logical Exclusive Disjunction | a XOR b |          |
+| Opérateurs logiques |                               |         |              |
+|---------------------|-------------------------------|---------|--------------|
+| Opérateur           | Nom                           | Exemple | Commentaires |
+| NOT                 | Négation logique              | NOT a   |              |
+| AND                 | Conjonction logique           | a AND b |              |
+| OR                  | Disjonction logique           | a OR b  |              |
+| XOR                 | Disjonction logique exclusive | a XOR b |              |
 
 ##### Not
 
-Also known as Boolean negation.
+Aussi appelé négation booléenne.
 
 |           |       |
 |-----------|-------|
@@ -26,7 +26,7 @@ Also known as Boolean negation.
 
 ##### And
 
-Also known as a Boolean product.
+Aussi appelé produit booléen.
 
 |                 |       |
 |-----------------|-------|
@@ -37,7 +37,7 @@ Also known as a Boolean product.
 
 ##### Or
 
-Also known as Boolean addition.
+Aussi appelé addition booléenne.
 
 |                |       |
 |----------------|-------|
@@ -48,7 +48,7 @@ Also known as Boolean addition.
 
 ##### Xor
 
-The exclusive or. “You can have you cake XOR you can eat it.”
+Le ou exclusif. « Avoir le beurre XOR l’argent du beurre. »
 
 |                 |       |
 |-----------------|-------|

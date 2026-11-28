@@ -3,7 +3,7 @@ title: "Ref"
 sidebar_label: "Ref"
 ---
 
-## Ref
+## Ref (Fonction)
 
 ### Format
 
@@ -12,10 +12,12 @@ call subroutinename ( // ref(variable),variable// )\
 \
 function functionname ( ***ref(**variable**)**,variable* )\
 functionname ( *ref(variable),variable* )\
-==== Description ====
+retourne une [expression_entière](./integerexpressions.md)
 
-Par défaut se sont des valeurs qui sont passés en paramètre à [Subroutines](./subroutine.md) et [Functions](./function.md). Cela signifie que les valeurs spécifiées à l’appel sont copiée dans les variables correspondantes qui sont entièrement locales à la fonction.\
-La déclaration ref permet de passer la référence d’une variable ou d’un tableau à la routine. Quand une routine change la valeur d’une telle variable, les changements sont répercutés dans lavariable originale.
+### Description
+
+Par défaut, les valeurs sont passées aux [sous-routines](./subroutine.md) et aux [fonctions](./function.md) par valeur : la valeur indiquée à l’appel est copiée dans une variable qui appartient à la routine et lui est entièrement locale.\
+La déclaration **ref()** permet de passer à la routine une référence vers une variable ou un tableau. Quand la routine modifie la valeur d’une variable passée par référence, c’est en fait la variable d’origine, utilisée dans l’appel, qui est modifiée.
 
 ### Exemple
 
@@ -25,7 +27,7 @@ La déclaration ref permet de passer la référence d’une variable ou d’un t
     end
 
     subroutine assignarray(ref(array), arraylen)
-       # Initialise les éléments du tableau
+       # remplit les éléments du tableau
        for t = 0 to arraylen-1
           array[t]= t*t
         print array[t]
@@ -39,7 +41,7 @@ La déclaration ref permet de passer la référence d’une variable ou d’un t
        next t
     end function
 
-Affichera\
+affiche\
 
     0
     1
@@ -55,8 +57,10 @@ Affichera\
 
 ### Voir Aussi
 
-*(See [fr:start](./start.md).)*
+[Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
-### Disponible depuis la version
+### Historique
 
-0.9.9.13
+|          |                         |
+|----------|-------------------------|
+| 0.9.9.13 | Nouveau dans la version |

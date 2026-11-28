@@ -1,18 +1,20 @@
 ---
-title: "Boolean Constants"
-sidebar_label: "Boolean Constants"
+title: "Constantes booléennes"
+sidebar_label: "Constantes booléennes"
 ---
 
-## Boolean Constants
+## Constantes booléennes
 
-Boolean values represent the two values of True and false. There are defined constants *true* and *false* that represent the value 1 and 0 respectively.
+Les valeurs booléennes représentent les deux valeurs vrai et faux. Les constantes prédéfinies *true* et *false* représentent respectivement les valeurs 1 et 0.
 
-### Examples
+### Exemples
 
-| True Values | False Values  |
-|-------------|---------------|
-| TRUE        | FALSE         |
-| 1           | 0             |
-| -56         | 0.0           |
-| 9.9         | ’“\|          
-               \|”something“  |
+| Valeurs vraies  | Valeurs fausses  |
+|-----------------|------------------|
+| TRUE            | FALSE            |
+| 1               | 0                |
+| -56             | 0.0              |
+| 9.9             | “” (chaîne vide) |
+| “quelque chose” |                  |
+
+Dans un test, tout nombre différent de zéro est vrai. Une chaîne est vraie dès qu’elle n’est pas vide, même “0” ; seule la chaîne vide est fausse.

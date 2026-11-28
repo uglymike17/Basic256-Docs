@@ -1,27 +1,27 @@
 ---
-title: "Variable Operators"
-sidebar_label: "Variable Operators"
+title: "Opérateurs de variables"
+sidebar_label: "Opérateurs de variables"
 ---
 
-#### Variable Operators
+#### Opérateurs de variables
 
-Most operators work with one or two expressions (integers, floating point numbers, strings, and Boolean values), but there are a few operators that work specifically with variables, arrays, and array elements. These operators will directly change the value stored in a variable.
+La plupart des opérateurs travaillent sur une ou deux expressions (entiers, nombres décimaux, chaînes et valeurs booléennes), mais quelques opérateurs agissent spécifiquement sur les variables, les tableaux et les éléments de tableaux. Ces opérateurs modifient directement la valeur stockée dans une variable.
 
-| Variable Operators |  |  |  |
-|----|----|----|----|
-| Operator | Name | Example | Comments |
-| = | Assign a Number to a Variable | a = 9 |  |
-|  |  | z = “Hola.” |  |
-|  |  | q\$ = 9.9 |  |
-| += | Add to a Variable | a += 7 | Same as a = a + 7 |
-|  | Concatenate to a Variable | f += “.” | Same as f = f + “.” |
-| -= | Subtract from a Variable | a -= 9 | Same as a = a - 9 |
-| \*= | Multiply a Variable | a \*= 2 | Same as a = a \* 2 |
-| /= | Divide a Variable | a /= 8 | Same as a = a / 8 |
-| &= | Bitwise And into a Variable | a &= 12 | Same as a = a & 12. If either value is not a number the ampersand concatenates instead, so s\$ &= "x" appends to a string. |
-| ;= | Concatenate to a Variable | f\$ ;= 9 | Same as f\$ = f\$ ; 9. Always concatenates, converting numbers to strings. |
-| ++ | Increment Prefix | ++a | Increment (add one) the the variable and return the value after the increment. (may be applied ONLY to numeric variables or array elements) |
-| ++ | Increment Suffix | a++ | Return the value of the variable and then increment the variable by one for the next time it is accessed. (may be applied ONLY to numeric variables or array elements) |
-| – | Decrement Prefix | –a | Decrement (subtract one) the variable and return the value after the decrement. (may be applied ONLY to numeric variables or array elements) |
-| – | Decrement Suffix | a– | Return the value of the variable and then decrement the variable by one for the next time it is accessed. (may be applied ONLY to numeric variables or array elements) |
-| [fill](./fill.md) | Array Fill | a fill 99 | Fills an array (that was previously [dim](./dim.md)ensioned) with a single value (may be a string or numeric expression) |
+| Opérateurs de variables |                                    |             |                                                                                                                                                                                  |
+|-------------------------|------------------------------------|-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Opérateur               | Nom                                | Exemple     | Commentaires                                                                                                                                                                     |
+| =                       | Affecter une valeur à une variable | a = 9       |                                                                                                                                                                                  |
+|                         |                                    | z = “Hola.” |                                                                                                                                                                                  |
+|                         |                                    | q\$ = 9.9   |                                                                                                                                                                                  |
+| +=                      | Ajouter à une variable             | a += 7      | Identique à a = a + 7                                                                                                                                                            |
+|                         | Concaténer à une variable          | f += “.”    | Identique à f = f + “.”                                                                                                                                                          |
+| -=                      | Soustraire d’une variable          | a -= 9      | Identique à a = a - 9                                                                                                                                                            |
+| \*=                     | Multiplier une variable            | a \*= 2     | Identique à a = a \* 2                                                                                                                                                           |
+| /=                      | Diviser une variable               | a /= 8      | Identique à a = a / 8                                                                                                                                                            |
+| &=                      | Et bit à bit dans une variable     | a &= 12     | Identique à a = a & 12. Si l’une des valeurs n’est pas un nombre, l’esperluette concatène : s\$ &= "x" ajoute donc du texte à une chaîne.                                        |
+| ;=                      | Concaténer à une variable          | f\$ ;= 9    | Identique à f\$ = f\$ ; 9. Concatène toujours, en convertissant les nombres en chaînes.                                                                                          |
+| ++                      | Incrémentation préfixée            | ++a         | Incrémente la variable (lui ajoute un) et retourne la valeur après l’incrémentation. (S’applique UNIQUEMENT aux variables numériques ou aux éléments de tableaux.)               |
+| ++                      | Incrémentation suffixée            | a++         | Retourne la valeur de la variable, puis l’incrémente de un pour la prochaine fois qu’on y accède. (S’applique UNIQUEMENT aux variables numériques ou aux éléments de tableaux.)  |
+| --                      | Décrémentation préfixée            | --a         | Décrémente la variable (lui retire un) et retourne la valeur après la décrémentation. (S’applique UNIQUEMENT aux variables numériques ou aux éléments de tableaux.)              |
+| --                      | Décrémentation suffixée            | a--         | Retourne la valeur de la variable, puis la décrémente de un pour la prochaine fois qu’on y accède. (S’applique UNIQUEMENT aux variables numériques ou aux éléments de tableaux.) |
+| [fill](./fill.md)       | Remplissage de tableau             | a fill 99   | Remplit un tableau (préalablement dimensionné avec [dim](./dim.md)) avec une seule valeur (expression chaîne ou numérique).                                                      |

@@ -1,23 +1,23 @@
 ---
-title: "Bitwise Operators"
-sidebar_label: "Bitwise Operators"
+title: "Opérateurs binaires"
+sidebar_label: "Opérateurs binaires"
 ---
 
-#### Bitwise Operators
+#### Opérateurs binaires
 
-Bitwise operators only work with long integer values (since 1.99.99.19) in the range of −9,223,372,036,854,775,808 to 9,223,372,036,854,775,807. Any attempt to use a number outside this range will produce warnings, errors, and/or unexpected results.
+Les opérateurs binaires (bit à bit) ne fonctionnent qu’avec des entiers longs (depuis la version 1.99.99.19), compris entre −9 223 372 036 854 775 808 et 9 223 372 036 854 775 807. Utiliser un nombre en dehors de cette plage produit des avertissements, des erreurs ou des résultats inattendus.
 
-| Bitwise Operators |  |  |  |
-|----|----|----|----|
-| Operator | Name | Example | Comments |
-| ~ | Bitwide Negation | ~a |  |
-| & | Bitwise Conjunction | a & b | If one or both values are strings the ampersand operator will concatenate the strings into a single string.<sup>3</sup> |
-| \| | Bitwise Disjunction | a \| b | Returns the bits of integer a or integer b. |
-| \<\< | Bitwise Shift Left | a \<\< b | Returns the bits of integer a moved b places to the left. Each place doubles the value. |
-| \>\> | Bitwise Shift Right | a \>\> b | Returns the bits of integer a moved b places to the right. Each place halves the value, discarding the bits shifted off the end. |
+| Opérateurs binaires |                       |                       |                                                                                                                                                               |     |                                                   |
+| ----                | ----                  | ----                  | ----                                                                                                                                                          |     |                                                   |
+| Opérateur           | Nom                   | Exemple               | Commentaires                                                                                                                                                  |     |                                                   |
+| ~                   | Négation bit à bit    | ~a                    |                                                                                                                                                               |     |                                                   |
+| &                   | Conjonction bit à bit | a & b                 | Retourne les bits communs à l’entier a et à l’entier b. Si l’une des valeurs ou les deux sont des chaînes, l’esperluette concatène les chaînes en une seule.  |     |                                                   |
+| \                   |                       | Disjonction bit à bit | a \                                                                                                                                                           | b   | Retourne les bits de l’entier a ou de l’entier b. |
+| \<\<                | Décalage à gauche     | a \<\< b              | Retourne les bits de l’entier a décalés de b positions vers la gauche. Chaque position double la valeur.                                                      |     |                                                   |
+| \>\>                | Décalage à droite     | a \>\> b              | Retourne les bits de l’entier a décalés de b positions vers la droite. Chaque position divise la valeur par deux ; les bits qui sortent à droite sont perdus. |     |                                                   |
 
-The two shift operators bind more tightly than `&` and `|` but less tightly than `+` and `-`, so `a + b << c` means `(a + b) << c`. See [Order Of Operations](./orderofoperators.md).
+Les deux opérateurs de décalage sont prioritaires sur `&` et `|`, mais pas sur `+` et `-` : `a + b << c` signifie donc `(a + b) << c`. Voir [Ordre des opérations](./orderofoperators.md).
 
-A negative shift count shifts in the opposite direction, so `a << -2` gives the same result as `a >> 2`. Shifting by 64 or more places returns 0.
+Un nombre de positions négatif décale dans l’autre sens : `a << -2` donne le même résultat que `a >> 2`. Un décalage de 64 positions ou plus retourne 0.
 
-Shifting works on the bit pattern of the value and does not sign extend. A right shift never carries the sign bit down, so `-8 >> 1` returns a large positive number rather than -4 — use `\` ([integer division](./arithmeticoperators.md)) when you want a halving that keeps the sign. A left shift can move a bit into the sign position and produce a negative result.
+Le décalage agit sur la suite de bits de la valeur, sans extension du signe. Un décalage à droite ne propage jamais le bit de signe : `-8 >> 1` retourne donc un grand nombre positif et non -4 — utilisez `\` ([division entière](./arithmeticoperators.md)) pour diviser par deux en gardant le signe. Un décalage à gauche peut amener un bit à la position du signe et produire un résultat négatif.
