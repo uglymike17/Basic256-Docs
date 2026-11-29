@@ -11,7 +11,7 @@ slug: /languages
 
 New to BASIC-256? Read the [Introduction to BASIC256](/introduction) first, or [run it in your browser](https://run.basic256.org) straight away.
 
-### Choose a language / Choisissez la langue / Kies de taal / Elige el idioma / Выберите язык / Sprache wählen
+### Choose a language / Choisissez la langue / Kies de taal / Elige el idioma / भाषा चुनें / Выберите язык / Sprache wählen
 
 |  | Language | Translated |
 |----|----|----|
@@ -19,6 +19,7 @@ New to BASIC-256? Read the [Introduction to BASIC256](/introduction) first, or [
 | ![fr](@site/static/img/wiki/fr.png) | [Français](./fr/start.md) | Complete for BASIC-256 2.3 |
 | ![nl](@site/static/img/wiki/nl.png) | [Nederlands](./nl/start.md) | Complete for BASIC-256 2.3 |
 | ![es](@site/static/img/wiki/es.png) | [Español](./es/start.md) | Complete for BASIC-256 2.3 |
+| ![hi](@site/static/img/wiki/hi.png) | [हिन्दी](./hi/start.md) | Complete for BASIC-256 2.3 |
 | ![ru](@site/static/img/wiki/ru.png) | [Русский](./ru/start.md) | Just under half |
 | ![de](@site/static/img/wiki/de.png) | [Deutsch](./de/start.md) | About one page in five |
 
@@ -30,6 +31,7 @@ Every language has every page: a page that has not been translated yet is shown 
 - The **French** translation is complete: every page, including everything added up to BASIC-256 2.3, has been translated. It was first written in August 2013 and brought up to date in November 2026.
 - The **Dutch** translation is complete as well: every page, including everything added up to BASIC-256 2.3, has been translated. It was first written in January 2012 for young readers from the age of 10, and brought up to date in November 2026.
 - The **Spanish** translation is complete as well: every page, including everything added up to BASIC-256 2.3, has been translated. It was written in November 2026.
+- The **Hindi** translation is complete as well: every page, including everything added up to BASIC-256 2.3, has been translated. It was written in November 2026.
 - The other translations cover part of the language. Statements and functions added since version 2.1 are documented in English only in those languages for now.
 - The **Russian** translation was made on the old wiki and is the largest of the partial translations.
 - The **German** translation is the oldest and the least complete.
@@ -46,6 +48,10 @@ De Engelse documentatie is de basisdocumentatie. De Nederlandse vertaling is vol
 ### Nota
 
 La documentación en inglés es la referencia. La traducción al español es completa: todas las páginas están traducidas, incluido todo lo que se ha añadido hasta BASIC-256 2.3. Se escribió en noviembre de 2026. Los ejemplos de código y los mensajes de error se muestran tal como aparecen en BASIC-256. Si encuentras un error o una frase que se pueda mejorar, avísanos (consulta Contributing más abajo).
+
+### नोट
+
+अंग्रेज़ी प्रलेखन संदर्भ है। हिन्दी अनुवाद पूरा है: सारे पृष्ठ अनूदित हैं, BASIC-256 2.3 तक जोड़ी गई हर चीज़ समेत। यह नवंबर 2026 में लिखा गया। कोड के उदाहरण और त्रुटि संदेश वैसे ही दिखाए गए हैं जैसे वे BASIC-256 में दिखते हैं, और कीवर्ड अंग्रेज़ी में ही रहते हैं। अगर आपको कोई ग़लती या ऐसा वाक्य मिले जो बेहतर हो सकता है, तो हमें बताएँ (नीचे Contributing देखें)।
 
 ### Заметка
 

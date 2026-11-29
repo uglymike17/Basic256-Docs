@@ -1,0 +1,33 @@
+---
+title: "ImageWidth"
+sidebar_label: "ImageWidth"
+---
+
+## ImageWidth (फ़ंक्शन)
+
+### प्रारूप
+
+**imagewidth** ( [आंतरिक_इमेज_पहचानकर्ता](./stringexpressions.md))
+
+[चौड़ाई](./integerexpressions.md) लौटाता है
+
+### विवरण
+
+मेमोरी में रखी इमेज की चौड़ाई लौटाता है।
+
+### उदाहरण
+
+    # चुनी गई इमेज फ़ाइल का आकार दिखाता है (इमेज नहीं दिखाता)
+    f = openfiledialog("","","Image Files (*.png *.jpg *.bmp)")
+    a = imageload(f)
+    print imagewidth(a), imageheight(a)
+
+### यह भी देखें
+
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
+
+### इतिहास
+
+|      |                |
+|------|----------------|
+| 1.99 | इस संस्करण में नया |
