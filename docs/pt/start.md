@@ -17,6 +17,7 @@ sidebar_label: "Início"
   - [Elementos](./mapelements.md)
   - [Lista de map - chaves e valores](./maplist.md)
 - [Operadores](./operators.md)
+- [Depurar no IDE](./debugging.md)
 - [Códigos de erro e de aviso de execução](./errorcodes.md)
 - [Opções da linha de comandos](./commandline.md)
 - [Códigos de erro do compilador](./compileerrorcodes.md)

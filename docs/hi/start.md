@@ -17,6 +17,7 @@ sidebar_label: "प्रारंभ"
   - [तत्व](./mapelements.md)
   - [मैप सूची - कुंजियाँ और मान](./maplist.md)
 - [ऑपरेटर](./operators.md)
+- [IDE में डीबग करना](./debugging.md)
 - [रनटाइम त्रुटि और चेतावनी कोड](./errorcodes.md)
 - [कमांड लाइन विकल्प](./commandline.md)
 - [कंपाइलर त्रुटि कोड](./compileerrorcodes.md)

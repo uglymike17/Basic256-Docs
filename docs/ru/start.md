@@ -12,6 +12,7 @@ sidebar_label: "Start"
 - [Массивы](./arrays.md)
 - [Безымянные массивы](./anonymousarrays.md)
 - [Операторы](./operators.md)
+- [Отладка в IDE](./debugging.md)
 - [Коды ошибок](./errorcodes.md)
 
 ### Операторы и функции по алфавиту

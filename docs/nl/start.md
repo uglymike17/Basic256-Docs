@@ -19,6 +19,7 @@ Deze documentatie is geschreven voor iedereen die met BASIC-256 begint te progra
   - [Elementen](./mapelements.md)
   - [Maplijsten - sleutels en waarden](./maplist.md)
 - [Operatoren](./operators.md)
+- [Fouten opsporen in de IDE](./debugging.md)
 - [Fout- en waarschuwingscodes tijdens de uitvoering](./errorcodes.md)
 - [Opties voor de opdrachtregel](./commandline.md)
 - [Foutcodes van de compiler](./compileerrorcodes.md)

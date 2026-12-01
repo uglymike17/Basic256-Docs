@@ -1,0 +1,79 @@
+---
+title: "Fouten opsporen in de IDE"
+sidebar_label: "Fouten opsporen in de IDE"
+---
+
+## Fouten opsporen in de IDE
+
+Doet een programma niet wat je verwacht, dan laat de debugger van de IDE je meekijken terwijl het werkt. Hij voert het programma regel voor regel uit, licht de regel op die als volgende aan de beurt is, en laat elke variabele in de Variabelen Verklikker zien zodra die verandert.
+
+### Het menu Voer Uit
+
+| Opdracht | Toets | Wat het doet |
+|------------------------------------|------------|--------------------------------------------------------|
+| Voer Uit | F5 | voert het programma gewoon uit |
+| Fouten Opsporen | Ctrl+F5 | start het programma in de debugger, stil voor de eerste regel |
+| Stap vooruit | F11 | voert één regel uit en stopt weer |
+| Voer uit tot | Ctrl+F11 | gaat door tot het volgende onderbrekingspunt |
+| Pauzeren | F6 | zet een lopend programma stil bij de eerstvolgende regel die het bereikt |
+| Stoppen | Shift+F5 | beëindigt het programma |
+| Alle onderbrekingspunten wissen | | haalt alle onderbrekingspunten uit het programma |
+
+Fouten Opsporen, Stap vooruit, Voer uit tot, Pauzeren en Stoppen staan ook op de hoofdwerkbalk.
+
+### Onderbrekingspunten
+
+Klik in de grijze strook naast een regelnummer om een onderbrekingspunt te zetten: er verschijnt een rode stip, en **Voer uit tot** stopt vlak voordat die regel wordt uitgevoerd. Klik nog eens op de stip om hem weg te halen. Je kunt onderbrekingspunten zetten voordat je het programma start en terwijl de debugger stilstaat, maar niet tijdens een gewone uitvoering.
+
+### De Variabelen Verklikker
+
+**Bekijken ▸ Variabelen Verklikker Venster** laat hem zien. Elke variabele heeft een rij met drie kolommen:
+
+- **Niveau - Naam**: niveau 0 is het hoofdprogramma. De variabelen van een [Function](./function.md) of [Subroutine](./subroutine.md) hebben niveau 1, die van een functie die van daaruit wordt aangeroepen niveau 2, enzovoort; ze verdwijnen zodra die klaar is.
+- **Ty**: **I** geheel getal, **F** kommagetal, **S** tekenreeks, **A** tabel, **M** map, **REF** een variabele die met [Ref](./ref.md) is doorgegeven.
+- **Waarde**: een tabel laat zijn grootte zien, zoals [3] of [10,4], en een map hoeveel sleutels hij heeft; klik op het pijltje ervoor om de elementen te zien.
+
+Om het venster snel te houden laat een tabel of map zijn eerste 1000 elementen zien, gevolgd door een rij die zegt hoeveel er nog meer zijn, en een tekenreeks zijn eerste 1000 tekens.
+
+Tijdens een gewone uitvoering wordt het venster niet bijgewerkt. De opdracht [VariableWatch](./variablewatch.md) zet er één variabele in terwijl het programma zonder debugger loopt. Dat is handig in de lus van een spel, waar stap voor stap veel te traag zou zijn.
+
+### Snelheid foutopsporing
+
+**Aanpassen ▸ Voorkeuren** heeft op het tabblad **Gebruiker** een schuifregelaar **Snelheid foutopsporing**. Die bepaalt hoe **Voer uit tot** naar een onderbrekingspunt toe loopt. Overal behalve aan de kant **Snel** licht hij elke regel op terwijl die loopt en wacht hij na elke regel even, zodat je het programma kunt volgen. Aan de kant **Snel** gaat **Voer uit tot** op volle snelheid, en de Variabelen Verklikker wordt bijgewerkt zodra het programma stilstaat. Kies die stand als er voor een onderbrekingspunt veel werk ligt, zoals het tekenen van een fractal.
+
+### Pauzeren
+
+**Pauzeren** zet een lopend programma stil bij de eerstvolgende regel die het bereikt, of het nu met **Voer Uit** of met **Fouten Opsporen** is gestart. Vanaf dan loopt het in de debugger: de Variabelen Verklikker vult zich met alle variabelen, en je kunt stap voor stap verder, onderbrekingspunten zetten, tot een ervan doorlopen of stoppen. Zo vind je het snelst uit waar een programma in een lus blijft hangen.
+
+### Als het programma bij een fout stilstaat
+
+Loopt het programma in de debugger, dan beëindigt een fout het niet meteen. Het programma blijft staan op de regel met de fout, die oplicht, en de statusbalk meldt dat het bij een fout is gestopt. Zo kun je eerst de variabelen bekijken die tot de fout hebben geleid. Druk op **Stoppen** om de uitvoering te beëindigen. Fouten die je opvangt met [Try](./try.md) of [OnError](./onerror.md) worden behandeld zoals altijd, en een gewone uitvoering stopt nog steeds bij een fout.
+
+### Een programma dat de editor verbergt
+
+Een programma kan het Bewerken Venster verbergen met [EditVisible](./editvisible.md) 0. Telkens als de debugger stilstaat, bij een onderbrekingspunt, na een stap, bij een pauze of bij een fout, komt het Bewerken Venster weer tevoorschijn, met de regel waar hij stilstaat in beeld.
+
+### Ingevoegde bestanden
+
+De debugger loopt alleen door het hoofdprogramma. Code uit een bestand dat met [Include](./include.md) is ingevoegd, loopt zonder te stoppen, ook bij zijn onderbrekingspunten, en **Pauzeren** werkt pas als het programma terug is in het hoofdprogramma.
+
+### Voorbeeld
+
+Dit programma zou het gemiddelde van vijf toetscijfers moeten afdrukken, 79.8, maar het drukt 17.6 af:
+
+    scores = {72, 85, 90, 64, 88}
+    for i = 0 to 4
+       total = 0
+       total = total + scores[i]
+    next i
+    print "Average: " + total / 5
+
+Start het met **Fouten Opsporen** en druk een paar keer op **Stap vooruit** terwijl je total in de Variabelen Verklikker in de gaten houdt. Elke keer dat de lus rondgaat, zet regel 3 total weer op 0. Aan het eind staat er dus alleen het laatste cijfer in, en 88 / 5 is 17.6. Zet total = 0 boven de for en het klopt.
+
+### Zie ook
+
+[Commandline](./commandline.md), [EditVisible](./editvisible.md), [Include](./include.md), [OnError](./onerror.md), [Ref](./ref.md), [Try](./try.md), [VariableWatch](./variablewatch.md)
+
+### Beschikbaarheid
+
+Pauzeren, stoppen bij een fout, Voer uit tot op volle snelheid en het terugkomen van de editor als de debugger stilstaat horen bij het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256), en kwamen erbij in BASIC-256 2.4.
