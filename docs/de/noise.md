@@ -3,30 +3,33 @@ title: "Noise"
 sidebar_label: "Noise"
 ---
 
-## Noise (Function)
+## Noise (Funktion)
 
 ### Format
 
-**noise** ( [x](../en/numericexpressions.md) )\
-**noise** ( [x](../en/numericexpressions.md) , [y](../en/numericexpressions.md) )
+**noise** ( [x](./numericexpressions.md) )\
+**noise** ( [x](./numericexpressions.md) , [y](./numericexpressions.md) )\
+**noise** ( [x](./numericexpressions.md) , [y](./numericexpressions.md) , [z](./numericexpressions.md) )
 
-### Description
+### Beschreibung
 
-Returns a smooth, repeatable value between -1 and 1 taken from an OpenSimplex noise field. Give it one number for a value taken along a line, or two for a value taken from a plane.
+Gibt einen glatten, reproduzierbaren Wert zwischen -1 und 1 zurück, der aus einem OpenSimplex-Rauschfeld stammt. Mit einer Zahl bekommst du einen Wert entlang einer Linie, mit zweien einen Wert aus einer Ebene und mit dreien einen Wert aus einem Raum.
 
-Noise is not [rand](../en/rand.md). Rand hands you an unrelated value every time you call it, and never the same one twice in a row by design. Noise is a landscape that is already there: the same coordinate always gives the same value, and nearby coordinates give nearby values. That is what makes it useful for terrain, clouds, textures, wandering paths and anything else that should look natural rather than jumbled.
+Noise ist nicht [rand](./rand.md). Rand liefert bei jedem Aufruf einen Wert ohne Zusammenhang zum vorigen und mit Absicht nie zweimal hintereinander denselben. Noise ist eine Landschaft, die schon da ist: Dieselbe Koordinate liefert immer denselben Wert, und benachbarte Koordinaten liefern benachbarte Werte. Genau das macht es nützlich für Gelände, Wolken, Texturen, verschlungene Wege und alles andere, was natürlich statt durcheinandergewürfelt aussehen soll.
 
-The step you take between coordinates decides how quickly the value changes. Small steps such as 0.01 wander slowly and give broad, rolling shapes; large steps such as 5 land far apart in the field and give values with no visible relation to each other.
+Die Schrittweite zwischen den Koordinaten bestimmt, wie schnell sich der Wert ändert. Kleine Schritte wie 0.01 wandern langsam und ergeben breite, sanft gewellte Formen; große Schritte wie 5 landen weit auseinander im Feld und liefern Werte ohne sichtbaren Zusammenhang.
 
-The field is fixed by [seed](../en/seed.md). Seeding with the same number gives you the same landscape every run, which is what you want while you are still working on a program. Without a seed you get a different landscape each run, exactly as [rand](../en/rand.md) does.
+Das Feld wird durch [seed](./seed.md) festgelegt. Mit derselben Zahl als Startwert bekommst du bei jedem Lauf dieselbe Landschaft – genau das, was du willst, solange du noch an einem Programm arbeitest. Ohne seed bekommst du bei jedem Lauf eine andere Landschaft, genau wie bei [rand](./rand.md).
 
-The value approaches -1 and 1 without ever quite reaching them, so a short sample will not span the whole range. If you need a value from 0 to 1 use `(noise(x)+1)/2`.
+Der Wert nähert sich -1 und 1, ohne sie je ganz zu erreichen, eine kurze Stichprobe deckt also nicht den ganzen Bereich ab. Brauchst du einen Wert von 0 bis 1, nimm `(noise(x)+1)/2`.
 
-The one dimensional form is not the two dimensional field read along y=0. OpenSimplex has no one dimensional form of its own, so **noise(x)** walks a line through the plane that is deliberately turned off the grid — reading straight along an axis would cross the field at a repeating angle and the regularity would show.
+Die eindimensionale Form ist nicht das zweidimensionale Feld, gelesen entlang y=0. OpenSimplex hat keine eigene eindimensionale Form, deshalb läuft **noise(x)** auf einer Linie durch die Ebene, die absichtlich schräg zum Raster liegt – entlang einer Achse zu lesen würde das Feld in einem sich wiederholenden Winkel kreuzen, und die Regelmäßigkeit wäre zu sehen.
 
-### Example
+Die dreidimensionale Form ist für Bilder gedacht, die sich verändern. Zeichne wie gewohnt mit x und y und nimm z als Zeit: Erhöhe z in jedem Bild ein wenig, und jeder Punkt des Bildes ändert sich sanft, sodass Wolken ziehen, Wasser sich kräuselt und Feuer flackert, statt stillzustehen. Das Feld ist so gedreht, dass x und y am besten aussehen; deshalb ist z die Koordinate, die man bewegt. Ein Schnitt bei z = 0 ist ein eigenes Feld, **noise(x, y, 0)** ist also nicht derselbe Wert wie **noise(x, y)**.
 
-    # a rolling landscape drawn across the graphics window
+### Beispiel
+
+    # eine sanfte Hügellandschaft quer über das Grafikfenster
     seed 42
     graphsize 300, 300
     clg
@@ -37,26 +40,26 @@ The one dimensional form is not the two dimensional field read along y=0. OpenSi
     next x
     refresh
 
-### Example Two
+### Zweites Beispiel
 
-    # the same coordinate always gives the same value
+    # dieselbe Koordinate liefert immer denselben Wert
     seed 42
     print noise(3.75)
     print noise(3.75)
     print noise(3.75, 0)
 
-will print
+gibt aus
 
     0.06553833932
     0.06553833932
     -0.84611207247
 
-### Example Three - More Detail With Octaves
+### Drittes Beispiel – mehr Details mit Oktaven
 
-**noise** gives you one octave: one smooth layer with a single level of detail. Real landscapes have detail at several scales at once — broad hills, smaller mounds on them, and roughness on those. You get that by adding several layers of noise together, each one twice as fine and half as strong as the one before. This is called fractal Brownian motion, and it is a short loop rather than anything built into the language:
+**noise** liefert eine Oktave: eine glatte Schicht mit einer einzigen Detailstufe. Echte Landschaften haben Details in mehreren Größenordnungen zugleich – breite Hügel, kleinere Kuppen darauf und Unebenheiten auf diesen. Das bekommst du, indem du mehrere Rauschschichten addierst, jede doppelt so fein und halb so stark wie die vorige. Das nennt man fraktale brownsche Bewegung, und es ist eine kurze Schleife, nichts in die Sprache Eingebautes:
 
     function fbm(x, octaves)
-       # add layers of noise, each half as strong and twice as detailed
+       # Rauschschichten addieren, jede halb so stark und doppelt so detailliert
        total = 0
        amplitude = 1
        frequency = 1
@@ -67,7 +70,7 @@ will print
           amplitude = amplitude * 0.5
           frequency = frequency * 2
        next octave
-       # dividing by the total strength keeps the result between -1 and 1
+       # durch die Gesamtstärke teilen hält das Ergebnis zwischen -1 und 1
        return total / maxvalue
     end function
 
@@ -81,16 +84,38 @@ will print
     next x
     refresh
 
-Two numbers control what you get. **octaves** is how many layers to add — four or five is usually plenty, and each further layer adds less than the one before. The 0.5 is the *persistence*, how much strength each layer keeps of the one before it: lower than 0.5 gives smooth, rounded shapes, higher gives rough, jagged ones.
+Zwei Zahlen bestimmen das Ergebnis. **octaves** ist die Anzahl der Schichten – vier oder fünf reichen meist, und jede weitere Schicht trägt weniger bei als die vorige. Die 0.5 ist die *Persistenz*, wie viel Stärke jede Schicht von der vorigen behält: unter 0.5 ergibt glatte, runde Formen, darüber raue, zerklüftete.
 
-The same loop works for the two dimensional form — use `noise(x * frequency, y * frequency)` and pass both coordinates through.
+Dieselbe Schleife funktioniert für die zwei- und dreidimensionale Form – nimm `noise(x * frequency, y * frequency)` und reiche jede Koordinate durch.
 
-### See Also
+### Viertes Beispiel – Wolken, die sich bewegen
 
-[Rand](../en/rand.md), [Seed](../en/seed.md)
+    # Wolken, die sich ändern, während z weiterläuft, wie die Zeit
+    seed 7
+    graphsize 200, 200
+    fastgraphics
+    z = 0
+    while true
+       for y = 0 to graphheight-1 step 4
+          for x = 0 to graphwidth-1 step 4
+             v = (noise(x * 0.02, y * 0.02, z) + 1) / 2
+             color rgb(v * 255, v * 255, 255)
+             rect x, y, 4, 4
+          next x
+       next y
+       refresh
+       z = z + 0.05
+    end while
 
-### History
+Ein größerer Schritt für z lässt die Wolken schneller wechseln, ein kleinerer lässt sie langsam ziehen.
 
-|         |                |
-|---------|----------------|
-| 2.1.2   | New To Version |
+### Siehe auch
+
+[Rand](./rand.md), [Seed](./seed.md)
+
+### Versionsgeschichte
+
+|         |                       |
+|---------|-----------------------|
+| 2.1.2   | Neu in dieser Version |
+| 2.3     | Eine dritte Koordinate liest ein dreidimensionales Feld |

@@ -3,24 +3,24 @@ title: "Radians"
 sidebar_label: "Radians"
 ---
 
-## Radians (Function)
+## Radians (Funktion)
 
 ### Format
 
-**radians** ( [numeric_expression](../en/numericexpressions.md) )
+**radians** ( [numerischer_Ausdruck](./numericexpressions.md) )
 
-returns [float_expression](../en/floatexpressions.md)
+gibt [Gleitkomma_Ausdruck](./floatexpressions.md) zurück
 
-### Description
+### Beschreibung
 
 <img src="/en/radians.png" class="align-right" alt="radians.png" />
-Converts an angle in degrees to radians.\
+Rechnet einen Winkel von Grad ins Bogenmaß um.\
 
-### See Also
+### Siehe auch
 
-[Abs](../en/abs.md), [Acos](../en/acos.md), [Asin](../en/asin.md), [Atan](../en/atan.md), [Ceil](../en/ceil.md), [Cos](../en/cos.md), [Degrees](../en/degrees.md), [Exp](../en/exp.md), [Float](../en/float.md), [Floor](../en/floor.md), [Int](../en/int.md), [IsNumeric](../en/isnumeric.md), [Log](../en/log.md), [Log10](../en/log10.md), [Radians](../en/radians.md), [Rand](../en/rand.md), [Round](../en/round.md), [Seed](../en/seed.md), [Sin](../en/sin.md), [Sqr](../en/sqr.md), [Tan](../en/tan.md)
+[Abs](./abs.md), [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Ceil](./ceil.md), [Cos](./cos.md), [Degrees](./degrees.md), [Exp](./exp.md), [Float](./float.md), [Floor](./floor.md), [Int](./int.md), [IsNumeric](./isnumeric.md), [Log](./log.md), [Log10](./log10.md), [Radians](./radians.md), [Rand](./rand.md), [Round](./round.md), [Seed](./seed.md), [Sin](./sin.md), [Sqr](./sqr.md), [Tan](./tan.md)
 
-### History
+### Versionsgeschichte
 
 |     |     |
 |-----|-----|

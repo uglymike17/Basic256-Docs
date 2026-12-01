@@ -3,26 +3,26 @@ title: "NetConnect"
 sidebar_label: "NetConnect"
 ---
 
-## NetConnect (Statement)
+## NetConnect (Anweisung)
 
 ### Format
 
-**netconnect** *server_name*, *port_number*\
-**netconnect** ( *server_name*, *port_number* )\
-**netconnect** [network_socket_number](../en/integerexpressions.md), *server_name*, *port_number*\
-**netconnect** ( [network_socket_number](../en/integerexpressions.md), *server_name*, *port_number* )
+**netconnect** *Servername*, *Portnummer*\
+**netconnect** ( *Servername*, *Portnummer* )\
+**netconnect** [Netzwerk_Socketnummer](./integerexpressions.md), *Servername*, *Portnummer*\
+**netconnect** ( [Netzwerk_Socketnummer](./integerexpressions.md), *Servername*, *Portnummer* )
 
-### Description
+### Beschreibung
 
-Open a network connection (client) to a server. The IP address or host name of a server are specified in the *server_name* argument, and the specific network port number in the *port_number* argument. If [network_socket_number](../en/integerexpressions.md) is not specified socket number zero (0) will be used.
+Öffnet eine Netzwerkverbindung (als Client) zu einem Server. Die IP-Adresse oder der Hostname des Servers wird im Argument *Servername* angegeben, die Portnummer im Argument *Portnummer*. Wird keine [Netzwerk_Socketnummer](./integerexpressions.md) angegeben, wird die Socketnummer null (0) verwendet.
 
-### Example
+### Beispiel
 
-Open two instances of BASIC-256 on a single computer. Paste the “server” code into one and the “client” code into the other. Run the server first and the client second. You can see how the messages are sent back and forth between the two different processes.
+Öffne zwei BASIC-256-Fenster auf einem Computer. Füge den „Server“-Code in das eine und den „Client“-Code in das andere ein. Starte zuerst den Server und dann den Client. So siehst du, wie die Nachrichten zwischen den beiden Prozessen hin- und hergeschickt werden.
 
-#### Server Code
+#### Server-Code
 
-    # get a message and send back success
+    # eine Nachricht empfangen und eine Bestätigung zurückschicken
     print "wait for connection on " + netaddress()
     netlisten 9997
     print "got connection"
@@ -37,7 +37,7 @@ Open two instances of BASIC-256 on a single computer. Paste the “server” cod
     until n$ = "end"
     netclose
 
-will display (where xxx.xxx.xxx.xxx is the IPv4 address of your computer)
+zeigt (wobei xxx.xxx.xxx.xxx die IPv4-Adresse deines Computers ist)
 
     wait for connection on xxx.xxx.xxx.xxx
     got connection
@@ -53,9 +53,9 @@ will display (where xxx.xxx.xxx.xxx is the IPv4 address of your computer)
     .....10 Hi There
     .end
 
-#### Client Code
+#### Client-Code
 
-    # have the user enter a message and send it to the server
+    # den Benutzer eine Nachricht eingeben lassen und sie an den Server schicken
     input "enter message?", m$
     netconnect "127.0.0.1", 9997
     for t = 1 to 10
@@ -67,7 +67,7 @@ will display (where xxx.xxx.xxx.xxx is the IPv4 address of your computer)
     print netread
     netclose
 
-will display
+zeigt
 
     enter message?Hi There
     I got '1 Hi There'.
@@ -82,12 +82,12 @@ will display
     I got '10 Hi There'.
     I got 'end'.
 
-### See Also
+### Siehe auch
 
-[Freenet](../en/freenet.md), [NetAddress](../en/netaddress.md), [NetClose](../en/netclose.md), [NetConnect](../en/netconnect.md), [NetData](../en/netdata.md), [NetListen](../en/netlisten.md), [NetRead](../en/netread.md), [NetWrite](../en/netwrite.md)
+[Freenet](./freenet.md), [NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetConnect](./netconnect.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.6.31 | New To Version |
+| 0.9.6.31 | Neu in dieser Version |

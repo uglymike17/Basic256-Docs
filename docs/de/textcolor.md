@@ -3,35 +3,35 @@ title: "TextColor"
 sidebar_label: "TextColor"
 ---
 
-## TextColor (Statement)
+## TextColor (Anweisung)
 
 ### Format
 
-**textcolor** color\
-**textcolor** ( color )\
-**textcolor** text_color, background_color\
-**textcolor** ( text_color, background_color )\
+**textcolor** Farbe\
+**textcolor** ( Farbe )\
+**textcolor** Textfarbe, Hintergrundfarbe\
+**textcolor** ( Textfarbe, Hintergrundfarbe )\
 **textcolor**
 
-### Description
+### Beschreibung
 
-Sets the colour that [Print](../en/print.md) writes in, in the text output window.
+Legt die Farbe fest, in der [Print](./print.md) im Textfenster schreibt.
 
-The colours are given exactly as they are to the graphics [Color](../en/color.md) statement: a colour constant, an integer ARGB value, the [Rgb](../en/rgb.md) function, an SVG colour name in a string, or a string of hexadecimal digits beginning with "\#". So **textcolor** "yellow", "blue" reads as it sounds.
+Die Farben werden genau so angegeben wie bei der Grafikanweisung [Color](./color.md): als Farbkonstante, als ganzzahliger ARGB-Wert, mit der Funktion [Rgb](./rgb.md), als SVG-Farbname in einer Zeichenkette oder als Zeichenkette aus Hexadezimalziffern, die mit "\#" beginnt. **textcolor** "yellow", "blue" bedeutet also, was es sagt.
 
-With two arguments the second colour is painted **behind the characters**, a strip only as wide as the text itself. With one argument any background set earlier is cleared again, and the characters are drawn on whatever is behind them.
+Mit zwei Argumenten wird die zweite Farbe **hinter die Zeichen** gemalt, als Streifen genau so breit wie der Text. Mit einem Argument wird ein vorher gesetzter Hintergrund wieder entfernt, und die Zeichen werden auf das gezeichnet, was dahinter ist.
 
-To colour the *whole* window rather than the strip behind the characters, use [TextBackground](../en/textbackground.md).
+Um das *ganze* Fenster statt des Streifens hinter den Zeichen zu färben, nimm [TextBackground](./textbackground.md).
 
-Text already on the screen keeps the colour it was written in -- **textcolor** applies to what is printed after it, not to what is there already.
+Text, der schon auf dem Bildschirm steht, behält die Farbe, in der er geschrieben wurde – **textcolor** gilt für das, was danach ausgegeben wird, nicht für das, was schon dasteht.
 
-[Cls](../en/cls.md) clears the text and **keeps** the colours, the way a console always did, so a program may clear the screen as often as it likes without saying again what it wants. Everything goes back to normal when a program starts, so one program can never hand the window on to the next in a state where the text is invisible.
+[Cls](./cls.md) löscht den Text und **behält** die Farben, wie es bei einer Konsole schon immer war; ein Programm kann den Bildschirm also so oft löschen, wie es will, ohne erneut angeben zu müssen, was es haben möchte. Beim Start eines Programms wird alles auf die Standardwerte zurückgesetzt, sodass ein Programm das Fenster nie in einem Zustand an das nächste weitergeben kann, in dem der Text unsichtbar ist.
 
-A program that never calls **textcolor** prints in the ordinary text colour, which follows the light or dark theme.
+Ein Programm, das **textcolor** nie aufruft, gibt in der gewöhnlichen Textfarbe aus, die dem hellen oder dunklen Farbschema folgt.
 
-**textcolor** on its own, with no arguments at all, hands the colour back to that theme -- black on a light theme and white on a dark one -- and clears any background with it. It is the counterpart of [TextBackground](../en/textbackground.md) written on its own, and it is what a program should use to finish with: naming a colour such as `black` only suits one of the two themes, and would be invisible on the other.
+**textcolor** allein, ganz ohne Argumente, gibt die Farbe an dieses Farbschema zurück – Schwarz bei einem hellen und Weiß bei einem dunklen – und entfernt dabei auch einen Hintergrund. Es ist das Gegenstück zu [TextBackground](./textbackground.md) ohne Argument, und damit sollte ein Programm abschließen: Eine benannte Farbe wie `black` passt nur zu einem der beiden Farbschemata und wäre auf dem anderen unsichtbar.
 
-### Example
+### Beispiel
 
     textcolor rgb(255,220,0), rgb(20,20,90)
     print " a yellow warning on navy "
@@ -47,12 +47,12 @@ A program that never calls **textcolor** prints in the ordinary text colour, whi
     textcolor
     print "and this line is back to the theme's own colour"
 
-### See Also
+### Siehe auch
 
-[Cls](../en/cls.md), [Color](../en/color.md), [Locate](../en/locate.md), [Print](../en/print.md), [Rgb](../en/rgb.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextFont](../en/textfont.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Cls](./cls.md), [Color](./color.md), [Locate](./locate.md), [Print](./print.md), [Rgb](./rgb.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextFont](./textfont.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Neu in dieser Version |

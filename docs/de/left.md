@@ -3,35 +3,35 @@ title: "Left"
 sidebar_label: "Left"
 ---
 
-## Left (Function)
+## Left (Funktion)
 
 ### Format
 
-**left**( [string_expression](../en/stringexpressions.md), [length_expression](../en/integerexpressions.md))
+**left**( [Zeichenketten_Ausdruck](./stringexpressions.md), [Längen_Ausdruck](./integerexpressions.md))
 
-returns [string_expression](../en/stringexpressions.md)
+gibt [Zeichenketten_Ausdruck](./stringexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-If length is greater than or equal to zero, returns a portion of the specified [string_expression](../en/stringexpressions.md), starting from the first character on the left and continuing for [length_expression](../en/integerexpressions.md) characters. If length is less than zero then remove [length_expression](../en/integerexpressions.md) characters from the left of the string.
+Ist die Länge größer oder gleich null, gibt die Funktion einen Teil des angegebenen [Zeichenketten_Ausdrucks](./stringexpressions.md) zurück, der beim ersten Zeichen links beginnt und [Längen_Ausdruck](./integerexpressions.md) Zeichen lang ist. Ist die Länge kleiner als null, werden [Längen_Ausdruck](./integerexpressions.md) Zeichen links von der Zeichenkette entfernt.
 
-### Example
+### Beispiel
 
     print left("Hello", 2)
     print left("Hello", -2)
 
-will display
+zeigt
 
     He
     llo
 
-### See Also
+### Siehe auch
 
-[Asc](../en/asc.md), [Chr](../en/chr.md), [Count](../en/count.md), [Countx](../en/countx.md), [Explode](../en/explode.md), [Explodex](../en/explodex.md), [Implode](../en/implode.md), [Instr](../en/instr.md), [Instrx](../en/instrx.md), [Left](../en/left.md), [Length](../en/length.md), [Ljust](../en/ljust.md), [Lower](../en/lower.md), [LTrim](../en/ltrim.md), [MD5](../en/md5.md), [Mid](../en/mid.md), [Midx](../en/midx.md), [Replace](../en/replace.md), [Replacex](../en/replacex.md), [Right](../en/right.md), [Rjust](../en/rjust.md), [RTrim](../en/rtrim.md), [Serialize](../en/serialize.md), [String](../en/string.md), [Trim](../en/trim.md), [Unserialize](../en/unserialize.md), [Upper](../en/upper.md), [Zfill](../en/zfill.md)
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
-### History
+### Versionsgeschichte
 
-|            |                   |
-|------------|-------------------|
-| 0.9.5b     | New To Version    |
-| 1.99.99.53 | Added length \< 0 |
+|            |                              |
+|------------|------------------------------|
+| 0.9.5b     | Neu in dieser Version        |
+| 1.99.99.53 | Länge \< 0 hinzugefügt       |

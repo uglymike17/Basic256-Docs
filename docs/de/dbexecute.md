@@ -3,47 +3,49 @@ title: "Dbexecute"
 sidebar_label: "Dbexecute"
 ---
 
-## DBExecute (Statement)
+## DBExecute (Anweisung)
 
 ### Format
 
-**dbexecute** [sql_statement](../en/stringexpressions.md)\
-**dbexecute** ( [sql_statement](../en/stringexpressions.md) )\
-**dbexecute** [database_number](../en/integerexpressions.md) , [sql_statement](../en/stringexpressions.md)\
-**dbexecute** ( [database_number](../en/integerexpressions.md) , [sql_statement](../en/stringexpressions.md) )
+**dbexecute** [SQL_Anweisung](./stringexpressions.md)\
+**dbexecute** ( [SQL_Anweisung](./stringexpressions.md) )\
+**dbexecute** [Datenbanknummer](./integerexpressions.md) , [SQL_Anweisung](./stringexpressions.md)\
+**dbexecute** ( [Datenbanknummer](./integerexpressions.md) , [SQL_Anweisung](./stringexpressions.md) )
 
-### Description
+### Beschreibung
 
-Execute an SQL statement contained in the string expression on the open SQLite database file. This statement does not create a record set.
+Führt die SQL-Anweisung aus dem Zeichenketten-Ausdruck auf der geöffneten SQLite-Datenbankdatei aus. Diese Anweisung erzeugt keine Datensatzgruppe.
 
-### Example
+### Beispiel
 
-See example of usage on [DBOpen](../en/dbopen.md) page.
+Siehe das Anwendungsbeispiel auf der Seite [DBOpen](./dbopen.md).
 
-### Permissions
+### Berechtigungen
 
-Ordinary SQL is passed to the database untouched. Two statements name a file of
-their own and are checked before they run: `ATTACH DATABASE`, which opens a
-second database file, and `VACUUM INTO`, which writes a copy of the database to
-a new file. A file in the program's own folder is used with no question asked;
-one elsewhere asks the user's permission.
+Gewöhnliches SQL wird unverändert an die Datenbank weitergegeben. Zwei Anweisungen
+nennen eine eigene Datei und werden vor der Ausführung geprüft: `ATTACH DATABASE`,
+das eine zweite Datenbankdatei öffnet, und `VACUUM INTO`, das eine Kopie der
+Datenbank in eine neue Datei schreibt. Eine Datei im eigenen Ordner des Programms
+wird ohne Rückfrage verwendet; bei einer Datei an anderer Stelle wird der Benutzer
+um Erlaubnis gefragt.
 
-`ATTACH DATABASE ':memory:'` needs no file and is always allowed. A name
-written as a `file:` URI, or built up by an expression rather than written out
-as text, is refused outright, because what it would open cannot be known before
-the statement runs. See [File and Folder Permissions](../en/filepermissions.md).
+`ATTACH DATABASE ':memory:'` braucht keine Datei und ist immer erlaubt. Ein Name,
+der als `file:`-URI geschrieben ist oder von einem Ausdruck zusammengesetzt wird,
+statt als Text dazustehen, wird von vornherein abgelehnt, weil sich nicht wissen
+lässt, was er öffnen würde, bevor die Anweisung läuft. Siehe
+[Datei- und Ordnerberechtigungen](./filepermissions.md).
 
-### See Also
+### Siehe auch
 
-*(See [en:start](../en/start.md).)*&noheader)
+[DBClose](./dbclose.md), [DBCloseSet](./dbcloseset.md), [DBFloat](./dbfloat.md), [DBInt](./dbint.md), [DBNull](./dbnull.md), [DBOpen](./dbopen.md), [DBOpenSet](./dbopenset.md), [DBRow](./dbrow.md), [DBString](./dbstring.md)
 
-### External Links
+### Externe Links
 
-More information about databases in general and SQLite specifically can be found at [SQLite Home Page](http://sqlite.org) and [SQL at Wikipedia](http://en.wikipedia.org/wiki/SQL).
+Mehr über Datenbanken im Allgemeinen und SQLite im Besonderen findest du auf der [SQLite-Homepage](http://sqlite.org) und bei [SQL in der Wikipedia](https://de.wikipedia.org/wiki/SQL).
 
-### History
+### Versionsgeschichte
 
-|          |                                              |
-|----------|----------------------------------------------|
-| 0.9.6y   | New to Version                               |
-| 0.9.9.19 | Added ability to have 8 database connections |
+|          |                                                     |
+|----------|-----------------------------------------------------|
+| 0.9.6y   | Neu in dieser Version                               |
+| 0.9.9.19 | Bis zu 8 Datenbankverbindungen möglich              |

@@ -3,25 +3,25 @@ title: "Pixel"
 sidebar_label: "Pixel"
 ---
 
-## Pixel (Function)
+## Pixel (Funktion)
 
 ### Format
 
-**pixel** ([x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md) )
+**pixel** ([x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md) )
 
-returns *rgb_expr*
+gibt *RGB_Ausdruck* zurück
 
-### Description
+### Beschreibung
 
-Returns the colour of the pixel at the [x_position](../en/numericexpressions.md) and [y_position](../en/numericexpressions.md) coordinate, as the same kind of number [Rgb](../en/rgb.md) makes, alpha included. A pixel that has not been drawn on since the last [Clg](../en/clg.md), or that was drawn with the colour CLEAR, is transparent and returns 0. White returns -1.
+Gibt die Farbe des Pixels an der Koordinate [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md) zurück, als dieselbe Art Zahl, die [Rgb](./rgb.md) erzeugt, einschließlich Alpha. Ein Pixel, auf das seit dem letzten [Clg](./clg.md) nicht gezeichnet wurde oder das mit der Farbe CLEAR gezeichnet wurde, ist durchsichtig und liefert 0. Weiß liefert -1.
 
-**pixel** reads the graphics output, or the image that [SetGraph](../en/setgraph.md) is drawing on. It sees only what was drawn: sprites float above the drawing and are left out (use [GetSlice](../en/getslice.md) to read them too). A half-transparent colour drawn over something else is read back as the colour that results. A point outside the graphics output gives a meaningless number (12345), so keep the coordinates inside it.
+**pixel** liest die Grafikausgabe oder das Bild, auf dem [SetGraph](./setgraph.md) gerade zeichnet. Es sieht nur, was gezeichnet wurde: Sprites schweben über der Zeichnung und werden nicht berücksichtigt (mit [GetSlice](./getslice.md) kannst du auch sie lesen). Eine halb durchsichtige Farbe, die über etwas anderes gezeichnet wurde, wird als die daraus entstandene Farbe gelesen. Ein Punkt außerhalb der Grafikausgabe liefert eine bedeutungslose Zahl (12345), halte die Koordinaten also innerhalb.
 
-The coordinates may be whole numbers or fractions. They are measured in pixels unless a [Window](../en/window.md) has been set, in which case they are in the units that window defines and the nearest pixel is read.
+Die Koordinaten können ganze Zahlen oder Bruchzahlen sein. Sie werden in Pixeln gemessen, es sei denn, mit [Window](./window.md) wurde ein Fenster festgelegt; dann gelten die Einheiten dieses Fensters, und es wird das nächstgelegene Pixel gelesen.
 
-### Sample Program
+### Beispielprogramm
 
-The following sample program shows how to use the binary and operation and integer division to extract the red, blue, and green values from the number returned by pixel.
+Das folgende Beispielprogramm zeigt, wie man mit der binären UND-Verknüpfung und der Ganzzahldivision den Rot-, Grün- und Blauwert aus der Zahl herausholt, die pixel zurückgibt.
 
     color red
     rect 0,0,100,100
@@ -41,13 +41,13 @@ The following sample program shows how to use the binary and operation and integ
         pause .5
     end while
 
-### See Also
+### Siehe auch
 
-[GetSlice](../en/getslice.md), [ImagePixel](../en/imagepixel.md), [Pixel](../en/pixel.md), [Rgb](../en/rgb.md), [SetGraph](../en/setgraph.md), [Window](../en/window.md)
+[GetSlice](./getslice.md), [ImagePixel](./imagepixel.md), [Pixel](./pixel.md), [Rgb](./rgb.md), [SetGraph](./setgraph.md), [Window](./window.md)
 
-### History
+### Versionsgeschichte
 
-|         |                |
-|---------|----------------|
-| 0.9.5m  | New To Version |
-| 2.0.0.4 | Added example  |
+|         |                       |
+|---------|-----------------------|
+| 0.9.5m  | Neu in dieser Version |
+| 2.0.0.4 | Beispiel hinzugefügt  |

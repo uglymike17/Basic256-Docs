@@ -3,25 +3,25 @@ title: "Tohex"
 sidebar_label: "Tohex"
 ---
 
-## ToHex (Function)
+## ToHex (Funktion)
 
-**Format**
+### Format
 
-ToHex ( [numeric_expression](../en/numericexpressions.md) )
+**ToHex** ( [numerischer_Ausdruck](./numericexpressions.md) )
 
-returns [string_expression](../en/stringexpressions.md)
+gibt [Zeichenketten_Ausdruck](./stringexpressions.md) zurück
 
-**Description**
+### Beschreibung
 
-This function converts the integer part of the number passed into a Hexadecimal (base 16) string. Hexadecimal represents 16 different values per digit and the symbols 0-9 and a-f are used.
+Diese Funktion wandelt den ganzzahligen Teil der übergebenen Zahl in eine hexadezimale Zeichenkette (Basis 16) um. Im Hexadezimalsystem steht jede Stelle für 16 verschiedene Werte; verwendet werden die Zeichen 0–9 und a–f.
 
-**Example**
+### Beispiel
 
     For t = 1 to 10
     print ToHex(t)
     next t
 
-Results in
+ergibt
 
     1
     2
@@ -34,12 +34,12 @@ Results in
     9
     a
 
-### See Also
+### Siehe auch
 
-[FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md),[ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md)
+[FromBinary](./frombinary.md), [FromHex](./fromhex.md), [FromOctal](./fromoctal.md), [FromRadix](./fromradix.md),[ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToOctal](./tooctal.md), [ToRadix](./toradix.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.9.45 | New To Version |
+| 0.9.9.45 | Neu in dieser Version |

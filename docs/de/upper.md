@@ -3,28 +3,32 @@ title: "Upper"
 sidebar_label: "Upper"
 ---
 
-## Upper
+## Upper (Funktion)
 
 ### Format
 
-**upper** ( *string* )
+**upper** ( [Zeichenketten_Ausdruck](./stringexpressions.md) )
+
+gibt [Zeichenketten_Ausdruck](./stringexpressions.md) zurück
 
 ### Beschreibung
 
-Wandelt die Buchstaben eines *string* in Großbuchstaben um.
-
-### Siehe auch
-
-[Lower](./lower.md)
+Gibt den [Zeichenketten_Ausdruck](./stringexpressions.md) zurück, wobei alle Buchstaben in Großbuchstaben umgewandelt sind.
 
 ### Beispiel
 
-    print upper("BlaU!")
+    print upper("BlUe!")
 
-Ausgabe
+zeigt
 
-    BLAU!
+    BLUE!
 
-### Neu ab Version
+### Siehe auch
 
-0.9.5e
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
+
+### Versionsgeschichte
+
+|        |                |
+|--------|----------------|
+| 0.9.5e | Neu in dieser Version |

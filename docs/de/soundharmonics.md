@@ -3,42 +3,42 @@ title: "SoundHarmonics"
 sidebar_label: "SoundHarmonics"
 ---
 
-## SoundHarmonics (Statement)
+## SoundHarmonics (Anweisung)
 
 ### Format
 
-**soundharmonics** *harmonic*, *amplitude*\
-**soundharmonics** [array\[](../en/arrays.md)\]\
+**soundharmonics** *Oberton*, *Amplitude*\
+**soundharmonics** [Array\[](./arrays.md)\]\
 **soundharmonics**
 
-### Description
+### Beschreibung
 
-Adds overtones to generated tones by mixing in whole-number multiples of the fundamental frequency, giving a richer timbre. It affects tones generated *after* it is called.
+Fügt erzeugten Tönen Obertöne hinzu, indem ganzzahlige Vielfache der Grundfrequenz beigemischt werden; das ergibt einen volleren Klang. Wirkt auf Töne, die *nach* dem Aufruf erzeugt werden.
 
-- *harmonic* is an integer of 1 or more: 1 is the fundamental (the note itself), 2 is one octave up, 3 is an octave and a fifth, and so on.
-- *amplitude* is that harmonic's relative strength, 0.0 to 1.0.
+- *Oberton* ist eine ganze Zahl ab 1: 1 ist der Grundton (die Note selbst), 2 eine Oktave höher, 3 eine Oktave und eine Quinte höher und so weiter.
+- *Amplitude* ist die relative Stärke dieses Obertons, 0.0 bis 1.0.
 
-The fundamental (harmonic 1) always exists — it may be set to any amplitude, including 0.0. Setting any *other* harmonic to amplitude 0.0 removes it.
+Der Grundton (Oberton 1) ist immer vorhanden – er kann auf jede Amplitude gesetzt werden, auch auf 0.0. Wird ein *anderer* Oberton auf die Amplitude 0.0 gesetzt, wird er entfernt.
 
-**Array form** — set several at once as *harmonic, amplitude* pairs: `h1, a1, h2, a2, ...` (a single row, or a two-column array).
+**Array-Form** – mehrere auf einmal setzen, als Paare *Oberton, Amplitude*: `h1, a1, h2, a2, ...` (eine einzelne Zeile oder ein Array mit zwei Spalten).
 
-**No arguments** — clears all added harmonics, restoring the plain fundamental.
+**Ohne Argumente** – entfernt alle hinzugefügten Obertöne; übrig bleibt der reine Grundton.
 
-### Example
+### Beispiel
 
-    soundharmonics 2, 0.5       # add the octave at half strength
-    soundharmonics 3, 0.25      # add the fifth above that
+    soundharmonics 2, 0.5       # die Oktave mit halber Stärke hinzufügen
+    soundharmonics 3, 0.25      # die Quinte darüber hinzufügen
     sound 220, 1000
-    soundharmonics              # back to a pure tone
+    soundharmonics              # zurück zum reinen Ton
 
-    rem the same, set together
+    rem dasselbe, auf einmal gesetzt
     soundharmonics {2, 0.5, 3, 0.25}
     sound 220, 1000
 
-### See Also
+### Siehe auch
 
-[Sound](../en/sound.md), [SoundEnvelope](../en/soundenvelope.md), [SoundWaveform](../en/soundwaveform.md)
+[Sound](./sound.md), [SoundEnvelope](./soundenvelope.md), [SoundWaveform](./soundwaveform.md)
 
-### Availability
+### Verfügbarkeit
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 und neuer. Dokumentiert anhand des [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).

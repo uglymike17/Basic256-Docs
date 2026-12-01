@@ -3,34 +3,34 @@ title: "Dbclose"
 sidebar_label: "Dbclose"
 ---
 
-## DBClose (Statement)
+## DBClose (Anweisung)
 
 ### Format
 
 **dbclose**\
 **dbclose** ( )\
-**dbclose** [database_number](../en/integerexpressions.md)\
-**dbclose** ( [database_number](../en/integerexpressions.md) )
+**dbclose** [Datenbanknummer](./integerexpressions.md)\
+**dbclose** ( [Datenbanknummer](./integerexpressions.md) )
 
-### Description
+### Beschreibung
 
-Close an open SQLite database file. Database connections are numbered from 0 to 7. If the database number is omitted then database file \#0 will be closed.
+Schließt eine offene SQLite-Datenbankdatei. Datenbankverbindungen sind von 0 bis 7 nummeriert. Wird die Datenbanknummer weggelassen, wird die Datenbankdatei \#0 geschlossen.
 
-### Example
+### Beispiel
 
-See example of usage on [DBOpen](../en/dbopen.md) page.
+Siehe das Anwendungsbeispiel auf der Seite [DBOpen](./dbopen.md).
 
-### See Also
+### Siehe auch
 
-*(See [en:start](../en/start.md).)*&noheader)
+[DBCloseSet](./dbcloseset.md), [DBExecute](./dbexecute.md), [DBFloat](./dbfloat.md), [DBInt](./dbint.md), [DBNull](./dbnull.md), [DBOpen](./dbopen.md), [DBOpenSet](./dbopenset.md), [DBRow](./dbrow.md), [DBString](./dbstring.md)
 
-### External Links
+### Externe Links
 
-More information about databases in general and SQLite specifically can be found at [SQLite Home Page](http://sqlite.org) and [SQL at Wikipedia](http://en.wikipedia.org/wiki/SQL).
+Mehr über Datenbanken im Allgemeinen und SQLite im Besonderen findest du auf der [SQLite-Homepage](http://sqlite.org) und bei [SQL in der Wikipedia](https://de.wikipedia.org/wiki/SQL).
 
-### History
+### Versionsgeschichte
 
-|          |                                              |
-|----------|----------------------------------------------|
-| 0.9.6y   | New to Version                               |
-| 0.9.9.19 | Added ability to have 8 database connections |
+|          |                                                     |
+|----------|-----------------------------------------------------|
+| 0.9.6y   | Neu in dieser Version                               |
+| 0.9.9.19 | Bis zu 8 Datenbankverbindungen möglich              |

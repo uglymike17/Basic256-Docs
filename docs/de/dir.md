@@ -3,20 +3,20 @@ title: "Dir"
 sidebar_label: "Dir"
 ---
 
-## Dir (Function)
+## Dir (Funktion)
 
 ### Format
 
 **dir** ( )\
-**dir** ( *folder_name* )
+**dir** ( *Ordnername* )
 
-returns [string_expression](../en/stringexpressions.md)
+gibt [Zeichenketten_Ausdruck](./stringexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Open a *folder* to retrieve the names the files or folders that are contained in it.
+Öffnet einen *Ordner*, um die Namen der Dateien und Ordner darin abzurufen. Jeder weitere Aufruf von dir() ohne Argument liefert den nächsten Namen; sind alle gelesen, wird eine leere Zeichenkette zurückgegeben.
 
-### Example
+### Beispiel
 
     f$ = dir("c:\")
     while f$ <> ""
@@ -24,7 +24,7 @@ Open a *folder* to retrieve the names the files or folders that are contained in
        f$ = dir()
     end while
 
-will display something like
+zeigt etwa
 
     $Recycle.Bin
     autoexec.bat
@@ -43,12 +43,12 @@ will display something like
     Users
     Windows
 
-### See Also
+### Siehe auch
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.6.55 | New to Version |
+| 0.9.6.55 | Neu in dieser Version |

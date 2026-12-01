@@ -3,78 +3,80 @@ title: "DBOpen"
 sidebar_label: "DBOpen"
 ---
 
-## DBOpen (Statement)
+## DBOpen (Anweisung)
 
 ### Format
 
-**dbopen** [file_name](../en/stringexpressions.md)\
-**dbopen** ( [file_name](../en/stringexpressions.md) )\
-**dbopen** [database_number](../en/integerexpressions.md) , [file_name](../en/stringexpressions.md)\
-**dbopen** ( [database_number](../en/integerexpressions.md) , [file_name](../en/stringexpressions.md) )
+**dbopen** [Dateiname](./stringexpressions.md)\
+**dbopen** ( [Dateiname](./stringexpressions.md) )\
+**dbopen** [Datenbanknummer](./integerexpressions.md) , [Dateiname](./stringexpressions.md)\
+**dbopen** ( [Datenbanknummer](./integerexpressions.md) , [Dateiname](./stringexpressions.md) )
 
-### Description
+### Beschreibung
 
-Open an SQLite database file. If the file does not exist then create it. Up to eight database connections can be made at a time in a program. If the database number is not specified then connection 0 will be used.
+Öffnet eine SQLite-Datenbankdatei. Gibt es die Datei nicht, wird sie angelegt. Ein Programm kann bis zu acht Datenbankverbindungen gleichzeitig haben. Wird keine Datenbanknummer angegeben, wird Verbindung 0 verwendet.
 
-### Example
+### Beispiel
 
-    #database foo - create a database, populate a table, open a recordset and read data from table.
+    #Datenbank foo - eine Datenbank anlegen, eine Tabelle füllen, eine Datensatzgruppe öffnen und Daten aus der Tabelle lesen.
 
-    # create a new database file or open it
+    # eine neue Datenbankdatei anlegen oder öffnen
     dbopen "dbtest.sqlite3"
 
-    # delete old foo table - trap error if new database
+    # alte Tabelle foo löschen - Fehler abfangen, falls die Datenbank neu ist
     onerror errortrap
     dbexecute "drop table foo;"
     offerror
-    # create and populate
+    # anlegen und füllen
     dbexecute "create table foo (id integer, words text, value decimal);"
     dbexecute "insert into foo values (1,'one',3.14);"
     dbexecute "insert into foo values (2,'two',6.28);"
     dbexecute "insert into foo values (3,'three',9.43);"
 
-    # open a recordset and loop through the rows of data
+    # eine Datensatzgruppe öffnen und die Datenzeilen durchlaufen
     dbopenset "select * from foo order by words;"
     while dbrow()
         print dbint(0) + dbstring(1) + dbfloat(2)
     end while
     dbcloseset
 
-    # wrap everything up
+    # alles abschließen
     dbclose
     end
 
     errortrap:
-    # accept error - display nothing - return to next statement
+    # Fehler hinnehmen - nichts anzeigen - mit der nächsten Anweisung weitermachen
     return
 
-will display
+zeigt
 
     1one3.14
     3three9.43
     2two6.28
 
-### Permissions
+### Berechtigungen
 
-The database file is checked. A database in the program's own folder, or below
-it, opens with no question asked; one elsewhere on the computer asks the user's
-permission, and the statement fails with `ERROR_PERMISSION` if that is refused.
+Die Datenbankdatei wird geprüft. Eine Datenbank im eigenen Ordner des Programms oder
+darunter wird ohne Rückfrage geöffnet; bei einer Datenbank an anderer Stelle auf dem
+Computer wird der Benutzer um Erlaubnis gefragt, und lehnt er ab, scheitert die
+Anweisung mit `ERROR_PERMISSION`.
 
-Opening a database does not give a program the run of the disk through it: the
-file named by an `ATTACH DATABASE` or `VACUUM INTO` statement passed to
-[DbExecute](../en/dbexecute.md) is checked in the same way. See [File and Folder Permissions](../en/filepermissions.md).
+Das Öffnen einer Datenbank gibt einem Programm darüber keinen freien Zugriff auf die
+Festplatte: Die Datei, die eine an [DbExecute](./dbexecute.md) übergebene Anweisung
+`ATTACH DATABASE` oder `VACUUM INTO` nennt, wird genauso geprüft. Siehe
+[Datei- und Ordnerberechtigungen](./filepermissions.md).
 
-### See Also
+### Siehe auch
 
-*(See [en:start](../en/start.md).)*&noheader)
+[DBClose](./dbclose.md), [DBCloseSet](./dbcloseset.md), [DBExecute](./dbexecute.md), [DBFloat](./dbfloat.md), [DBInt](./dbint.md), [DBNull](./dbnull.md), [DBOpenSet](./dbopenset.md), [DBRow](./dbrow.md), [DBString](./dbstring.md)
 
-### External Links
+### Externe Links
 
-More information about databases in general and SQLite specifically can be found at [SQLite Home Page](http://sqlite.org) and [SQL at Wikipedia](http://en.wikipedia.org/wiki/SQL).
+Mehr über Datenbanken im Allgemeinen und SQLite im Besonderen findest du auf der [SQLite-Homepage](http://sqlite.org) und bei [SQL in der Wikipedia](https://de.wikipedia.org/wiki/SQL).
 
-### History
+### Versionsgeschichte
 
-|          |                                              |
-|----------|----------------------------------------------|
-| 0.9.6y   | New to Version                               |
-| 0.9.9.19 | Added ability to have 8 database connections |
+|          |                                                     |
+|----------|-----------------------------------------------------|
+| 0.9.6y   | Neu in dieser Version                               |
+| 0.9.9.19 | Bis zu 8 Datenbankverbindungen möglich              |

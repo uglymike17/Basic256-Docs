@@ -3,18 +3,18 @@ title: "Regexminimal"
 sidebar_label: "Regexminimal"
 ---
 
-## RegexMinimal (Statement)
+## RegexMinimal (Anweisung)
 
 ### Format
 
-**regexminimal** ( [boolean_expression](../en/booleanexpressions.md) )\
-**regexminimal** [boolean_expression](../en/booleanexpressions.md)
+**regexminimal** ( [boolescher_Ausdruck](./booleanexpressions.md) )\
+**regexminimal** [boolescher_Ausdruck](./booleanexpressions.md)
 
-### Description
+### Beschreibung
 
-The underlying Regular Expression library (QRegExp) does not support the use of a ‘?’ to define if a repetition is greedy or lazy, but this property may be set for each RegExp use. The **regexminimal** statement will set the behavious for all statements using regular expressions until the termination of the program. The default value is *false* specifying the “greedy” nature.
+Die zugrunde liegende Bibliothek für reguläre Ausdrücke (QRegExp) unterstützt kein ‚?‘, um festzulegen, ob eine Wiederholung gierig oder genügsam ist; diese Eigenschaft lässt sich aber für jede Verwendung eines regulären Ausdrucks einstellen. Die Anweisung **regexminimal** legt das Verhalten für alle Anweisungen mit regulären Ausdrücken bis zum Ende des Programms fest. Der Standardwert ist *false*, also das „gierige“ Verhalten.
 
-### Example
+### Beispiel
 
     a$ = "abcdefgabcdefgabcdefg"
 
@@ -24,17 +24,17 @@ The underlying Regular Expression library (QRegExp) does not support the use of 
     regexminimal true
     print midx(a$,"e.*g")
 
-Displays
+zeigt
 
     efgabcdefgabcdefg
     efg
 
-### See Also
+### Siehe auch
 
-[EditVisible](../en/editvisible.md), [GraphToolBarVisible](../en/graphtoolbarvisible.md), [GraphVisible](../en/graphvisible.md), [Include](../en/include.md),[MainToolbarVisible](../en/maintoolbarvisible.md), [Maximize](../en/maximize.md), [OutputToolBarVisible](../en/outputtoolbarvisible.md), [OutputVisible](../en/outputvisible.md), [RegexMinimal](../en/regexminimal.md), [Ostype](../en/ostype.md), [System](../en/system.md), [Version](../en/version.md)
+[EditVisible](./editvisible.md), [GraphToolBarVisible](./graphtoolbarvisible.md), [GraphVisible](./graphvisible.md), [Include](./include.md),[MainToolbarVisible](./maintoolbarvisible.md), [Maximize](./maximize.md), [OutputToolBarVisible](./outputtoolbarvisible.md), [OutputVisible](./outputvisible.md), [RegexMinimal](./regexminimal.md), [Ostype](./ostype.md), [System](./system.md), [Version](./version.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 1.1.2.7 | New to Version |
+| 1.1.2.7 | Neu in dieser Version |

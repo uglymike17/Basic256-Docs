@@ -3,36 +3,36 @@ title: "Dbcloseset"
 sidebar_label: "Dbcloseset"
 ---
 
-## DBCloseSet (Statement)
+## DBCloseSet (Anweisung)
 
 ### Format
 
 **dbcloseset**\
 **dbcloseset** ( )\
-**dbcloseset** [database_number](../en/integerexpressions.md)\
-**dbcloseset** ( [database_number](../en/integerexpressions.md) )\
-**dbcloseset** [database_number](../en/integerexpressions.md) , [database_recordset_number](../en/integerexpressions.md)\
-**dbcloseset** ( [database_number](../en/integerexpressions.md), [database_recordset_number](../en/integerexpressions.md) )
+**dbcloseset** [Datenbanknummer](./integerexpressions.md)\
+**dbcloseset** ( [Datenbanknummer](./integerexpressions.md) )\
+**dbcloseset** [Datenbanknummer](./integerexpressions.md) , [Datensatzgruppennummer](./integerexpressions.md)\
+**dbcloseset** ( [Datenbanknummer](./integerexpressions.md), [Datensatzgruppennummer](./integerexpressions.md) )
 
-### Description
+### Beschreibung
 
-Close the currently open record set opened by [DBOpenSet](../en/dbopenset.md).
+Schließt die aktuell offene Datensatzgruppe, die mit [DBOpenSet](./dbopenset.md) geöffnet wurde.
 
-### Example
+### Beispiel
 
-See example of usage on [DBOpen](../en/dbopen.md) page.
+Siehe das Anwendungsbeispiel auf der Seite [DBOpen](./dbopen.md).
 
-### See Also
+### Siehe auch
 
-*(See [en:start](../en/start.md).)*&noheader)
+[DBClose](./dbclose.md), [DBExecute](./dbexecute.md), [DBFloat](./dbfloat.md), [DBInt](./dbint.md), [DBNull](./dbnull.md), [DBOpen](./dbopen.md), [DBOpenSet](./dbopenset.md), [DBRow](./dbrow.md), [DBString](./dbstring.md)
 
-### External Links
+### Externe Links
 
-More information about databases in general and SQLite specifically can be found at [SQLite Home Page](http://sqlite.org) and [SQL at Wikipedia](http://en.wikipedia.org/wiki/SQL).
+Mehr über Datenbanken im Allgemeinen und SQLite im Besonderen findest du auf der [SQLite-Homepage](http://sqlite.org) und bei [SQL in der Wikipedia](https://de.wikipedia.org/wiki/SQL).
 
-### History
+### Versionsgeschichte
 
-|          |                                              |
-|----------|----------------------------------------------|
-| 0.9.6y   | New to Version                               |
-| 0.9.9.19 | Added ability to have 8 database connections |
+|          |                                                     |
+|----------|-----------------------------------------------------|
+| 0.9.6y   | Neu in dieser Version                               |
+| 0.9.9.19 | Bis zu 8 Datenbankverbindungen möglich              |

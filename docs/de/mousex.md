@@ -3,27 +3,27 @@ title: "Mousex"
 sidebar_label: "Mousex"
 ---
 
-## Mousex (Function)
+## Mousex (Funktion)
 
 ### Format
 
 **mousex**\
 **mousex** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the current or last mouse x location of the mouse pointer over the graphic output.
+Gibt die aktuelle oder letzte x-Position des Mauszeigers über der Grafikausgabe zurück.
 
-The position is measured in pixels unless a [Window](../en/window.md) has been set, in which case it is in the units that window defines. -1 is returned when the pointer is not over the graphics output, whatever window is in force.
+Die Position wird in Pixeln gemessen, es sei denn, mit [Window](./window.md) wurde ein Fenster festgelegt; dann gelten die Einheiten dieses Fensters. Ist der Mauszeiger nicht über der Grafikausgabe, wird -1 zurückgegeben, egal welches Fenster gilt.
 
-### See Also
+### Siehe auch
 
-[Clickb](../en/clickb.md), [Clickclear](../en/clickclear.md), [Clickx](../en/clickx.md), [Clicky](../en/clicky.md), [Mouseb](../en/mouseb.md), [Mousex](../en/mousex.md), [Mousey](../en/mousey.md), [Window](../en/window.md)
+[Clickb](./clickb.md), [Clickclear](./clickclear.md), [Clickx](./clickx.md), [Clicky](./clicky.md), [Mouseb](./mouseb.md), [Mousex](./mousex.md), [Mousey](./mousey.md), [Window](./window.md)
 
-### History
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.4d | New To Version |
+| 0.9.4d | Neu in dieser Version |

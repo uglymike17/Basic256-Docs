@@ -3,34 +3,34 @@ title: "Year"
 sidebar_label: "Year"
 ---
 
-## Year (Function)
+## Year (Funktion)
 
 ### Format
 
 **year**\
 **year** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the current system clock’s 4 digit year.
+Gibt das aktuelle Jahr laut Systemuhr als vierstellige Zahl zurück.
 
-### Example
+### Beispiel
 
     print "today's date is ";
     print (month + 1) + "/" + day + "/" + year
 
-will display
+zeigt
 
     today's date is 11/30/2009
 
-### See Also
+### Siehe auch
 
-[Day](../en/day.md), [Hour](../en/hour.md), [Minute](../en/minute.md), [Month](../en/month.md), [Msec](../en/msec.md), [Second](../en/second.md), [Year](../en/year.md)
+[Day](./day.md), [Hour](./hour.md), [Minute](./minute.md), [Month](./month.md), [Msec](./msec.md), [Second](./second.md), [Year](./year.md)
 
-### History
+### Versionsgeschichte
 
 |       |                |
 |-------|----------------|
-| 0.9.4 | New To Version |
+| 0.9.4 | Neu in dieser Version |

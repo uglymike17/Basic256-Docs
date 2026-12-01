@@ -3,31 +3,31 @@ title: "Clickx"
 sidebar_label: "Clickx"
 ---
 
-## Clickx (Function)
+## Clickx (Funktion)
 
 ### Format
 
 **clickx**\
 **clickx** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the mouse x location of the mouse pointer over the graphic output last time the user clicked a mouse button.
+Gibt die x-Position des Mauszeigers über der Grafikausgabe zurück, als der Benutzer zuletzt eine Maustaste geklickt hat.
 
-The position is measured in pixels unless a [Window](../en/window.md) has been set, in which case it is in the units that window defines. Use [ClickB](../en/clickb.md) to find out whether a click has happened at all.
+Die Position wird in Pixeln gemessen, es sei denn, mit [Window](./window.md) wurde ein Fenster festgelegt; dann gelten die Einheiten dieses Fensters. Mit [ClickB](./clickb.md) findest du heraus, ob überhaupt ein Klick stattgefunden hat.
 
-### Example
+### Beispiel
 
-See sample program on [Clickb](../en/clickb.md).
+Siehe das Beispielprogramm unter [Clickb](./clickb.md).
 
-### See Also
+### Siehe auch
 
-[Clickb](../en/clickb.md), [Clickclear](../en/clickclear.md), [Clickx](../en/clickx.md), [Clicky](../en/clicky.md), [Mouseb](../en/mouseb.md), [Mousex](../en/mousex.md), [Mousey](../en/mousey.md), [Window](../en/window.md)
+[Clickb](./clickb.md), [Clickclear](./clickclear.md), [Clickx](./clickx.md), [Clicky](./clicky.md), [Mouseb](./mouseb.md), [Mousex](./mousex.md), [Mousey](./mousey.md), [Window](./window.md)
 
-### History
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.4d | New To Version |
+| 0.9.4d | Neu in dieser Version |

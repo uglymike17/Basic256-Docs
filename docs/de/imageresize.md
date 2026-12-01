@@ -3,36 +3,36 @@ title: "ImageResize"
 sidebar_label: "ImageResize"
 ---
 
-## ImageResize (statement)
+## ImageResize (Anweisung)
 
 ### Format
 
-**imageresize** [internal_image_identifier](../en/stringexpressions.md), [scale](../en/floatexpressions.md)\
-**imageresize** [internal_image_identifier](../en/stringexpressions.md), [width](../en/integerexpressions.md), [height](../en/integerexpressions.md)\
+**imageresize** [interne_Bildkennung](./stringexpressions.md), [Skalierung](./floatexpressions.md)\
+**imageresize** [interne_Bildkennung](./stringexpressions.md), [Breite](./integerexpressions.md), [Höhe](./integerexpressions.md)\
 
-### Description
+### Beschreibung
 
-Resize an image in memory.
+Ändert die Größe eines Bildes im Speicher.
 
-### Example
+### Beispiel
 
     f = openfiledialog("","","Image Files (*.png *.jpg *.bmp)")
     a = imageload(f)
 
-    ## show half size
+    ## in halber Größe anzeigen
     imageresize a, .5
     imagedraw a,100,100
 
-    # show 127x72 thumbnail
+    # als Vorschaubild 127x72 anzeigen
     imageresize a, 128, 72
     imagedraw a, 10,10
 
-### See Also
+### Siehe auch
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### History
+### Versionsgeschichte
 
 |      |                |
 |------|----------------|
-| 1.99 | New to Version |
+| 1.99 | Neu in dieser Version |

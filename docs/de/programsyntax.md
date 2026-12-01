@@ -1,47 +1,47 @@
 ---
-title: "Program Syntax"
-sidebar_label: "Program Syntax"
+title: "Programmsyntax"
+sidebar_label: "Programmsyntax"
 ---
 
-## Program Syntax
+## Programmsyntax
 
-A BASIC256 program is a list of statements, normally one per line, run from top to bottom until the program reaches [end](../en/end.md) or runs off the last line. Blank lines are allowed and ignored.
+Ein BASIC256-Programm ist eine Liste von Anweisungen, normalerweise eine pro Zeile, die von oben nach unten ausgeführt werden, bis das Programm [end](./end.md) erreicht oder über die letzte Zeile hinausläuft. Leerzeilen sind erlaubt und werden ignoriert.
 
-This page covers the punctuation and line rules of the language, and — most usefully if you already know another BASIC — the handful of places where BASIC256 does things differently. Comments, [maps](#maps-associative-arrays), and [color](#color-pen-and-brush) are the ones most likely to surprise you. Where a topic has its own reference page it is linked.
+Diese Seite beschreibt die Satzzeichen und Zeilenregeln der Sprache und – am nützlichsten, wenn du schon ein anderes BASIC kennst – die paar Stellen, an denen BASIC256 Dinge anders macht. Kommentare, [Maps](#maps-associative-arrays) und [Farben](#color-pen-and-brush) überraschen am ehesten. Hat ein Thema eine eigene Referenzseite, wird sie verlinkt.
 
-## Comments
+## Kommentare
 
-A comment is text the interpreter ignores. Start one with `#` or with [rem](../en/rem.md); it runs to the end of the line.
+Ein Kommentar ist Text, den der Interpreter ignoriert. Er beginnt mit `#` oder mit [rem](./rem.md) und reicht bis zum Zeilenende.
 
-    # this whole line is a comment
-    rem so is this one
-    print "hello"      # a comment may follow a statement
-    print "world"      : rem  ...or after a ":" like this
+    # diese ganze Zeile ist ein Kommentar
+    rem diese auch
+    print "hello"      # ein Kommentar darf hinter einer Anweisung stehen
+    print "world"      : rem  ...oder so hinter einem ":"
 
-Two things trip up people coming from other BASIC dialects:
+Zwei Dinge bringen Umsteiger aus anderen BASIC-Dialekten ins Stolpern:
 
-- **The apostrophe `'` is *not* a comment.** In BASIC256 it is a second way to write a string, so `'abc'` is exactly the same value as `"abc"`. If you type `x = 5  ' set x` expecting a comment, the `' set x '`-style text is parsed as a string, not ignored. Use `#` instead.
-- **`//` is not a comment either.** BASIC256 only recognises `#` and `rem`.
+- **Der Apostroph `'` leitet *keinen* Kommentar ein.** In BASIC256 ist er eine zweite Art, eine Zeichenkette zu schreiben; `'abc'` ist also genau derselbe Wert wie `"abc"`. Tippst du `x = 5  ' set x` in der Erwartung eines Kommentars, wird der Text im Stil von `' set x '` als Zeichenkette gelesen und nicht ignoriert. Nimm stattdessen `#`.
+- **Auch `//` ist kein Kommentar.** BASIC256 kennt nur `#` und `rem`.
 
-## Statements, lines, and compound statements
+## Anweisungen, Zeilen und zusammengesetzte Anweisungen
 
-Normally each statement sits on its own line. You can, however, put several statements on one line by separating them with a `:` (colon). This is called a *compound statement*.
+Normalerweise steht jede Anweisung in einer eigenen Zeile. Du kannst aber mehrere Anweisungen in eine Zeile schreiben, wenn du sie durch einen `:` (Doppelpunkt) trennst. Das nennt man eine *zusammengesetzte Anweisung*.
 
     total = 0 : for t = 1 to 10 : total = total + t : next t : print total
 
-`?` is a shorthand for [print](../en/print.md), which is handy on compound lines and in quick tests:
+`?` ist eine Abkürzung für [print](./print.md), praktisch in zusammengesetzten Zeilen und bei schnellen Tests:
 
-    ? "x is " ; x        # same as: print "x is " ; x
+    ? "x is " ; x        # dasselbe wie: print "x is " ; x
 
-Take care mixing a single-line [if](../en/if.md) into a compound line. The one-line form `if condition then statement` treats the rest of the line as the *then* part, so statements you meant to run unconditionally after a `:` can get pulled inside the `if`. When in doubt use the block form on its own lines:
+Vorsicht, wenn du ein einzeiliges [if](./if.md) in eine zusammengesetzte Zeile mischst. Die einzeilige Form `if Bedingung then Anweisung` behandelt den Rest der Zeile als *then*-Teil; Anweisungen nach einem `:`, die eigentlich immer ausgeführt werden sollten, können so ins `if` hineingeraten. Im Zweifel nimm die Blockform in eigenen Zeilen:
 
     if score > 100 then
         print "you win"
     end if
 
-## Labels
+## Sprungmarken
 
-A line may begin with a *label*: a name followed immediately (no space) by a colon. Labels are the destination for [goto](../en/goto.md), [gosub](../en/gosub.md), and [onerror](../en/onerror.md). Unlike classic BASICs, BASIC256 has **no line numbers** — you name the places you want to jump to. Label names are case sensitive.
+Eine Zeile kann mit einer *Sprungmarke* beginnen: einem Namen, auf den direkt (ohne Leerzeichen) ein Doppelpunkt folgt. Sprungmarken sind das Ziel von [goto](./goto.md), [gosub](./gosub.md) und [onerror](./onerror.md). Anders als klassische BASICs hat BASIC256 **keine Zeilennummern** – du gibst den Stellen, zu denen du springen willst, Namen. Bei Sprungmarken wird Groß- und Kleinschreibung unterschieden.
 
     print "before"
     gosub display
@@ -51,90 +51,90 @@ A line may begin with a *label*: a name followed immediately (no space) by a col
     display:  print "in the subroutine"
     return
 
-## Maps (associative arrays)
+## Maps (assoziative Arrays) {#maps-associative-arrays}
 
-This is the difference most likely to catch out programmers arriving from other languages. In many languages `map` means "apply a function to every element of a list." In BASIC256 [map](../en/map.md) is a **statement that declares an associative array** — a dictionary/hash whose elements are looked up by a *string* key instead of a numeric index.
+Das ist der Unterschied, über den Programmierer aus anderen Sprachen am ehesten stolpern. In vielen Sprachen bedeutet `map` „eine Funktion auf jedes Element einer Liste anwenden“. In BASIC256 ist [map](./map.md) eine **Anweisung, die ein assoziatives Array deklariert** – ein Wörterbuch (Dictionary/Hash), dessen Elemente über einen *Zeichenketten*-Schlüssel statt über einen Zahlenindex gefunden werden.
 
-Declare the variable with `map`, then assign and read elements with a string subscript:
+Deklariere die Variable mit `map` und weise Elemente dann mit einem Zeichenketten-Index zu und lies sie damit:
 
     map ages
     ages["alice"] = 30
     ages["bob"]   = 42
 
     print ages["alice"]        # 30
-    print length(ages)         # number of keys -> 2
+    print length(ages)         # Anzahl der Schlüssel -> 2
 
-Iterate with [for each](../en/foreach.md). The loop variable receives each **key**, and keys are visited in sorted order:
+Durchlaufen wird mit [for each](./foreach.md). Die Schleifenvariable bekommt jeden **Schlüssel**, und die Schlüssel werden in sortierter Reihenfolge besucht:
 
     for each name in ages
         print name + " is " + ages[name]
     next name
 
-Reading a key that was never set is *unassigned*; test for it with [assigned](../en/assigned.md) or [typeof](../en/typeof.md), and remove a key with `unassign`:
+Ein Schlüssel, der nie gesetzt wurde, ist *nicht zugewiesen*; prüfe das mit [assigned](./assigned.md) oder [typeof](./typeof.md) und entferne einen Schlüssel mit `unassign`:
 
     if assigned(ages["carol"]) then print ages["carol"]
     unassign ages["bob"]
 
-Keep the two kinds of collection straight: a plain array made with [dim](../en/dim.md) is indexed by integers starting at 0, while a `map` is indexed by strings. (Both accept `[?]` to ask for their size — see [below](#other-differences-at-a-glance).)
+Halte die beiden Arten von Sammlungen auseinander: Ein gewöhnliches Array, mit [dim](./dim.md) angelegt, wird mit ganzen Zahlen ab 0 indiziert, eine `map` dagegen mit Zeichenketten. (Beide verstehen `[?]`, um nach ihrer Größe zu fragen – siehe [unten](#other-differences-at-a-glance).)
 
-## Color (pen and brush)
+## Farbe (Stift und Pinsel) {#color-pen-and-brush}
 
-BASIC256's [color](../en/color.md) statement is richer than the text-mode `COLOR foreground, background` of older BASICs, which chose from a small fixed palette. Here `color` sets the graphics **pen** (the outline of shapes and the color of points and lines) and the **brush** (the fill of closed shapes) from the full 32-bit ARGB range.
+Die Anweisung [color](./color.md) von BASIC256 kann mehr als das textbasierte `COLOR Vordergrund, Hintergrund` älterer BASICs, das aus einer kleinen festen Palette wählte. Hier setzt `color` den Grafik-**Stift** (den Umriss von Formen und die Farbe von Punkten und Linien) und den **Pinsel** (die Füllung geschlossener Formen) aus dem vollen 32-Bit-ARGB-Bereich.
 
-- **One value sets both** the pen and the brush to that color.
-- **Two values set them separately**: `color pen, brush`.
+- **Ein Wert setzt beide**, Stift und Pinsel, auf diese Farbe.
+- **Zwei Werte setzen sie getrennt**: `color Stift, Pinsel`.
 
-A color may be given six ways:
+Eine Farbe kann auf sechs Arten angegeben werden:
 
-1. a built-in constant such as `RED`, `DARKBLUE`, `WHITE`, or `CLEAR`, written bare (no quotes);
-2. an integer ARGB value, where the packed value is `((a * 256 + r) * 256 + g) * 256 + b` and each component runs 0–255 (`a` = 0 transparent … 255 opaque);
-3. the [rgb](../en/rgb.md) function with 3 or 4 numbers, e.g. `rgb(255, 160, 160)`;
-4. the [hsv](../en/hsv.md) function with 3 or 4 numbers — hue 0–360, then saturation, value and the optional alpha as percentages 0–100 — e.g. `hsv(30, 80, 100)`;
-5. an SVG color-name string such as `"firebrick"` or `"papayawhip"`;
-6. a hex string, `"#rrggbb"` or `"#aarrggbb"`, e.g. `"#fab856"`.
+1. als eingebaute Konstante wie `RED`, `DARKBLUE`, `WHITE` oder `CLEAR`, ohne Anführungszeichen geschrieben;
+2. als ganzzahliger ARGB-Wert, wobei der gepackte Wert `((a * 256 + r) * 256 + g) * 256 + b` ist und jeder Anteil von 0 bis 255 reicht (`a` = 0 durchsichtig … 255 deckend);
+3. mit der Funktion [rgb](./rgb.md) und 3 oder 4 Zahlen, z. B. `rgb(255, 160, 160)`;
+4. mit der Funktion [hsv](./hsv.md) und 3 oder 4 Zahlen – Farbton 0–360, dann Sättigung, Hellwert und das optionale Alpha als Prozentwerte 0–100 –, z. B. `hsv(30, 80, 100)`;
+5. als SVG-Farbname in einer Zeichenkette wie `"firebrick"` oder `"papayawhip"`;
+6. als Hex-Zeichenkette, `"#rrggbb"` oder `"#aarrggbb"`, z. B. `"#fab856"`.
 
-**Constants are bare, SVG names are strings.** Only the built-in constants of
-point 1 are written as plain words. An SVG color name is a *string* and must be
-in double quotes:
+**Konstanten stehen ohne, SVG-Namen mit Anführungszeichen.** Nur die eingebauten
+Konstanten aus Punkt 1 werden als einfache Wörter geschrieben. Ein SVG-Farbname ist
+eine *Zeichenkette* und muss in doppelten Anführungszeichen stehen:
 
-    color red            # built-in constant -- no quotes
-    color "firebrick"    # SVG color name -- quotes required
+    color red            # eingebaute Konstante -- keine Anführungszeichen
+    color "firebrick"    # SVG-Farbname -- Anführungszeichen nötig
 
-Leaving the quotes off is not a syntax error, which is what makes the mistake
-easy to miss: `color firebrick` reads `firebrick` as a *variable* name rather
-than a color, so the program runs on without setting the color you intended.
+Fehlende Anführungszeichen sind kein Syntaxfehler, und genau deshalb übersieht man
+den Fehler leicht: `color firebrick` liest `firebrick` als *Variablennamen* statt
+als Farbe, und das Programm läuft weiter, ohne die gewünschte Farbe zu setzen.
 
     clg
     color rgb(128, 128, 128)
     rect 0, 0, graphwidth, graphheight
 
     penwidth 5
-    color green, red             # green outline, red fill
+    color green, red             # grüner Umriss, rote Füllung
     circle 100, 100, 50
 
-    color "firebrick", "#fab856" # SVG name + hex string
+    color "firebrick", "#fab856" # SVG-Name + Hex-Zeichenkette
     rect 150, 150, 100, 100
 
-    color hsv(200, 60, 90)       # hue 200 on the wheel: a sky blue
+    color hsv(200, 60, 90)       # Farbton 200 auf dem Farbkreis: ein Himmelblau
     circle 70, 230, 40
 
-    color "papayawhip", "clear"  # brush CLEAR -> not filled
+    color "papayawhip", "clear"  # Pinsel CLEAR -> nicht gefüllt
     rect 175, 175, 100, 100
 
-`CLEAR` is special: a `CLEAR` brush draws an unfilled shape, and setting **both** pen and brush to `CLEAR` erases pixels back to transparent — useful when building sprites. Use [getcolor](../en/getcolor.md) and [getbrushcolor](../en/getbrushcolor.md) to read the current values back.
+`CLEAR` ist besonders: Ein `CLEAR`-Pinsel zeichnet eine ungefüllte Form, und sind **beide**, Stift und Pinsel, auf `CLEAR` gesetzt, werden Pixel wieder durchsichtig gemacht – nützlich beim Bauen von Sprites. Mit [getcolor](./getcolor.md) und [getbrushcolor](./getbrushcolor.md) liest du die aktuellen Werte zurück.
 
-**Deprecated form.** The old three-number statement `color r, g, b` is deprecated and raises a compiler warning. Write `color rgb(r, g, b)` instead.
+**Veraltete Form.** Die alte Anweisung mit drei Zahlen, `color r, g, b`, ist veraltet und löst eine Compilerwarnung aus. Schreib stattdessen `color rgb(r, g, b)`.
 
-## Other differences at a glance
+## Weitere Unterschiede auf einen Blick {#other-differences-at-a-glance}
 
-For readers coming from another BASIC, the remaining points worth knowing:
+Für Leser, die von einem anderen BASIC kommen, die übrigen wissenswerten Punkte:
 
-- **No line numbers.** Flow control uses labels with [goto](../en/goto.md)/[gosub](../en/gosub.md), and structured statements like [for](../en/for.md) and [if](../en/if.md).
-- **String variables end in `$`** (`name$`), and variable names are **case sensitive**.
-- **String literals** may be written with double *or* single quotes: `"text"` and `'text'` are the same.
-- **Integer literals** may be written in binary (`0b1110`), octal (`0o177`), or hexadecimal (`0xff`) as well as decimal.
-- **`?` means `print`**, and **`array[?]`** gives the number of elements in an array or map — with `array[?,]` for the row count and `array[,?]` for the column count of a two-dimensional array.
+- **Keine Zeilennummern.** Der Programmablauf wird mit Sprungmarken und [goto](./goto.md)/[gosub](./gosub.md) gesteuert sowie mit strukturierten Anweisungen wie [for](./for.md) und [if](./if.md).
+- **Zeichenketten-Variablen enden auf `$`** (`name$`), und bei Variablennamen wird **Groß- und Kleinschreibung unterschieden**.
+- **Zeichenketten-Literale** dürfen in doppelten *oder* einfachen Anführungszeichen stehen: `"text"` und `'text'` sind dasselbe.
+- **Ganzzahl-Literale** dürfen außer dezimal auch binär (`0b1110`), oktal (`0o177`) oder hexadezimal (`0xff`) geschrieben werden.
+- **`?` bedeutet `print`**, und **`array[?]`** liefert die Anzahl der Elemente in einem Array oder einer Map – mit `array[?,]` für die Zeilenzahl und `array[,?]` für die Spaltenzahl eines zweidimensionalen Arrays.
 
-## See Also
+## Siehe auch
 
-[Rem](../en/rem.md), [Print](../en/print.md), [Goto](../en/goto.md), [Gosub](../en/gosub.md), [If Then](../en/if.md), [For / Next](../en/for.md), [For Each / Next](../en/foreach.md), [Map](../en/map.md), [Dim](../en/dim.md), [Color](../en/color.md), [Rgb](../en/rgb.md), [Hsv](../en/hsv.md), [Variables](../en/variables.md)
+[Rem](./rem.md), [Print](./print.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Map](./map.md), [Dim](./dim.md), [Color](./color.md), [Rgb](./rgb.md), [Hsv](./hsv.md), [Variablen](./variables.md)

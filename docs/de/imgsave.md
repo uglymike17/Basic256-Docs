@@ -3,32 +3,32 @@ title: "Imgsave"
 sidebar_label: "Imgsave"
 ---
 
-## ImgSave
+## ImgSave (Anweisung)
 
 ### Format
 
-**imgsave** [file_name](./stringexpressions.md)\
-**imgsave** ( [file_name](./stringexpressions.md) )\
-**imgsave** [file_name](./stringexpressions.md), [image_type](./stringexpressions.md)\
-**imgsave** ( [file_name](./stringexpressions.md), [image_type](./stringexpressions.md) )
+**imgsave** [Dateiname](./stringexpressions.md)\
+**imgsave** ( [Dateiname](./stringexpressions.md) )\
+**imgsave** [Dateiname](./stringexpressions.md), [Bildtyp](./stringexpressions.md)\
+**imgsave** ( [Dateiname](./stringexpressions.md), [Bildtyp](./stringexpressions.md) )
 
-### Description
+### Beschreibung
 
-Save the current Graphics Output Window to an image file.\
-By default the image is saved as a Portable Networks Graphics (PNG) file. You may optionally specify the image type as a “BMP”, “JPG”, “JPEG”, or “PNG”.
+Speichert den aktuellen Inhalt des Grafikfensters in einer Bilddatei.\
+Standardmäßig wird das Bild als PNG-Datei (Portable Network Graphics) gespeichert. Optional kannst du als Bildtyp „BMP“, „JPG“, „JPEG“ oder „PNG“ angeben.
 
-| Return Values |       |
+| Rückgabewerte |       |
 |---------------|-------|
-| Constant      | Value |
+| Konstante     | Wert  |
 | IMAGETYPE_BMP | “BMP” |
 | IMAGETYPE_JPG | “JPG” |
 | IMAGETYPE_PNG | “PNG” |
 
-Sometimes images will be saved with “black” filling where the screen was undrawn. This is caused by the [CLG](./clg.md) statement setting the background to the color “clear” (transparent). When the image is saved the transparency is changed to black. Change your CLG statement to the following:
+Manchmal werden Bilder mit „schwarzer“ Füllung gespeichert, wo auf dem Bildschirm nichts gezeichnet war. Das liegt daran, dass die Anweisung [CLG](./clg.md) den Hintergrund auf die Farbe „clear“ (durchsichtig) setzt. Beim Speichern wird die Durchsichtigkeit zu Schwarz. Ändere deine CLG-Anweisung so:
 
     clg white
 
-### Example
+### Beispiel
 
     clg white
     for t = 0 to 100
@@ -38,20 +38,20 @@ Sometimes images will be saved with “black” filling where the screen was und
     imgsave "testimgsave1.png"
     imgsave "testimgsave2.jpg", "jpg"
 
-### Permissions
+### Berechtigungen
 
-The file being written is checked. Saving into the program's own folder, or
-below it, happens with no question asked; saving elsewhere on the computer asks
-the user's permission, and the statement fails with `ERROR_PERMISSION` if that
-is refused. See [File and Folder Permissions](./filepermissions.md).
+Die Datei, die geschrieben wird, wird geprüft. Speichern im eigenen Ordner des
+Programms oder darunter geschieht ohne Rückfrage; beim Speichern an anderer Stelle
+auf dem Computer wird der Benutzer um Erlaubnis gefragt, und lehnt er ab, scheitert
+die Anweisung mit `ERROR_PERMISSION`. Siehe [Datei- und Ordnerberechtigungen](./filepermissions.md).
 
-### See Also
+### Siehe auch
 
 [Imgload](./imgload.md), [Imgsave](./imgsave.md)
 
-### History
+### Versionsgeschichte
 
-|            |                       |
-|------------|-----------------------|
-| 0.9.6.45   | New To Version        |
-| 1.99.99.58 | Added Named Constants |
+|            |                                  |
+|------------|----------------------------------|
+| 0.9.6.45   | Neu in dieser Version            |
+| 1.99.99.58 | Benannte Konstanten hinzugefügt  |

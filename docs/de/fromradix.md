@@ -3,36 +3,36 @@ title: "Fromradix"
 sidebar_label: "Fromradix"
 ---
 
-## FromRadix (Function)
+## FromRadix (Funktion)
 
 ### Format
 
-**fromradix** ( [string_expression](../en/stringexpressions.md), [numeric_base](../en/integerexpressions.md) )
+**fromradix** ( [Zeichenketten_Ausdruck](./stringexpressions.md), [Zahlenbasis](./integerexpressions.md) )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Converts a string in any base from 2 to 36 into an integer value.
+Wandelt eine Zeichenkette in einer beliebigen Basis von 2 bis 36 in eine ganze Zahl um.
 
-### Example
+### Beispiel
 
     print fromradix("ffef",16)
     print fromradix("1001101", 2)
     print fromradix("a1z9",36)
 
-displays\
+zeigt\
 
     65519
     77
     469125
 
-### See Also
+### Siehe auch
 
-[FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md),[ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md)
+[FromBinary](./frombinary.md), [FromHex](./fromhex.md), [FromOctal](./fromoctal.md), [FromRadix](./fromradix.md),[ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToOctal](./tooctal.md), [ToRadix](./toradix.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.9.45 | New To Version |
+| 0.9.9.45 | Neu in dieser Version |

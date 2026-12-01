@@ -3,43 +3,43 @@ title: "Sound"
 sidebar_label: "Sound"
 ---
 
-## Sound (Statement)
+## Sound (Anweisung)
 
 ### Format
 
-**sound** *frequency*, *duration*\
-**sound** ( *frequency*, *duration* )\
-**sound** [array\[](../en/arrays.md)\]\
-**sound** ( [array\[](../en/arrays.md)\] )\
-**sound** [{ frequency1, duration1, frequency2, duration2, ... }](../en/lists.md)\
-**sound** *filename*\
-**sound** *url*\
-**sound** *resource*\
-**sound** *player#*
+**sound** *Frequenz*, *Dauer*\
+**sound** ( *Frequenz*, *Dauer* )\
+**sound** [Array\[](./arrays.md)\]\
+**sound** ( [Array\[](./arrays.md)\] )\
+**sound** [{ Frequenz1, Dauer1, Frequenz2, Dauer2, ... }](./lists.md)\
+**sound** *Dateiname*\
+**sound** *URL*\
+**sound** *Ressource*\
+**sound** *Player#*
 
-#### Polyphonic Sounds
+#### Mehrstimmige Klänge
 
-**sound** [array\[,](../en/arrays.md)\]\
-**sound** ( [array\[,](../en/arrays.md)\] )\
-**sound** [{ { frequency1, duration1 }, { frequency2, duration2 }, ... }](../en/lists.md)
+**sound** [Array\[,](./arrays.md)\]\
+**sound** ( [Array\[,](./arrays.md)\] )\
+**sound** [{ { Frequenz1, Dauer1 }, { Frequenz2, Dauer2 }, ... }](./lists.md)
 
-### Description
+### Beschreibung
 
-Play a sound from the computer’s speakers.Frequency is expressed in Hz and duration is expressed in milliseconds (1000 in a second). An array or list containing frequency and duration may also be passed. This eliminates any clicking between sounds when more than one is being output sequentially.
+Spielt einen Klang über die Lautsprecher des Computers. Die Frequenz wird in Hz angegeben, die Dauer in Millisekunden (1000 pro Sekunde). Es kann auch ein Array oder eine Liste mit Frequenzen und Dauern übergeben werden. Das vermeidet Knackgeräusche zwischen den Klängen, wenn mehrere nacheinander ausgegeben werden.
 
-One dimensional arrays and lists must have an even number of values. A two dimensional array may have any number of rows but must have two columns.
+Eindimensionale Arrays und Listen müssen eine gerade Anzahl von Werten haben. Ein zweidimensionales Array darf beliebig viele Zeilen haben, muss aber zwei Spalten haben.
 
-A media *filename* or *url*, a *resource* string from [SoundLoad](../en/soundload.md), or a *player#* from [SoundPlayer](../en/soundplayer.md) may also be passed. **Sound** is the blocking twin of [SoundPlay](../en/soundplay.md) — same arguments, but it waits for playback to finish before the next line runs.
+Übergeben werden können auch ein *Dateiname* oder eine *URL* einer Mediendatei, eine *Ressource*-Zeichenkette von [SoundLoad](./soundload.md) oder eine *Player#* von [SoundPlayer](./soundplayer.md). **Sound** ist der blockierende Zwilling von [SoundPlay](./soundplay.md) – dieselben Argumente, aber es wartet, bis die Wiedergabe fertig ist, bevor die nächste Zeile ausgeführt wird.
 
-### See Also
+### Siehe auch
 
-[Say](../en/say.md), [SoundLength](../en/soundlength.md), [SoundLoad](../en/soundload.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md), [SoundVolume](../en/soundvolume.md), [SoundWait](../en/soundwait.md), [Volume](../en/volume.md)
+[Say](./say.md), [SoundLength](./soundlength.md), [SoundLoad](./soundload.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundVolume](./soundvolume.md), [SoundWait](./soundwait.md), [Volume](./volume.md)
 
-### History
+### Versionsgeschichte
 
 |  |  |
 |----|----|
-| 0.9.5g | Sound support for LINUX systems was added |
-| 0.9.5h | Windows sound was changed to use the default sound device |
-| 1.99.99.55 | two dimensional list support was added |
-| 1.99.99.72 | polyphonic sounds were added and the \[\] on array variables is now required |
+| 0.9.5g | Tonunterstützung für LINUX-Systeme hinzugefügt |
+| 0.9.5h | Unter Windows wird jetzt das Standard-Audiogerät verwendet |
+| 1.99.99.55 | Unterstützung für zweidimensionale Listen hinzugefügt |
+| 1.99.99.72 | Mehrstimmige Klänge hinzugefügt; das \[\] bei Array-Variablen ist jetzt erforderlich |

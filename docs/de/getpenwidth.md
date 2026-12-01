@@ -3,25 +3,25 @@ title: "Getpenwidth"
 sidebar_label: "Getpenwidth"
 ---
 
-## GetPenWidth (Function)
+## GetPenWidth (Funktion)
 
 ### Format
 
-getpenwidth\
-getpenwidth()
+**getpenwidth**\
+**getpenwidth**()
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the width of the current drawing pen. The default width is 1 pixel wide.
+Gibt die Breite des aktuellen Zeichenstifts zurück. Die Standardbreite ist 1 Pixel.
 
-### See Also
+### Siehe auch
 
-[Arc](../en/arc.md), [Chord](../en/chord.md), [Circle](../en/circle.md), [GetPenWidth](../en/getpenwidth.md), [Line](../en/line.md), [PenWidth](../en/penwidth.md), [Pie](../en/pie.md), [Plot](../en/plot.md), [Poly](../en/poly.md), [Rect](../en/rect.md), [Stamp](../en/stamp.md)
+[Arc](./arc.md), [Chord](./chord.md), [Circle](./circle.md), [GetPenWidth](./getpenwidth.md), [Line](./line.md), [PenWidth](./penwidth.md), [Pie](./pie.md), [Plot](./plot.md), [Poly](./poly.md), [Rect](./rect.md), [Stamp](./stamp.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.9.28 | New to version |
+| 0.9.9.28 | Neu in dieser Version |

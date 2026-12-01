@@ -3,35 +3,35 @@ title: "Mouseb"
 sidebar_label: "Mouseb"
 ---
 
-## Mouseb (Function)
+## Mouseb (Funktion)
 
 ### Format
 
 **mouseb**\
 **mouseb** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the buttons that currently pressed on the mouse (if over the graphic output). Returns 0 if no click has been recorded.
+Gibt die Maustasten zurück, die gerade gedrückt sind (wenn der Mauszeiger über der Grafikausgabe ist). Gibt 0 zurück, wenn keine Taste gedrückt ist.
 
-| Return Values           |       |
+| Rückgabewerte           |       |
 |-------------------------|-------|
-| Constant                | Value |
+| Konstante               | Wert  |
 | MOUSEBUTTON_NONE        | 0     |
 | MOUSEBUTTON_LEFT        | 1     |
 | MOUSEBUTTON_RIGHT       | 2     |
 | MOUSEBUTTON_CENTER      | 4     |
 | MOUSEBUTTON_DOUBLECLICK | 32    |
 
-### See Also
+### Siehe auch
 
-[Clickb](../en/clickb.md), [Clickclear](../en/clickclear.md), [Clickx](../en/clickx.md), [Clicky](../en/clicky.md), [Mouseb](../en/mouseb.md), [Mousex](../en/mousex.md), [Mousey](../en/mousey.md),
+[Clickb](./clickb.md), [Clickclear](./clickclear.md), [Clickx](./clickx.md), [Clicky](./clicky.md), [Mouseb](./mouseb.md), [Mousex](./mousex.md), [Mousey](./mousey.md),
 
-### History
+### Versionsgeschichte
 
-|            |                       |
-|------------|-----------------------|
-| 0.9.4d     | New To Version        |
-| 1.99.99.58 | Added Named Constants |
+|            |                                  |
+|------------|----------------------------------|
+| 0.9.4d     | Neu in dieser Version            |
+| 1.99.99.58 | Benannte Konstanten hinzugefügt  |

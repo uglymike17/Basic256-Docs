@@ -3,27 +3,27 @@ title: "Try / Catch / EndTry"
 sidebar_label: "Try / Catch / EndTry"
 ---
 
-## Try / Catch / EndTry (Statement)
+## Try / Catch / EndTry (Anweisung)
 
 ### Format
 
 **try**\
-(tab)[statement(s)](../en/programsyntax.md)\
+(Tab)[Anweisung(en)](./programsyntax.md)\
 **catch**\
-(tab)[statement(s)](../en/programsyntax.md)\
+(Tab)[Anweisung(en)](./programsyntax.md)\
 **end try**
 
-### Description
+### Beschreibung
 
-Execute the [statement(s)](../en/programsyntax.md) inside the try. If a runtime error or a warning happens, the rest of the try part is skipped and the program jumps to the code in the catch. If nothing goes wrong, the catch part is skipped. Either way the program carries on after **end try**, which may also be written **endtry**.
+Führt die [Anweisung(en)](./programsyntax.md) im try-Teil aus. Tritt ein Laufzeitfehler oder eine Warnung auf, wird der Rest des try-Teils übersprungen, und das Programm springt zum Code im catch-Teil. Geht nichts schief, wird der catch-Teil übersprungen. In beiden Fällen geht das Programm nach **end try** weiter, das auch **endtry** geschrieben werden darf.
 
-- Errors that happen inside a [Subroutine](../en/subroutine.md) or [Function](../en/function.md) called from the try are caught too.
-- A try may be put inside another try. An error in the catch part of the inner one goes to the outer catch.
-- A try comes before an [OnError](../en/onerror.md) trap: an error inside a try goes to its catch.
+- Auch Fehler in einer [Subroutine](./subroutine.md) oder [Function](./function.md), die aus dem try-Teil aufgerufen wird, werden abgefangen.
+- Ein try darf in einem anderen try stehen. Ein Fehler im catch-Teil des inneren geht an das äußere catch.
+- Ein try hat Vorrang vor einer [OnError](./onerror.md)-Fehlerbehandlung: Ein Fehler innerhalb eines try geht an dessen catch.
 
-In the catch, [LastError](../en/lasterror.md), [LastErrorLine](../en/lasterrorline.md) and [LastErrorMessage](../en/lasterrormessage.md) tell you which error it was.
+Im catch-Teil sagen dir [LastError](./lasterror.md), [LastErrorLine](./lasterrorline.md) und [LastErrorMessage](./lasterrormessage.md), welcher Fehler es war.
 
-### Example
+### Beispiel
 
     for t = -1 to 1
        try
@@ -33,18 +33,18 @@ In the catch, [LastError](../en/lasterror.md), [LastErrorLine](../en/lasterrorli
        end try
     next t
 
-will display
+zeigt
 
     9/-1= -9.0
     division by zero
     9/1= 9.0
 
-### See Also
+### Siehe auch
 
-[Error Codes](../en/errorcodes.md), [Lasterror](../en/lasterror.md), [Lasterrorextra](../en/lasterrorextra.md), [Lasterrorline](../en/lasterrorline.md), [Lasterrormessage](../en/lasterrormessage.md), [Offerror](../en/offerror.md), [Onerror](../en/onerror.md), [ThrowError](../en/throwerror.md), [Try / Catch / EndTry](../en/try.md)
+[Fehlercodes](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 1.0.0.2 | New To Version |
+| 1.0.0.2 | Neu in dieser Version |

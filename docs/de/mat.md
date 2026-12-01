@@ -3,45 +3,45 @@ title: "Mat"
 sidebar_label: "Mat"
 ---
 
-## Mat Add, Mat Sub, Mat Mul, Mat Trn, Mat Inv (Statements)
+## Mat Add, Mat Sub, Mat Mul, Mat Trn, Mat Inv (Anweisungen)
 
 ### Format
 
-**mat add** [destination](../en/variables.md) = [matrixA](../en/arrays.md) + [matrixB](../en/arrays.md)\
-**mat add** [destination](../en/variables.md) = [matrixA](../en/arrays.md) + [number](../en/numericexpressions.md)\
-**mat sub** [destination](../en/variables.md) = [matrixA](../en/arrays.md) - [matrixB](../en/arrays.md)\
-**mat sub** [destination](../en/variables.md) = [matrixA](../en/arrays.md) - [number](../en/numericexpressions.md)\
-**mat mul** [destination](../en/variables.md) = [matrixA](../en/arrays.md) \* [matrixB](../en/arrays.md)\
-**mat mul** [destination](../en/variables.md) = [matrixA](../en/arrays.md) \* [number](../en/numericexpressions.md)\
-**mat trn** [destination](../en/variables.md) = [matrixA](../en/arrays.md)\
-**mat inv** [destination](../en/variables.md) = [matrixA](../en/arrays.md)
+**mat add** [Ziel](./variables.md) = [MatrixA](./arrays.md) + [MatrixB](./arrays.md)\
+**mat add** [Ziel](./variables.md) = [MatrixA](./arrays.md) + [Zahl](./numericexpressions.md)\
+**mat sub** [Ziel](./variables.md) = [MatrixA](./arrays.md) - [MatrixB](./arrays.md)\
+**mat sub** [Ziel](./variables.md) = [MatrixA](./arrays.md) - [Zahl](./numericexpressions.md)\
+**mat mul** [Ziel](./variables.md) = [MatrixA](./arrays.md) \* [MatrixB](./arrays.md)\
+**mat mul** [Ziel](./variables.md) = [MatrixA](./arrays.md) \* [Zahl](./numericexpressions.md)\
+**mat trn** [Ziel](./variables.md) = [MatrixA](./arrays.md)\
+**mat inv** [Ziel](./variables.md) = [MatrixA](./arrays.md)
 
-The space in the statement name is optional, so **matadd** and **mat add** are the same statement.
+Das Leerzeichen im Namen der Anweisung ist optional, **matadd** und **mat add** sind also dieselbe Anweisung.
 
-### Description
+### Beschreibung
 
-The **mat** statements do arithmetic on whole [arrays](../en/arrays.md) at once. They are not a new kind of variable — the matrices are ordinary BASIC-256 arrays, made with [Dim](../en/dim.md) and read back with square brackets like any other array.
+Die **mat**-Anweisungen rechnen mit ganzen [Arrays](./arrays.md) auf einmal. Sie sind keine neue Art von Variable – die Matrizen sind gewöhnliche BASIC-256-Arrays, mit [Dim](./dim.md) angelegt und wie jedes andere Array mit eckigen Klammern gelesen.
 
-An array is read as **rows by columns**, the way [Dim](../en/dim.md) writes it. So
+Ein Array wird als **Zeilen mal Spalten** gelesen, so wie [Dim](./dim.md) es schreibt. Also ist
 
     dim Position(200,2)
 
-is a matrix of 200 rows and 2 columns:
+eine Matrix mit 200 Zeilen und 2 Spalten:
 
     x1    y1
     x2    y2
     ...
     x200  y200
 
-[a\[?,\]](../en/arraylength.md) gives the number of rows and [a\[,?\]](../en/arraylength.md) the number of columns. A one dimensional array, **dim** a(10), counts as one row of ten columns.
+[a\[?,\]](./arraylength.md) liefert die Anzahl der Zeilen und [a\[,?\]](./arraylength.md) die Anzahl der Spalten. Ein eindimensionales Array, **dim** a(10), zählt als eine Zeile mit zehn Spalten.
 
-The destination does not have to exist beforehand, and it does not have to be the right shape — it is given the shape of the answer. The destination may also be one of the sources, so **mat add** Position = Position + Velocity is allowed and does what it says.
+Das Ziel muss vorher nicht existieren und nicht die richtige Form haben – es bekommt die Form des Ergebnisses. Das Ziel darf auch eine der Quellen sein; **mat add** Position = Position + Velocity ist also erlaubt und tut, was es sagt.
 
-Whole numbers stay whole numbers. Adding two matrices of integers gives a matrix of integers, exactly as **a + b** does for two single values, and a fraction anywhere in either matrix makes the answer a fraction. The one exception is **mat inv**, whose answer is always a decimal number.
+Ganze Zahlen bleiben ganze Zahlen. Die Addition zweier Matrizen aus ganzen Zahlen ergibt eine Matrix aus ganzen Zahlen, genau wie **a + b** bei zwei Einzelwerten, und eine Bruchzahl irgendwo in einer der Matrizen macht das Ergebnis zu Bruchzahlen. Die einzige Ausnahme ist **mat inv**, dessen Ergebnis immer aus Dezimalzahlen besteht.
 
-#### Mat Add and Mat Sub
+#### Mat Add und Mat Sub
 
-Add or subtract element by element. Both matrices must have the same number of rows and the same number of columns.
+Addieren oder subtrahieren Element für Element. Beide Matrizen müssen gleich viele Zeilen und gleich viele Spalten haben.
 
     mat add C = A + B
 
@@ -51,14 +51,14 @@ Add or subtract element by element. Both matrices must have the same number of r
 | 1&nbsp;&nbsp;2  |  +  | 10&nbsp;&nbsp;20  |  =  | 11&nbsp;&nbsp;22  |
 | 3&nbsp;&nbsp;4  |     | 30&nbsp;&nbsp;40  |     | 33&nbsp;&nbsp;44  |
 
-Where the second operand is a single number instead of a matrix, that number is added to (or subtracted from) every element.
+Ist der zweite Operand eine einzelne Zahl statt einer Matrix, wird diese Zahl zu jedem Element addiert (bzw. davon subtrahiert).
 
     mat add C = A + 100
     mat sub C = A - offset
 
 #### Mat Mul
 
-**mat mul** is the mathematician's matrix product, not an element by element multiply. The first matrix must have as many columns as the second has rows, and the answer has the rows of the first and the columns of the second.
+**mat mul** ist das Matrizenprodukt der Mathematik, keine Multiplikation Element für Element. Die erste Matrix muss so viele Spalten haben, wie die zweite Zeilen hat, und das Ergebnis hat die Zeilen der ersten und die Spalten der zweiten.
 
     mat mul C = A * B
 
@@ -68,15 +68,15 @@ Where the second operand is a single number instead of a matrix, that number is 
 | 1&nbsp;&nbsp;2  |     | 5&nbsp;&nbsp;6  |     | 19&nbsp;&nbsp;22  |
 | 3&nbsp;&nbsp;4  |     | 7&nbsp;&nbsp;8  |     | 43&nbsp;&nbsp;50  |
 
-A vector is simply a matrix with one column, so a 3 by 3 matrix multiplied by a 3 by 1 vector gives a 3 by 1 vector.
+Ein Vektor ist einfach eine Matrix mit einer Spalte; eine 3-mal-3-Matrix mal ein 3-mal-1-Vektor ergibt also einen 3-mal-1-Vektor.
 
-Where the second operand is a single number, every element is multiplied by it.
+Ist der zweite Operand eine einzelne Zahl, wird jedes Element damit multipliziert.
 
     mat mul C = A * 2
 
 #### Mat Trn
 
-Transpose. Row r column c of the answer is row c column r of the source, so an n by m matrix becomes an m by n matrix.
+Transponieren. Zeile r, Spalte c des Ergebnisses ist Zeile c, Spalte r der Quelle; aus einer n-mal-m-Matrix wird also eine m-mal-n-Matrix.
 
     mat trn T = Position
 
@@ -89,26 +89,26 @@ Transpose. Row r column c of the answer is row c column r of the source, so an n
 
 #### Mat Inv
 
-The inverse of a square matrix — the matrix that, multiplied by the original, gives the identity matrix. It is worked out by Gaussian elimination with partial pivoting, so it is as accurate as decimal arithmetic allows.
+Die Inverse einer quadratischen Matrix – die Matrix, die mit der ursprünglichen multipliziert die Einheitsmatrix ergibt. Sie wird mit dem gaußschen Eliminationsverfahren mit Teilpivotisierung berechnet und ist deshalb so genau, wie Dezimalarithmetik es zulässt.
 
     mat inv Inverse = Transformation
 
-The matrix must be square, and it must not be singular. A singular matrix (one with no inverse) is reported as an error rather than filled with meaningless numbers.
+Die Matrix muss quadratisch sein und darf nicht singulär sein. Eine singuläre Matrix (eine ohne Inverse) wird als Fehler gemeldet, statt mit sinnlosen Zahlen gefüllt zu werden.
 
-### Errors
+### Fehler
 
 |                                                             |                                                    |
 |-------------------------------------------------------------|----------------------------------------------------|
-| The two matrices do not have the same rows and columns       | **mat add**, **mat sub**                            |
-| The first matrix has a different number of columns than the second has rows | **mat mul**                         |
-| The matrix is not square                                     | **mat inv**                                        |
-| The matrix is singular and has no inverse                    | **mat inv**                                        |
-| A source is a single value rather than an array              | all                                                |
-| An element of a source has never been given a value          | all                                                |
+| Die beiden Matrizen haben nicht dieselben Zeilen und Spalten | **mat add**, **mat sub**                            |
+| Die erste Matrix hat eine andere Anzahl Spalten, als die zweite Zeilen hat | **mat mul**                          |
+| Die Matrix ist nicht quadratisch                             | **mat inv**                                        |
+| Die Matrix ist singulär und hat keine Inverse                | **mat inv**                                        |
+| Eine Quelle ist ein einzelner Wert statt eines Arrays        | alle                                               |
+| Einem Element einer Quelle wurde nie ein Wert gegeben        | alle                                               |
 
-All of these can be caught with [Try/Catch](../en/try.md) or [OnError](../en/onerror.md).
+Alle lassen sich mit [Try/Catch](./try.md) oder [OnError](./onerror.md) abfangen.
 
-### Example
+### Beispiel
 
     dim A(2,2)
     A[0,0] = 1 : A[0,1] = 2
@@ -139,7 +139,7 @@ All of these can be caught with [Try/Catch](../en/try.md) or [OnError](../en/one
     mat mul C = A * C
     print "A * A-1   " + C[0,0] + " " + C[0,1] + " " + C[1,0] + " " + C[1,1]
 
-outputs
+gibt aus
 
     A + B     6 8 10 12
     B - A     4 4 4 4
@@ -149,9 +149,9 @@ outputs
     inverse   -2.0 1.0 1.5 -0.5
     A * A-1   1.0 0.0 0.0 1.0
 
-### Example - A Particle System
+### Beispiel – ein Partikelsystem
 
-This is what **mat** is for. Two hundred particles are held in two matrices, one row each: Position holds an x and a y, Velocity holds a dx and a dy, and Acceleration holds the force on each one. The entire physics step for all two hundred particles is two statements, and there is no [For](../en/for.md) loop in it at all. The only loop left in the frame is the one that draws.
+Genau dafür ist **mat** da. Zweihundert Partikel stehen in zwei Matrizen, eine Zeile pro Partikel: Position enthält ein x und ein y, Velocity ein dx und ein dy, und Acceleration die Kraft auf jedes Partikel. Der gesamte Physikschritt für alle zweihundert Partikel besteht aus zwei Anweisungen, ganz ohne [For](./for.md)-Schleife. Die einzige Schleife, die im Bild bleibt, ist die zum Zeichnen.
 
     N = 200
     W = 500
@@ -170,15 +170,15 @@ This is what **mat** is for. Two hundred particles are held in two matrices, one
        Velocity[i,1] = rand * 10 - 5
     next i
 
-    # gravity, as a force on every particle
+    # Schwerkraft als Kraft auf jedes Partikel
     dim Acceleration(N,2)
     for i = 0 to N-1
        Acceleration[i,0] = 0
        Acceleration[i,1] = 0.06
     next i
 
-    # a transformation matrix that turns a direction by 3 degrees, and the
-    # matrix that undoes it
+    # eine Transformationsmatrix, die eine Richtung um 3 Grad dreht, und die
+    # Matrix, die das rückgängig macht
     ANGLE = radians(3)
     dim Spin(2,2)
     Spin[0,0] = cos(ANGLE)  : Spin[0,1] = sin(ANGLE)
@@ -189,18 +189,18 @@ This is what **mat** is for. Two hundred particles are held in two matrices, one
     frame = 0
     while true
 
-       # the physics: 200 particles, two statements, no loop
+       # die Physik: 200 Partikel, zwei Anweisungen, keine Schleife
        mat add Velocity = Velocity + Acceleration
        mat add Position = Position + Velocity
 
-       # and one matrix multiply turns all 200 directions at once
+       # und eine einzige Matrizenmultiplikation dreht alle 200 Richtungen auf einmal
        swirl = frame % 300
        if swirl < 40 then mat mul Velocity = Velocity * Spin
        if swirl >= 150 and swirl < 190 then mat mul Velocity = Velocity * Unspin
 
-       # bouncing needs a different answer for each particle, which is the one
-       # thing a matrix operation can not give -- but all that is left of it is
-       # a test and a change of sign
+       # das Abprallen braucht für jedes Partikel eine andere Antwort, und genau das
+       # kann eine Matrizenoperation nicht liefern -- aber übrig bleiben davon nur
+       # ein Test und ein Vorzeichenwechsel
        for i = 0 to N-1
           if Position[i,0] < R then Position[i,0] = R : Velocity[i,0] = abs(Velocity[i,0])
           if Position[i,0] > W-R then Position[i,0] = W-R : Velocity[i,0] = -abs(Velocity[i,0])
@@ -219,19 +219,19 @@ This is what **mat** is for. Two hundred particles are held in two matrices, one
        pause 0.01
     end while
 
-draws\
+zeichnet\
 ![Mat](@site/static/img/wiki/mat.png)
 
-The point is not that the program is shorter. It is that the arithmetic happens inside BASIC-256 instead of one interpreted statement at a time, so the same two lines cost about the same whether there are two hundred particles or two thousand. Give each row of Acceleration a different value and every particle has its own force, with no change to the loop.
+Es geht nicht darum, dass das Programm kürzer ist. Es geht darum, dass die Rechnung in BASIC-256 selbst stattfindet statt Anweisung für Anweisung im Interpreter; dieselben zwei Zeilen kosten deshalb ungefähr gleich viel, ob es zweihundert Partikel sind oder zweitausend. Gib jeder Zeile von Acceleration einen anderen Wert, und jedes Partikel hat seine eigene Kraft, ohne dass sich an der Schleife etwas ändert.
 
-The program is included with BASIC-256 as **Examples/Simulations/MatrixParticles.kbs**.
+Das Programm liegt BASIC-256 als **Examples/Simulations/MatrixParticles.kbs** bei.
 
-### See Also
+### Siehe auch
 
-[ArrayBase](../en/arraybase.md), [Array Lengths](../en/arraylength.md), [Arrays](../en/arrays.md), [Cross](../en/cross.md), [Dim](../en/dim.md), [Dot](../en/dot.md), [Norm](../en/norm.md), [OnError](../en/onerror.md), [Redim](../en/redim.md), [Try](../en/try.md), [Unit](../en/unit.md), [Vector Operators](../en/vectoroperators.md)
+[ArrayBase](./arraybase.md), [Array-Längen](./arraylength.md), [Arrays](./arrays.md), [Cross](./cross.md), [Dim](./dim.md), [Dot](./dot.md), [Norm](./norm.md), [OnError](./onerror.md), [Redim](./redim.md), [Try](./try.md), [Unit](./unit.md), [Vektoroperatoren](./vectoroperators.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.1.2   | New To Version |
+| 2.1.2   | Neu in dieser Version |

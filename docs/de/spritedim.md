@@ -3,20 +3,20 @@ title: "Spritedim"
 sidebar_label: "Spritedim"
 ---
 
-## Spritedim( Statement)
+## Spritedim (Anweisung)
 
 ### Format
 
-**spritedim** *posint_expr*\
-**spritedim** ( *posint_expr* )
+**spritedim** *positiver_Ganzzahl_Ausdruck*\
+**spritedim** ( *positiver_Ganzzahl_Ausdruck* )
 
-### Description
+### Beschreibung
 
-Create sprite placeholders in memory. Sprites are accessed in your program by a sprite number from 0 to n-1.
+Legt Platzhalter für Sprites im Speicher an. Im Programm werden Sprites über eine Spritenummer von 0 bis n-1 angesprochen.
 
-### Example
+### Beispiel
 
-    # creates a sprite with number 0
+    # legt ein Sprite mit der Nummer 0 an
     clg
     fastgraphics
     spritedim 1
@@ -25,19 +25,19 @@ Create sprite placeholders in memory. Sprites are accessed in your program by a 
     spriteslice 0,0,0,textwidth (a$),textheight()
     spriteshow 0
 
-    # rotates and enlarges sprite
+    # dreht und vergrößert das Sprite
     for n=0 to 2*pi step .002
     clg
     spriteplace 0,150,150,n,n
     refresh
     next n
 
-### See Also
+### Siehe auch
 
-[Spritecollide](../en/spritecollide.md), [Spritedim](../en/spritedim.md), [Spriteh](../en/spriteh.md), [Spritehide](../en/spritehide.md), [Spriteload](../en/spriteload.md), [Spritemove](../en/spritemove.md), [Spriteo](../en/spriteo.md), [Spritepoly](../en/spritepoly.md), [Spriteplace](../en/spriteplace.md), [Spriter](../en/spriter.md), [Sprites](../en/sprites.md), [Spriteshow](../en/spriteshow.md), [Spriteslice](../en/spriteslice.md), [Spritetext](../en/spritetext.md), [Spritev](../en/spritev.md), [Spritew](../en/spritew.md), [Spritex](../en/spritex.md), [Spritey](../en/spritey.md)
+[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteo](./spriteo.md), [Spritepoly](./spritepoly.md), [Spriteplace](./spriteplace.md), [Spriter](./spriter.md), [Sprites](./sprites.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritetext](./spritetext.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
 
-### History
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.6n | New To Version |
+| 0.9.6n | Neu in dieser Version |

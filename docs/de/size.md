@@ -3,29 +3,29 @@ title: "Size"
 sidebar_label: "Size"
 ---
 
-## Size (Function)
+## Size (Funktion)
 
 ### Format
 
 **size**\
 **size ( )**\
-**size** ( [open_file_number](../en/integerexpressions.md) )
+**size** ( [offene_Dateinummer](./integerexpressions.md) )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the length, in bytes, of an opened file. If the file number is not specified file number zero (0) will be used.
+Gibt die Länge einer geöffneten Datei in Bytes zurück. Wird keine Dateinummer angegeben, wird die Dateinummer null (0) verwendet.
 
-For a serial port, size returns the number of bytes that has been received but not read. This can be used to dimension an array to hold data being received or to make sure a certian number of bytes have been received.
+Bei einer seriellen Schnittstelle gibt size die Anzahl der Bytes zurück, die empfangen, aber noch nicht gelesen wurden. Damit kann man ein Array für die ankommenden Daten dimensionieren oder sicherstellen, dass eine bestimmte Anzahl Bytes angekommen ist.
 
-### See Also
+### Siehe auch
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### History
+### Versionsgeschichte
 
-|         |                   |
-|---------|-------------------|
-| 0.9.4   | New To Version    |
-| 1.1.4.0 | Added Serial Port |
+|         |                                          |
+|---------|------------------------------------------|
+| 0.9.4   | Neu in dieser Version                    |
+| 1.1.4.0 | Serielle Schnittstelle hinzugefügt       |

@@ -1,20 +1,20 @@
 ---
-title: "Error Codes"
-sidebar_label: "Error Codes"
+title: "Fehlercodes"
+sidebar_label: "Fehlercodes"
 ---
 
-## Error Codes
+## Fehlercodes
 
-When something goes wrong while a program runs, BASIC-256 raises a runtime **error** or a **warning**, each with its own number. [LastError](../en/lasterror.md) returns the number of the last one that was trapped, and [LastErrorMessage](../en/lasterrormessage.md) its message. Errors and warnings can both be trapped with [Try / Catch / EndTry](../en/try.md) or [OnError](../en/onerror.md).
+Wenn während der Ausführung eines Programms etwas schiefgeht, löst BASIC-256 einen Laufzeit**fehler** oder eine **Warnung** aus, jeweils mit einer eigenen Nummer. [LastError](./lasterror.md) gibt die Nummer des zuletzt abgefangenen Fehlers zurück und [LastErrorMessage](./lasterrormessage.md) seine Meldung. Fehler und Warnungen lassen sich beide mit [Try / Catch / EndTry](./try.md) oder [OnError](./onerror.md) abfangen.
 
-- **Errors from 1 to 65535** stop the program, unless they are trapped.
-- **Warnings, from 65536 up,** show a WARNING message and let the program carry on. A warning's number is 65536 plus the number of the matching error: WARNING_VARNOTASSIGNED is 65536 + 13 = 65549. On the User tab of Preferences you choose whether bad type conversions and unassigned variables are ignored, give a warning, or give an error.
-- **Errors below 0** are mistakes in the program itself, such as a missing label or subroutine, or recursion that goes too deep. They can be trapped too, but they are best fixed in the program.
-- [ThrowError](../en/throwerror.md) raises an error with a number of your own. A number that is not in these tables, for example 1000 or more, has the message "User thrown error number".
+- **Fehler von 1 bis 65535** halten das Programm an, wenn sie nicht abgefangen werden.
+- **Warnungen ab 65536** zeigen eine WARNING-Meldung an und lassen das Programm weiterlaufen. Die Nummer einer Warnung ist 65536 plus die Nummer des passenden Fehlers: WARNING_VARNOTASSIGNED ist 65536 + 13 = 65549. Auf der Registerkarte „Benutzer“ der Einstellungen legst du fest, ob fehlerhafte Typumwandlungen und nicht zugewiesene Variablen ignoriert werden, eine Warnung oder einen Fehler auslösen.
+- **Fehler unter 0** sind Fehler im Programm selbst, etwa eine fehlende Sprungmarke oder ein fehlendes Unterprogramm oder eine zu tiefe Rekursion. Auch sie lassen sich abfangen, sollten aber besser im Programm behoben werden.
+- [ThrowError](./throwerror.md) löst einen Fehler mit einer eigenen Nummer aus. Eine Nummer, die nicht in diesen Tabellen steht, zum Beispiel 1000 oder mehr, hat die Meldung „User thrown error number“.
 
-In a message, %VARNAME% is replaced by the name of the variable. Each name in the tables is also a constant that a program can use, for example `if lasterror = error_divzero then`, except the names marked †, which have only a number.
+In einer Meldung wird %VARNAME% durch den Namen der Variable ersetzt. Jeder Name in den Tabellen ist auch eine Konstante, die ein Programm benutzen kann, zum Beispiel `if lasterror = error_divzero then`; ausgenommen sind die mit † markierten Namen, die nur eine Nummer haben. Die Meldungen stehen hier so, wie BASIC-256 sie anzeigt, also auf Englisch.
 
-### Example
+### Beispiel
 
     onerror nicetrap
     print 10 / 0
@@ -27,7 +27,7 @@ In a message, %VARNAME% is replaced by the name of the variable. Each name in th
     if lasterror = error_divzero then print "(that was a division by zero)"
     return
 
-will display
+zeigt
 
     error 50 on line 2: Division by zero
     (that was a division by zero)
@@ -35,9 +35,9 @@ will display
     error 5 on line 3: Invalid File Number
     Runs Anyway
 
-### Errors in the program itself
+### Fehler im Programm selbst
 
-| Number | Name | Message |
+| Nummer | Name | Meldung |
 |----|----|----|
 | -1 | ERROR_NOSUCHLABEL | No such label %VARNAME% |
 | -3 | ERROR_NOTARRAY | Variable %VARNAME% is not an array |
@@ -49,9 +49,9 @@ will display
 | -13 | ERROR_NOSUCHFUNCTION | No such FUNCTION %VARNAME% |
 | -14 | ERROR_ONERRORSUB | SUBROUTINE %VARNAME% expects arguments and therefore can not be used by ONERROR statement |
 
-### Errors
+### Fehler
 
-| Number | Name | Message |
+| Nummer | Name | Meldung |
 |----|----|----|
 | 5 | ERROR_FILENUMBER | Invalid File Number |
 | 6 | ERROR_FILEOPEN | Unable to open file |
@@ -122,8 +122,8 @@ will display
 | 88 | ERROR_SOUNDRESOURCE | Specified sound resource not found |
 | 89 | ERROR_INVALIDRESOURCE | Specified resource not found |
 | 90 | ERROR_SOUNDFILE | Unable to load sound file |
-| 91 | ERROR_SOUNDNOTSEEKABLE | *(only used as a warning)* |
-| 92 | ERROR_SOUNDLENGTH | *(only used as a warning)* |
+| 91 | ERROR_SOUNDNOTSEEKABLE | *(nur als Warnung verwendet)* |
+| 92 | ERROR_SOUNDLENGTH | *(nur als Warnung verwendet)* |
 | 93 | ERROR_DOWNLOAD | Error downloading file |
 | 94 | ERROR_EXPECTEDSOUND | Expected sound |
 | 95 | ERROR_TOOMANYSOUNDS | Too many sound instances |
@@ -131,9 +131,9 @@ will display
 | 97 | ERROR_ENVELOPEMAX | It was exceeded the maximum length of an envelope, which is 20 seconds |
 | 98 | ERROR_HARMONICNUMBER | Harmonic number must be an integer greater than zero |
 | 99 | ERROR_HARMONICLIST | Harmonics list must be one dimensional array with an even number of elements or two dimemsional array with two elements in each row |
-| 100 | ERROR_WAVOBSOLETE | *(only used as a warning)* |
-| 101 | ERROR_SOUNDFILEFORMAT | *(only used as a warning)* |
-| 102 | ERROR_SOUNDERROR | *(only used as a warning)* |
+| 100 | ERROR_WAVOBSOLETE | *(nur als Warnung verwendet)* |
+| 101 | ERROR_SOUNDFILEFORMAT | *(nur als Warnung verwendet)* |
+| 102 | ERROR_SOUNDERROR | *(nur als Warnung verwendet)* |
 | 103 | ERROR_ONEDIMENSIONAL | Expects one dimensional array or one dimensional list of elements |
 | 104 | ERROR_WAVEFORMLOGICAL | Creating custom waveform using logical coordinates it request at least 3 elements |
 | 105 | ERROR_STRING2NOTE | Unable to convert string to musical note |
@@ -174,9 +174,9 @@ will display
 | 141 | ERROR_HSV † | HSV needs a hue from 0 to 360, and saturation, value and alpha from 0 to 100 |
 | 65535 | ERROR_NOTIMPLEMENTED | Feature not implemented in this environment |
 
-### Warnings
+### Warnungen
 
-| Number | Name | Message |
+| Nummer | Name | Meldung |
 |----|----|----|
 | 65549 | WARNING_VARNOTASSIGNED | Variable %VARNAME% has not been assigned a value |
 | 65571 | WARNING_NUMBERCONV | Unable to convert string to number, zero used |
@@ -187,19 +187,19 @@ will display
 | 65636 | WARNING_WAVOBSOLETE | WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead |
 | 65637 | WARNING_SOUNDFILEFORMAT | Unable to play the selected file |
 | 65638 | WARNING_SOUNDERROR | Unable to play the sound |
-| 65641 | WARNING_STRING2NOTE | *(no message of its own)* |
+| 65641 | WARNING_STRING2NOTE | *(keine eigene Meldung)* |
 | 65642 | WARNING_ARRAYELEMENT | Element of array %VARNAME% has not been assigned a value |
 | 65649 | WARNING_REFNOTASSIGNED | Variable %VARNAME% refers to an unassigned variable |
 | 65654 | WARNING_STRINGCONV | Unable to convert to a string, '' used |
 | 65655 | WARNING_BOOLEANCONV | Unable to convert to a Boolean, false used |
 | 65662 | WARNING_MAPKEY † | Map key has not been assigned a value |
 
-### See Also
+### Siehe auch
 
-[Error Codes](../en/errorcodes.md), [Lasterror](../en/lasterror.md), [Lasterrorextra](../en/lasterrorextra.md), [Lasterrorline](../en/lasterrorline.md), [Lasterrormessage](../en/lasterrormessage.md), [Offerror](../en/offerror.md), [Onerror](../en/onerror.md), [ThrowError](../en/throwerror.md), [Try / Catch / EndTry](../en/try.md)
+[Fehlercodes](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-### History
+### Versionsgeschichte
 
-|         |                        |
-|---------|------------------------|
-| 2.0.0.0 | Added to Documentation |
+|         |                               |
+|---------|-------------------------------|
+| 2.0.0.0 | Zur Dokumentation hinzugefügt |

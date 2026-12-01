@@ -3,29 +3,29 @@ title: "Getclipboardstring"
 sidebar_label: "Getclipboardstring"
 ---
 
-## GetClipboardString (Function)
+## GetClipboardString (Funktion)
 
 ### Format
 
 **GetClipboardString** ( )
 
-returns [string](../en/stringexpressions.md)
+gibt [Zeichenkette](./stringexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the string on the system system clipboard. If there is not a string on the clipboard it will return an empty string ’’.
+Gibt die Zeichenkette in der Zwischenablage des Systems zurück. Liegt keine Zeichenkette in der Zwischenablage, wird eine leere Zeichenkette ’’ zurückgegeben.
 
-### Example
+### Beispiel
 
     a = GetClipboardString()
     print("the clipboard contains '"; a; "'")
 
-### See Also
+### Siehe auch
 
-[GetClipboardImage](../en/getclipboardimage.md), [GetClipboardString](../en/getclipboardstring.md), [SetClipboardImage](../en/setclipboardimage.md), [SetClipboardString](../en/setclipboardstring.md)
+[GetClipboardImage](./getclipboardimage.md), [GetClipboardString](./getclipboardstring.md), [SetClipboardImage](./setclipboardimage.md), [SetClipboardString](./setclipboardstring.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.0.0.8 | New to Version |
+| 2.0.0.8 | Neu in dieser Version |

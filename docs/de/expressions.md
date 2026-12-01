@@ -1,48 +1,48 @@
 ---
-title: "Expressions"
-sidebar_label: "Expressions"
+title: "Ausdrücke"
+sidebar_label: "Ausdrücke"
 ---
 
-## Expressions
+## Ausdrücke
 
-An expression can be thought of as as a combination of constants (integer, floating point, and string), functions (built in and user defined), and operators that create a single value when the expression is evaluated.
+Einen Ausdruck kann man sich als Kombination aus Konstanten (ganze Zahlen, Gleitkommazahlen und Zeichenketten), Funktionen (eingebauten und selbst definierten) und Operatoren vorstellen, die beim Auswerten einen einzigen Wert ergibt.
 
-### Numeric Expressions
+### Numerische Ausdrücke
 
-Numeric expressions in BASIC-256 come in two varieties; 1) integer, and 2) floating point numbers. They are created by using [Arithmetic Operators](../en/arithmeticoperators.md) and functions with [Numeric Constants](../en/numericconstants.md) and [Variables](../en/variables.md).
+Numerische Ausdrücke gibt es in BASIC-256 in zwei Arten: 1) ganze Zahlen und 2) Gleitkommazahlen. Sie entstehen aus [arithmetischen Operatoren](./arithmeticoperators.md) und Funktionen zusammen mit [numerischen Konstanten](./numericconstants.md) und [Variablen](./variables.md).
 
-#### Integer Expressions
+#### Ganzzahl-Ausdrücke
 
-Integer Expressions are expressions that return a whole number.
+Ganzzahl-Ausdrücke sind Ausdrücke, die eine ganze Zahl liefern.
 
-Examples include:
+Beispiele:
 
-| Integer Expressions |
+| Ganzzahl-Ausdrücke  |
 |---------------------|
 | 10                  |
 | ABS(-2345)          |
 | int(9.987)          |
 | 5\*8                |
 
-Positive integer values may also be expressed in binary (base 2), octal (base 8), and hexadecimal (base 16). Precede binary values with 0b (0b1110 = 14), octal with 0o (0o177 = 127), and hexadecimal with 0x (0xff = 255).
+Positive ganze Zahlen können auch binär (Basis 2), oktal (Basis 8) und hexadezimal (Basis 16) geschrieben werden. Binärwerten wird 0b vorangestellt (0b1110 = 14), Oktalwerten 0o (0o177 = 127) und Hexadezimalwerten 0x (0xff = 255).
 
-#### Floating Point Expressions
+#### Gleitkomma-Ausdrücke
 
-Expressions that return a decimal number, even if it ends in .0, are known as floating point expressions.
+Ausdrücke, die eine Dezimalzahl liefern, auch wenn sie auf .0 endet, heißen Gleitkomma-Ausdrücke.
 
-Examples include:
+Beispiele:
 
-| Floating Point Expressions |
+| Gleitkomma-Ausdrücke       |
 |----------------------------|
 | 3/7                        |
 | float(56)                  |
 | sin(2\*pi)                 |
 
-Very large and small floating point numbers may also be represented in scientific E notation (added in version 0.9.9.46). <http://en.wikipedia.org/wiki/Scientific_notation>
+Sehr große und sehr kleine Gleitkommazahlen können auch in wissenschaftlicher E-Schreibweise dargestellt werden (hinzugefügt in Version 0.9.9.46). <https://de.wikipedia.org/wiki/Wissenschaftliche_Notation>
 
-| Scientific E Notation |                |
+| Wissenschaftliche E-Schreibweise |               |
 |-----------------------|----------------|
-| E Notation            | Decimal Number |
+| E-Schreibweise        | Dezimalzahl    |
 | 2e0                   | 2              |
 | 3e2                   | 300            |
 | 1.234e10              | 12340000000    |
@@ -50,14 +50,14 @@ Very large and small floating point numbers may also be represented in scientifi
 | 2e-1                  | 0.2            |
 | 5.12e-9               | 0.00000000512  |
 
-### String Expressions
+### Zeichenketten-Ausdrücke
 
-String expressions return text. They are created with the [String Operators](../en/stringoperators.md) and the functions that return text, working on [String Constants](../en/stringconstants.md) and [Variables](../en/variables.md). See [String Expressions](../en/stringexpressions.md).
+Zeichenketten-Ausdrücke liefern Text. Sie entstehen aus den [Zeichenkettenoperatoren](./stringoperators.md) und den Funktionen, die Text zurückgeben, angewendet auf [Zeichenkettenkonstanten](./stringconstants.md) und [Variablen](./variables.md). Siehe [Zeichenketten-Ausdrücke](./stringexpressions.md).
 
-### Boolean Expressions
+### Boolesche Ausdrücke
 
-Boolean expressions answer a true or false question. They are created with the [Comparison Operators](../en/comparisonoperators.md) and the [Logical Operators](../en/logicaloperators.md). There is no separate Boolean type: true is the number 1 and false is the number 0. See [Boolean Expressions](../en/booleanexpressions.md).
+Boolesche Ausdrücke beantworten eine Ja-Nein-Frage. Sie entstehen aus den [Vergleichsoperatoren](./comparisonoperators.md) und den [logischen Operatoren](./logicaloperators.md). Es gibt keinen eigenen booleschen Typ: Wahr ist die Zahl 1 und falsch die Zahl 0. Siehe [Boolesche Ausdrücke](./booleanexpressions.md).
 
-### Regular Expressions
+### Reguläre Ausdrücke
 
-Regular Expressions are just normal strings but have a specific format used in searching and replacing text.
+Reguläre Ausdrücke sind ganz normale Zeichenketten, haben aber ein bestimmtes Format, das beim Suchen und Ersetzen von Text verwendet wird.

@@ -3,17 +3,17 @@ title: "Setclipboardimage"
 sidebar_label: "Setclipboardimage"
 ---
 
-## SetClipboardImage (Statement)
+## SetClipboardImage (Anweisung)
 
 ### Format
 
-**SetClipboardImage** ( [internal_image_identifier](../en/stringexpressions.md) )
+**SetClipboardImage** ( [interne_Bildkennung](./stringexpressions.md) )
 
-### Description
+### Beschreibung
 
-Copies the in memory image to the system clipboard.
+Kopiert das Bild aus dem Speicher in die Zwischenablage des Systems.
 
-### Example
+### Beispiel
 
     clg
     color blue
@@ -28,13 +28,13 @@ Copies the in memory image to the system clipboard.
     imagedraw b, 0,0
     imagedraw b, 100,100
 
-### See Also
+### Siehe auch
 
-[GetClipboardImage](../en/getclipboardimage.md), [GetClipboardString](../en/getclipboardstring.md), [SetClipboardImage](../en/setclipboardimage.md), [SetClipboardString](../en/setclipboardstring.md)
-ImageAutoCrop, ImageCentered, [ImageCopy](../en/imagecopy.md), ImageCrop, [ImageDraw](../en/imagedraw.md), ImageFlip, [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), ImageNew, ImagePixel, [ImageResize](../en/imageresize.md), ImageRotate, ImageSetPixel, ImageSmooth, ImageTransformed, [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[GetClipboardImage](./getclipboardimage.md), [GetClipboardString](./getclipboardstring.md), [SetClipboardImage](./setclipboardimage.md), [SetClipboardString](./setclipboardstring.md)
+ImageAutoCrop, ImageCentered, [ImageCopy](./imagecopy.md), ImageCrop, [ImageDraw](./imagedraw.md), ImageFlip, [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), ImageNew, ImagePixel, [ImageResize](./imageresize.md), ImageRotate, ImageSetPixel, ImageSmooth, ImageTransformed, [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.0.0.8 | New to Version |
+| 2.0.0.8 | Neu in dieser Version |

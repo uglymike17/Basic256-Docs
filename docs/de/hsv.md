@@ -3,34 +3,34 @@ title: "Hsv"
 sidebar_label: "Hsv"
 ---
 
-## Hsv (Function)
+## Hsv (Funktion)
 
 ### Format
 
-**hsv** ( [hue](../en/numericexpressions.md), [saturation](../en/numericexpressions.md), [value](../en/numericexpressions.md) )\
-**hsv** ( [hue](../en/numericexpressions.md), [saturation](../en/numericexpressions.md), [value](../en/numericexpressions.md), [alpha](../en/numericexpressions.md) )
+**hsv** ( [Farbton](./numericexpressions.md), [Sättigung](./numericexpressions.md), [Wert](./numericexpressions.md) )\
+**hsv** ( [Farbton](./numericexpressions.md), [Sättigung](./numericexpressions.md), [Wert](./numericexpressions.md), [Alpha](./numericexpressions.md) )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the ARGB value of a colour described by its hue, saturation and value rather than by how much red, green and blue it holds. The number it gives back is the same kind of colour [Rgb](../en/rgb.md) gives, so it can be used anywhere a colour can: in [Color](../en/color.md), [Clg](../en/clg.md), [ImageNew](../en/imagenew.md) and the rest.
+Gibt den ARGB-Wert einer Farbe zurück, die durch Farbton, Sättigung und Hellwert beschrieben wird statt dadurch, wie viel Rot, Grün und Blau sie enthält. Die zurückgegebene Zahl ist dieselbe Art Farbe, die [Rgb](./rgb.md) liefert, und kann überall verwendet werden, wo eine Farbe stehen darf: in [Color](./color.md), [Clg](./clg.md), [ImageNew](./imagenew.md) und den anderen.
 
-- **hue** is the position on the colour wheel, in degrees from 0 to 360: 0 is red, 60 yellow, 120 green, 180 cyan, 240 blue, 300 magenta, and 360 is red again.
-- **saturation** is how strong the colour is, from 0 to 100: 0 is a grey and 100 is the pure colour.
-- **value** is how bright it is, from 0 to 100: 0 is black whatever the hue and saturation, and 100 is as bright as the colour goes.
-- **alpha** is how opaque it is, from 0 (fully transparent) to 100 (fully opaque). If it is left out, 100 is used.
+- **Farbton** ist die Stelle auf dem Farbkreis, in Grad von 0 bis 360: 0 ist Rot, 60 Gelb, 120 Grün, 180 Cyan, 240 Blau, 300 Magenta, und 360 ist wieder Rot.
+- **Sättigung** ist die Kräftigkeit der Farbe, von 0 bis 100: 0 ist ein Grau und 100 die reine Farbe.
+- **Wert** ist die Helligkeit, von 0 bis 100: 0 ist Schwarz, egal welcher Farbton und welche Sättigung, und 100 ist so hell, wie die Farbe werden kann.
+- **Alpha** ist die Deckkraft, von 0 (ganz durchsichtig) bis 100 (ganz deckend). Wird es weggelassen, gilt 100.
 
-All four may be fractions, so a hue can move round the wheel in small steps without jumping. A value outside its range raises error 141.
+Alle vier dürfen Bruchzahlen sein, sodass ein Farbton in kleinen Schritten ohne Sprünge um den Kreis wandern kann. Ein Wert außerhalb seines Bereichs löst Fehler 141 aus.
 
-HSV is the easier of the two when a program wants to move through colours rather than name one: counting the hue from 0 to 360 walks through the whole rainbow with a single number, and lowering the value darkens a colour without changing what colour it is.
+HSV ist die einfachere der beiden Arten, wenn ein Programm durch Farben wandern will, statt eine zu benennen: Zählt man den Farbton von 0 bis 360, durchläuft man mit einer einzigen Zahl den ganzen Regenbogen, und ein kleinerer Hellwert macht eine Farbe dunkler, ohne zu ändern, welche Farbe es ist.
 
-Note that alpha is a percentage here, like the other three, and not 0 to 255 as it is for [Rgb](../en/rgb.md): **hsv**(0, 100, 100, 50) is the same half-transparent red as **rgb**(255, 0, 0, 128).
+Beachte, dass Alpha hier wie die anderen drei ein Prozentwert ist und nicht 0 bis 255 wie bei [Rgb](./rgb.md): **hsv**(0, 100, 100, 50) ist dasselbe halb durchsichtige Rot wie **rgb**(255, 0, 0, 128).
 
-### Example
+### Beispiel
 
-    # a colour wheel: the hue goes round the circle and the
-    # saturation grows from grey in the middle to full at the edge
+    # ein Farbkreis: der Farbton läuft um den Kreis, und die
+    # Sättigung wächst von Grau in der Mitte bis voll am Rand
     fastgraphics
     clg black
     for r = 0 to 240 step 3
@@ -41,15 +41,15 @@ Note that alpha is a percentage here, like the other three, and not 0 to 255 as 
     next r
     refresh
 
-draws\
+zeichnet\
 ![Hsv](@site/static/img/wiki/hsv.png)
 
-### See Also
+### Siehe auch
 
-[Color](../en/color.md), [GetBrushColor](../en/getbrushcolor.md), [GetColor](../en/getcolor.md), [Rgb](../en/rgb.md)
+[Color](./color.md), [GetBrushColor](./getbrushcolor.md), [GetColor](./getcolor.md), [Rgb](./rgb.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.3.0   | New To Version |
+| 2.3.0   | Neu in dieser Version |

@@ -3,36 +3,36 @@ title: "TextFont"
 sidebar_label: "TextFont"
 ---
 
-## TextFont (Statement)
+## TextFont (Anweisung)
 
 ### Format
 
-**textfont** [font_name](../en/stringexpressions.md)\
-**textfont** [font_name](../en/stringexpressions.md), [font_size_in_point](../en/floatexpressions.md)\
-**textfont** [font_name](../en/stringexpressions.md), [font_size_in_point](../en/floatexpressions.md), [font_weight](../en/floatexpressions.md)\
-**textfont** [font_name](../en/stringexpressions.md), [font_size_in_point](../en/floatexpressions.md), [font_weight](../en/floatexpressions.md), [italic](../en/booleanexpressions.md)
+**textfont** [Schriftname](./stringexpressions.md)\
+**textfont** [Schriftname](./stringexpressions.md), [Schriftgröße_in_Punkt](./floatexpressions.md)\
+**textfont** [Schriftname](./stringexpressions.md), [Schriftgröße_in_Punkt](./floatexpressions.md), [Schriftstärke](./floatexpressions.md)\
+**textfont** [Schriftname](./stringexpressions.md), [Schriftgröße_in_Punkt](./floatexpressions.md), [Schriftstärke](./floatexpressions.md), [kursiv](./booleanexpressions.md)
 
-Any of the forms above may also be written with the arguments in brackets.
+Jede der obigen Formen kann auch mit den Argumenten in Klammern geschrieben werden.
 
-### Description
+### Beschreibung
 
-Sets the font that [Print](../en/print.md) writes with in the text output window. The arguments are the same ones the graphics [Font](../en/font.md) statement takes.
+Legt die Schrift fest, mit der [Print](./print.md) im Textfenster schreibt. Die Argumente sind dieselben wie bei der Grafikanweisung [Font](./font.md).
 
-The size is in points (1/72"). The weight runs from 1 to 100 -- Light is about 25, Normal 50 and Bold 75. The fourth argument is true for italic. Arguments left off keep their ordinary values.
+Die Größe ist in Punkt (1/72 Zoll). Die Stärke reicht von 1 bis 100 – Leicht ist etwa 25, Normal 50 und Fett 75. Das vierte Argument ist wahr für kursiv. Weggelassene Argumente behalten ihre gewöhnlichen Werte.
 
-**textfont ""** -- an empty name -- goes back to the font chosen in Preferences, which is what the window starts with.
+**textfont ""** – ein leerer Name – kehrt zu der in den Einstellungen gewählten Schrift zurück, mit der das Fenster beginnt.
 
-[Cls](../en/cls.md) keeps the font, and the font goes back to the Preferences one when a program starts.
+[Cls](./cls.md) behält die Schrift, und beim Start eines Programms kehrt die Schrift zu der aus den Einstellungen zurück.
 
 :::warning
-**textfont "monospace" does not work on Windows.** The generic family names are not resolved there and a *proportional* face is handed back instead, so `iiii` and `MMMM` come out different widths and nothing lines up. Ask for a real family by name: **"Courier New"** is present on Windows and macOS and is mapped to a fixed-width face on Linux.
+**textfont "monospace" funktioniert unter Windows nicht.** Die allgemeinen Familiennamen werden dort nicht aufgelöst, und stattdessen kommt eine *proportionale* Schrift zurück; `iiii` und `MMMM` werden dann unterschiedlich breit, und nichts steht untereinander. Verlange eine echte Schriftfamilie mit Namen: **"Courier New"** gibt es unter Windows und macOS, und unter Linux wird sie auf eine Schrift fester Breite abgebildet.
 :::
 
 :::note
-In the ordinary text window a column is one *character*, so lining columns up or drawing a box with [Locate](../en/locate.md) needs a fixed-width font. [TextScreen](../en/textscreen.md) removes the problem altogether -- on a fixed screen the characters are laid out on a grid whatever font is chosen, and **textfont** then sets only the family, the weight and the slant, its size being ignored because only one size fits.
+Im normalen Textfenster ist eine Spalte ein *Zeichen*; um Spalten auszurichten oder mit [Locate](./locate.md) einen Kasten zu zeichnen, braucht man deshalb eine Schrift fester Breite. [TextScreen](./textscreen.md) beseitigt das Problem ganz – auf einem festen Bildschirm stehen die Zeichen in einem Raster, egal welche Schrift gewählt ist, und **textfont** legt dann nur Familie, Stärke und Neigung fest; die Größe wird ignoriert, weil nur eine Größe passt.
 :::
 
-### Example
+### Beispiel
 
     textfont "Courier New", 12
     print "fixed width, so these line up:"
@@ -49,12 +49,12 @@ In the ordinary text window a column is one *character*, so lining columns up or
     textfont ""
     print "and back to the font set in Preferences"
 
-### See Also
+### Siehe auch
 
-[Cls](../en/cls.md), [Font](../en/font.md), [Locate](../en/locate.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Cls](./cls.md), [Font](./font.md), [Locate](./locate.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Neu in dieser Version |

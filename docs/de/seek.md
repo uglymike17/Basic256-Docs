@@ -3,28 +3,28 @@ title: "Seek"
 sidebar_label: "Seek"
 ---
 
-## Seek (Statement)
+## Seek (Anweisung)
 
 ### Format
 
-**seek** *location*\
-**seek** ( *location* )\
-**seek** [open_file_number](../en/integerexpressions.md), *location*\
-**seek** ( [open_file_number](../en/integerexpressions.md), *location* )
+**seek** *Ort*\
+**seek** ( *Ort* )\
+**seek** [offene_Dateinummer](./integerexpressions.md), *Ort*\
+**seek** ( [offene_Dateinummer](./integerexpressions.md), *Ort* )
 
-### Description
+### Beschreibung
 
-Moves the read/write location to a specific location (offset in bytes from the start of the file) within an open file. If the file number is not specified file number zero (0) will be used.
+Setzt die Lese-/Schreibposition in einer offenen Datei auf eine bestimmte Stelle (Abstand in Bytes vom Dateianfang). Wird keine Dateinummer angegeben, wird die Dateinummer null (0) verwendet.
 
-For serial ports, the seek statement is not implemented.
+Für serielle Schnittstellen ist die Anweisung seek nicht umgesetzt.
 
-### See Also
+### Siehe auch
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### History
+### Versionsgeschichte
 
-|         |                   |
-|---------|-------------------|
-| 0.9.4   | New To Version    |
-| 1.1.4.0 | Added Serial Port |
+|         |                                          |
+|---------|------------------------------------------|
+| 0.9.4   | Neu in dieser Version                    |
+| 1.1.4.0 | Serielle Schnittstelle hinzugefügt       |

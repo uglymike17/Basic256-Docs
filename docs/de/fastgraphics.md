@@ -3,16 +3,20 @@ title: "Fastgraphics"
 sidebar_label: "Fastgraphics"
 ---
 
-## FastGraphics
+## FastGraphics (Anweisung)
 
 ### Format
 
-fastgraphics
+**fastgraphics**
 
 ### Beschreibung
 
-Schaltet in den FastGraphics-Modus, bis das Programm beendet wird. Der FastGraphics-Modus bedeutet, dass der Inhalt des Grafikfensters erst beim nächsten REFRESH-Befehl aktualisiert wird. Dadurch können komplexe Animationen deutlich beschleunigt und Flimmern vermieden werden.
+Schaltet den Fastgraphics-Modus ein, bis das Programm angehalten wird. Im Fastgraphics-Modus wird die Grafikanzeige erst aktualisiert, wenn ein REFRESH-Befehl kommt. Damit lassen sich aufwendige Animationen deutlich beschleunigen und Flackern vermeiden.
 
-### Note
+### Hinweis
 
-Bei Animationen wird empfohlen, alle Grafikbefehle in Unterprogramme auszulagern und einen einziges REFRESH-Befehl zu benutzen, sobald das Einzelbild fertig ist.
+Bei Animationen empfiehlt es sich, alle Zeichenbefehle in Unterprogrammen auszuführen und erst nach dem Zeichnen eines vollständigen Bildes einen einzigen REFRESH-Befehl zu geben.
+
+### Siehe auch
+
+[Clg](./clg.md), [FastGraphics](./fastgraphics.md), [FrameRate](./framerate.md), [Graphheight](./graphheight.md), [Graphsize](./graphsize.md), [Graphwidth](./graphwidth.md), [Refresh](./refresh.md)

@@ -1,27 +1,27 @@
 ---
-title: "Variable Operators"
-sidebar_label: "Variable Operators"
+title: "Variablenoperatoren"
+sidebar_label: "Variablenoperatoren"
 ---
 
-#### Variable Operators
+#### Variablenoperatoren
 
-Most operators work with one or two expressions (integers, floating point numbers, strings, and Boolean values), but there are a few operators that work specifically with variables, arrays, and array elements. These operators will directly change the value stored in a variable.
+Die meisten Operatoren arbeiten mit einem oder zwei Ausdrücken (ganze Zahlen, Gleitkommazahlen, Zeichenketten und boolesche Werte), aber einige Operatoren arbeiten gezielt mit Variablen, Arrays und Array-Elementen. Diese Operatoren ändern den in einer Variable gespeicherten Wert direkt.
 
-| Variable Operators |  |  |  |
+| Variablenoperatoren |  |  |  |
 |----|----|----|----|
-| Operator | Name | Example | Comments |
-| = | Assign a Number to a Variable | a = 9 |  |
+| Operator | Name | Beispiel | Bemerkungen |
+| = | Einer Variable einen Wert zuweisen | a = 9 |  |
 |  |  | z = “Hola.” |  |
 |  |  | q\$ = 9.9 |  |
-| += | Add to a Variable | a += 7 | Same as a = a + 7 |
-|  | Concatenate to a Variable | f += “.” | Same as f = f + “.” |
-| -= | Subtract from a Variable | a -= 9 | Same as a = a - 9 |
-| \*= | Multiply a Variable | a \*= 2 | Same as a = a \* 2 |
-| /= | Divide a Variable | a /= 8 | Same as a = a / 8 |
-| &= | Bitwise And into a Variable | a &= 12 | Same as a = a & 12. If either value is not a number the ampersand concatenates instead, so s\$ &= "x" appends to a string. |
-| ;= | Concatenate to a Variable | f\$ ;= 9 | Same as f\$ = f\$ ; 9. Always concatenates, converting numbers to strings. |
-| ++ | Increment Prefix | ++a | Increment (add one) the the variable and return the value after the increment. (may be applied ONLY to numeric variables or array elements) |
-| ++ | Increment Suffix | a++ | Return the value of the variable and then increment the variable by one for the next time it is accessed. (may be applied ONLY to numeric variables or array elements) |
-| – | Decrement Prefix | –a | Decrement (subtract one) the variable and return the value after the decrement. (may be applied ONLY to numeric variables or array elements) |
-| – | Decrement Suffix | a– | Return the value of the variable and then decrement the variable by one for the next time it is accessed. (may be applied ONLY to numeric variables or array elements) |
-| [fill](../en/fill.md) | Array Fill | a fill 99 | Fills an array (that was previously [dim](../en/dim.md)ensioned) with a single value (may be a string or numeric expression) |
+| += | Zu einer Variable addieren | a += 7 | Dasselbe wie a = a + 7 |
+|  | An eine Variable anhängen | f += “.” | Dasselbe wie f = f + “.” |
+| -= | Von einer Variable subtrahieren | a -= 9 | Dasselbe wie a = a - 9 |
+| \*= | Eine Variable multiplizieren | a \*= 2 | Dasselbe wie a = a \* 2 |
+| /= | Eine Variable dividieren | a /= 8 | Dasselbe wie a = a / 8 |
+| &= | Bitweises UND in eine Variable | a &= 12 | Dasselbe wie a = a & 12. Ist einer der Werte keine Zahl, verkettet das kaufmännische Und stattdessen; s\$ &= "x" hängt also an eine Zeichenkette an. |
+| ;= | An eine Variable anhängen | f\$ ;= 9 | Dasselbe wie f\$ = f\$ ; 9. Verkettet immer und wandelt Zahlen in Zeichenketten um. |
+| ++ | Inkrement vorangestellt | ++a | Erhöht die Variable (um eins) und gibt den Wert nach dem Erhöhen zurück. (NUR für numerische Variablen oder Array-Elemente) |
+| ++ | Inkrement nachgestellt | a++ | Gibt den Wert der Variable zurück und erhöht die Variable dann für den nächsten Zugriff um eins. (NUR für numerische Variablen oder Array-Elemente) |
+| – | Dekrement vorangestellt | –a | Verringert die Variable (um eins) und gibt den Wert nach dem Verringern zurück. (NUR für numerische Variablen oder Array-Elemente) |
+| – | Dekrement nachgestellt | a– | Gibt den Wert der Variable zurück und verringert die Variable dann für den nächsten Zugriff um eins. (NUR für numerische Variablen oder Array-Elemente) |
+| [fill](./fill.md) | Array füllen | a fill 99 | Füllt ein (vorher mit [dim](./dim.md) angelegtes) Array mit einem einzigen Wert (ein Zeichenketten- oder numerischer Ausdruck) |

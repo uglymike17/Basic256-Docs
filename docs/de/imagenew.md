@@ -3,34 +3,34 @@ title: "ImageNew"
 sidebar_label: "ImageNew"
 ---
 
-## ImageNew (Function)
+## ImageNew (Funktion)
 
 ### Format
 
-**imagenew** ( [width](../en/integerexpressions.md), [height](../en/integerexpressions.md) )\
-**imagenew** ( [width](../en/integerexpressions.md), [height](../en/integerexpressions.md), [color](../en/integerexpressions.md) )
+**imagenew** ( [Breite](./integerexpressions.md), [Höhe](./integerexpressions.md) )\
+**imagenew** ( [Breite](./integerexpressions.md), [Höhe](./integerexpressions.md), [Farbe](./integerexpressions.md) )
 
-returns [internal_image_identifier](../en/stringexpressions.md)
+gibt [interne_Bildkennung](./stringexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Creates a new, empty image in memory of the given *width* and *height* (in pixels) and returns a string identifier for it, for use with the other Image\* functions and statements.
+Legt ein neues, leeres Bild der angegebenen *Breite* und *Höhe* (in Pixeln) im Speicher an und gibt eine Zeichenkette mit seiner Kennung zurück, die mit den anderen Image\*-Funktionen und -Anweisungen verwendet wird.
 
-The image is filled with *color* (see [Rgb](../en/rgb.md)). If *color* is omitted it defaults to fully transparent, so you can draw onto the image and later stamp it over a background without a solid rectangle behind it.
+Das Bild wird mit *Farbe* gefüllt (siehe [Rgb](./rgb.md)). Fehlt *Farbe*, ist es vollständig durchsichtig; so kannst du auf das Bild zeichnen und es später über einen Hintergrund stempeln, ohne dass ein einfarbiges Rechteck dahinter liegt.
 
-Free the image with [Unload](../en/unload.md) when you are done with it.
+Gib das Bild mit [Unload](./unload.md) frei, wenn du es nicht mehr brauchst.
 
-### Example
+### Beispiel
 
-    a = imagenew(100, 100)          # transparent 100x100 image
-    b = imagenew(64, 64, rgb(255,0,0))  # solid red 64x64 image
+    a = imagenew(100, 100)          # durchsichtiges Bild 100x100
+    b = imagenew(64, 64, rgb(255,0,0))  # einfarbig rotes Bild 64x64
     imagedraw a, 10, 10
     imagedraw b, 120, 10
 
-### See Also
+### Siehe auch
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Verfügbarkeit
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 und neuer. Dokumentiert anhand des [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).

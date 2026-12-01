@@ -3,22 +3,24 @@ title: "Wavwait"
 sidebar_label: "Wavwait"
 ---
 
-## WAVwait
+## WAVwait (Anweisung)
 
-**Veraltet.** Die WAV-Anweisungen sind veraltet. Beim Ausführen erscheint eine Warnung — `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Verwende stattdessen [Sound](./sound.md), SoundPlay oder SoundPlayer.
+**Veraltet.** Die WAV-Anweisungen sind veraltet. Wird eine davon ausgeführt, erscheint eine Warnung – `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Verwende stattdessen [SoundWait](./soundwait.md).
 
 ### Format
 
-**wavplay**
+**wavwait**
 
-### Description
+### Beschreibung
 
-Wait for the currently playing WAV file to complete.
+Wartet, bis die gerade spielende WAV-Datei fertig ist.
 
-### See Also
+### Siehe auch
 
-[Sound](./sound.md)
+[Say](./say.md), [Sound](./sound.md), [Volume](./volume.md), [SoundLength](./soundlength.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundWait](./soundwait.md)
 
-### New To Version
+### Versionsgeschichte
 
-0.9.6t
+|        |                |
+|--------|----------------|
+| 0.9.6t | Neu in dieser Version |

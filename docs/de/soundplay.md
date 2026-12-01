@@ -3,41 +3,41 @@ title: "SoundPlay"
 sidebar_label: "SoundPlay"
 ---
 
-## SoundPlay (Statement)
+## SoundPlay (Anweisung)
 
 ### Format
 
-**soundplay** *filename*\
-**soundplay** *url*\
-**soundplay** *resource*\
-**soundplay** *player#*\
-**soundplay** [array\[](../en/arrays.md)\]\
-**soundplay** [{ frequency1, duration1, frequency2, duration2, ... }](../en/lists.md)
+**soundplay** *Dateiname*\
+**soundplay** *URL*\
+**soundplay** *Ressource*\
+**soundplay** *Player#*\
+**soundplay** [Array\[](./arrays.md)\]\
+**soundplay** [{ Frequenz1, Dauer1, Frequenz2, Dauer2, ... }](./lists.md)
 
-### Description
+### Beschreibung
 
-Creates a sound instance, starts it, and returns immediately without waiting for playback to finish. It accepts four different argument types:
+Legt eine Klanginstanz an, startet sie und kehrt sofort zurück, ohne auf das Ende der Wiedergabe zu warten. Vier Arten von Argumenten werden angenommen:
 
-1. a *resource* string from [SoundLoad](../en/soundload.md) — plays from the in-memory bytes
-2. a plain *filename* or *url* — the media is read directly from disk or the network
-3. a *player#* from [SoundPlayer](../en/soundplayer.md) — starts (or resumes, if paused) that existing instance
-4. an array or list of frequency/duration pairs — plays generated tones (see [Sound](../en/sound.md))
+1. eine *Ressource*-Zeichenkette von [SoundLoad](./soundload.md) – spielt aus den Bytes im Speicher
+2. ein einfacher *Dateiname* oder eine *URL* – das Medium wird direkt von der Festplatte oder aus dem Netz gelesen
+3. eine *Player#* von [SoundPlayer](./soundplayer.md) – startet diese vorhandene Instanz (oder setzt sie fort, wenn sie angehalten ist)
+4. ein Array oder eine Liste aus Paaren von Frequenz und Dauer – spielt erzeugte Töne (siehe [Sound](./sound.md))
 
-[Sound](../en/sound.md) is the blocking twin of **soundplay** — same arguments, but it waits for playback to finish before the next line runs.
+[Sound](./sound.md) ist der blockierende Zwilling von **soundplay** – dieselben Argumente, aber es wartet, bis die Wiedergabe fertig ist, bevor die nächste Zeile ausgeführt wird.
 
-**Note:** each **soundplay** with a string argument creates a *new* sound instance with a new id. Fire it in a loop and instances will stack up — up to 100, after which ERROR_TOOMANYSOUNDS is thrown. Playing via a [SoundPlayer](../en/soundplayer.md) *player#* reuses the one instance instead.
+**Hinweis:** Jedes **soundplay** mit einem Zeichenketten-Argument legt eine *neue* Klanginstanz mit einer neuen Kennung an. Ruft man es in einer Schleife auf, häufen sich die Instanzen – bis zu 100, danach wird ERROR_TOOMANYSOUNDS ausgelöst. Die Wiedergabe über eine *Player#* von [SoundPlayer](./soundplayer.md) verwendet dagegen immer dieselbe Instanz.
 
-### Example
+### Beispiel
 
     res$ = soundload("bounce.mp3")
-    soundplay res$          # returns immediately
+    soundplay res$          # kehrt sofort zurück
     print "playing..."
-    soundwait               # block until it finishes
+    soundwait               # warten, bis es fertig ist
 
-### See Also
+### Siehe auch
 
-[Sound](../en/sound.md), [SoundLength](../en/soundlength.md), [SoundLoad](../en/soundload.md), [SoundPause](../en/soundpause.md), [SoundPlayer](../en/soundplayer.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md), [SoundVolume](../en/soundvolume.md), [SoundWait](../en/soundwait.md)
+[Sound](./sound.md), [SoundLength](./soundlength.md), [SoundLoad](./soundload.md), [SoundPause](./soundpause.md), [SoundPlayer](./soundplayer.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundVolume](./soundvolume.md), [SoundWait](./soundwait.md)
 
-### Availability
+### Verfügbarkeit
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 und neuer. Dokumentiert anhand des [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).

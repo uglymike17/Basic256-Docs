@@ -1,31 +1,31 @@
 ---
-title: "Variables"
-sidebar_label: "Variables"
+title: "Variablen"
+sidebar_label: "Variablen"
 ---
 
-## Variables
+## Variablen
 
-You can think of a variable as a place in the computer‘s memory to store things. Each variable has a name that must begin with a letter, and may consist of any number of letters, numbers, and dollar signs. Their names are case sensitive, the variable ’a’ is not the same as the variable “A”.\
-In BASIC-256 you do not need to define a variable before you use it. The variable is created when it is assigned a value for the first time and will retain its value until the program [end](../en/end.md)s or the variable is [unassign](../en/unassign.md)ed.
+Eine Variable kannst du dir als Platz im Speicher des Computers vorstellen, an dem man Dinge aufbewahrt. Jede Variable hat einen Namen, der mit einem Buchstaben beginnen muss und aus beliebig vielen Buchstaben, Ziffern und Dollarzeichen bestehen kann. Bei den Namen wird Groß- und Kleinschreibung unterschieden: Die Variable ‚a‘ ist nicht dieselbe wie die Variable „A“.\
+In BASIC-256 musst du eine Variable nicht festlegen, bevor du sie benutzt. Die Variable entsteht, wenn ihr zum ersten Mal ein Wert zugewiesen wird, und behält ihren Wert, bis das Programm [endet](./end.md) oder die Variable mit [unassign](./unassign.md) geleert wird.
 
-The keyword **let** may optionally be placed in front of an assignment, so `let a = 99` does exactly the same thing as `a = 99`. It is accepted for compatibility with older BASIC dialects and may be used when assigning to a plain variable, to a whole [array](../en/arrays.md), or to a single array element.
+Das Schlüsselwort **let** darf wahlweise vor einer Zuweisung stehen; `let a = 99` tut also genau dasselbe wie `a = 99`. Es wird aus Kompatibilität mit älteren BASIC-Dialekten akzeptiert und kann bei der Zuweisung an eine einfache Variable, an ein ganzes [Array](./arrays.md) oder an ein einzelnes Array-Element verwendet werden.
 
-### Example
+### Beispiel
 
 |  |  |
 |----|----|
-| a = 99 | Assigns the integer 99 to the variable a |
-| nom = “Jim” | Assigns the string “Jim” to the variable nom |
-| print “Say hello to ” + nom | Appends the string in nom the the string “Say hello to ” and displays the result |
-| a = a + 1 | Takes the value of a and adds one to it, then store the new value back into a |
-| let a = 99 | The optional let keyword; identical to a = 99 |
+| a = 99 | Weist der Variable a die ganze Zahl 99 zu |
+| nom = “Jim” | Weist der Variable nom die Zeichenkette “Jim” zu |
+| print “Say hello to ” + nom | Hängt die Zeichenkette in nom an die Zeichenkette “Say hello to ” und zeigt das Ergebnis an |
+| a = a + 1 | Nimmt den Wert von a, addiert eins und speichert den neuen Wert wieder in a |
+| let a = 99 | Das optionale Schlüsselwort let; dasselbe wie a = 99 |
 
-### See Also
+### Siehe auch
 
-- [Variable Operators](../en/variableoperators.md)
+- [Variablenoperatoren](./variableoperators.md)
 
-### History
+### Versionsgeschichte
 
 |           |                             |
 |-----------|-----------------------------|
-| 1.99.99.8 | variable typing was removed |
+| 1.99.99.8 | Typisierung von Variablen entfernt |

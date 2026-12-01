@@ -3,20 +3,20 @@ title: "Confirm"
 sidebar_label: "Confirm"
 ---
 
-## Confirm (Function)
+## Confirm (Funktion)
 
 ### Format
 
-**confirm** ( [prompt](../en/expressions.md) )\
-**confirm** ( [prompt](../en/expressions.md), [boolean_expression](../en/booleanexpressions.md))
+**confirm** ( [Eingabeaufforderung](./expressions.md) )\
+**confirm** ( [Eingabeaufforderung](./expressions.md), [boolescher_Ausdruck](./booleanexpressions.md))
 
-returns [boolean_expression](../en/booleanexpressions.md)
+gibt [boolescher_Ausdruck](./booleanexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-This function displays a message box with “Yes” and “No” buttons. A true value will be returned when the user selects “Yes” and false will be returned when “No” is selected. You may set the default button by setting a second argument to true or false.
+Diese Funktion zeigt ein Meldungsfenster mit den Schaltflächen „Ja“ und „Nein“ an. Wählt der Benutzer „Ja“, wird wahr zurückgegeben, bei „Nein“ falsch. Mit einem zweiten Argument true oder false kannst du die Standardschaltfläche festlegen.
 
-### Example
+### Beispiel
 
     ans = confirm("Do you wish to continue")
     if ans then
@@ -26,15 +26,15 @@ This function displays a message box with “Yes” and “No” buttons. A true
        end
     end if
 
-draws\
+zeigt\
 ![Confirm](@site/static/img/wiki/confirm.png)
 
-### See Also
+### Siehe auch
 
-[Alert](../en/alert.md), [Confirm](../en/confirm.md), [Input](../en/input.md), [Input Float](../en/input.md), [Input Integer](../en/input.md), [Input String](../en/input.md), [Key](../en/key.md), [Keypressed](../en/keypressed.md), [Prompt](../en/prompt.md)
+[Alert](./alert.md), [Confirm](./confirm.md), [Input](./input.md), [Input Float](./input.md), [Input Integer](./input.md), [Input String](./input.md), [Key](./key.md), [Keypressed](./keypressed.md), [Prompt](./prompt.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.9.42 | New to Version |
+| 0.9.9.42 | Neu in dieser Version |

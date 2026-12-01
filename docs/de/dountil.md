@@ -8,18 +8,14 @@ sidebar_label: "Dountil"
 ### Format
 
 **do**\
-[statement(s)](../en/programsyntax.md)\
-**until** *booleanexpression*
+[Anweisung(en)](./programsyntax.md)\
+**until** *boolescher_Ausdruck*
 
-### Description
+### Beschreibung
 
-Execute the [statement(s)](../en/programsyntax.md) inside the do loop whil the *booleanexpression* evaluates to false. Do / Until executes the statements one or more times. The test is done after each time the code in the loop is executed.
+Führt die [Anweisung(en)](./programsyntax.md) in der do-Schleife aus, solange der *boolesche Ausdruck* falsch ist. Do / Until führt die Anweisungen einmal oder öfter aus. Die Prüfung findet jeweils statt, nachdem der Code in der Schleife ausgeführt wurde.
 
-### See Also
-
-[For / Next](../en/fornext.md), [While / End While](../en/while.md)
-
-### Example
+### Beispiel
 
     t = 1
     do
@@ -27,7 +23,7 @@ Execute the [statement(s)](../en/programsyntax.md) inside the do loop whil the *
       t = t + 1
     until t > 5
 
-will print
+gibt aus
 
     1
     2
@@ -35,6 +31,10 @@ will print
     4
     5
 
-### New To Version
+### Siehe auch
+
+[For / Next](./fornext.md), [While / End While](./while.md)
+
+### Neu in Version
 
 0.9.4g

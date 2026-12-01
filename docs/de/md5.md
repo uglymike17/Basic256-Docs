@@ -3,34 +3,34 @@ title: "Md5"
 sidebar_label: "Md5"
 ---
 
-## MD5 (Function)
+## MD5 (Funktion)
 
 ### Format
 
-**md5** ( [string_expression](../en/stringexpressions.md) )
+**md5** ( [Zeichenketten_Ausdruck](./stringexpressions.md) )
 
-returns [string_expression](../en/stringexpressions.md)
+gibt [Zeichenketten_Ausdruck](./stringexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns a hexadecimal string with the MD5 digest of the [string_expression](../en/stringexpressions.md) argument. This function was derived from the RSA Data Security, Inc. MD5 Message-Digest Algorithm.
+Gibt eine hexadezimale Zeichenkette mit dem MD5-Hashwert des Arguments [Zeichenketten_Ausdruck](./stringexpressions.md) zurück. Diese Funktion beruht auf dem MD5 Message-Digest Algorithm von RSA Data Security, Inc.
 
-### Example
+### Beispiel
 
     print MD5("Something")
     print MD5("something")
 
-will display
+zeigt
 
     73f9977556584a369800e775b48f3dbe
     437b930db84b8079c2dd804a71936b5f
 
-### See Also
+### Siehe auch
 
-[Asc](../en/asc.md), [Chr](../en/chr.md), [Count](../en/count.md), [Countx](../en/countx.md), [Explode](../en/explode.md), [Explodex](../en/explodex.md), [Implode](../en/implode.md), [Instr](../en/instr.md), [Instrx](../en/instrx.md), [Left](../en/left.md), [Length](../en/length.md), [Ljust](../en/ljust.md), [Lower](../en/lower.md), [LTrim](../en/ltrim.md), [MD5](../en/md5.md), [Mid](../en/mid.md), [Midx](../en/midx.md), [Replace](../en/replace.md), [Replacex](../en/replacex.md), [Right](../en/right.md), [Rjust](../en/rjust.md), [RTrim](../en/rtrim.md), [Serialize](../en/serialize.md), [String](../en/string.md), [Trim](../en/trim.md), [Unserialize](../en/unserialize.md), [Upper](../en/upper.md), [Zfill](../en/zfill.md)
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.6.37 | New To Version |
+| 0.9.6.37 | Neu in dieser Version |

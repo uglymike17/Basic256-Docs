@@ -3,28 +3,28 @@ title: "Spritepoly"
 sidebar_label: "Spritepoly"
 ---
 
-## Spritepoly (Statement)
+## Spritepoly (Anweisung)
 
 ### Format
 
-**spritepoly** *sprite_number*, [variable\[](../en/arrays.md)\]\
-**spritepoly** ( *sprite_number*, [variable\[](../en/arrays.md)\] )\
-**spritepoly** *sprite_number*, [{ x1, y1, x2, y2, x3, y3 ... }](../en/lists.md)\
-**spritepoly** ( *sprite_number*, [{ x1, y1, x2, y2, x3, y3 ... }](../en/lists.md) )\
-**spritepoly** *sprite_number*, [{ {x1, y1}, {x2, y2}, {x3, y3} ... }](../en/lists.md)\
-**spritepoly** ( *sprite_number*, [{ {x1, y1}, {x2, y2}, {x3, y3} ... }](../en/lists.md) )
+**spritepoly** *Spritenummer*, [Variable\[](./arrays.md)\]\
+**spritepoly** ( *Spritenummer*, [Variable\[](./arrays.md)\] )\
+**spritepoly** *Spritenummer*, [{ x1, y1, x2, y2, x3, y3 ... }](./lists.md)\
+**spritepoly** ( *Spritenummer*, [{ x1, y1, x2, y2, x3, y3 ... }](./lists.md) )\
+**spritepoly** *Spritenummer*, [{ {x1, y1}, {x2, y2}, {x3, y3} ... }](./lists.md)\
+**spritepoly** ( *Spritenummer*, [{ {x1, y1}, {x2, y2}, {x3, y3} ... }](./lists.md) )
 
-### Description
+### Beschreibung
 
-Create a sprite from a list of points that represent a polygon. The sides of the polygon are defined by the values stored in the array, which should be stored as x,y pairs, sequentially. The length of a one dimensional array/2 or the number of rows on a two dimensional array will define the number of points.
+Erzeugt ein Sprite aus einer Liste von Punkten, die ein Vieleck bilden. Die Seiten des Vielecks sind durch die Werte im Array festgelegt, die nacheinander als x,y-Paare gespeichert sein sollten. Die Länge eines eindimensionalen Arrays geteilt durch 2 oder die Zeilenzahl eines zweidimensionalen Arrays bestimmt die Anzahl der Punkte.
 
-The polygon is moved into the top left corner of the sprite for you, so it does not matter whereabouts it is drawn — negative coordinates are fine. The sprite is made just big enough to hold the polygon and the [penwidth](../en/penwidth.md) it is drawn with, since half of a line's thickness falls outside the shape it outlines.
+Das Vieleck wird automatisch in die linke obere Ecke des Sprites verschoben; es spielt also keine Rolle, wo es gezeichnet wird – auch negative Koordinaten sind in Ordnung. Das Sprite wird gerade so groß gemacht, dass das Vieleck und die [penwidth](./penwidth.md), mit der es gezeichnet wird, hineinpassen, denn die Hälfte der Linienstärke liegt außerhalb der umrissenen Form.
 
-One dimensional arrays and lists must have at least six values and an even number of values. A two dimensional array may have 3 or more rows but must have two columns.
+Eindimensionale Arrays und Listen müssen mindestens sechs Werte und eine gerade Anzahl von Werten haben. Ein zweidimensionales Array darf 3 oder mehr Zeilen haben, muss aber zwei Spalten haben.
 
-### Example
+### Beispiel
 
-    # create an arrow that spins and follows the mouse
+    # einen Pfeil bauen, der sich dreht und der Maus folgt
     spritedim 1
     color darkblue, blue
     penwidth 2
@@ -44,15 +44,15 @@ One dimensional arrays and lists must have at least six values and an even numbe
        pause .1
     end while
 
-### See Also
+### Siehe auch
 
-[Poly](../en/poly.md), [Spritecollide](../en/spritecollide.md), [Spritedim](../en/spritedim.md), [Spriteh](../en/spriteh.md), [Spritehide](../en/spritehide.md), [Spriteload](../en/spriteload.md), [Spritemove](../en/spritemove.md), [Spriteo](../en/spriteo.md), [Spritepoly](../en/spritepoly.md), [Spriteplace](../en/spriteplace.md), [Spriter](../en/spriter.md), [Sprites](../en/sprites.md), [Spriteshow](../en/spriteshow.md), [Spriteslice](../en/spriteslice.md), [Spritetext](../en/spritetext.md), [Spritev](../en/spritev.md), [Spritew](../en/spritew.md), [Spritex](../en/spritex.md), [Spritey](../en/spritey.md)
+[Poly](./poly.md), [Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteo](./spriteo.md), [Spritepoly](./spritepoly.md), [Spriteplace](./spriteplace.md), [Spriter](./spriter.md), [Sprites](./sprites.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritetext](./spritetext.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
 
-### History
+### Versionsgeschichte
 
-|            |                                               |
-|------------|-----------------------------------------------|
-| 0.9.9.70   | New To Version                                |
-| 1.99.99.55 | two dimensional list support was added        |
-| 1.99.99.72 | added required \[\] to passing variable array |
-| 2.1.2      | the polygon is now placed correctly wherever it is drawn, and the sprite allows for the pen width |
+|            |                                                                |
+|------------|----------------------------------------------------------------|
+| 0.9.9.70   | Neu in dieser Version                                          |
+| 1.99.99.55 | Unterstützung für zweidimensionale Listen hinzugefügt          |
+| 1.99.99.72 | Erforderliches \[\] bei der Übergabe einer Array-Variable hinzugefügt |
+| 2.1.2      | Das Vieleck wird jetzt richtig platziert, egal wo es gezeichnet wird, und das Sprite berücksichtigt die Stiftbreite |

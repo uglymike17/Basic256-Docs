@@ -1,58 +1,58 @@
 ---
-title: "Logical Operators"
-sidebar_label: "Logical Operators"
+title: "Logische Operatoren"
+sidebar_label: "Logische Operatoren"
 ---
 
-#### Logical Operators
+#### Logische Operatoren
 
-Logical operators work on Boolean (true/false) values. These values often come as [Boolean Constants](../en/booleanconstants.md) and [Comparison Operators](../en/comparisonoperators.md).
+Logische Operatoren arbeiten mit booleschen Werten (wahr/falsch). Diese Werte kommen oft als [boolesche Konstanten](./booleanconstants.md) und aus [Vergleichsoperatoren](./comparisonoperators.md).
 
-| Logical Operators |                               |         |          |
-|-------------------|-------------------------------|---------|----------|
-| Operator          | Name                          | Example | Comments |
-| NOT               | Logical Negation              | NOT a   |          |
-| AND               | Logical Conjunction           | a AND b |          |
-| OR                | Logical Disjunction           | a OR b  |          |
-| XOR               | Logical Exclusive Disjunction | a XOR b |          |
+| Logische Operatoren |                               |         |             |
+|-------------------|-------------------------------|---------|-------------|
+| Operator          | Name                          | Beispiel | Bemerkungen |
+| NOT               | Logische Negation (NICHT)     | NOT a   |             |
+| AND               | Logische Konjunktion (UND)    | a AND b |             |
+| OR                | Logische Disjunktion (ODER)   | a OR b  |             |
+| XOR               | Exklusives ODER               | a XOR b |             |
 
 ##### Not
 
-Also known as Boolean negation.
+Auch boolesche Negation genannt.
 
-|           |       |
-|-----------|-------|
-| not true  | false |
-| not false | true  |
+|           |        |
+|-----------|--------|
+| not true  | falsch |
+| not false | wahr   |
 
 ##### And
 
-Also known as a Boolean product.
+Auch boolesches Produkt genannt.
 
-|                 |       |
-|-----------------|-------|
-| false and false | false |
-| false and true  | false |
-| true and false  | false |
-| true and true   | true  |
+|                 |        |
+|-----------------|--------|
+| false and false | falsch |
+| false and true  | falsch |
+| true and false  | falsch |
+| true and true   | wahr   |
 
 ##### Or
 
-Also known as Boolean addition.
+Auch boolesche Addition genannt.
 
-|                |       |
-|----------------|-------|
-| false or false | false |
-| false or true  | true  |
-| true or false  | true  |
-| true or true   | true  |
+|                |        |
+|----------------|--------|
+| false or false | falsch |
+| false or true  | wahr   |
+| true or false  | wahr   |
+| true or true   | wahr   |
 
 ##### Xor
 
-The exclusive or. “You can have you cake XOR you can eat it.”
+Das exklusive Oder: „Entweder du behältst den Kuchen XOR du isst ihn.“
 
-|                 |       |
-|-----------------|-------|
-| false xor false | false |
-| false xor true  | true  |
-| true xor false  | true  |
-| true xor true   | false |
+|                 |        |
+|-----------------|--------|
+| false xor false | falsch |
+| false xor true  | wahr   |
+| true xor false  | wahr   |
+| true xor true   | falsch |

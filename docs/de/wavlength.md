@@ -3,27 +3,27 @@ title: "Wavlength"
 sidebar_label: "Wavlength"
 ---
 
-## WAVlength (Function)
+## WAVlength (Funktion)
 
-**Obsolete.** The WAV statements are obsolete. Running one prints a warning — `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Use [SoundLength](../en/soundlength.md) instead.
+**Veraltet.** Die WAV-Anweisungen sind veraltet. Wird eine davon ausgeführt, erscheint eine Warnung – `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Verwende stattdessen [SoundLength](./soundlength.md).
 
 ### Format
 
 **wavlength**\
 **wavlength** ( )
 
-returns [float_expression](../en/floatexpressions.md)
+gibt [Gleitkomma_Ausdruck](./floatexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the length in decimal seconds of the current autio file loaded by [WAVplay](../en/wavplay.md).
+Gibt die Länge der aktuell mit [WAVplay](./wavplay.md) geladenen Audiodatei in Sekunden (als Dezimalzahl) zurück.
 
-### See Also
+### Siehe auch
 
-[Say](../en/say.md), [Sound](../en/sound.md), [Volume](../en/volume.md), [SoundLength](../en/soundlength.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md), [SoundWait](../en/soundwait.md)
+[Say](./say.md), [Sound](./sound.md), [Volume](./volume.md), [SoundLength](./soundlength.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundWait](./soundwait.md)
 
-### History
+### Versionsgeschichte
 
 |         |                 |
 |---------|-----------------|
-| 1.1.1.3 | New to version. |
+| 1.1.1.3 | Neu in dieser Version |

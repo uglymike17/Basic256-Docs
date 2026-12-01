@@ -3,25 +3,25 @@ title: "Graphheight"
 sidebar_label: "Graphheight"
 ---
 
-## Graphheight (Function)
+## Graphheight (Funktion)
 
 ### Format
 
-graphheight\
-graphheight()
+**graphheight**\
+**graphheight**()
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the height (y dimension) of the current graphics display window.
+Gibt die Höhe (y-Ausdehnung) des aktuellen Grafikfensters zurück.
 
-### See Also
+### Siehe auch
 
-[Clg](../en/clg.md), [FastGraphics](../en/fastgraphics.md), [Graphheight](../en/graphheight.md), [Graphsize](../en/graphsize.md), [Graphwidth](../en/graphwidth.md), [Refresh](../en/refresh.md)
+[Clg](./clg.md), [FastGraphics](./fastgraphics.md), [Graphheight](./graphheight.md), [Graphsize](./graphsize.md), [Graphwidth](./graphwidth.md), [Refresh](./refresh.md)
 
-### History
+### Versionsgeschichte
 
 |       |                |
 |-------|----------------|
-| 0.9.3 | New To Version |
+| 0.9.3 | Neu in dieser Version |

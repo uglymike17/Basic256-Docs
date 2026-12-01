@@ -3,35 +3,35 @@ title: "Getsetting"
 sidebar_label: "Getsetting"
 ---
 
-## GetSetting (Function)
+## GetSetting (Funktion)
 
 ### Format
 
-**getsetting** ( [program_name](../en/stringexpressions.md), [setting_key_name](../en/stringexpressions.md) )
+**getsetting** ( [Programmname](./stringexpressions.md), [Einstellungsschlüssel](./stringexpressions.md) )
 
-returns [string_expression](../en/stringexpressions.md)
+gibt [Zeichenketten_Ausdruck](./stringexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Retrieve a setting from the system registry (or other persistent storage). The [program_name](../en/stringexpressions.md) and [setting_key_name](../en/stringexpressions.md) are required by this function to access a previously saved setting. The empty string “” will be returned if the requested setting has not been previously set.
+Liest eine Einstellung aus der Registrierung des Systems (oder einem anderen dauerhaften Speicher). Diese Funktion braucht [Programmname](./stringexpressions.md) und [Einstellungsschlüssel](./stringexpressions.md), um auf eine früher gespeicherte Einstellung zuzugreifen. Wurde die gewünschte Einstellung noch nie gesetzt, wird die leere Zeichenkette „“ zurückgegeben.
 
-The saved value will be available to other BASIC-256 programs and should remain available for an extended period.
+Der gespeicherte Wert steht auch anderen BASIC-256-Programmen zur Verfügung und sollte lange erhalten bleiben.
 
-This statement may be disabled because of potential system security issues. Availability may be configured in the IDE by going to the Edit\>Preferences menu.
+Diese Anweisung kann wegen möglicher Sicherheitsprobleme gesperrt sein. Ob sie verfügbar ist, lässt sich in der Entwicklungsumgebung im Menü Bearbeiten\>Einstellungen festlegen.
 
-### See Also
-
-[SetSetting](../en/setsetting.md)
-
-### Example
+### Beispiel
 
     setsetting "thisprogram", "testsetting", "value of setting"
     print getsetting("thisprogram", "testsetting")
 
-will print
+gibt aus
 
     value of setting
 
-### New To Version
+### Siehe auch
+
+[SetSetting](./setsetting.md)
+
+### Neu in Version
 
 0.9.6.38

@@ -1,17 +1,17 @@
 ---
-title: "Maplist"
-sidebar_label: "Maplist"
+title: "Map-Listen"
+sidebar_label: "Map-Listen"
 ---
 
-## Map List - Keys and Values
+## Map-Listen – Schlüssel und Werte
 
-A Map List is a connection of string keys and associated values. The key and value are separated by **‘-\>’** and key value pairs are separated by commas **‘,’**. Remember, maps are automatically sorted by their keys and a Map List will sort automatically at run-time.
+Eine Map-Liste ist eine Zuordnung von Zeichenketten-Schlüsseln zu Werten. Schlüssel und Wert werden durch **‘-\>’** getrennt, Schlüssel-Wert-Paare durch Kommas **‘,’**. Denk daran: Maps werden automatisch nach ihren Schlüsseln sortiert, und auch eine Map-Liste wird beim Ausführen automatisch sortiert.
 
-You may use Map Lists in many statements that are expecting maps and can be used to create a map without the [map](../en/map.md) statement.
+Map-Listen kannst du in vielen Anweisungen verwenden, die Maps erwarten, und mit ihnen eine Map ohne die Anweisung [map](./map.md) anlegen.
 
-A Map List may be written over as many lines as it needs, one pair to a line, with a [remark](../en/rem.md) inside the braces. See [Lists](../en/lists.md).
+Eine Map-Liste darf über so viele Zeilen gehen wie nötig, ein Paar pro Zeile, mit einer [Bemerkung](./rem.md) innerhalb der Klammern. Siehe [Listen](./lists.md).
 
-### Example
+### Beispiel
 
     inventory = {"apple"->.27,"bananna"->.18,"orange"->.43, "grapefruit"->1.02}
     print "fruit","price"
@@ -19,9 +19,9 @@ A Map List may be written over as many lines as it needs, one pair to a line, wi
         ? f,p
     next
 
-### History
+### Versionsgeschichte
 
-|         |                 |
-|---------|-----------------|
-| 2.0.0.0 | Added Map Lists |
-| 2.1.2 | Map Lists may be written over several lines, with remarks inside the braces |
+|         |                         |
+|---------|-------------------------|
+| 2.0.0.0 | Map-Listen hinzugefügt  |
+| 2.1.2 | Map-Listen dürfen über mehrere Zeilen gehen und Bemerkungen innerhalb der Klammern enthalten |

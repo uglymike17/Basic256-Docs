@@ -3,36 +3,36 @@ title: "Dbrow"
 sidebar_label: "Dbrow"
 ---
 
-## DBRow (Function)
+## DBRow (Funktion)
 
 ### Format
 
 **dbrow**\
 **dbrow** ( )\
-**dbrow** ( [database_number](../en/integerexpressions.md) )\
-**dbrow** ( [database_number](../en/integerexpressions.md) , [database_recordset_number](../en/integerexpressions.md) )
+**dbrow** ( [Datenbanknummer](./integerexpressions.md) )\
+**dbrow** ( [Datenbanknummer](./integerexpressions.md) , [Datensatzgruppennummer](./integerexpressions.md) )
 
-returns [boolean_expression](../en/booleanexpressions.md)
+gibt [boolescher_Ausdruck](./booleanexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Function that advances the record set to the next row. Returns a true value if there is a row or false if we are at the end of the record set.
+Funktion, die die Datensatzgruppe zur nächsten Zeile weiterschaltet. Gibt wahr zurück, wenn es eine Zeile gibt, und falsch, wenn das Ende der Datensatzgruppe erreicht ist.
 
-### Example
+### Beispiel
 
-See example of usage on [DBOpen](../en/dbopen.md) page.
+Siehe das Anwendungsbeispiel auf der Seite [DBOpen](./dbopen.md).
 
-### See Also
+### Siehe auch
 
-*(See [en:start](../en/start.md).)*&noheader)
+[DBClose](./dbclose.md), [DBCloseSet](./dbcloseset.md), [DBExecute](./dbexecute.md), [DBFloat](./dbfloat.md), [DBInt](./dbint.md), [DBNull](./dbnull.md), [DBOpen](./dbopen.md), [DBOpenSet](./dbopenset.md), [DBString](./dbstring.md)
 
-### External Links
+### Externe Links
 
-More information about databases in general and SQLite specifically can be found at [SQLite Home Page](http://sqlite.org) and [SQL at Wikipedia](http://en.wikipedia.org/wiki/SQL).
+Mehr über Datenbanken im Allgemeinen und SQLite im Besonderen findest du auf der [SQLite-Homepage](http://sqlite.org) und bei [SQL in der Wikipedia](https://de.wikipedia.org/wiki/SQL).
 
-### History
+### Versionsgeschichte
 
-|          |                                              |
-|----------|----------------------------------------------|
-| 0.9.6y   | New to Version                               |
-| 0.9.9.19 | Added ability to have 8 database connections |
+|          |                                                     |
+|----------|-----------------------------------------------------|
+| 0.9.6y   | Neu in dieser Version                               |
+| 0.9.9.19 | Bis zu 8 Datenbankverbindungen möglich              |

@@ -3,38 +3,38 @@ title: "SetGraph"
 sidebar_label: "SetGraph"
 ---
 
-## SetGraph (Statement)
+## SetGraph (Anweisung)
 
 ### Format
 
-**setgraph** [internal_image_identifier](../en/stringexpressions.md)\
-**setgraph** ( [internal_image_identifier](../en/stringexpressions.md) )\
+**setgraph** [interne_Bildkennung](./stringexpressions.md)\
+**setgraph** ( [interne_Bildkennung](./stringexpressions.md) )\
 **setgraph**\
 **setgraph** ( )
 
-### Description
+### Beschreibung
 
-Redirects all graphics output to an image held in memory, or sends it back to the graphics output window.
+Leitet die gesamte Grafikausgabe auf ein Bild im Speicher um oder schickt sie zurück ins Grafikfenster.
 
-Given an identifier returned by [ImageNew](../en/imagenew.md), [ImageLoad](../en/imageload.md), or [ImageCopy](../en/imagecopy.md), every drawing statement that follows — [Plot](../en/plot.md), [Line](../en/line.md), [Rect](../en/rect.md), [Circle](../en/circle.md), [Ellipse](../en/ellipse.md), [Arc](../en/arc.md), [Chord](../en/chord.md), [Pie](../en/pie.md), [Poly](../en/poly.md), [Text](../en/text.md), [Stamp](../en/stamp.md), [ImageDraw](../en/imagedraw.md), and so on — paints onto that image instead of onto the screen.
+Mit einer Kennung, die [ImageNew](./imagenew.md), [ImageLoad](./imageload.md) oder [ImageCopy](./imagecopy.md) zurückgegeben hat, malt jede folgende Zeichenanweisung – [Plot](./plot.md), [Line](./line.md), [Rect](./rect.md), [Circle](./circle.md), [Ellipse](./ellipse.md), [Arc](./arc.md), [Chord](./chord.md), [Pie](./pie.md), [Poly](./poly.md), [Text](./text.md), [Stamp](./stamp.md), [ImageDraw](./imagedraw.md) und so weiter – auf dieses Bild statt auf den Bildschirm.
 
-Used with no argument, or with an empty string, drawing returns to the graphics output window.
+Ohne Argument oder mit einer leeren Zeichenkette wird wieder ins Grafikfenster gezeichnet.
 
-While drawing is redirected to an image:
+Solange auf ein Bild umgeleitet wird:
 
-- [GraphWidth](../en/graphwidth.md) and [GraphHeight](../en/graphheight.md) return the size of the image, not the size of the graphics window.
-- [Clg](../en/clg.md) clears the image.
-- [Pixel](../en/pixel.md) reads from the image, and [ImgSave](../en/imgsave.md) saves the image.
-- [GetSlice](../en/getslice.md) and [SpriteDim](../en/spritedim.md) take their pixels from the image.
-- [Refresh](../en/refresh.md) and [FastGraphics](../en/fastgraphics.md) have no effect, since nothing is being drawn on the screen.
+- geben [GraphWidth](./graphwidth.md) und [GraphHeight](./graphheight.md) die Größe des Bildes zurück, nicht die des Grafikfensters.
+- löscht [Clg](./clg.md) das Bild.
+- liest [Pixel](./pixel.md) aus dem Bild, und [ImgSave](./imgsave.md) speichert das Bild.
+- nehmen [GetSlice](./getslice.md) und [SpriteDim](./spritedim.md) ihre Pixel aus dem Bild.
+- haben [Refresh](./refresh.md) und [FastGraphics](./fastgraphics.md) keine Wirkung, weil nichts auf dem Bildschirm gezeichnet wird.
 
-[Unload](../en/unload.md)ing the image that is currently being drawn on returns drawing to the graphics output window automatically.
+Wird das Bild, auf dem gerade gezeichnet wird, mit [Unload](./unload.md) freigegeben, wird automatisch wieder ins Grafikfenster gezeichnet.
 
-### Errors
+### Fehler
 
-If the value is an image identifier but no such image is loaded, ERROR_IMAGERESOURCE is raised and drawing returns to the graphics output window. If the value is not an image identifier at all, ERROR_INVALIDRESOURCE is raised and the current drawing target is left unchanged. See [Error Codes](../en/errorcodes.md).
+Ist der Wert eine Bildkennung, aber kein solches Bild geladen, wird ERROR_IMAGERESOURCE ausgelöst, und es wird wieder ins Grafikfenster gezeichnet. Ist der Wert überhaupt keine Bildkennung, wird ERROR_INVALIDRESOURCE ausgelöst, und das aktuelle Zeichenziel bleibt unverändert. Siehe [Fehlercodes](./errorcodes.md).
 
-### Example
+### Beispiel
 
     graphsize 300,300
     clg
@@ -42,28 +42,28 @@ If the value is an image identifier but no such image is loaded, ERROR_IMAGERESO
     color blue
     circle 50,50,50
 
-    # copy the top left corner of the window into memory
+    # die linke obere Ecke des Fensters in den Speicher kopieren
     i = imagecopy(0,0,100,100)
 
-    # draw on the copy, not on the screen
+    # auf die Kopie zeichnen, nicht auf den Bildschirm
     setgraph i
     color red
     rect 0,0,20,20
 
-    # send drawing back to the screen
+    # wieder auf den Bildschirm zeichnen
     setgraph
     color green
     rect 0,150,150,150
 
-    # place the modified copy over the green square
+    # die veränderte Kopie über das grüne Quadrat legen
     imagedraw i, 0, 150
     refresh
     unload i
 
-### See Also
+### Siehe auch
 
-[Clg](../en/clg.md), [GraphHeight](../en/graphheight.md), [GraphWidth](../en/graphwidth.md), [ImageCopy](../en/imagecopy.md), [ImageDraw](../en/imagedraw.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImgSave](../en/imgsave.md), [Pixel](../en/pixel.md), [Unload](../en/unload.md)
+[Clg](./clg.md), [GraphHeight](./graphheight.md), [GraphWidth](./graphwidth.md), [ImageCopy](./imagecopy.md), [ImageDraw](./imagedraw.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImgSave](./imgsave.md), [Pixel](./pixel.md), [Unload](./unload.md)
 
-### Availability
+### Verfügbarkeit
 
-Present in BASIC-256 2.0 alongside the Image\* statements, but not previously documented. Described here from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256) source.
+In BASIC-256 2.0 zusammen mit den Image\*-Anweisungen vorhanden, aber bisher nicht dokumentiert. Hier beschrieben anhand des Quellcodes des [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).

@@ -3,25 +3,25 @@ title: "Msec"
 sidebar_label: "Msec"
 ---
 
-## Msec (Function)
+## Msec (Funktion)
 
 ### Format
 
 **msec**\
 **msec** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the number of milliseconds the current BASIC256 program has been running.
+Gibt die Anzahl der Millisekunden zurück, die das aktuelle BASIC256-Programm schon läuft.
 
-### See Also
+### Siehe auch
 
-[Day](../en/day.md), [FrameRate](../en/framerate.md), [Hour](../en/hour.md), [Minute](../en/minute.md), [Month](../en/month.md), [Msec](../en/msec.md), [Pause](../en/pause.md), [Second](../en/second.md), [Year](../en/year.md)
+[Day](./day.md), [FrameRate](./framerate.md), [Hour](./hour.md), [Minute](./minute.md), [Month](./month.md), [Msec](./msec.md), [Pause](./pause.md), [Second](./second.md), [Year](./year.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.6.60 | New To Version |
+| 0.9.6.60 | Neu in dieser Version |

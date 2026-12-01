@@ -3,26 +3,26 @@ title: "OffError"
 sidebar_label: "OffError"
 ---
 
-## OffError (Statement)
+## OffError (Anweisung)
 
 ### Format
 
 **offerror**
 
-### Description
+### Beschreibung
 
-Removes the last error trap defined with the [OnError](../en/onerror.md) statement. Error traps are kept in a stack: if an earlier trap is still defined, it becomes the active one again. If all of the traps have been removed then error trapping is restored to the default behavior, and an error stops the program.
+Entfernt die zuletzt mit der Anweisung [OnError](./onerror.md) festgelegte Fehlerbehandlung. Fehlerbehandlungen werden in einem Stapel gehalten: Ist noch eine frühere festgelegt, wird sie wieder die aktive. Sind alle entfernt, gilt wieder das Standardverhalten, und ein Fehler hält das Programm an.
 
-### Example
+### Beispiel
 
-See examples of usage on [OnError](../en/onerror.md) and [ThrowError](../en/throwerror.md) pages.
+Anwendungsbeispiele findest du auf den Seiten [OnError](./onerror.md) und [ThrowError](./throwerror.md).
 
-### See Also
+### Siehe auch
 
-[Error Codes](../en/errorcodes.md), [Lasterror](../en/lasterror.md), [Lasterrorextra](../en/lasterrorextra.md), [Lasterrorline](../en/lasterrorline.md), [Lasterrormessage](../en/lasterrormessage.md), [Offerror](../en/offerror.md), [Onerror](../en/onerror.md), [ThrowError](../en/throwerror.md), [Try / Catch / EndTry](../en/try.md)
+[Fehlercodes](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-### History
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.6z | New To Version |
+| 0.9.6z | Neu in dieser Version |

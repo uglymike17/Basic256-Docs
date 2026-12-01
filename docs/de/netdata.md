@@ -3,30 +3,30 @@ title: "Netdata"
 sidebar_label: "Netdata"
 ---
 
-## NetData (Function)
+## NetData (Funktion)
 
 ### Format
 
 **netdata**\
 **netdata** ( )\
-**netdata** ( [network_socket_number](../en/integerexpressions.md) )
+**netdata** ( [Netzwerk_Socketnummer](./integerexpressions.md) )
 
-returns [boolean_expression](../en/booleanexpressions.md)
+gibt [boolescher_Ausdruck](./booleanexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns a true value if there is data waiting to be read in using the [NetRead](../en/netread.md) function, else returns false. If [network_socket_number](../en/integerexpressions.md) is not specified socket number zero (0) will be used.
+Gibt wahr zurück, wenn Daten darauf warten, mit der Funktion [NetRead](./netread.md) gelesen zu werden, sonst falsch. Wird keine [Netzwerk_Socketnummer](./integerexpressions.md) angegeben, wird die Socketnummer null (0) verwendet.
 
-### Example
+### Beispiel
 
-See example of usage on [NetConnect](../en/netconnect.md) page.
+Siehe das Anwendungsbeispiel auf der Seite [NetConnect](./netconnect.md).
 
-### See Also
+### Siehe auch
 
-[Freenet](../en/freenet.md), [NetAddress](../en/netaddress.md), [NetClose](../en/netclose.md), [NetConnect](../en/netconnect.md), [NetData](../en/netdata.md), [NetListen](../en/netlisten.md), [NetRead](../en/netread.md), [NetWrite](../en/netwrite.md)
+[Freenet](./freenet.md), [NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetConnect](./netconnect.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.6.31 | New To Version |
+| 0.9.6.31 | Neu in dieser Version |

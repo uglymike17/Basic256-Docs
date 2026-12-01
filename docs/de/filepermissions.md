@@ -1,140 +1,145 @@
 ---
-title: "File and Folder Permissions"
-sidebar_label: "File Permissions"
+title: "Datei- und Ordnerberechtigungen"
+sidebar_label: "Dateiberechtigungen"
 ---
 
-## File and Folder Permissions
+## Datei- und Ordnerberechtigungen
 
-### Description
+### Beschreibung
 
-BASIC-256 programs are shared, downloaded and handed around, and are often run
-by somebody who did not write them and has not read them. So that a program
-cannot quietly damage, delete or read files elsewhere on the computer, every
-statement that names a file or a folder is checked before it runs.
+BASIC-256-Programme werden weitergegeben, heruntergeladen und herumgereicht und
+oft von jemandem ausgeführt, der sie nicht geschrieben und nicht gelesen hat.
+Damit ein Programm nicht heimlich Dateien an anderer Stelle auf dem Computer
+beschädigen, löschen oder lesen kann, wird jede Anweisung, die eine Datei oder
+einen Ordner nennt, vor der Ausführung geprüft.
 
-**A program may use its own folder freely.** The folder the program was loaded
-from, and every folder below it, belongs to the program. Creating, reading,
-writing and deleting files there happens with no question asked. Most programs
-never touch anything else and are completely unaffected by this.
+**Ein Programm darf seinen eigenen Ordner frei benutzen.** Der Ordner, aus dem
+das Programm geladen wurde, und alle Ordner darunter gehören dem Programm. Dort
+werden Dateien ohne Rückfrage angelegt, gelesen, geschrieben und gelöscht. Die
+meisten Programme greifen nie auf etwas anderes zu und merken von alldem nichts.
 
-When run from the IDE, that folder is the one the program file is saved in.
-When run from the command line, it is the folder you were in when you started
-BASIC-256.
+Beim Start aus der Entwicklungsumgebung ist das der Ordner, in dem die
+Programmdatei gespeichert ist. Beim Start von der Kommandozeile ist es der
+Ordner, in dem du warst, als du BASIC-256 gestartet hast.
 
-**Anything outside that folder is the user's decision**, not the program's.
+**Über alles außerhalb dieses Ordners entscheidet der Benutzer**, nicht das Programm.
 
-### Statements that are checked
+### Anweisungen, die geprüft werden
 
-| Statement | What is checked |
+| Anweisung | Was geprüft wird |
 |----|----|
-| [Open](../en/open.md), [Openb](../en/open.md) | the file being opened |
-| [Kill](../en/kill.md) | the file being deleted |
-| [MkDir](../en/mkdir.md) | the folder being created |
-| [ImgSave](../en/imgsave.md) | the image file being written |
-| [DbOpen](../en/dbopen.md) | the database file being opened |
-| [DbExecute](../en/dbexecute.md), [DbOpenSet](../en/dbopenset.md) | the file named by an `ATTACH DATABASE` or `VACUUM INTO` statement |
+| [Open](./open.md), [Openb](./open.md) | die Datei, die geöffnet wird |
+| [Kill](./kill.md) | die Datei, die gelöscht wird |
+| [MkDir](./mkdir.md) | der Ordner, der angelegt wird |
+| [ImgSave](./imgsave.md) | die Bilddatei, die geschrieben wird |
+| [DbOpen](./dbopen.md) | die Datenbankdatei, die geöffnet wird |
+| [DbExecute](./dbexecute.md), [DbOpenSet](./dbopenset.md) | die Datei, die eine Anweisung `ATTACH DATABASE` oder `VACUUM INTO` nennt |
 
-### Statements that are not checked
+### Anweisungen, die nicht geprüft werden
 
-[Read](../en/read.md), [Readline](../en/readline.md), [Readbyte](../en/readbyte.md),
-[Write](../en/write.md), [Writeline](../en/writeline.md), [Writebyte](../en/writebyte.md),
-[Seek](../en/seek.md), [Reset](../en/reset.md), [Close](../en/close.md), [Eof](../en/eof.md) and
-[Size](../en/size.md) are **not** checked separately. They all work on a file that
-[Open](../en/open.md) has already opened, and the decision was made then. A program
-that writes ten thousand lines is asked at most once, when it opens the file.
+[Read](./read.md), [Readline](./readline.md), [Readbyte](./readbyte.md),
+[Write](./write.md), [Writeline](./writeline.md), [Writebyte](./writebyte.md),
+[Seek](./seek.md), [Reset](./reset.md), [Close](./close.md), [Eof](./eof.md) und
+[Size](./size.md) werden **nicht** eigens geprüft. Sie arbeiten alle mit einer
+Datei, die [Open](./open.md) bereits geöffnet hat, und die Entscheidung fiel
+schon dort. Ein Programm, das zehntausend Zeilen schreibt, wird höchstens einmal
+gefragt, nämlich beim Öffnen der Datei.
 
-[Exists](../en/exists.md), [Dir](../en/dir.md), [Currentdir](../en/currentdir.md) and
-[Changedir](../en/changedir.md) do not read or change the contents of any file and
-are not checked.
+[Exists](./exists.md), [Dir](./dir.md), [Currentdir](./currentdir.md) und
+[Changedir](./changedir.md) lesen oder ändern den Inhalt keiner Datei und werden
+nicht geprüft.
 
-### How permission is asked
+### Wie um Erlaubnis gefragt wird
 
-Running in the IDE, a program that reaches outside its folder brings up a
-window naming the full path it is trying to use, with three answers:
+Läuft ein Programm in der Entwicklungsumgebung und greift über seinen Ordner
+hinaus, erscheint ein Fenster mit dem vollständigen Pfad, den es benutzen will,
+und drei Antworten (die Schaltflächen sind englisch beschriftet):
 
-| Answer | Meaning |
+| Antwort | Bedeutung |
 |----|----|
-| Don't allow | The statement fails with an error. This is the default if the window is dismissed. |
-| Allow once | This one statement goes ahead. The next one asks again. |
-| Allow for this run | Nothing more is asked until the program stops. |
+| Nicht erlauben (Don't allow) | Die Anweisung scheitert mit einem Fehler. Das gilt auch, wenn das Fenster einfach geschlossen wird. |
+| Einmal erlauben (Allow once) | Diese eine Anweisung wird ausgeführt. Die nächste fragt erneut. |
+| Für diesen Lauf erlauben (Allow for this run) | Bis zum Ende des Programms wird nichts mehr gefragt. |
 
-There is deliberately no "do not ask me again" here: the widest answer offered
-ends when the program does.
+Ein „Nicht mehr fragen“ gibt es hier absichtlich nicht: Die weitestgehende
+Antwort endet mit dem Programm.
 
-A lasting answer is set in **Preferences**, on the Advanced tab, under *Allow
-files outside the program's folder*:
+Eine dauerhafte Antwort wird in den **Einstellungen** auf der Registerkarte
+„Erweitert“ unter *Dateien außerhalb des Programmordners erlauben* festgelegt:
 
-| Setting | Meaning |
+| Einstellung | Bedeutung |
 |----|----|
-| Do not allow | Reaching outside the folder always fails. |
-| Ask confirmation from user | The window above appears. This is the default. |
-| Allow | No checking; any file on the computer may be used. |
+| Nicht erlauben | Ein Zugriff außerhalb des Ordners scheitert immer. |
+| Benutzer um Bestätigung bitten | Das Fenster oben erscheint. Das ist die Voreinstellung. |
+| Erlauben | Keine Prüfung; jede Datei auf dem Computer darf benutzt werden. |
 
-Preferences can be given a password, so a school or a parent can set this once
-and fix it.
+Die Einstellungen lassen sich mit einem Passwort schützen, sodass eine Schule
+oder ein Elternteil dies einmal festlegen und dabei belassen kann.
 
-Run from the command line with `-s` or `--silent` there is nobody to ask, so a
-program that reaches outside its folder is refused.
+Beim Start von der Kommandozeile mit `-s` oder `--silent` gibt es niemanden, den
+man fragen könnte; ein Programm, das über seinen Ordner hinausgreift, wird
+deshalb abgewiesen.
 
-In the browser version there is no checking at all. The files a program sees
-there are private to the browser and to that page, and cannot reach the rest of
-the computer in the first place.
+In der Browserversion wird gar nicht geprüft. Die Dateien, die ein Programm dort
+sieht, gehören allein dem Browser und dieser Seite und kommen an den Rest des
+Computers ohnehin nicht heran.
 
-### Things worth knowing
+### Wissenswertes
 
-**[Changedir](../en/changedir.md) does not move the boundary.** The folder a program
-may use is fixed when the program starts. `changedir` changes the working
-directory, so a plain file name will be looked for somewhere else, but the area
-the program is allowed to use does not follow it.
+**[Changedir](./changedir.md) verschiebt die Grenze nicht.** Der Ordner, den ein
+Programm benutzen darf, wird beim Start des Programms festgelegt. `changedir`
+ändert das Arbeitsverzeichnis, ein einfacher Dateiname wird also anderswo
+gesucht, aber der Bereich, den das Programm benutzen darf, wandert nicht mit.
 
-**Paths are worked out before they are checked.** `"../../wages.txt"` is
-resolved to the real file it names, and so are shortcuts and symbolic links. A
-path that goes up out of the folder and comes back into it again -- for example
-`"pictures/../notes.txt"` -- is inside the folder and is allowed.
+**Pfade werden vor der Prüfung aufgelöst.** `"../../wages.txt"` wird zu der
+tatsächlichen Datei aufgelöst, die gemeint ist, ebenso Verknüpfungen und
+symbolische Links. Ein Pfad, der aus dem Ordner hinaus- und wieder hineinführt –
+zum Beispiel `"pictures/../notes.txt"` –, liegt im Ordner und ist erlaubt.
 
-**A file the user chose is already allowed.** When a path comes back from
-[OpenFileDialog or SaveFileDialog](../en/opensavefiledialog.md), the user picked
-that file themselves, so nothing further is asked about it even if it is
-somewhere else on the computer. This is the tidy way for a program to work on a
-file outside its own folder.
+**Eine vom Benutzer gewählte Datei ist bereits erlaubt.** Kommt ein Pfad von
+[OpenFileDialog oder SaveFileDialog](./opensavefiledialog.md) zurück, hat der
+Benutzer diese Datei selbst ausgewählt; deshalb wird dazu nichts weiter gefragt,
+auch wenn sie anderswo auf dem Computer liegt. So arbeitet ein Programm sauber
+mit einer Datei außerhalb seines eigenen Ordners.
 
-**Being refused is an error a program can catch.** It is
-`ERROR_PERMISSION`, number 46, *You do not have permission to use this
-statement/function*, and the message names the path. A program that may
-reasonably be told no can put the statement in a
-[Try / Catch](../en/try.md) block and carry on.
+**Eine Ablehnung ist ein Fehler, den ein Programm abfangen kann.** Es ist
+`ERROR_PERMISSION`, Nummer 46, *You do not have permission to use this
+statement/function*, und die Meldung nennt den Pfad. Ein Programm, dem man
+vernünftigerweise Nein sagen kann, setzt die Anweisung in einen
+[Try / Catch](./try.md)-Block und macht weiter.
 
-### Databases
+### Datenbanken
 
-[DbOpen](../en/dbopen.md) is checked, but that only covers the first file. SQLite
-can be told to open further files from a connection that is already open, so
-the file named by `ATTACH DATABASE` or by `VACUUM INTO` is checked in the same
-way. Attaching a second database beside the program works as it always did;
-attaching one somewhere else is refused.
+[DbOpen](./dbopen.md) wird geprüft, aber das betrifft nur die erste Datei. Man
+kann SQLite anweisen, über eine bereits offene Verbindung weitere Dateien zu
+öffnen; deshalb wird die Datei, die `ATTACH DATABASE` oder `VACUUM INTO` nennt,
+genauso geprüft. Eine zweite Datenbank neben dem Programm anzuhängen funktioniert
+wie bisher; eine an anderer Stelle wird abgewiesen.
 
-Two forms are refused outright rather than checked, because what they would do
-cannot be known in advance: a name written as a `file:` URI, which carries its
-own settings, and a name built up by an expression instead of written out as
-text. `ATTACH DATABASE ':memory:'` needs no file and is always allowed.
+Zwei Formen werden gleich abgewiesen statt geprüft, weil sich nicht vorher wissen
+lässt, was sie tun würden: ein Name in Form einer `file:`-URI, die ihre eigenen
+Einstellungen mitbringt, und ein Name, der von einem Ausdruck zusammengesetzt
+wird, statt als Text dazustehen. `ATTACH DATABASE ':memory:'` braucht keine
+Datei und ist immer erlaubt.
 
-### Removing folders
+### Ordner entfernen
 
-There is no `rmdir` statement. To remove a folder, use the
-[System](../en/system.md) statement to run the command your operating system
-provides for it, which is governed separately by *Allow SYSTEM statement* in
-Preferences and is switched off by default. On Windows `rmdir` is built into
-the command interpreter rather than being a program of its own, so it has to be
-run as `system "cmd /c rmdir myfolder"`.
+Es gibt keine Anweisung `rmdir`. Um einen Ordner zu entfernen, führst du mit der
+Anweisung [System](./system.md) den Befehl deines Betriebssystems dafür aus; das
+regelt in den Einstellungen getrennt davon *SYSTEM-Anweisung erlauben*, und das
+ist standardmäßig ausgeschaltet. Unter Windows ist `rmdir` in den
+Befehlsinterpreter eingebaut und kein eigenes Programm, deshalb muss es als
+`system "cmd /c rmdir myfolder"` ausgeführt werden.
 
-### Networking
+### Netzwerk
 
-[NetListen](../en/netlisten.md) accepts connections only from this computer unless
-that is changed in Preferences. See that page.
+[NetListen](./netlisten.md) nimmt nur Verbindungen von diesem Computer an, solange
+das in den Einstellungen nicht geändert wird. Siehe diese Seite.
 
-### See Also
+### Siehe auch
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [System](../en/system.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [System](./system.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### History
+### Versionsgeschichte
 
-Introduced after version 2.2.0.
+Eingeführt nach Version 2.2.0.

@@ -3,39 +3,39 @@ title: "Replacex"
 sidebar_label: "Replacex"
 ---
 
-## Replacex (Function)
+## Replacex (Funktion)
 
-### Formato
+### Format
 
-**replacex** ( [haystack_string_expression](../en/stringexpressions.md) , [regular_expression](../en/regularexpressions.md) , [string_expression](../en/stringexpressions.md) )
+**replacex** ( [Heuhaufen_Zeichenketten_Ausdruck](./stringexpressions.md) , [regulärer_Ausdruck](./regularexpressions.md) , [Zeichenketten_Ausdruck](./stringexpressions.md) )
 
-returns [string_expression](../en/stringexpressions.md)
+gibt [Zeichenketten_Ausdruck](./stringexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Return a new string where all occurrences of substrings matching the regular expression [regular_expression](../en/regularexpressions.md) are replaced by [string_expression](../en/stringexpressions.md) in the string [haystack_string_expression](../en/stringexpressions.md).
+Gibt eine neue Zeichenkette zurück, in der jedes Vorkommen einer Teilzeichenkette, die zum regulären Ausdruck [regulärer_Ausdruck](./regularexpressions.md) passt, in der Zeichenkette [Heuhaufen_Zeichenketten_Ausdruck](./stringexpressions.md) durch [Zeichenketten_Ausdruck](./stringexpressions.md) ersetzt ist.
 
-### Example
+### Beispiel
 
     a$ = "Ouvi bossa e saí da fossa"
     print Replacex(a$,"bossa","sopa")
     print Replacex(a$, "[bf]ossa", "sopa")
 
-will display
+zeigt
 
     Ouvi sopa e saí da fossa
     Ouvi sopa e saí da sopa
 
-### Notes
+### Hinweise
 
-By default the nature of regular expressions is “greedy”. This behaviour can be changed using the [RegexMinimal](../en/regexminimal.md) statement.
+Reguläre Ausdrücke sind standardmäßig „gierig“. Dieses Verhalten lässt sich mit der Anweisung [RegexMinimal](./regexminimal.md) ändern.
 
-### See Also
+### Siehe auch
 
-[Asc](../en/asc.md), [Chr](../en/chr.md), [Count](../en/count.md), [Countx](../en/countx.md), [Explode](../en/explode.md), [Explodex](../en/explodex.md), [Implode](../en/implode.md), [Instr](../en/instr.md), [Instrx](../en/instrx.md), [Left](../en/left.md), [Length](../en/length.md), [Ljust](../en/ljust.md), [Lower](../en/lower.md), [LTrim](../en/ltrim.md), [MD5](../en/md5.md), [Mid](../en/mid.md), [Midx](../en/midx.md), [Replace](../en/replace.md), [Replacex](../en/replacex.md), [Right](../en/right.md), [Rjust](../en/rjust.md), [RTrim](../en/rtrim.md), [Serialize](../en/serialize.md), [String](../en/string.md), [Trim](../en/trim.md), [Unserialize](../en/unserialize.md), [Upper](../en/upper.md), [Zfill](../en/zfill.md)
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.6.56 | New to Version |
+| 0.9.6.56 | Neu in dieser Version |

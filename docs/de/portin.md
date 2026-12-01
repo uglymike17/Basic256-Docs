@@ -3,32 +3,32 @@ title: "Portin"
 sidebar_label: "Portin"
 ---
 
-## PortIn (Function)
+## PortIn (Funktion)
 
 ### Format
 
-**portin** ( *io port number* )
+**portin** ( *E/A-Portnummer* )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Reads a system I/O port from memory and returns the value (0-255).
+Liest einen E/A-Port des Systems und gibt den Wert (0–255) zurück.
 
-Reading and writing system I/O ports can be dangerous and can cause unpredictable results. This statement may be disabled because of potential system security issues. Availability may be configured in the IDE by going to the Edit\>Preferences menu.
+Das Lesen und Schreiben von E/A-Ports des Systems kann gefährlich sein und unvorhersehbare Folgen haben. Diese Anweisung kann wegen möglicher Sicherheitsprobleme gesperrt sein. Ob sie verfügbar ist, lässt sich in der Entwicklungsumgebung im Menü Bearbeiten\>Einstellungen festlegen.
 
-Only available in Windows port. It is disabled by default after version 2.0.0. If you need this functionality, ou may install the inpout32.dll libraries from <http://www.highrez.co.uk/Downloads/InpOut32/> and compile from source.
+Nur in der Windows-Version verfügbar. Seit Version 2.0.0 ist sie standardmäßig abgeschaltet. Wenn du diese Funktion brauchst, kannst du die Bibliotheken inpout32.dll von <http://www.highrez.co.uk/Downloads/InpOut32/> installieren und BASIC-256 aus dem Quellcode übersetzen.
 
-### Example
+### Beispiel
 
-See example on [PortOut](../en/portout.md) page.
+Siehe das Beispiel auf der Seite [PortOut](./portout.md).
 
-### See Also
+### Siehe auch
 
-[PortIn](../en/portin.md), [PortOut](../en/portout.md)
+[PortIn](./portin.md), [PortOut](./portout.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.6.41 | New To Version |
+| 0.9.6.41 | Neu in dieser Version |

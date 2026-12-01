@@ -3,44 +3,44 @@ title: "Midx"
 sidebar_label: "Midx"
 ---
 
-## MidX (Function)
+## MidX (Funktion)
 
 ### Format
 
-**midx** ( [haystack_string_expression](../en/stringexpressions.md) , [regular_expression](../en/regularexpressions.md) )\
-**midx** ( [haystack_string_expression](../en/stringexpressions.md) , [regular_expression](../en/regularexpressions.md) , [start_expression](../en/integerexpressions.md) )
+**midx** ( [Heuhaufen_Zeichenketten_Ausdruck](./stringexpressions.md) , [regulärer_Ausdruck](./regularexpressions.md) )\
+**midx** ( [Heuhaufen_Zeichenketten_Ausdruck](./stringexpressions.md) , [regulärer_Ausdruck](./regularexpressions.md) , [Start_Ausdruck](./integerexpressions.md) )
 
-returns [string_expression](../en/stringexpressions.md)
+gibt [Zeichenketten_Ausdruck](./stringexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the first substring that was matched by the regular expression. If the expression does not match anything the empty string “” will be returned. You may also specify an optional starting location for the search to begin [start_expression](../en/integerexpressions.md).
+Gibt die erste Teilzeichenkette zurück, die zum regulären Ausdruck passt. Passt der Ausdruck auf nichts, wird die leere Zeichenkette „“ zurückgegeben. Optional kannst du mit [Start_Ausdruck](./integerexpressions.md) angeben, wo die Suche beginnen soll.
 
-### Note
+### Hinweis
 
-String indices begin at 1.
+Die Zeichenpositionen in Zeichenketten beginnen bei 1.
 
-### Example
+### Beispiel
 
     print midx("HeLLo", "[Ll]o")
     print midx("Hello, Kitti","[Ii]",10)
 
-will display
+zeigt
 
     Lo
     i
 
-### Notes
+### Hinweise
 
-By default the nature of regular expressions is “greedy”. This behaviour can be changed using the [RegexMinimal](../en/regexminimal.md) statement.
+Reguläre Ausdrücke sind standardmäßig „gierig“. Dieses Verhalten lässt sich mit der Anweisung [RegexMinimal](./regexminimal.md) ändern.
 
-### See Also
+### Siehe auch
 
-[Asc](../en/asc.md), [Chr](../en/chr.md), [Count](../en/count.md), [Countx](../en/countx.md), [Explode](../en/explode.md), [Explodex](../en/explodex.md), [Implode](../en/implode.md), [Instr](../en/instr.md), [Instrx](../en/instrx.md), [Left](../en/left.md), [Length](../en/length.md), [Ljust](../en/ljust.md), [Lower](../en/lower.md), [LTrim](../en/ltrim.md), [MD5](../en/md5.md), [Mid](../en/mid.md), [Midx](../en/midx.md), [Replace](../en/replace.md), [Replacex](../en/replacex.md), [Right](../en/right.md), [Rjust](../en/rjust.md), [RTrim](../en/rtrim.md), [Serialize](../en/serialize.md), [String](../en/string.md), [Trim](../en/trim.md), [Unserialize](../en/unserialize.md), [Upper](../en/upper.md), [Zfill](../en/zfill.md)
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
-### History
+### Versionsgeschichte
 
-|            |                           |
-|------------|---------------------------|
-| 1.1.2.7    | New To Version            |
-| 1.99.99.53 | Added start position \< 0 |
+|            |                                  |
+|------------|----------------------------------|
+| 1.1.2.7    | Neu in dieser Version            |
+| 1.99.99.53 | Startposition \< 0 hinzugefügt   |

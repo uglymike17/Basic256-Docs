@@ -3,32 +3,33 @@ title: "Changedir"
 sidebar_label: "Changedir"
 ---
 
-## Changedir (Statement)
+## Changedir (Anweisung)
 
 ### Format
 
-**changedir** [string_expression](../en/stringexpressions.md)\
-**changedir** ( [string_expression](../en/stringexpressions.md) )
+**changedir** [Zeichenketten_Ausdruck](./stringexpressions.md)\
+**changedir** ( [Zeichenketten_Ausdruck](./stringexpressions.md) )
 
-### Description
+### Beschreibung
 
-Change the current working directory to the path specified in [expression](../en/expressions.md). For all systems (including Windows) a forward slash (/) will be used to separate folders in a full path.
+Wechselt das aktuelle Arbeitsverzeichnis zu dem im [Ausdruck](./expressions.md) angegebenen Pfad. Auf allen Systemen (auch unter Windows) werden die Ordner in einem vollständigen Pfad durch einen Schrägstrich (/) getrennt.
 
-### Permissions
+### Berechtigungen
 
-Changedir is not itself checked, and it does **not** widen what a program may
-use. The folder a program is allowed to read and write is fixed when the program
-starts and does not follow the working directory. After a `changedir` out of the
-program's own folder, a plain file name will be looked for in the new working
-directory, and using it will ask the user's permission like any other file
-outside the program's folder. See [File and Folder Permissions](../en/filepermissions.md).
+Changedir selbst wird nicht geprüft, und es erweitert **nicht**, was ein Programm
+benutzen darf. Der Ordner, in dem ein Programm lesen und schreiben darf, wird beim
+Start des Programms festgelegt und folgt dem Arbeitsverzeichnis nicht. Nach einem
+`changedir` aus dem eigenen Ordner des Programms heraus wird ein einfacher Dateiname
+im neuen Arbeitsverzeichnis gesucht, und für seine Benutzung wird – wie bei jeder
+anderen Datei außerhalb des Programmordners – der Benutzer um Erlaubnis gefragt.
+Siehe [Datei- und Ordnerberechtigungen](./filepermissions.md).
 
-### See Also
+### Siehe auch
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### History
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.6r | New To Version |
+| 0.9.6r | Neu in dieser Version |

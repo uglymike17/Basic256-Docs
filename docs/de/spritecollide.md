@@ -3,24 +3,54 @@ title: "Spritecollide"
 sidebar_label: "Spritecollide"
 ---
 
-## Spritecollide (Function)
+## Spritecollide (Funktion)
 
 ### Format
 
-**spritecollide** ( *sprite_number*, *sprite_number* )
+**spritecollide** ( *Spritenummer*, *Spritenummer* )\
+**spritecollide** ( *Spritenummer*, *Spritenummer*, [exakt](./booleanexpressions.md) )
 
-returns [boolean_expression](../en/booleanexpressions.md)
+gibt [boolescher_Ausdruck](./booleanexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Function returns true if the two sprites are colliding. The Spritecollide function assumes that the sprites are bounded by a rectangle the size of the loaded image. Collision is calculated by using these rectangles. For round or oddly shaped sprites this function may over detect collision.
+Die Funktion gibt wahr zurück, wenn die beiden Sprites zusammenstoßen.
 
-### See Also
+Ohne drittes Argument oder wenn *exakt* falsch ist, wird jedes Sprite als Rechteck seines ganzen Bildes behandelt, einschließlich der durchsichtigen Teile. Ein Sprite, das mit [Spriteplace](./spriteplace.md) oder [Spritemove](./spritemove.md) skaliert oder gedreht wurde, wird als sein skaliertes und gedrehtes Rechteck behandelt. Das ist schnell, kann aber bei runden oder unregelmäßig geformten Sprites einen Zusammenstoß melden, bevor sich die sichtbaren Formen berühren.
 
-[Spritecollide](../en/spritecollide.md), [Spritedim](../en/spritedim.md), [Spriteh](../en/spriteh.md), [Spritehide](../en/spritehide.md), [Spriteload](../en/spriteload.md), [Spritemove](../en/spritemove.md), [Spriteo](../en/spriteo.md), [Spritepoly](../en/spritepoly.md), [Spriteplace](../en/spriteplace.md), [Spriter](../en/spriter.md), [Sprites](../en/sprites.md), [Spriteshow](../en/spriteshow.md), [Spriteslice](../en/spriteslice.md), [Spritetext](../en/spritetext.md), [Spritev](../en/spritev.md), [Spritew](../en/spritew.md), [Spritex](../en/spritex.md), [Spritey](../en/spritey.md)
+Ist *exakt* wahr, gibt die Funktion nur dann wahr zurück, wenn ein nicht durchsichtiges Pixel des einen Sprites auf einem nicht durchsichtigen Pixel des anderen liegt. Das ist langsamer; ein Programm kann deshalb zuerst die Rechtecke prüfen und den genauen Test nur machen, wenn sie sich überlappen.
 
-### History
+Ein verborgenes Sprite stößt nie mit etwas zusammen. Eine Spritenummer mit sich selbst verglichen gibt immer wahr zurück.
+
+### Beispiel
+
+    # zwei Dreiecke, deren Rechtecke sich überlappen, deren Formen sich aber nicht berühren
+    spritedim 2
+    color red
+    spritepoly 0, {0, 0, 60, 0, 0, 60}
+    color blue
+    spritepoly 1, {60, 0, 60, 60, 0, 60}
+    spriteplace 0, 200, 250
+    spriteplace 1, 250, 250
+    spriteshow 0
+    spriteshow 1
+    print spritecollide(0, 1)
+    print spritecollide(0, 1, true)
+    spritemove 1, -30, -30
+    print spritecollide(0, 1, true)
+
+gibt aus
+
+    1
+    0
+    1
+
+### Siehe auch
+
+[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteo](./spriteo.md), [Spritepoly](./spritepoly.md), [Spriteplace](./spriteplace.md), [Spriter](./spriter.md), [Sprites](./sprites.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritetext](./spritetext.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
+
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.6n | New To Version |
+| 0.9.6n | Neu in dieser Version |

@@ -3,24 +3,24 @@ title: "Penwidth"
 sidebar_label: "Penwidth"
 ---
 
-## PenWidth (Statement)
+## PenWidth (Anweisung)
 
 ### Format
 
-penwidth [width](../en/numericexpressions.md)\
-penwidth( [width](../en/numericexpressions.md) )
+**penwidth** [Breite](./numericexpressions.md)\
+**penwidth**( [Breite](./numericexpressions.md) )
 
-### Description
+### Beschreibung
 
-Set the width of the current drawing pen. The pen width is used in the drawing statements to define how wide the line, point, or border of a shape should be. The default width is 1 pixel wide. If no border is desired the width may be set to 0.
+Legt die Breite des aktuellen Zeichenstifts fest. Die Stiftbreite bestimmt in den Zeichenanweisungen, wie breit eine Linie, ein Punkt oder der Rand einer Form wird. Die Standardbreite ist 1 Pixel. Soll es keinen Rand geben, kann die Breite auf 0 gesetzt werden.
 
-### See Also
+### Siehe auch
 
-[Arc](../en/arc.md), [Chord](../en/chord.md), [Circle](../en/circle.md), [GetPenWidth](../en/getpenwidth.md), [Line](../en/line.md), [PenWidth](../en/penwidth.md), [Pie](../en/pie.md), [Plot](../en/plot.md), [Poly](../en/poly.md), [Rect](../en/rect.md), [Stamp](../en/stamp.md)
+[Arc](./arc.md), [Chord](./chord.md), [Circle](./circle.md), [GetPenWidth](./getpenwidth.md), [Line](./line.md), [PenWidth](./penwidth.md), [Pie](./pie.md), [Plot](./plot.md), [Poly](./poly.md), [Rect](./rect.md), [Stamp](./stamp.md)
 
-### History
+### Versionsgeschichte
 
 |            |                     |
 |------------|---------------------|
-| 0.9.9.28   | New to version      |
-| 1.99.99.25 | added penwidth zero |
+| 0.9.9.28   | Neu in dieser Version      |
+| 1.99.99.25 | Stiftbreite null hinzugefügt |

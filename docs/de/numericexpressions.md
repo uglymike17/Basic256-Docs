@@ -1,44 +1,44 @@
 ---
-title: "Numeric Expressions"
-sidebar_label: "Numeric Expressions"
+title: "Numerische Ausdrücke"
+sidebar_label: "Numerische Ausdrücke"
 ---
 
-### Numeric Expressions
+### Numerische Ausdrücke
 
-Numeric expressions in BASIC-256 come in two varieties; 1) integer, and 2) floating point numbers. They are created by using [Arithmetic Operators](../en/arithmeticoperators.md) and functions with [Numeric Constants](../en/numericconstants.md) and [Variables](../en/variables.md).
+Numerische Ausdrücke gibt es in BASIC-256 in zwei Arten: 1) ganze Zahlen und 2) Gleitkommazahlen. Sie entstehen aus [arithmetischen Operatoren](./arithmeticoperators.md) und Funktionen zusammen mit [numerischen Konstanten](./numericconstants.md) und [Variablen](./variables.md).
 
-#### Integer Expressions
+#### Ganzzahl-Ausdrücke
 
-Integer Expressions are expressions that return a whole number.
+Ganzzahl-Ausdrücke sind Ausdrücke, die eine ganze Zahl liefern.
 
-Examples include:
+Beispiele:
 
-| Integer Expressions |
+| Ganzzahl-Ausdrücke  |
 |---------------------|
 | 10                  |
 | ABS(-2345)          |
 | int(9.987)          |
 | 5\*8                |
 
-Positive integer values may also be expressed in binary (base 2), octal (base 8), and hexadecimal (base 16). Precede binary values with 0b (0b1110 = 14), octal with 0o (0o177 = 127), and hexadecimal with 0x (0xff = 255).
+Positive ganze Zahlen können auch binär (Basis 2), oktal (Basis 8) und hexadezimal (Basis 16) geschrieben werden. Binärwerten wird 0b vorangestellt (0b1110 = 14), Oktalwerten 0o (0o177 = 127) und Hexadezimalwerten 0x (0xff = 255).
 
-#### Floating Point Expressions
+#### Gleitkomma-Ausdrücke
 
-Expressions that return a decimal number, even if it ends in .0, are known as floating point expressions.
+Ausdrücke, die eine Dezimalzahl liefern, auch wenn sie auf .0 endet, heißen Gleitkomma-Ausdrücke.
 
-Examples include:
+Beispiele:
 
-| Floating Point Expressions |
+| Gleitkomma-Ausdrücke       |
 |----------------------------|
 | 3/7                        |
 | float(56)                  |
 | sin(2\*pi)                 |
 
-Very large and small floating point numbers may also be represented in scientific E notation (added in version 0.9.9.46). <http://en.wikipedia.org/wiki/Scientific_notation>
+Sehr große und sehr kleine Gleitkommazahlen können auch in wissenschaftlicher E-Schreibweise dargestellt werden (hinzugefügt in Version 0.9.9.46). <https://de.wikipedia.org/wiki/Wissenschaftliche_Notation>
 
-| Scientific E Notation |                |
+| Wissenschaftliche E-Schreibweise |               |
 |-----------------------|----------------|
-| E Notation            | Decimal Number |
+| E-Schreibweise        | Dezimalzahl    |
 | 2e0                   | 2              |
 | 3e2                   | 300            |
 | 1.234e10              | 12340000000    |

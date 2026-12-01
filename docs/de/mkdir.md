@@ -3,33 +3,34 @@ title: "Mkdir"
 sidebar_label: "Mkdir"
 ---
 
-## MkDir (Statement)
+## MkDir (Anweisung)
 
 ### Format
 
-**mkdir** [string_expression](../en/stringexpressions.md)\
-**mkdir** ( [string_expression](../en/stringexpressions.md) )
+**mkdir** [Zeichenketten_Ausdruck](./stringexpressions.md)\
+**mkdir** ( [Zeichenketten_Ausdruck](./stringexpressions.md) )
 
-### Description
+### Beschreibung
 
-Create a directory/folder in the current working directory. If the directory already exists, no error will be displayed.
+Legt ein Verzeichnis (einen Ordner) im aktuellen Arbeitsverzeichnis an. Existiert das Verzeichnis schon, wird kein Fehler angezeigt.
 
-### Permissions
+### Berechtigungen
 
-The folder being created is checked. A folder inside the program's own folder
-is created with no question asked; a folder elsewhere on the computer asks the
-user's permission, and the statement fails with `ERROR_PERMISSION` if that is
-refused. See [File and Folder Permissions](../en/filepermissions.md).
+Der Ordner, der angelegt wird, wird geprüft. Ein Ordner innerhalb des eigenen
+Ordners des Programms wird ohne Rückfrage angelegt; bei einem Ordner an anderer
+Stelle auf dem Computer wird der Benutzer um Erlaubnis gefragt, und lehnt er ab,
+scheitert die Anweisung mit `ERROR_PERMISSION`. Siehe
+[Datei- und Ordnerberechtigungen](./filepermissions.md).
 
-There is no matching `rmdir` statement to remove a folder again; use
-[System](../en/system.md).
+Es gibt keine passende Anweisung `rmdir`, um einen Ordner wieder zu entfernen;
+verwende [System](./system.md).
 
-### See Also
+### Siehe auch
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 2.0.0.12 | New To Version |
+| 2.0.0.12 | Neu in dieser Version |

@@ -1,15 +1,15 @@
 ---
-title: "Lists"
-sidebar_label: "Lists"
+title: "Listen"
+sidebar_label: "Listen"
 ---
 
-## Array List - 1 and 2 Dimensional Values
+## Array-Listen – ein- und zweidimensionale Werte
 
-An Array List is either a one dimensional set of values separated by commas and enclosed in braces { }, or a list of Array Lists containing two dimensions of data. You may use Array Lists in many statements that are expecting arrays and can be used to create arrays without the dim statement.
+Eine Array-Liste ist entweder eine eindimensionale Menge von Werten, durch Kommas getrennt und in geschweifte Klammern { } eingeschlossen, oder eine Liste von Array-Listen mit zweidimensionalen Daten. Array-Listen kannst du in vielen Anweisungen verwenden, die Arrays erwarten, und mit ihnen Arrays ohne die Anweisung dim anlegen.
 
-The [Explode](../en/explode.md) and [Explodex](../en/explodex.md) functions also return a list that may be used wherever lists are allowed.
+Auch die Funktionen [Explode](./explode.md) und [Explodex](./explodex.md) geben eine Liste zurück, die überall verwendet werden kann, wo Listen erlaubt sind.
 
-### Example
+### Beispiel
 
     words = {"how","now","brown","cow"}
     for n = 0 to words[?]-1
@@ -18,30 +18,30 @@ The [Explode](../en/explode.md) and [Explodex](../en/explodex.md) functions also
 
     sound {{200,200},{400,300},{200,200}}
 
-### Writing a List Over Several Lines
+### Eine Liste über mehrere Zeilen schreiben
 
-A list may be written over as many lines as it needs to read well. Inside the braces { } the end of a line does not end the statement, so the rows of a two dimensional list may be laid out one to a line. The braces themselves may sit on lines of their own, and blank lines between the rows are ignored.
+Eine Liste darf über so viele Zeilen gehen, wie nötig sind, damit sie gut lesbar ist. Innerhalb der geschweiften Klammern { } beendet ein Zeilenende die Anweisung nicht, sodass die Zeilen einer zweidimensionalen Liste jeweils in eine eigene Zeile geschrieben werden können. Die Klammern selbst dürfen in eigenen Zeilen stehen, und Leerzeilen zwischen den Reihen werden ignoriert.
 
     level = {{1,1,1,1,1},
              {1,0,0,0,1},
              {1,0,2,0,1},
              {1,1,1,1,1}}
 
-A [remark](../en/rem.md) may also be written inside the braces, so that the rows can be annotated as they are laid out.
+Auch eine [Bemerkung](./rem.md) darf innerhalb der Klammern stehen, sodass die Reihen beim Aufschreiben kommentiert werden können.
 
-    grid = {              # the first six whole numbers
-       # the top row
+    grid = {              # die ersten sechs ganzen Zahlen
+       # die obere Reihe
        {1,2,3},
-       # and the bottom row
+       # und die untere Reihe
        {4,5,6}
     }
 
-The same applies to a [Map List](../en/maplist.md).
+Dasselbe gilt für eine [Map-Liste](./maplist.md).
 
-### History
+### Versionsgeschichte
 
 |  |  |
 |----|----|
-| 1.99.99.55 | Added two dimensional lists |
-| 2.0.0.0 | Clarified Difference between List of Values (Array) and [Map List - Keys and Values](../en/maplist.md) |
-| 2.1.2 | Lists may be written over several lines, with remarks inside the braces |
+| 1.99.99.55 | Zweidimensionale Listen hinzugefügt |
+| 2.0.0.0 | Unterschied zwischen einer Werteliste (Array) und einer [Map-Liste – Schlüssel und Werte](./maplist.md) klargestellt |
+| 2.1.2 | Listen dürfen über mehrere Zeilen gehen und Bemerkungen innerhalb der Klammern enthalten |

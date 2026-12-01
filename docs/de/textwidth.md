@@ -3,22 +3,24 @@ title: "Textwidth"
 sidebar_label: "Textwidth"
 ---
 
-## TextWidth (Function)
+## TextWidth (Funktion)
 
 ### Format
 
-textwidth ( [string_expression](../en/stringexpressions.md) )
+**textwidth** ( [Zeichenketten_Ausdruck](./stringexpressions.md) )
 
-### Description
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-Returns the length in pixels of the string as it would be drawn by the [Text](../en/text.md) statement.
+### Beschreibung
 
-### See Also
+Gibt die Länge der Zeichenkette in Pixeln zurück, so wie die Anweisung [Text](./text.md) sie zeichnen würde.
 
-[Font](../en/font.md), [Text](../en/text.md), [TextHeight](../en/textheight.md), [TextWidth](../en/textwidth.md)
+### Siehe auch
 
-### History
+[Font](./font.md), [Text](./text.md), [TextHeight](./textheight.md), [TextWidth](./textwidth.md)
+
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.6.68 | New To Version |
+| 0.9.6.68 | Neu in dieser Version |

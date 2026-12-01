@@ -3,34 +3,34 @@ title: "Getslice"
 sidebar_label: "Getslice"
 ---
 
-## GetSlice (Function)
+## GetSlice (Funktion)
 
 ### Format
 
-**getslice** ( [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), [height](../en/numericexpressions.md) )\
-**getslice** ( [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), [height](../en/numericexpressions.md), [layer](../en/sliceconstants.md) )
+**getslice** ( [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Breite](./numericexpressions.md), [Höhe](./numericexpressions.md) )\
+**getslice** ( [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Breite](./numericexpressions.md), [Höhe](./numericexpressions.md), [Ebene](./sliceconstants.md) )
 
-returns [List of Values](../en/lists.md)
+gibt [Werteliste](./lists.md) zurück
 
-### Description
+### Beschreibung
 
-Return a 2 dimensional array of the pixels in the rectangle defined by the parameters.
+Gibt ein zweidimensionales Array mit den Pixeln des Rechtecks zurück, das durch die Parameter festgelegt ist.
 
-[x_position](../en/numericexpressions.md) and [y_position](../en/numericexpressions.md) are the top left corner of the rectangle. They are measured in pixels unless a [Window](../en/window.md) has been set, in which case they are in the units that window defines, the same as they are for [Pixel](../en/pixel.md).
+[x_Position](./numericexpressions.md) und [y_Position](./numericexpressions.md) sind die linke obere Ecke des Rechtecks. Sie werden in Pixeln gemessen, es sei denn, mit [Window](./window.md) wurde ein Fenster festgelegt; dann gelten die Einheiten dieses Fensters, genau wie bei [Pixel](./pixel.md).
 
-[width](../en/numericexpressions.md) and [height](../en/numericexpressions.md) are always a number of pixels and are never changed by a window, because they are the size of the array you get back. **getslice**(x, y, 10, 10) hands back ten pixels by ten whatever window is set, so [PutSlice](../en/putslice.md) can put them back exactly as they were.
+[Breite](./numericexpressions.md) und [Höhe](./numericexpressions.md) sind immer eine Anzahl von Pixeln und werden von einem Fenster nie verändert, weil sie die Größe des Arrays sind, das du zurückbekommst. **getslice**(x, y, 10, 10) liefert zehn mal zehn Pixel, egal welches Fenster gesetzt ist, sodass [PutSlice](./putslice.md) sie genau so zurücksetzen kann, wie sie waren.
 
-The optional [layer](../en/sliceconstants.md) says which of the graphics layers to read the pixels from. The graphics area is drawn in two layers -- what the program has painted with [Plot](../en/plot.md), [Line](../en/line.md), [Rect](../en/rect.md) and the rest, and the sprites that are laid on top of it -- and one of the [Slice Constants](../en/sliceconstants.md) chooses between them:
+Die optionale [Ebene](./sliceconstants.md) gibt an, aus welcher Grafikebene die Pixel gelesen werden. Der Grafikbereich wird in zwei Ebenen gezeichnet – was das Programm mit [Plot](./plot.md), [Line](./line.md), [Rect](./rect.md) und den anderen gemalt hat, und die Sprites, die darüber liegen –, und eine der [Slice-Konstanten](./sliceconstants.md) wählt zwischen ihnen:
 
 |                  |                                                                            |
 |------------------|----------------------------------------------------------------------------|
-| **slice_all**    | Both layers as they appear on the screen. This is what you get if you leave the argument out. |
-| **slice_paint**  | Only what the program has painted, with no sprites in it                     |
-| **slice_sprite** | Only the sprites, with the painting they sit on left transparent             |
+| **slice_all**    | Beide Ebenen so, wie sie auf dem Bildschirm erscheinen. Das bekommst du, wenn du das Argument weglässt. |
+| **slice_paint**  | Nur das, was das Programm gemalt hat, ohne Sprites                         |
+| **slice_sprite** | Nur die Sprites; das Gemalte, auf dem sie liegen, bleibt durchsichtig      |
 
-**slice_paint** follows [SetGraph](../en/setgraph.md), so it reads the image you are currently drawing on. **slice_all** and **slice_sprite** always read the graphics area itself, sprites belonging to the screen rather than to an image. They also read the layers as they were last shown, so a program using [FastGraphics](../en/fastgraphics.md) should [Refresh](../en/refresh.md) before asking for either of them.
+**slice_paint** folgt [SetGraph](./setgraph.md), liest also das Bild, auf dem du gerade zeichnest. **slice_all** und **slice_sprite** lesen immer den Grafikbereich selbst, denn Sprites gehören zum Bildschirm und nicht zu einem Bild. Außerdem lesen sie die Ebenen so, wie sie zuletzt angezeigt wurden; ein Programm mit [FastGraphics](./fastgraphics.md) sollte deshalb vorher [Refresh](./refresh.md) aufrufen.
 
-### Example
+### Beispiel
 
     clg
     color red
@@ -50,7 +50,7 @@ The optional [layer](../en/sliceconstants.md) says which of the graphics layers 
       next cols
     next rows
 
-displays
+zeigt
 
     (0,0)=-65536
     (0,1)=-16776961
@@ -59,18 +59,14 @@ displays
     (2,0)=0
     (2,1)=0
 
-### See Also
+### Siehe auch
 
-[GetSlice](../en/getslice.md), [Pixel](../en/pixel.md), [PutSlice](../en/putslice.md), [Slice Constants](../en/sliceconstants.md), [SpriteSlice](../en/spriteslice.md), [Window](../en/window.md)
+[GetSlice](./getslice.md), [Pixel](./pixel.md), [PutSlice](./putslice.md), [Slice-Konstanten](./sliceconstants.md), [SpriteSlice](./spriteslice.md), [Window](./window.md)
 
-### New To Version
+### Versionsgeschichte
 
-0.9.6b
-
-### History
-
-|            |                                                               |
-|------------|---------------------------------------------------------------|
-| 0.9.6b     | New To Version                                                |
-| 1.99.99.65 | Changed return value to a 2 dimensional array of pixel values |
-| 2.3        | The corner may be given in [Window](../en/window.md) units         |
+|            |                                                                    |
+|------------|--------------------------------------------------------------------|
+| 0.9.6b     | Neu in dieser Version                                              |
+| 1.99.99.65 | Rückgabewert in ein zweidimensionales Array von Pixelwerten geändert |
+| 2.3        | Die Ecke kann in [Window](./window.md)-Einheiten angegeben werden   |

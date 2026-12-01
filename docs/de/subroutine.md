@@ -3,25 +3,25 @@ title: "Subroutine"
 sidebar_label: "Subroutine"
 ---
 
-## Subroutine (Statement)
+## Subroutine (Anweisung)
 
 ### Format
 
-**subroutine** subroutine_name ( [function_variable_list](../en/functionvariablelist.md) )\
-(tab)[statement(s)](../en/programsyntax.md)\
+**subroutine** Unterprogrammname ( [Funktionsvariablenliste](./functionvariablelist.md) )\
+(Tab)[Anweisung(en)](./programsyntax.md)\
 **end subroutine**
 
-### Description
+### Beschreibung
 
-Create a subroutine (or subprogram) that will receive zero or more values and process those values. A subroutine does not return a value back to the user, it just does what you want it to do. Execution of a subroutine will terminate and control will be returned to the “[call](../en/call.md)ing” program when a [Return](../en/return.md) statement is executed or by allowing the *End Subroutine* statement to be reached. All variables used within the subroutine, that have not been previously declared as [Global](../en/global.md), will be local to the subroutine and will not change the values in the calling code.
+Legt ein Unterprogramm an, das null oder mehr Werte empfängt und verarbeitet. Ein Unterprogramm gibt keinen Wert zurück, es tut einfach, was du willst. Die Ausführung eines Unterprogramms endet, und die Kontrolle geht an das [aufrufende](./call.md) Programm zurück, wenn eine [Return](./return.md)-Anweisung ausgeführt oder die Anweisung *End Subroutine* erreicht wird. Alle Variablen, die im Unterprogramm verwendet und nicht vorher als [Global](./global.md) deklariert wurden, sind lokal und verändern die Werte im aufrufenden Code nicht.
 
-Subroutine variables may a list of zero or more, comma separated, variables. Arrays and variables may be passed by reference using the [Ref](../en/ref.md) definition.
+Die Variablen eines Unterprogramms sind eine Liste aus null oder mehr Variablen, durch Kommas getrennt. Arrays und Variablen können mit der Angabe [Ref](./ref.md) als Referenz übergeben werden.
 
-Subroutines should be defined anywhere on your program, but can not be defined within another [Function](../en/function.md), [Subroutine](../en/subroutine.md) or control block ([If/Then](../en/if.md), [Do/Until](../en/dountil.md), …)
+Unterprogramme können an beliebiger Stelle im Programm definiert werden, aber nicht innerhalb einer anderen [Function](./function.md), einer [Subroutine](./subroutine.md) oder eines Steuerblocks ([If/Then](./if.md), [Do/Until](./dountil.md), …).
 
-### Example
+### Beispiel
 
-    # 100 random circles
+    # 100 zufällige Kreise
     clg
     for x = 1 to 100
        call draw()
@@ -37,15 +37,15 @@ Subroutines should be defined anywhere on your program, but can not be defined w
        circle rnd(graphwidth), rnd(graphheight), rnd(graphwidth/10)
     end subroutine
 
-draws\
-![Circles](@site/static/img/wiki/en/subroutine_circle.png)
+zeichnet\
+![Kreise](@site/static/img/wiki/en/subroutine_circle.png)
 
-### See Also
+### Siehe auch
 
-[Begin Case / Case / End Case](../en/case.md), [Call](../en/call.md), [Continue Do](../en/continuedo.md), [Continue For](../en/continuefor.md), [Continue While](../en/continuewhile.md), [Do / Until](../en/do.md), [End](../en/end.md), [Exit Do](../en/exitdo.md), [Exit For](../en/exitfor.md), [Exit While](../en/exitwhile.md), [For / Next](../en/for.md), [For Each / Next](../en/foreach.md), [Function](../en/function.md), [Global](../en/global.md), [Goto](../en/goto.md), [Gosub](../en/gosub.md), [If Then](../en/if.md), [Pause](../en/pause.md), [Ref](../en/ref.md), [Rem](../en/rem.md), [Return](../en/return.md), [Subroutine](../en/subroutine.md), [While / End While](../en/while.md)
+[Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 0.9.9.1 | New To Version |
+| 0.9.9.1 | Neu in dieser Version |

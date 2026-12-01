@@ -3,28 +3,28 @@ title: "SoundStop"
 sidebar_label: "SoundStop"
 ---
 
-## SoundStop (Statement)
+## SoundStop (Anweisung)
 
 ### Format
 
-**soundstop** *player#*
+**soundstop** *Player#*
 
-### Description
+### Beschreibung
 
-Stops playback of a sound instance, where *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md). Unlike [SoundPause](../en/soundpause.md), the playback position is not kept — playing the instance again starts from the beginning.
+Stoppt die Wiedergabe einer Klanginstanz; *Player#* ist die ganzzahlige Kennung, die [SoundPlayer](./soundplayer.md) zurückgibt. Anders als bei [SoundPause](./soundpause.md) bleibt die Wiedergabeposition nicht erhalten – wird die Instanz erneut gespielt, beginnt sie von vorn.
 
-### Example
+### Beispiel
 
     music = soundplayer("song.mp3")
     soundplay music
     pause 2.0
     soundstop music
-    soundplay music      # starts over from the beginning
+    soundplay music      # beginnt wieder von vorn
 
-### See Also
+### Siehe auch
 
-[Sound](../en/sound.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundWait](../en/soundwait.md)
+[Sound](./sound.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundWait](./soundwait.md)
 
-### Availability
+### Verfügbarkeit
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 und neuer. Dokumentiert anhand des [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).

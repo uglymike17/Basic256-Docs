@@ -3,42 +3,42 @@ title: "Dbopenset"
 sidebar_label: "Dbopenset"
 ---
 
-## DBOpenset (Statement)
+## DBOpenset (Anweisung)
 
 ### Format
 
-**dbopenset** [sql_statement](../en/stringexpressions.md)\
-**dbopenset** ( [sql_statement](../en/stringexpressions.md) )\
-**dbopenset** [database_number](../en/integerexpressions.md) , [sql_statement](../en/stringexpressions.md)\
-**dbopenset** ( [database_number](../en/integerexpressions.md) , [sql_statement](../en/stringexpressions.md) )\
-**dbopenset** [database_number](../en/integerexpressions.md) , [database_recordset_number](../en/integerexpressions.md) , [sql_statement](../en/stringexpressions.md)\
-**dbopenset** ( [database_number](../en/integerexpressions.md) , [database_recordset_number](../en/integerexpressions.md) , [sql_statement](../en/stringexpressions.md) )\
+**dbopenset** [SQL_Anweisung](./stringexpressions.md)\
+**dbopenset** ( [SQL_Anweisung](./stringexpressions.md) )\
+**dbopenset** [Datenbanknummer](./integerexpressions.md) , [SQL_Anweisung](./stringexpressions.md)\
+**dbopenset** ( [Datenbanknummer](./integerexpressions.md) , [SQL_Anweisung](./stringexpressions.md) )\
+**dbopenset** [Datenbanknummer](./integerexpressions.md) , [Datensatzgruppennummer](./integerexpressions.md) , [SQL_Anweisung](./stringexpressions.md)\
+**dbopenset** ( [Datenbanknummer](./integerexpressions.md) , [Datensatzgruppennummer](./integerexpressions.md) , [SQL_Anweisung](./stringexpressions.md) )\
 
-### Description
+### Beschreibung
 
-Perform an SQL statement and create a record set so that the program may loop through and use the results.
+Führt eine SQL-Anweisung aus und erzeugt eine Datensatzgruppe, die das Programm durchlaufen und deren Ergebnisse es verwenden kann.
 
-### Example
+### Beispiel
 
-See example of usage on [DBOpen](../en/dbopen.md) page.
+Siehe das Anwendungsbeispiel auf der Seite [DBOpen](./dbopen.md).
 
-### Permissions
+### Berechtigungen
 
-The statement is checked exactly as [DbExecute](../en/dbexecute.md) is: `ATTACH
-DATABASE` and `VACUUM INTO` name a file, and that file is subject to the same
-permission as any other. See [File and Folder Permissions](../en/filepermissions.md).
+Die Anweisung wird genauso geprüft wie bei [DbExecute](./dbexecute.md): `ATTACH
+DATABASE` und `VACUUM INTO` nennen eine Datei, und für diese Datei gelten dieselben
+Berechtigungen wie für jede andere. Siehe [Datei- und Ordnerberechtigungen](./filepermissions.md).
 
-### See Also
+### Siehe auch
 
-*(See [en:start](../en/start.md).)*&noheader)
+[DBClose](./dbclose.md), [DBCloseSet](./dbcloseset.md), [DBExecute](./dbexecute.md), [DBFloat](./dbfloat.md), [DBInt](./dbint.md), [DBNull](./dbnull.md), [DBOpen](./dbopen.md), [DBRow](./dbrow.md), [DBString](./dbstring.md)
 
-### External Links
+### Externe Links
 
-More information about databases in general and SQLite specifically can be found at [SQLite Home Page](http://sqlite.org) and [SQL at Wikipedia](http://en.wikipedia.org/wiki/SQL).
+Mehr über Datenbanken im Allgemeinen und SQLite im Besonderen findest du auf der [SQLite-Homepage](http://sqlite.org) und bei [SQL in der Wikipedia](https://de.wikipedia.org/wiki/SQL).
 
-### History
+### Versionsgeschichte
 
-|          |                                              |
-|----------|----------------------------------------------|
-| 0.9.6y   | New to Version                               |
-| 0.9.9.19 | Added ability to have 8 database connections |
+|          |                                                     |
+|----------|-----------------------------------------------------|
+| 0.9.6y   | Neu in dieser Version                               |
+| 0.9.9.19 | Bis zu 8 Datenbankverbindungen möglich              |

@@ -3,31 +3,31 @@ title: "Redim"
 sidebar_label: "Redim"
 ---
 
-## Redim (Statement)
+## Redim (Anweisung)
 
 ### Format
 
-**redim** [array_variable](../en/arrays.md) ( *integer* )\
-**redim** [array_variable](../en/arrays.md) ( *integer* ) **fill** [expression](../en/expressions.md)\
-**redim** [array_variable](../en/arrays.md) \[ *integer* \]\
-**redim** [array_variable](../en/arrays.md) \[ *integer* \] **fill** [expression](../en/expressions.md)
-**redim** [array_variable](../en/arrays.md) ( [array_size_rows](../en/integerexpressions.md) , [array_size_columns](../en/integerexpressions.md))\
-**redim** [array_variable](../en/arrays.md) ( [array_size_rows](../en/integerexpressions.md) , [array_size_columns](../en/integerexpressions.md)) **fill** [expression](../en/expressions.md)\
-**redim** [array_variable](../en/arrays.md) \[ [array_size_rows](../en/integerexpressions.md) , [array_size_columns](../en/integerexpressions.md)\]\
-**redim** [array_variable](../en/arrays.md) \[ [array_size_rows](../en/integerexpressions.md) , [array_size_columns](../en/integerexpressions.md)\] **fill** [expression](../en/expressions.md)\
+**redim** [Array_Variable](./arrays.md) ( *Ganzzahl* )\
+**redim** [Array_Variable](./arrays.md) ( *Ganzzahl* ) **fill** [Ausdruck](./expressions.md)\
+**redim** [Array_Variable](./arrays.md) \[ *Ganzzahl* \]\
+**redim** [Array_Variable](./arrays.md) \[ *Ganzzahl* \] **fill** [Ausdruck](./expressions.md)
+**redim** [Array_Variable](./arrays.md) ( [Anzahl_Zeilen](./integerexpressions.md) , [Anzahl_Spalten](./integerexpressions.md))\
+**redim** [Array_Variable](./arrays.md) ( [Anzahl_Zeilen](./integerexpressions.md) , [Anzahl_Spalten](./integerexpressions.md)) **fill** [Ausdruck](./expressions.md)\
+**redim** [Array_Variable](./arrays.md) \[ [Anzahl_Zeilen](./integerexpressions.md) , [Anzahl_Spalten](./integerexpressions.md)\]\
+**redim** [Array_Variable](./arrays.md) \[ [Anzahl_Zeilen](./integerexpressions.md) , [Anzahl_Spalten](./integerexpressions.md)\] **fill** [Ausdruck](./expressions.md)\
 
-### Description
+### Beschreibung
 
-Re-sizes a previously created array, preserving data. If an array is enlarged the new elements are given a starting value, so that they may be read straight away: the empty string for a variable whose name ends in **$**, and the whole number 0 for any other variable. Add the fill clause to give them a starting value of your own instead. Either way the fill reaches only the new elements, so the values already in the array always survive. If an array is reduced in size the elements trimmed from the end are lost.
+Ändert die Größe eines bereits angelegten Arrays und behält dabei die Daten. Wird ein Array vergrößert, bekommen die neuen Elemente einen Anfangswert, damit sie sofort gelesen werden können: die leere Zeichenkette bei einer Variable, deren Name auf **$** endet, und die ganze Zahl 0 bei jeder anderen Variable. Mit der Klausel fill gibst du ihnen stattdessen einen eigenen Anfangswert. In beiden Fällen erreicht die Füllung nur die neuen Elemente; die Werte, die schon im Array stehen, bleiben also immer erhalten. Wird ein Array verkleinert, gehen die am Ende abgeschnittenen Elemente verloren.
 
-### See Also
+### Siehe auch
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Mat](../en/mat.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Mat](./mat.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)
 
-### History
+### Versionsgeschichte
 
-|            |                                    |
-|------------|------------------------------------|
-| 0.9.5t     | New To Version                     |
-| 1.99.99.57 | Added fill for unassigned elements |
-| 2.1        | new elements are filled with 0 (or "" for a $ name) instead of being left unassigned |
+|            |                                                    |
+|------------|----------------------------------------------------|
+| 0.9.5t     | Neu in dieser Version                              |
+| 1.99.99.57 | fill für nicht zugewiesene Elemente hinzugefügt    |
+| 2.1        | Neue Elemente werden mit 0 (oder "" bei einem $-Namen) gefüllt, statt ohne Wert zu bleiben |

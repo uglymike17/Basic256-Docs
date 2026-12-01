@@ -3,34 +3,34 @@ title: "SoundVolume"
 sidebar_label: "SoundVolume"
 ---
 
-## SoundVolume (Statement)
+## SoundVolume (Anweisung)
 
 ### Format
 
-**soundvolume** *player#*, *volume*\
-**soundvolume** *resource*, *volume*
+**soundvolume** *Player#*, *Lautstärke*\
+**soundvolume** *Ressource*, *Lautstärke*
 
-### Description
+### Beschreibung
 
-Sets the volume of an individual sound, without affecting other sounds or the master [Volume](../en/volume.md). *volume* ranges from 0 (silent) to 10 (full volume); values outside that range are clamped.
+Setzt die Lautstärke eines einzelnen Klangs, ohne andere Klänge oder die Gesamtlautstärke [Volume](./volume.md) zu beeinflussen. *Lautstärke* reicht von 0 (stumm) bis 10 (volle Lautstärke); Werte außerhalb dieses Bereichs werden begrenzt.
 
-- **soundvolume** *player#*, *volume* — sets the volume of a specific sound instance, where *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md).
-- **soundvolume** *resource*, *volume* — sets the default volume for a resource loaded with [SoundLoad](../en/soundload.md); every future play of that resource starts at this volume. If no resource with that handle is loaded, ERROR_SOUNDRESOURCE is thrown.
+- **soundvolume** *Player#*, *Lautstärke* – setzt die Lautstärke einer bestimmten Klanginstanz; *Player#* ist die ganzzahlige Kennung, die [SoundPlayer](./soundplayer.md) zurückgibt.
+- **soundvolume** *Ressource*, *Lautstärke* – setzt die voreingestellte Lautstärke für eine mit [SoundLoad](./soundload.md) geladene Ressource; jede spätere Wiedergabe dieser Ressource beginnt mit dieser Lautstärke. Ist keine Ressource mit dieser Kennung geladen, wird ERROR_SOUNDRESOURCE ausgelöst.
 
-### Example
+### Beispiel
 
     quiet$ = soundload("bounce.mp3")
-    soundvolume quiet$, 3      # future plays of this resource are quiet
+    soundvolume quiet$, 3      # spätere Wiedergaben dieser Ressource sind leise
     soundplay quiet$
 
     music = soundplayer("song.mp3")
     soundplay music
-    soundvolume music, 8       # just this instance
+    soundvolume music, 8       # nur diese Instanz
 
-### See Also
+### Siehe auch
 
-[Sound](../en/sound.md), [SoundLoad](../en/soundload.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [Volume](../en/volume.md)
+[Sound](./sound.md), [SoundLoad](./soundload.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [Volume](./volume.md)
 
-### Availability
+### Verfügbarkeit
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 und neuer. Dokumentiert anhand des [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).

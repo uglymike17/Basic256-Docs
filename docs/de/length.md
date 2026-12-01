@@ -3,16 +3,22 @@ title: "Length"
 sidebar_label: "Length"
 ---
 
-## Length
+## Length (Funktion)
 
 ### Format
 
-length ( *Zeichenkette* )
+**length**( [Zeichenketten_Ausdruck](./stringexpressions.md) )\
+**length**( [Array](./arrays.md) )\
+**length**( [Map](./maps.md) )
+
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
 ### Beschreibung
 
-Liefert die Anzahl von Zeichen in *Zeichenkette* zurück.
+Gibt die Anzahl der Zeichen im [Zeichenketten_Ausdruck](./stringexpressions.md) zurück, die Anzahl der Elemente in einer Map oder die Anzahl der Werte in einem Array.
 
-### Beispiel
+HINWEIS: Bei einem zweidimensionalen Array gibt die Funktion length die Gesamtzahl der Elemente zurück (Zeilen \* Spalten).
 
-’ ’ i = length( “Hallo” ) rem i ist 5’ ’
+### Siehe auch
+
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)

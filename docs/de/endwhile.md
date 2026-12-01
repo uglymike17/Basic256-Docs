@@ -3,6 +3,6 @@ title: "Endwhile"
 sidebar_label: "Endwhile"
 ---
 
-## EndWhile (Statement)
+## EndWhile (Anweisung)
 
-See [While](../en/while.md)
+Siehe [While](./while.md)

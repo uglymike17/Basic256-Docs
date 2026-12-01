@@ -3,20 +3,20 @@ title: "Rgb"
 sidebar_label: "Rgb"
 ---
 
-## Rgb (Function)
+## Rgb (Funktion)
 
 ### Format
 
-**rgb**(*red*, *green*, *blue* )\
-**rgb**(*red*, *green*, *blue*, *alpha* )
+**rgb**(*Rot*, *Grün*, *Blau* )\
+**rgb**(*Rot*, *Grün*, *Blau*, *Alpha* )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the ARGB value of the color made up of the red, green, and blue components. Legal values for red, green, blue, and alpha are 0 to 255. if alpha (transparency) is not defined then 255 will be used making the color opaque (not-transparent).
+Gibt den ARGB-Wert der Farbe zurück, die aus den Anteilen Rot, Grün und Blau besteht. Gültige Werte für Rot, Grün, Blau und Alpha sind 0 bis 255. Ist Alpha (Transparenz) nicht angegeben, wird 255 verwendet; die Farbe ist dann deckend (nicht durchsichtig).
 
-| Color Constant (Name) | ARGB Values | Integer |  |
+| Farbkonstante (Name) | ARGB-Werte | Ganzzahl |  |
 |----|----|----|----|
 | BLACK | 255, 0, 0, 0 | 4278190080 | ![Black](@site/static/img/wiki/color_black.png) |
 | WHITE | 255, 255, 255, 255 | 4294967295 | ![White](@site/static/img/wiki/color_white.png) |
@@ -38,13 +38,13 @@ Returns the ARGB value of the color made up of the red, green, and blue componen
 | DARKGREY / DARKGRAY | 255, 128, 128 ,128 | 4286611584 | ![darkgrey](@site/static/img/wiki/color_darkgrey.png) |
 | CLEAR | 0, 0, 0, 0 | 0 |  |
 
-### See Also
+### Siehe auch
 
-[Color](../en/color.md), [GetBrushColor](../en/getbrushcolor.md), [GetColor](../en/getcolor.md), [Rgb](../en/rgb.md)
+[Color](./color.md), [GetBrushColor](./getbrushcolor.md), [GetColor](./getcolor.md), [Hsv](./hsv.md), [Rgb](./rgb.md)
 
-### History
+### Versionsgeschichte
 
-|          |                            |
-|----------|----------------------------|
-| 0.9.5m   | New to version             |
-| 0.9.9.28 | added alpha (transparency} |
+|          |                                    |
+|----------|------------------------------------|
+| 0.9.5m   | Neu in dieser Version              |
+| 0.9.9.28 | Alpha (Transparenz) hinzugefügt    |

@@ -1,25 +1,25 @@
 ---
-title: "Float Expressions"
-sidebar_label: "Float Expressions"
+title: "Gleitkomma-Ausdrücke"
+sidebar_label: "Gleitkomma-Ausdrücke"
 ---
 
-#### Floating Point Expressions
+#### Gleitkomma-Ausdrücke
 
-Expressions that return a decimal number, even if it ends in .0, are known as floating point expressions.
+Ausdrücke, die eine Dezimalzahl liefern, auch wenn sie auf .0 endet, heißen Gleitkomma-Ausdrücke.
 
-Examples include:
+Beispiele:
 
-| Floating Point Expressions |
+| Gleitkomma-Ausdrücke       |
 |----------------------------|
 | 3/7                        |
 | float(56)                  |
 | sin(2\*pi)                 |
 
-Very large and small floating point numbers may also be represented in scientific E notation (added in version 0.9.9.46). <http://en.wikipedia.org/wiki/Scientific_notation>
+Sehr große und sehr kleine Gleitkommazahlen können auch in wissenschaftlicher E-Schreibweise dargestellt werden (hinzugefügt in Version 0.9.9.46). <https://de.wikipedia.org/wiki/Wissenschaftliche_Notation>
 
-| Scientific E Notation |                |
+| Wissenschaftliche E-Schreibweise |               |
 |-----------------------|----------------|
-| E Notation            | Decimal Number |
+| E-Schreibweise        | Dezimalzahl    |
 | 2e0                   | 2              |
 | 3e2                   | 300            |
 | 1.234e10              | 12340000000    |

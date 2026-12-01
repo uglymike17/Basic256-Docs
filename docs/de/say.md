@@ -3,28 +3,30 @@ title: "Say"
 sidebar_label: "Say"
 ---
 
-## Say (Statement)
+## Say (Anweisung)
 
 ### Format
 
-**say** *expression*\
-**say** ( *expression* )
+**say** *Ausdruck*\
+**say** ( *Ausdruck* )
 
-### Description
+### Beschreibung
 
-Speaks *expression* aloud using the operating system's text-to-speech (TTS) engine. On Windows the current default SAPI voice is used; on Linux a speech library such as eSpeak or Flite must be installed. A numeric *expression* is spoken as words (for example `3 + 7` is spoken as "ten"). The statement waits until the phrase has finished being spoken before the program continues.
+Spricht den *Ausdruck* mit der Sprachausgabe (Text-to-Speech, TTS) des Betriebssystems laut aus. Unter Windows wird die aktuelle Standardstimme von SAPI verwendet; unter Linux muss eine Sprachbibliothek wie eSpeak oder Flite installiert sein. Ein numerischer *Ausdruck* wird als Wörter gesprochen (zum Beispiel wird `3 + 7` als „ten“ gesprochen). Die Anweisung wartet, bis der Satz fertig gesprochen ist, bevor das Programm weitermacht.
 
-### Example
+Welche Sprache die Stimme spricht, hängt von der Stimme ab, die im System eingestellt ist.
+
+### Beispiel
 
     say "Hello, world."
-    say 3 + 7            # speaks "ten"
+    say 3 + 7            # spricht „ten“
 
-### See Also
+### Siehe auch
 
-[Say](../en/say.md), [Sound](../en/sound.md), [Volume](../en/volume.md), [SoundLength](../en/soundlength.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md), [SoundWait](../en/soundwait.md)
+[Say](./say.md), [Sound](./sound.md), [Volume](./volume.md), [SoundLength](./soundlength.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundWait](./soundwait.md)
 
-### History
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.4  | New To Version |
+| 0.9.4  | Neu in dieser Version |

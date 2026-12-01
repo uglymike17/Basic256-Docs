@@ -3,23 +3,23 @@ title: "Spriteslice"
 sidebar_label: "Spriteslice"
 ---
 
-## Spriteslice (Statement)
+## Spriteslice (Anweisung)
 
 ### Format
 
-**spriteslice** *sprite_number*, [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), [height](../en/numericexpressions.md)\
-**spriteslice** ( *sprite_number*, [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), [height](../en/numericexpressions.md) )
+**spriteslice** *Spritenummer*, [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Breite](./numericexpressions.md), [Höhe](./numericexpressions.md)\
+**spriteslice** ( *Spritenummer*, [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Breite](./numericexpressions.md), [Höhe](./numericexpressions.md) )
 
-### Description
+### Beschreibung
 
-Copy the rectangular region of the screen with it’s top left corner represented by [x_position](../en/numericexpressions.md) and [y_position](../en/numericexpressions.md) of the specified [height](../en/numericexpressions.md) and [width](../en/numericexpressions.md) and create a sprite. The sprite will be active and movable but will not be visible until the Spriteshow statement is executed. It is recommended that you execute the [Clg](../en/clg.md) command before drawing and slicing the sprite. All unpainted pixels will be transparent when the sprite is drawn on the screen. Transparent pixels may also be set by drawing with the color CLEAR.
+Kopiert den rechteckigen Bildschirmbereich mit der linken oberen Ecke bei [x_Position](./numericexpressions.md) und [y_Position](./numericexpressions.md) und der angegebenen [Höhe](./numericexpressions.md) und [Breite](./numericexpressions.md) und erzeugt daraus ein Sprite. Das Sprite ist aktiv und beweglich, aber erst sichtbar, wenn die Anweisung Spriteshow ausgeführt wird. Es empfiehlt sich, vor dem Zeichnen und Ausschneiden des Sprites den Befehl [Clg](./clg.md) auszuführen. Alle nicht bemalten Pixel sind durchsichtig, wenn das Sprite auf dem Bildschirm gezeichnet wird. Durchsichtige Pixel lassen sich auch durch Zeichnen mit der Farbe CLEAR erzeugen.
 
-### See Also
+### Siehe auch
 
-[Spritecollide](../en/spritecollide.md), [Spritedim](../en/spritedim.md), [Spriteh](../en/spriteh.md), [Spritehide](../en/spritehide.md), [Spriteload](../en/spriteload.md), [Spritemove](../en/spritemove.md), [Spriteo](../en/spriteo.md), [Spritepoly](../en/spritepoly.md), [Spriteplace](../en/spriteplace.md), [Spriter](../en/spriter.md), [Sprites](../en/sprites.md), [Spriteshow](../en/spriteshow.md), [Spriteslice](../en/spriteslice.md), [Spritetext](../en/spritetext.md), [Spritev](../en/spritev.md), [Spritew](../en/spritew.md), [Spritex](../en/spritex.md), [Spritey](../en/spritey.md)
+[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteo](./spriteo.md), [Spritepoly](./spritepoly.md), [Spriteplace](./spriteplace.md), [Spriter](./spriter.md), [Sprites](./sprites.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritetext](./spritetext.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
 
-### History
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.6o | New To Version |
+| 0.9.6o | Neu in dieser Version |

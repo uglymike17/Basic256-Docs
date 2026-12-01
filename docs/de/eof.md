@@ -3,29 +3,29 @@ title: "Eof"
 sidebar_label: "Eof"
 ---
 
-## Eof (Function)
+## Eof (Funktion)
 
 ### Format
 
-eof\
-eof()\
-eof([open_file_number](../en/integerexpressions.md))
+**eof**\
+**eof**()\
+**eof**([offene_Dateinummer](./integerexpressions.md))
 
-returns [boolean_expression](../en/booleanexpressions.md)
+gibt [boolescher_Ausdruck](./booleanexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns a binary flag (true/false) that will signal if we have read to the End Of File (EOF). If file number is not specified then file number zero (0) will be used.
+Gibt ein Flag (wahr/falsch) zurück, das anzeigt, ob bis zum Dateiende (EOF, End Of File) gelesen wurde. Wird keine Dateinummer angegeben, wird die Dateinummer null (0) verwendet.
 
-If the open file number is a serial port (opened with [OpenSerial](../en/openserial.md)) then EOF returns a true value when there is pending data to receive. EOF that we are at the end of data but with this type of data source, new data may be received at any time. This behaviour is different than with a file.
+Ist die offene Dateinummer eine serielle Schnittstelle (geöffnet mit [OpenSerial](./openserial.md)), gibt EOF wahr zurück, wenn Daten zum Empfangen bereitliegen. EOF bedeutet, dass wir am Ende der Daten sind, aber bei dieser Art von Datenquelle können jederzeit neue Daten ankommen. Dieses Verhalten unterscheidet sich von dem bei einer Datei.
 
-### See Also
+### Siehe auch
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### History
+### Versionsgeschichte
 
-|         |                         |
-|---------|-------------------------|
-| 0.9.4   | New To Version          |
-| 1.1.4.0 | Added serial port logic |
+|         |                                      |
+|---------|--------------------------------------|
+| 0.9.4   | Neu in dieser Version                |
+| 1.1.4.0 | Logik für serielle Schnittstellen hinzugefügt |

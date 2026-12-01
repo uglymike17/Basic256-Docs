@@ -1,81 +1,81 @@
 ---
-title: "String Expressions"
-sidebar_label: "String Expressions"
+title: "Zeichenketten-Ausdrücke"
+sidebar_label: "Zeichenketten-Ausdrücke"
 ---
 
-## String Expressions
+## Zeichenketten-Ausdrücke
 
-A string expression is an expression whose value is text. It is built from [String Constants](../en/stringconstants.md), [Variables](../en/variables.md), the [String Operators](../en/stringoperators.md), and the many functions that return text.
+Ein Zeichenketten-Ausdruck ist ein Ausdruck, dessen Wert Text ist. Er entsteht aus [Zeichenkettenkonstanten](./stringconstants.md), [Variablen](./variables.md), den [Zeichenkettenoperatoren](./stringoperators.md) und den vielen Funktionen, die Text zurückgeben.
 
-### Writing the Text Itself
+### Den Text selbst schreiben
 
-A string constant may be written between double quotes or between single quotes. A constant cannot contain the quote character that opened it and cannot run past the end of the line, so the second pair of quotes is what lets a quote character appear inside the text:
+Eine Zeichenkettenkonstante kann zwischen doppelten oder einfachen Anführungszeichen stehen. Eine Konstante kann das Anführungszeichen, mit dem sie begonnen hat, nicht enthalten und nicht über das Zeilenende hinausgehen; die zweite Art von Anführungszeichen erlaubt also, dass ein Anführungszeichen im Text vorkommt:
 
     print "it's a nice day"
     print 'she said "hello"'
 
-displays
+zeigt
 
     it's a nice day
     she said "hello"
 
-### Joining Text Together
+### Text zusammenfügen
 
-Four operators build longer strings. The full table is on the [String Operators](../en/stringoperators.md) page; what matters when reading an expression is that three of them do two different jobs:
+Vier Operatoren bauen längere Zeichenketten. Die vollständige Tabelle steht auf der Seite [Zeichenkettenoperatoren](./stringoperators.md); wichtig beim Lesen eines Ausdrucks ist, dass drei von ihnen zwei verschiedene Aufgaben haben:
 
 |  |  |
 |----|----|
-| Operator | What it does |
-| ; | Always joins. Numbers are turned into text first. |
-| \+ | Joins when either side is a string, adds when both sides are numbers. |
-| & | Joins when either side is a string, ANDs the bits when both sides are numbers. |
-| \* | Repeats a string a given number of times. |
+| Operator | Was er tut |
+| ; | Fügt immer zusammen. Zahlen werden vorher in Text umgewandelt. |
+| \+ | Fügt zusammen, wenn eine Seite eine Zeichenkette ist; addiert, wenn beide Seiten Zahlen sind. |
+| & | Fügt zusammen, wenn eine Seite eine Zeichenkette ist; verknüpft die Bits mit UND, wenn beide Seiten Zahlen sind. |
+| \* | Wiederholt eine Zeichenkette eine bestimmte Anzahl von Malen. |
 
-The decision is made on the **type** of each value, not on what it looks like. A string of digits is still a string:
+Entschieden wird nach dem **Typ** jedes Werts, nicht danach, wie er aussieht. Eine Zeichenkette aus Ziffern bleibt eine Zeichenkette:
 
     print 12 + 3
     print "12" + 3
     a = "12" ; 3
     print a
 
-displays
+zeigt
 
     15
     123
     123
 
-Repeating works with the string on the left and the count on the right. Written the other way round it is a multiplication, and the text counts as zero:
+Das Wiederholen funktioniert mit der Zeichenkette links und der Anzahl rechts. Andersherum geschrieben ist es eine Multiplikation, und der Text zählt als null:
 
     print "ab" * 3
 
-displays
+zeigt
 
     ababab
 
-A repeat count of zero or less produces an empty string.
+Eine Wiederholungsanzahl von null oder weniger ergibt eine leere Zeichenkette.
 
-### Numbers Turned into Text
+### Zahlen als Text
 
-When a number is joined to a string it is converted exactly as [String](../en/string.md) would convert it, honouring the number of decimal digits set in Options (twelve by default), so a calculated value may not appear with all of the digits it holds.
+Wird eine Zahl an eine Zeichenkette gehängt, wird sie genau so umgewandelt, wie [String](./string.md) es tun würde, unter Beachtung der in den Einstellungen festgelegten Anzahl von Dezimalstellen (standardmäßig zwölf). Ein berechneter Wert erscheint deshalb nicht unbedingt mit allen Stellen, die er hat.
 
-### How Long a String May Be
+### Wie lang eine Zeichenkette sein darf
 
-A string may hold up to 16777216 characters. An operation that would produce a longer one reports an error and the result is cut to that length.
+Eine Zeichenkette kann bis zu 16777216 Zeichen enthalten. Eine Operation, die eine längere erzeugen würde, meldet einen Fehler, und das Ergebnis wird auf diese Länge gekürzt.
 
-### Comparing Text
+### Text vergleichen
 
-Comparing two strings with =, \<\>, \<, \>, \<= or \>= produces a true or false answer rather than text; the rules, including what happens when a string is compared against a number, are on the [Boolean Expressions](../en/booleanexpressions.md) page.
+Vergleicht man zwei Zeichenketten mit =, \<\>, \<, \>, \<= oder \>=, entsteht eine Antwort wahr oder falsch statt Text; die Regeln, auch dazu, was beim Vergleich einer Zeichenkette mit einer Zahl passiert, stehen auf der Seite [Boolesche Ausdrücke](./booleanexpressions.md).
 
-### Functions That Return Text
+### Funktionen, die Text zurückgeben
 
-[Chr](../en/chr.md), [Implode](../en/implode.md), [Left](../en/left.md), [Lower](../en/lower.md), [Ltrim](../en/ltrim.md), [Mid](../en/mid.md), [Replace](../en/replace.md), [Right](../en/right.md), [Rtrim](../en/rtrim.md), [String](../en/string.md), [ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToRadix](../en/toradix.md), [Trim](../en/trim.md) and [Upper](../en/upper.md) all return a string. [Instr](../en/instr.md), [Length](../en/length.md) and [Asc](../en/asc.md) take strings but return a number.
+[Chr](./chr.md), [Implode](./implode.md), [Left](./left.md), [Lower](./lower.md), [Ltrim](./ltrim.md), [Mid](./mid.md), [Replace](./replace.md), [Right](./right.md), [Rtrim](./rtrim.md), [String](./string.md), [ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToRadix](./toradix.md), [Trim](./trim.md) und [Upper](./upper.md) geben alle eine Zeichenkette zurück. [Instr](./instr.md), [Length](./length.md) und [Asc](./asc.md) nehmen Zeichenketten, geben aber eine Zahl zurück.
 
-Some string functions accept a [Regular Expression](../en/regularexpressions.md) instead of plain text to search for.
+Manche Zeichenkettenfunktionen akzeptieren statt einfachen Suchtexts einen [regulären Ausdruck](./regularexpressions.md).
 
-### See Also
+### Siehe auch
 
-[Asc](../en/asc.md), [Boolean Expressions](../en/booleanexpressions.md), [Chr](../en/chr.md), [Expressions](../en/expressions.md), [Explode](../en/explode.md), [Instr](../en/instr.md), [IsNumeric](../en/isnumeric.md), [Left](../en/left.md), [Length](../en/length.md), [Mid](../en/mid.md), [Print](../en/print.md), [Regular Expressions](../en/regularexpressions.md), [Right](../en/right.md), [String](../en/string.md), [String Constants](../en/stringconstants.md), [String Operators](../en/stringoperators.md), [Variables](../en/variables.md)
+[Asc](./asc.md), [Boolesche Ausdrücke](./booleanexpressions.md), [Chr](./chr.md), [Ausdrücke](./expressions.md), [Explode](./explode.md), [Instr](./instr.md), [IsNumeric](./isnumeric.md), [Left](./left.md), [Length](./length.md), [Mid](./mid.md), [Print](./print.md), [Reguläre Ausdrücke](./regularexpressions.md), [Right](./right.md), [String](./string.md), [Zeichenkettenkonstanten](./stringconstants.md), [Zeichenkettenoperatoren](./stringoperators.md), [Variablen](./variables.md)
 
-### Availability
+### Verfügbarkeit
 
-Present in BASIC-256 but never described — this page was empty. Written from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256) source.
+In BASIC-256 vorhanden, aber nie beschrieben – diese Seite war leer. Geschrieben anhand des Quellcodes des [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).

@@ -1,19 +1,19 @@
 ---
-title: "Integer Expressions"
-sidebar_label: "Integer Expressions"
+title: "Ganzzahl-Ausdrücke"
+sidebar_label: "Ganzzahl-Ausdrücke"
 ---
 
-#### Integer Expressions
+#### Ganzzahl-Ausdrücke
 
-Integer Expressions are expressions that return a whole number.
+Ganzzahl-Ausdrücke sind Ausdrücke, die eine ganze Zahl liefern.
 
-Examples include:
+Beispiele:
 
-| Integer Expressions |
+| Ganzzahl-Ausdrücke  |
 |---------------------|
 | 10                  |
 | ABS(-2345)          |
 | int(9.987)          |
 | 5\*8                |
 
-Positive integer values may also be expressed in binary (base 2), octal (base 8), and hexadecimal (base 16). Precede binary values with 0b (0b1110 = 14), octal with 0o (0o177 = 127), and hexadecimal with 0x (0xff = 255).
+Positive ganze Zahlen können auch binär (Basis 2), oktal (Basis 8) und hexadezimal (Basis 16) geschrieben werden. Binärwerten wird 0b vorangestellt (0b1110 = 14), Oktalwerten 0o (0o177 = 127) und Hexadezimalwerten 0x (0xff = 255).

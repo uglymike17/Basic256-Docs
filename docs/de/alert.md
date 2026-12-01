@@ -3,30 +3,30 @@ title: "Alert"
 sidebar_label: "Alert"
 ---
 
-## Alert (Statement)
+## Alert (Anweisung)
 
 ### Format
 
-**alert** [prompt](../en/expressions.md)\
-**alert** ( [prompt](../en/expressions.md) )
+**alert** [Eingabeaufforderung](./expressions.md)\
+**alert** ( [Eingabeaufforderung](./expressions.md) )
 
-### Description
+### Beschreibung
 
-Display a message box containing the prompt with an “OK” button.
+Zeigt ein Meldungsfenster mit dem Text der Eingabeaufforderung und einer „OK“-Schaltfläche an.
 
-### Example
+### Beispiel
 
     alert("Click OK to continue.")
 
-draws\
+zeigt\
 ![Alert](@site/static/img/wiki/alert.png)
 
-### See Also
+### Siehe auch
 
-[Alert](../en/alert.md), [Confirm](../en/confirm.md), [Input](../en/input.md), [Input Float](../en/input.md), [Input Integer](../en/input.md), [Input String](../en/input.md), [Key](../en/key.md), [Keypressed](../en/keypressed.md), [Prompt](../en/prompt.md)
+[Alert](./alert.md), [Confirm](./confirm.md), [Input](./input.md), [Input Float](./input.md), [Input Integer](./input.md), [Input String](./input.md), [Key](./key.md), [Keypressed](./keypressed.md), [Prompt](./prompt.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.9.42 | New to Version |
+| 0.9.9.42 | Neu in dieser Version |

@@ -3,17 +3,17 @@ title: "Setclipboardstring"
 sidebar_label: "Setclipboardstring"
 ---
 
-## SetClipboardString (Statement)
+## SetClipboardString (Anweisung)
 
 ### Format
 
-**SetClipboardString** ( [string](../en/stringexpressions.md) )
+**SetClipboardString** ( [Zeichenkette](./stringexpressions.md) )
 
-### Description
+### Beschreibung
 
-Copies the string to the system clipboard.
+Kopiert die Zeichenkette in die Zwischenablage des Systems.
 
-### Example
+### Beispiel
 
     password = "kjjhJHK678."
     setclipboardstring password
@@ -22,12 +22,12 @@ Copies the string to the system clipboard.
     setclipboardstring ""
     print "clipboard cleared"
 
-### See Also
+### Siehe auch
 
-[GetClipboardImage](../en/getclipboardimage.md), [GetClipboardString](../en/getclipboardstring.md), [SetClipboardImage](../en/setclipboardimage.md), [SetClipboardString](../en/setclipboardstring.md)
+[GetClipboardImage](./getclipboardimage.md), [GetClipboardString](./getclipboardstring.md), [SetClipboardImage](./setclipboardimage.md), [SetClipboardString](./setclipboardstring.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.0.0.8 | New to Version |
+| 2.0.0.8 | Neu in dieser Version |

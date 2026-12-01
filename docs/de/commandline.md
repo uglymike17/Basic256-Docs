@@ -1,37 +1,37 @@
 ---
-title: "Command Line Options"
-sidebar_label: "Command Line Options"
+title: "Kommandozeilenoptionen"
+sidebar_label: "Kommandozeilenoptionen"
 ---
 
-## Command Line Options
+## Kommandozeilenoptionen
 
-### Description
+### Beschreibung
 
-When you run BASIC256 from the command line (shell or cmd) you may specify options to change the User Interface (UI) and how it behaves. The options are listed in the table below. Every option has a short form and one or more long forms; both do exactly the same thing.
+Wenn du BASIC256 von der Kommandozeile (Shell oder cmd) startest, kannst du Optionen angeben, die die Benutzeroberfläche und ihr Verhalten ändern. Die Optionen stehen in der Tabelle unten. Jede Option hat eine Kurzform und eine oder mehrere Langformen; beide bewirken genau dasselbe.
 
 |  |  |
 |----|----|
-| Option | Description/Usage |
-| -h, --help | Show the list of options and exit. On Windows -? does the same. |
-| --help-all | As --help, but also lists the options Qt itself understands. |
-| -v, --version | Show the BASIC256 version and exit. |
-| -l, --lang, --language *language* | Set Language/Locale. Translations are supplied for “de”, “en”, “es”, “fr”, “it”, “nl”, “pt” and “ru”. A locale that names a region, such as “nl_BE”, falls back to the language part. Without this option the system locale is used. |
-| -r, --run | Load and Run program showing the code and allowing user to re-run the code. |
-| -a, --app, --application | Load and run the program in application mode, closing BASIC-256 once the program completes. |
-| -g, --graph | Load and run the program showing only the Graphics Output window. |
-| -t, --text | Load and run the program showing only the Text Output window. |
-| -f, --full | With -r, -a, -g or -t: resize the window to the full available screen. Ignored on its own. |
-| -s, --silent | Run the program with no GUI at all. PRINT output goes to standard output, errors go to standard error, and the exit status of the process says whether the program succeeded. Requires a file name, and cannot be combined with -r, -a, -g or -t. |
+| Option | Beschreibung/Verwendung |
+| -h, --help | Zeigt die Liste der Optionen an und beendet das Programm. Unter Windows bewirkt -? dasselbe. |
+| --help-all | Wie --help, listet aber zusätzlich die Optionen auf, die Qt selbst versteht. |
+| -v, --version | Zeigt die BASIC256-Version an und beendet das Programm. |
+| -l, --lang, --language *Sprache* | Legt Sprache/Gebietsschema fest. Übersetzungen gibt es für „de“, „en“, „es“, „fr“, „it“, „nl“, „pt“ und „ru“. Ein Gebietsschema mit Region, etwa „nl_BE“, fällt auf den Sprachteil zurück. Ohne diese Option wird das Gebietsschema des Systems verwendet. |
+| -r, --run | Lädt das Programm und führt es aus; der Code bleibt sichtbar, und der Benutzer kann ihn erneut ausführen. |
+| -a, --app, --application | Lädt das Programm und führt es im Anwendungsmodus aus; BASIC-256 wird geschlossen, sobald das Programm fertig ist. |
+| -g, --graph | Lädt das Programm und führt es aus; nur das Grafikausgabefenster ist sichtbar. |
+| -t, --text | Lädt das Programm und führt es aus; nur das Textausgabefenster ist sichtbar. |
+| -f, --full | Zusammen mit -r, -a, -g oder -t: Das Fenster wird auf den gesamten verfügbaren Bildschirm vergrößert. Allein angegeben wird es ignoriert. |
+| -s, --silent | Führt das Programm ganz ohne grafische Oberfläche aus. Die Ausgabe von PRINT geht an die Standardausgabe, Fehler gehen an die Standardfehlerausgabe, und der Exit-Status des Prozesses sagt, ob das Programm erfolgreich war. Erfordert einen Dateinamen und kann nicht mit -r, -a, -g oder -t kombiniert werden. |
 
-A BASIC256 program name may also be specified on the command line, but it must end with the <u>*.kbs*</u> extension. This file will be loaded into the Edit window and automatically ran of the -r option is also specified.
+Auf der Kommandozeile kann auch der Name eines BASIC256-Programms angegeben werden; er muss jedoch auf <u>*.kbs*</u> enden. Die Datei wird in das Editierfenster geladen und automatisch ausgeführt, wenn zusätzlich die Option -r angegeben ist.
 
-The -a, -g and -t options are the ones to use to run a program like an application, without showing the code. Be aware that the [GraphVisible](../en/graphvisible.md), [EditVisible](../en/editvisible.md) and [OutputVisible](../en/outputvisible.md) statements inside a program are carried out while it runs, so a program may put back a window the option had hidden.
+Mit den Optionen -a, -g und -t führt man ein Programm wie eine Anwendung aus, ohne den Code zu zeigen. Beachte, dass die Anweisungen [GraphVisible](./graphvisible.md), [EditVisible](./editvisible.md) und [OutputVisible](./outputvisible.md) in einem Programm während des Laufs ausgeführt werden; ein Programm kann also ein Fenster wieder einblenden, das die Option ausgeblendet hatte.
 
-Without a file name to run, -r, -a, -g and -t are ignored and the normal IDE opens. -s is stricter: it reports the problem on standard error and stops with an exit status of 1, which is also what happens when the file cannot be loaded or the program ends with an error. A program that runs to the end exits with a status of 0.
+Ohne einen Dateinamen werden -r, -a, -g und -t ignoriert, und die normale Entwicklungsumgebung öffnet sich. -s ist strenger: Es meldet das Problem auf der Standardfehlerausgabe und endet mit dem Exit-Status 1. Dasselbe passiert, wenn die Datei nicht geladen werden kann oder das Programm mit einem Fehler endet. Ein Programm, das bis zum Ende durchläuft, endet mit dem Status 0.
 
-On Windows, BASIC256 is a windowed program rather than a console one. It writes the output of --help and --version, and the messages and PRINT output of -s, to the console it was started from; started from Explorer or a shortcut there is no such console and that text has nowhere to go.
+Unter Windows ist BASIC256 ein Fensterprogramm und kein Konsolenprogramm. Die Ausgabe von --help und --version sowie die Meldungen und die PRINT-Ausgabe von -s werden in die Konsole geschrieben, aus der es gestartet wurde; wird es aus dem Explorer oder über eine Verknüpfung gestartet, gibt es keine solche Konsole, und dieser Text geht verloren.
 
-### Example
+### Beispiel
 
     basic256 -r hello.kbs
 
@@ -39,18 +39,18 @@ On Windows, BASIC256 is a windowed program rather than a console one. It writes 
 
     basic256 -s makeindex.kbs > index.txt
 
-runs a program in the IDE, then fills the screen with just the graphics of a
-program, and finally runs a program with no windows at all and captures what it
-prints in a file.
+führt ein Programm in der Entwicklungsumgebung aus, füllt dann den Bildschirm nur mit
+der Grafik eines Programms und führt schließlich ein Programm ganz ohne Fenster aus,
+wobei seine Ausgabe in einer Datei landet.
 
-### See Also
+### Siehe auch
 
-[EditVisible](../en/editvisible.md), [GraphVisible](../en/graphvisible.md), [OutputVisible](../en/outputvisible.md)
+[EditVisible](./editvisible.md), [GraphVisible](./graphvisible.md), [OutputVisible](./outputvisible.md)
 
-### History
+### Versionsgeschichte
 
 |            |                     |
 |------------|---------------------|
-| 0.9.6.67   | New to version      |
-| 1.99.99.55 | added the -a option |
-| 2.1        | added the -g, -t, -f and -s options, and documented --help, --version and the long forms of the older options |
+| 0.9.6.67   | Neu in dieser Version |
+| 1.99.99.55 | Option -a hinzugefügt |
+| 2.1        | Optionen -g, -t, -f und -s hinzugefügt; --help, --version und die Langformen der älteren Optionen dokumentiert |

@@ -1,22 +1,22 @@
 ---
-title: "String Operators"
-sidebar_label: "String Operators"
+title: "Zeichenkettenoperatoren"
+sidebar_label: "Zeichenkettenoperatoren"
 ---
 
-#### String Operators
+#### Zeichenkettenoperatoren
 
-String operators perform an operation called concatenation. Concatenation is joining two or more strings together to make a longer string.
+Zeichenkettenoperatoren führen eine Operation aus, die Verkettung heißt. Verkettung bedeutet, zwei oder mehr Zeichenketten zu einer längeren zusammenzufügen.
 
-| String Operators |  |  |  |
+| Zeichenkettenoperatoren |  |  |  |
 |----|----|----|----|
-| Operator | Name | Example | Comments |
-| ; | Concatenation | a ; b | Always concatenates (converts numbers to strings) |
-| \+ | Concatenation | a + b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](./isnumeric.md)). |
-| & | Concatenation | a & b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](./isnumeric.md)). |
-| \* | Repeat | a \* i | Repeats string a, integer i times. If i \<= 0 an empty string will be returned. |
+| Operator | Name | Beispiel | Bemerkungen |
+| ; | Verkettung | a ; b | Verkettet immer (wandelt Zahlen in Zeichenketten um) |
+| \+ | Verkettung | a + b | Hängt b an das Ende von a (wenn a oder b oder beide keine Zahlen sind, siehe [IsNumeric](./isnumeric.md)). |
+| & | Verkettung | a & b | Hängt b an das Ende von a (wenn a oder b oder beide keine Zahlen sind, siehe [IsNumeric](./isnumeric.md)). |
+| \* | Wiederholung | a \* i | Wiederholt die Zeichenkette a i-mal (i ganzzahlig). Ist i \<= 0, wird eine leere Zeichenkette zurückgegeben. |
 
-### History
+### Versionsgeschichte
 
-|         |                                              |
-|---------|----------------------------------------------|
-| 2.0.0.0 | Added string repeat using the ‘\*’ operator. |
+|         |                                                       |
+|---------|-------------------------------------------------------|
+| 2.0.0.0 | Wiederholung von Zeichenketten mit dem Operator ‚\*‘ hinzugefügt. |

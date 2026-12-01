@@ -3,23 +3,23 @@ title: "Outputvisible"
 sidebar_label: "Outputvisible"
 ---
 
-## OutputVisible (Statement)
+## OutputVisible (Anweisung)
 
 ### Format
 
-**outputvisible** ( [boolean_expression](../en/booleanexpressions.md) )\
-**outputvisible** [boolean_expression](../en/booleanexpressions.md)
+**outputvisible** ( [boolescher_Ausdruck](./booleanexpressions.md) )\
+**outputvisible** [boolescher_Ausdruck](./booleanexpressions.md)
 
-### Description
+### Beschreibung
 
-Sets the view option for the “Text Output” window. Allows the program to control the checkable option on the View menu of the BASIC-256 IDE.
+Legt fest, ob das „Textfenster“ angezeigt wird. So kann das Programm die ankreuzbare Option im Menü Ansicht der BASIC-256-Entwicklungsumgebung steuern.
 
-### See Also
+### Siehe auch
 
-[EditVisible](../en/editvisible.md), [GraphToolBarVisible](../en/graphtoolbarvisible.md), [GraphVisible](../en/graphvisible.md), [Include](../en/include.md),[MainToolbarVisible](../en/maintoolbarvisible.md), [Maximize](../en/maximize.md), [OutputToolBarVisible](../en/outputtoolbarvisible.md), [OutputVisible](../en/outputvisible.md), [RegexMinimal](../en/regexminimal.md), [Ostype](../en/ostype.md), [System](../en/system.md), [Version](../en/version.md)
+[EditVisible](./editvisible.md), [GraphToolBarVisible](./graphtoolbarvisible.md), [GraphVisible](./graphvisible.md), [Include](./include.md),[MainToolbarVisible](./maintoolbarvisible.md), [Maximize](./maximize.md), [OutputToolBarVisible](./outputtoolbarvisible.md), [OutputVisible](./outputvisible.md), [RegexMinimal](./regexminimal.md), [Ostype](./ostype.md), [System](./system.md), [Version](./version.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.6.65 | New To Version |
+| 0.9.6.65 | Neu in dieser Version |

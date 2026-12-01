@@ -3,34 +3,34 @@ title: "Frombinary"
 sidebar_label: "Frombinary"
 ---
 
-## FromBinary (Function)
+## FromBinary (Funktion)
 
 ### Format
 
-**frombinary** ( [string_expression](../en/stringexpressions.md) )
+**frombinary** ( [Zeichenketten_Ausdruck](./stringexpressions.md) )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-This function returns an integer number represented by the binary (base 2) string.
+Diese Funktion gibt die ganze Zahl zurück, die durch die binäre Zeichenkette (Basis 2) dargestellt wird.
 
-### Example
+### Beispiel
 
     print frombinary("11")
     print frombinary("1001101")
 
-displays\
+zeigt\
 
     3
     77
 
-### See Also
+### Siehe auch
 
-[FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md),[ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md)
+[FromBinary](./frombinary.md), [FromHex](./fromhex.md), [FromOctal](./fromoctal.md), [FromRadix](./fromradix.md),[ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToOctal](./tooctal.md), [ToRadix](./toradix.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.9.45 | New To Version |
+| 0.9.9.45 | Neu in dieser Version |

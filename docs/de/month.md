@@ -3,36 +3,36 @@ title: "Month"
 sidebar_label: "Month"
 ---
 
-## Month (Function)
+## Month (Funktion)
 
 ### Format
 
 **month**\
 **month** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the current system clock’s month. January is 0, February is 1… December is 11.
+Gibt den aktuellen Monat laut Systemuhr zurück. Januar ist 0, Februar ist 1 … Dezember ist 11.
 
-### Example
+### Beispiel
 
     cls
     dim n$(12)
     n$ = {"Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"}
     print day + "-" + n$[month] + "-" + year
 
-on New Years will display
+zeigt an Neujahr
 
     1-Jan-2010
 
-### See Also
+### Siehe auch
 
-[Day](../en/day.md), [Hour](../en/hour.md), [Minute](../en/minute.md), [Month](../en/month.md), [Msec](../en/msec.md), [Second](../en/second.md), [Year](../en/year.md)
+[Day](./day.md), [Hour](./hour.md), [Minute](./minute.md), [Month](./month.md), [Msec](./msec.md), [Second](./second.md), [Year](./year.md)
 
-### History
+### Versionsgeschichte
 
 |       |                |
 |-------|----------------|
-| 0.9.4 | New To Version |
+| 0.9.4 | Neu in dieser Version |

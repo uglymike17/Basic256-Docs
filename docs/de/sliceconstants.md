@@ -1,11 +1,11 @@
 ---
-title: "Slice Constants"
-sidebar_label: "Slice Constants"
+title: "Slice-Konstanten"
+sidebar_label: "Slice-Konstanten"
 ---
 
-| Graphics Layers Values |       |
+| Werte der Grafikebenen |       |
 |------------------------|-------|
-| Constant               | Value |
+| Konstante              | Wert  |
 | SLICE_ALL              | 0     |
 | SLICE_PAINT            | 1     |
 | SLICE_SPRITE           | 2     |

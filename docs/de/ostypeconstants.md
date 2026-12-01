@@ -1,11 +1,11 @@
 ---
-title: "OS Type Constants"
-sidebar_label: "OS Type Constants"
+title: "Konstanten für Betriebssystemtypen"
+sidebar_label: "Konstanten für Betriebssystemtypen"
 ---
 
-| Return Values    |       |
+| Rückgabewerte    |       |
 |------------------|-------|
-| Constant         | Value |
+| Konstante        | Wert  |
 | OSTYPE_WINDOWS   | 0     |
 | OSTYPE_LINUX     | 1     |
 | OSTYPE_MACINTOSH | 2     |

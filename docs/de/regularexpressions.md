@@ -1,8 +1,8 @@
 ---
-title: "Regular Expressions"
-sidebar_label: "Regular Expressions"
+title: "Reguläre Ausdrücke"
+sidebar_label: "Reguläre Ausdrücke"
 ---
 
-### Regular Expressions
+### Reguläre Ausdrücke
 
-Regular Expressions are just normal strings but have a specific format used in searching and replacing text.
+Reguläre Ausdrücke sind ganz normale Zeichenketten, haben aber ein bestimmtes Format, das beim Suchen und Ersetzen von Text verwendet wird.

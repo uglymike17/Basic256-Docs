@@ -3,33 +3,33 @@ title: "SoundWait"
 sidebar_label: "SoundWait"
 ---
 
-## SoundWait (Statement)
+## SoundWait (Anweisung)
 
 ### Format
 
 **soundwait**\
-**soundwait** *player#*
+**soundwait** *Player#*
 
-### Description
+### Beschreibung
 
-Blocks the program until the sound has finished playing, while keeping the application (and the sound system's event loop) alive — so you will hear the sound through to the end.
+Hält das Programm an, bis der Klang fertig gespielt ist, und hält dabei die Anwendung (und die Ereignisschleife des Tonsystems) am Leben – so hörst du den Klang bis zum Ende.
 
-- **soundwait** with no argument waits for the most recently played sound.
-- **soundwait** *player#* waits for a specific sound instance, where *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md).
+- **soundwait** ohne Argument wartet auf den zuletzt gespielten Klang.
+- **soundwait** *Player#* wartet auf eine bestimmte Klanginstanz; *Player#* ist die ganzzahlige Kennung, die [SoundPlayer](./soundplayer.md) zurückgibt.
 
-A backend-independent fallback is `pause soundlength`, which parks the program for the clip's length while the background player renders.
+Eine Ausweichlösung, die von der Ton-Engine unabhängig ist, ist `pause soundlength`: Sie lässt das Programm für die Länge des Klangs ruhen, während der Player im Hintergrund spielt.
 
-### Example
+### Beispiel
 
     soundplay "song.mp3"
     print "waiting for the song to finish..."
     soundwait
     print "done."
 
-### See Also
+### Siehe auch
 
-[Pause](../en/pause.md), [Sound](../en/sound.md), [SoundLength](../en/soundlength.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md)
+[Pause](./pause.md), [Sound](./sound.md), [SoundLength](./soundlength.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md)
 
-### Availability
+### Verfügbarkeit
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 und neuer. Dokumentiert anhand des [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).

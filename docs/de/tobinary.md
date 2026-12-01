@@ -3,25 +3,25 @@ title: "Tobinary"
 sidebar_label: "Tobinary"
 ---
 
-## ToBinary (Function)
+## ToBinary (Funktion)
 
 ### Format
 
-ToBinary ( [numeric_expression](../en/numericexpressions.md) )
+**ToBinary** ( [numerischer_Ausdruck](./numericexpressions.md) )
 
-returns [string_expression](../en/stringexpressions.md)
+gibt [Zeichenketten_Ausdruck](./stringexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Converts a number to its a string containing a binary value of ones and zeros.
+Wandelt eine Zahl in eine Zeichenkette mit ihrem Binärwert aus Einsen und Nullen um.
 
-### Example
+### Beispiel
 
     For t = 0 to 10
     print ToBinary(t)
     next t
 
-Results in
+ergibt
 
     0
     1
@@ -35,12 +35,12 @@ Results in
     1001
     1010
 
-### See Also
+### Siehe auch
 
-[FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md),[ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md)
+[FromBinary](./frombinary.md), [FromHex](./fromhex.md), [FromOctal](./fromoctal.md), [FromRadix](./fromradix.md),[ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToOctal](./tooctal.md), [ToRadix](./toradix.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.9.45 | New To Version |
+| 0.9.9.45 | Neu in dieser Version |

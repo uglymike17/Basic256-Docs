@@ -3,24 +3,24 @@ title: "Wavpause"
 sidebar_label: "Wavpause"
 ---
 
-## WAVpause (Statement)
+## WAVpause (Anweisung)
 
-**Obsolete.** The WAV statements are obsolete. Running one prints a warning — `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Use [SoundPause](../en/soundpause.md) instead.
+**Veraltet.** Die WAV-Anweisungen sind veraltet. Wird eine davon ausgeführt, erscheint eine Warnung – `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Verwende stattdessen [SoundPause](./soundpause.md).
 
 ### Format
 
 **wavpause**
 
-### Description
+### Beschreibung
 
-Pause playing the current asynchronous (background) audio file.
+Hält die Wiedergabe der aktuellen asynchron (im Hintergrund) spielenden Audiodatei an.
 
-### See Also
+### Siehe auch
 
-[Say](../en/say.md), [Sound](../en/sound.md), [Volume](../en/volume.md), [SoundLength](../en/soundlength.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md), [SoundWait](../en/soundwait.md)
+[Say](./say.md), [Sound](./sound.md), [Volume](./volume.md), [SoundLength](./soundlength.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundWait](./soundwait.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 1.1.1.3 | New To Version |
+| 1.1.1.3 | Neu in dieser Version |

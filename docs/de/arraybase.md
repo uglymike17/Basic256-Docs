@@ -3,18 +3,18 @@ title: "Arraybase"
 sidebar_label: "Arraybase"
 ---
 
-## ArrayBase (Statement)
+## ArrayBase (Anweisung)
 
 ### Format
 
-**arraybase** [0 or 1](../en/integerexpressions.md)\
-**array base** [0 or 1](../en/integerexpressions.md)
+**arraybase** [0 oder 1](./integerexpressions.md)\
+**array base** [0 oder 1](./integerexpressions.md)
 
-### Description
+### Beschreibung
 
-By default an integer from 0 to one less than the length of an array is used to index values within an array. This behavior can be modified with the arraybase statement. You may specify either a zero (for default indexing) or 1 for indexing starting at 1 and going to the length of the array.
+Standardmäßig werden die Werte in einem Array mit einer ganzen Zahl von 0 bis eins weniger als die Länge des Arrays indiziert. Dieses Verhalten lässt sich mit der Anweisung arraybase ändern. Du kannst entweder 0 angeben (für die Standardindizierung) oder 1, damit die Indizierung bei 1 beginnt und bis zur Länge des Arrays geht.
 
-### Example
+### Beispiel
 
     arraybase 1
     ar = {44,55,66,77,88}
@@ -28,22 +28,22 @@ By default an integer from 0 to one less than the length of an array is used to 
     4            77
     5            88
 
-## GetArrayBase (Function)
+## GetArrayBase (Funktion)
 
 ### Format
 
 **getarraybase**\
 **getarraybase** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the array base currently in effect — 0 or 1 — as set by the [ArrayBase](../en/arraybase.md) statement. The default is 0.
+Gibt die aktuell gültige Array-Basis zurück – 0 oder 1 –, wie sie mit der Anweisung [ArrayBase](./arraybase.md) festgelegt wurde. Der Standardwert ist 0.
 
-This is useful in a [Function](../en/function.md), [Subroutine](../en/subroutine.md), or [Module](../en/modules.md) that must index arrays correctly no matter which base the calling program has chosen.
+Das ist nützlich in einer [Function](./function.md), einer [Subroutine](./subroutine.md) oder einem [Modul](./modules.md), die Arrays korrekt indizieren müssen, egal welche Basis das aufrufende Programm gewählt hat.
 
-### Example
+### Beispiel
 
     b = getarraybase
     print "indexing starts at " + b
@@ -51,17 +51,17 @@ This is useful in a [Function](../en/function.md), [Subroutine](../en/subroutine
     arraybase 1
     print "indexing starts at " + getarraybase()
 
-will print
+gibt aus
 
     indexing starts at 0
     indexing starts at 1
 
-### See Also
+### Siehe auch
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [GetArrayBase](../en/arraybase.md), [Map](../en/map.md), [Mat](../en/mat.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [GetArrayBase](./arraybase.md), [Map](./map.md), [Mat](./mat.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.0.0.0 | New To Version |
+| 2.0.0.0 | Neu in dieser Version |

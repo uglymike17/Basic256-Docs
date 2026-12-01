@@ -3,25 +3,25 @@ title: "Ljust"
 sidebar_label: "Ljust"
 ---
 
-## Ljust (Function)
+## Ljust (Funktion)
 
 ### Format
 
-**ljust** ( [string_expression](../en/stringexpressions.md), [length_expression](../en/integerexpressions.md))\
-**ljust** ( [string_expression](../en/stringexpressions.md), [length_expression](../en/integerexpressions.md), [fill_character](../en/stringexpressions.md))
+**ljust** ( [Zeichenketten_Ausdruck](./stringexpressions.md), [Längen_Ausdruck](./integerexpressions.md))\
+**ljust** ( [Zeichenketten_Ausdruck](./stringexpressions.md), [Längen_Ausdruck](./integerexpressions.md), [Füllzeichen](./stringexpressions.md))
 
-returns [string_expression](../en/stringexpressions.md)
+gibt [Zeichenketten_Ausdruck](./stringexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Return a left justified string of at least [length_expression](../en/integerexpressions.md) with [fill_character](../en/stringexpressions.md) appended to the right. If the [fill_character](../en/stringexpressions.md) is omitted a space will be used.
+Gibt eine linksbündige Zeichenkette mit mindestens [Längen_Ausdruck](./integerexpressions.md) Zeichen zurück, rechts aufgefüllt mit dem [Füllzeichen](./stringexpressions.md). Fehlt das [Füllzeichen](./stringexpressions.md), wird ein Leerzeichen verwendet.
 
-### See Also
+### Siehe auch
 
-[Asc](../en/asc.md), [Chr](../en/chr.md), [Count](../en/count.md), [Countx](../en/countx.md), [Explode](../en/explode.md), [Explodex](../en/explodex.md), [Implode](../en/implode.md), [Instr](../en/instr.md), [Instrx](../en/instrx.md), [Left](../en/left.md), [Length](../en/length.md), [Ljust](../en/ljust.md), [Lower](../en/lower.md), [LTrim](../en/ltrim.md), [MD5](../en/md5.md), [Mid](../en/mid.md), [Midx](../en/midx.md), [Replace](../en/replace.md), [Replacex](../en/replacex.md), [Right](../en/right.md), [Rjust](../en/rjust.md), [RTrim](../en/rtrim.md), [Serialize](../en/serialize.md), [String](../en/string.md), [Trim](../en/trim.md), [Unserialize](../en/unserialize.md), [Upper](../en/upper.md), [Zfill](../en/zfill.md)
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
-### History
+### Versionsgeschichte
 
 |       |                |
 |-------|----------------|
-| 2.0.0 | New To Version |
+| 2.0.0 | Neu in dieser Version |

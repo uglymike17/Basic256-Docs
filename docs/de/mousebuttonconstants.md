@@ -1,11 +1,11 @@
 ---
-title: "Mouse Button Constants"
-sidebar_label: "Mouse Button Constants"
+title: "Maustastenkonstanten"
+sidebar_label: "Maustastenkonstanten"
 ---
 
-| Return Values           |       |
+| Rückgabewerte           |       |
 |-------------------------|-------|
-| Constant                | Value |
+| Konstante               | Wert  |
 | MOUSEBUTTON_NONE        | 0     |
 | MOUSEBUTTON_LEFT        | 1     |
 | MOUSEBUTTON_RIGHT       | 2     |

@@ -3,18 +3,18 @@ title: "Asin"
 sidebar_label: "Asin"
 ---
 
-## Asin (Function)
+## Asin (Funktion)
 
 ### Format
 
-**asin** ( [numeric_expression](../en/numericexpressions.md) )
+**asin** ( [numerischer_Ausdruck](./numericexpressions.md) )
 
-returns [float_expression](../en/floatexpressions.md)
+gibt [Gleitkomma_Ausdruck](./floatexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Computes the arc-sine of an angle expressed in radians (0 to 2pi).
+Berechnet den Arkussinus; der Winkel wird im Bogenmaß angegeben (0 bis 2pi).
 
-### See Also
+### Siehe auch
 
-[Abs](../en/abs.md), [Acos](../en/acos.md), [Asin](../en/asin.md), [Atan](../en/atan.md), [Ceil](../en/ceil.md), [Cos](../en/cos.md), [Degrees](../en/degrees.md), [Exp](../en/exp.md), [Float](../en/float.md), [Floor](../en/floor.md), [Int](../en/int.md), [IsNumeric](../en/isnumeric.md), [Log](../en/log.md), [Log10](../en/log10.md), [Radians](../en/radians.md), [Rand](../en/rand.md), [Round](../en/round.md), [Seed](../en/seed.md), [Sin](../en/sin.md), [Sqr](../en/sqr.md), [Tan](../en/tan.md)
+[Abs](./abs.md), [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Ceil](./ceil.md), [Cos](./cos.md), [Degrees](./degrees.md), [Exp](./exp.md), [Float](./float.md), [Floor](./floor.md), [Int](./int.md), [IsNumeric](./isnumeric.md), [Log](./log.md), [Log10](./log10.md), [Radians](./radians.md), [Rand](./rand.md), [Round](./round.md), [Seed](./seed.md), [Sin](./sin.md), [Sqr](./sqr.md), [Tan](./tan.md)

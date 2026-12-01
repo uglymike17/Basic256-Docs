@@ -3,32 +3,32 @@ title: "Putslice"
 sidebar_label: "Putslice"
 ---
 
-## PutSlice (Statement)
+## PutSlice (Anweisung)
 
 ### Format
 
-**putslice** [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [variable\[](../en/arrays.md)\]\
-**putslice** ( [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [variable\[](../en/arrays.md)\] )\
-**putslice** [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [{ x1, y1, x2, y2, x3, y3 ... }](../en/lists.md)\
-**putslice** ( [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [{ x1, y1, x2, y2, x3, y3 ... }](../en/lists.md) )
+**putslice** [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Variable\[](./arrays.md)\]\
+**putslice** ( [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Variable\[](./arrays.md)\] )\
+**putslice** [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [{ x1, y1, x2, y2, x3, y3 ... }](./lists.md)\
+**putslice** ( [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [{ x1, y1, x2, y2, x3, y3 ... }](./lists.md) )
 
-### Description
+### Beschreibung
 
-Put the graphics stored in the slice array on the screen at x,y, which is the top left corner of where it is painted.
+Setzt die im Slice-Array gespeicherte Grafik bei x,y auf den Bildschirm; x,y ist die linke obere Ecke der gemalten Fläche.
 
-The coordinates are measured in pixels unless a [Window](../en/window.md) has been set, in which case they are in the units that window defines, the same as they are for [Pixel](../en/pixel.md).
+Die Koordinaten werden in Pixeln gemessen, es sei denn, mit [Window](./window.md) wurde ein Fenster festgelegt; dann gelten die Einheiten dieses Fensters, genau wie bei [Pixel](./pixel.md).
 
-The slice itself is always a number of pixels wide and high. A window places its corner and does not make it any larger or smaller, so **putslice** x, y, [getslice](../en/getslice.md)(x, y, w, h) puts every pixel back exactly where it came from whether a window is set or not.
+Der Ausschnitt selbst ist immer eine bestimmte Anzahl Pixel breit und hoch. Ein Fenster legt seine Ecke fest, macht ihn aber weder größer noch kleiner; **putslice** x, y, [getslice](./getslice.md)(x, y, w, h) setzt also jedes Pixel genau dorthin zurück, wo es herkam, ob ein Fenster gesetzt ist oder nicht.
 
-### See Also
+### Siehe auch
 
-[GetSlice](../en/getslice.md), [Pixel](../en/pixel.md), [PutSlice](../en/putslice.md), [Window](../en/window.md)
+[GetSlice](./getslice.md), [Pixel](./pixel.md), [PutSlice](./putslice.md), [Window](./window.md)
 
-### History
+### Versionsgeschichte
 
 |  |  |
 |----|----|
-| 0.9.6b | New To Version |
-| 1.99.99.65 | Changed from a string of data to a 2 dimensional array. Removed the transparency color option. |
-| 1.99.99.72 | added required \[\] to passing variable array |
-| 2.3 | The corner may be given in [Window](../en/window.md) units |
+| 0.9.6b | Neu in dieser Version |
+| 1.99.99.65 | Von einer Datenzeichenkette auf ein zweidimensionales Array umgestellt. Option für eine Transparenzfarbe entfernt. |
+| 1.99.99.72 | Erforderliches \[\] bei der Übergabe einer Array-Variable hinzugefügt |
+| 2.3 | Die Ecke kann in [Window](./window.md)-Einheiten angegeben werden |

@@ -3,25 +3,25 @@ title: "Spriteload"
 sidebar_label: "Spriteload"
 ---
 
-## Spriteload (Statement)
+## Spriteload (Anweisung)
 
 ### Format
 
-**spriteload** *sprite_number*, [file_name](../en/stringexpressions.md)\
-**spriteload** ( *sprite_number*, [file_name](../en/stringexpressions.md) )
+**spriteload** *Spritenummer*, [Dateiname](./stringexpressions.md)\
+**spriteload** ( *Spritenummer*, [Dateiname](./stringexpressions.md) )
 
-### Description
+### Beschreibung
 
-Load an image or picture from a file and save it as a sprite. The sprite will be active and movable but will not display on the screen until the Spriteshow statement is executed for that sprite.
+Lädt ein Bild oder Foto aus einer Datei und speichert es als Sprite. Das Sprite ist aktiv und beweglich, wird aber erst auf dem Bildschirm angezeigt, wenn für dieses Sprite die Anweisung Spriteshow ausgeführt wird.
 
-The Spriteload statement will read in most common image file formats including: BMP (Windows Bitmap), GIF (Graphic Interchange Format),JPG/JPEG (Joint Photographic Experts Group), and PNG (Portable Network Graphics).
+Die Anweisung Spriteload liest die gängigsten Bilddateiformate, darunter BMP (Windows Bitmap), GIF (Graphic Interchange Format), JPG/JPEG (Joint Photographic Experts Group) und PNG (Portable Network Graphics).
 
-### See Also
+### Siehe auch
 
-[Spritecollide](../en/spritecollide.md), [Spritedim](../en/spritedim.md), [Spriteh](../en/spriteh.md), [Spritehide](../en/spritehide.md), [Spriteload](../en/spriteload.md), [Spritemove](../en/spritemove.md), [Spriteo](../en/spriteo.md), [Spritepoly](../en/spritepoly.md), [Spriteplace](../en/spriteplace.md), [Spriter](../en/spriter.md), [Sprites](../en/sprites.md), [Spriteshow](../en/spriteshow.md), [Spriteslice](../en/spriteslice.md), [Spritetext](../en/spritetext.md), [Spritev](../en/spritev.md), [Spritew](../en/spritew.md), [Spritex](../en/spritex.md), [Spritey](../en/spritey.md)
+[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteo](./spriteo.md), [Spritepoly](./spritepoly.md), [Spriteplace](./spriteplace.md), [Spriter](./spriter.md), [Sprites](./sprites.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritetext](./spritetext.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
 
-### History
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.6n | New To Version |
+| 0.9.6n | Neu in dieser Version |

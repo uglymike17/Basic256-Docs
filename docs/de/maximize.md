@@ -3,31 +3,31 @@ title: "Maximize"
 sidebar_label: "Maximize"
 ---
 
-## Maximize (Statement)
+## Maximize (Anweisung)
 
 ### Format
 
-**maximize** ( [boolean_expression](../en/booleanexpressions.md) )\
-**maximize** [boolean_expression](../en/booleanexpressions.md)
+**maximize** ( [boolescher_Ausdruck](./booleanexpressions.md) )\
+**maximize** [boolescher_Ausdruck](./booleanexpressions.md)
 
-### Description
+### Beschreibung
 
-Maximizes or restores the main BASIC-256 window — the one that holds the Edit, Text Output and Graphics Output windows — from inside a program.
+Maximiert das Hauptfenster von BASIC-256 – das, in dem Editor, Textfenster und Grafikfenster liegen – aus einem Programm heraus oder stellt es wieder her.
 
-**maximize 1** does exactly what the window's own maximize button does, and **maximize 0** does what the restore button does, putting the window back to the size and position it had before it was maximized.
+**maximize 1** tut genau das, was die Maximieren-Schaltfläche des Fensters tut, und **maximize 0** das, was die Wiederherstellen-Schaltfläche tut: Das Fenster bekommt wieder die Größe und Lage, die es vor dem Maximieren hatte.
 
-The windows inside share the extra room the same way they do when you maximize by hand: the Edit window keeps at most two thirds of the width and the Graphics and Text Output windows share the rest.
+Die Fenster darin teilen sich den zusätzlichen Platz genauso wie beim Maximieren von Hand: Der Editor behält höchstens zwei Drittel der Breite, und Grafik- und Textfenster teilen sich den Rest.
 
-Because this is the ordinary window state and not a setting of its own, it is remembered with the rest of the window geometry when BASIC-256 closes, just as it is when you press those buttons yourself. A program that maximizes the window therefore leaves it maximized the next time BASIC-256 starts. Add a **maximize 0** at the end of the program if that is not what you want.
+Weil das der gewöhnliche Fensterzustand ist und keine eigene Einstellung, wird er beim Schließen von BASIC-256 mit der übrigen Fenstergeometrie gespeichert, genauso wie wenn du diese Schaltflächen selbst drückst. Ein Programm, das das Fenster maximiert, hinterlässt es also beim nächsten Start von BASIC-256 maximiert. Setze ein **maximize 0** ans Ende des Programms, wenn du das nicht willst.
 
-Unlike [EditVisible](../en/editvisible.md), [GraphVisible](../en/graphvisible.md) and [OutputVisible](../en/outputvisible.md), which show and hide the panes inside the main window, **maximize** changes the main window itself. The two can be combined — hide the panes you do not need, then maximize what is left.
+Anders als [EditVisible](./editvisible.md), [GraphVisible](./graphvisible.md) und [OutputVisible](./outputvisible.md), die die Bereiche im Hauptfenster ein- und ausblenden, verändert **maximize** das Hauptfenster selbst. Beides lässt sich kombinieren – blende die Bereiche aus, die du nicht brauchst, und maximiere dann, was übrig ist.
 
-Two cases where the statement does nothing:
+Zwei Fälle, in denen die Anweisung nichts tut:
 
-- A program started with the **-f** (**--full**) [command line option](../en/commandline.md) is resized to fill the available screen without ever being maximized, so **maximize 0** finds nothing to restore there. **maximize 1** still works.
-- A program started with **-s** (**--silent**) has no window on the screen at all, so neither value has anything to act on.
+- Ein Programm, das mit der [Kommandozeilenoption](./commandline.md) **-f** (**--full**) gestartet wurde, wird auf den verfügbaren Bildschirm vergrößert, ohne je maximiert zu werden; **maximize 0** findet dort also nichts zum Wiederherstellen. **maximize 1** funktioniert trotzdem.
+- Ein Programm, das mit **-s** (**--silent**) gestartet wurde, hat überhaupt kein Fenster auf dem Bildschirm, deshalb bewirkt keiner der beiden Werte etwas.
 
-### Example
+### Beispiel
 
     print "filling the screen"
     editvisible 0
@@ -38,10 +38,10 @@ Two cases where the statement does nothing:
     maximize 0
     editvisible 1
 
-### See Also
+### Siehe auch
 
-[Command Line Options](../en/commandline.md), [EditVisible](../en/editvisible.md), [Graphsize](../en/graphsize.md), [GraphToolBarVisible](../en/graphtoolbarvisible.md), [GraphVisible](../en/graphvisible.md), [Include](../en/include.md), [MainToolbarVisible](../en/maintoolbarvisible.md), [Ostype](../en/ostype.md), [OutputToolBarVisible](../en/outputtoolbarvisible.md), [OutputVisible](../en/outputvisible.md), [RegexMinimal](../en/regexminimal.md), [System](../en/system.md), [Version](../en/version.md)
+[Kommandozeilenoptionen](./commandline.md), [EditVisible](./editvisible.md), [Graphsize](./graphsize.md), [GraphToolBarVisible](./graphtoolbarvisible.md), [GraphVisible](./graphvisible.md), [Include](./include.md), [MainToolbarVisible](./maintoolbarvisible.md), [Ostype](./ostype.md), [OutputToolBarVisible](./outputtoolbarvisible.md), [OutputVisible](./outputvisible.md), [RegexMinimal](./regexminimal.md), [System](./system.md), [Version](./version.md)
 
-### New To Version
+### Neu in Version
 
 2.1.0.0

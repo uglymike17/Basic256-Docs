@@ -3,36 +3,36 @@ title: "OnError"
 sidebar_label: "OnError"
 ---
 
-## OnError (Statement)
+## OnError (Anweisung)
 
 ### Format
 
-**onerror** [label](../en/labelprogramsyntax.md)\
-**onerror** *subroutine_name* **( )**
+**onerror** [Sprungmarke](./labelprogramsyntax.md)\
+**onerror** *Unterprogrammname* **( )**
 
-### Description
+### Beschreibung
 
-Sets up an error trap. From then on, when a runtime error or a warning happens, BASIC-256 runs the trap instead of stopping the program.
+Richtet eine Fehlerbehandlung ein. Tritt danach ein Laufzeitfehler oder eine Warnung auf, führt BASIC-256 die Fehlerbehandlung aus, statt das Programm anzuhalten.
 
-- **onerror** *label* runs the code at the [label](../en/labelprogramsyntax.md) like a [Gosub](../en/gosubreturn.md). That code must end with a [Return](../en/gosubreturn.md).
-- **onerror** *subroutine_name*() calls the [Subroutine](../en/subroutine.md). The brackets are needed: without them the name is taken as a label. The subroutine may not have parameters.
+- **onerror** *Sprungmarke* führt den Code an der [Sprungmarke](./labelprogramsyntax.md) wie ein [Gosub](./gosubreturn.md) aus. Dieser Code muss mit einem [Return](./gosubreturn.md) enden.
+- **onerror** *Unterprogrammname*() ruft die [Subroutine](./subroutine.md) auf. Die Klammern sind nötig: Ohne sie wird der Name als Sprungmarke gelesen. Das Unterprogramm darf keine Parameter haben.
 
-When the trap has finished, the program carries on in the statement that had the error. The operation that failed gives an empty value: 0 in a calculation, an empty string in a string. Inside the trap, [LastError](../en/lasterror.md), [LastErrorLine](../en/lasterrorline.md), [LastErrorMessage](../en/lasterrormessage.md) and [LastErrorExtra](../en/lasterrorextra.md) tell you what went wrong.
+Ist die Fehlerbehandlung fertig, macht das Programm in der Anweisung weiter, in der der Fehler aufgetreten ist. Die gescheiterte Operation liefert einen leeren Wert: 0 in einer Rechnung, eine leere Zeichenkette bei Zeichenketten. Innerhalb der Fehlerbehandlung sagen dir [LastError](./lasterror.md), [LastErrorLine](./lasterrorline.md), [LastErrorMessage](./lasterrormessage.md) und [LastErrorExtra](./lasterrorextra.md), was schiefgegangen ist.
 
-Error traps are kept in a stack, so the last trap defined that has not been removed with [OffError](../en/offerror.md) is the active one. An error inside a [Try / Catch / End Try](../en/try.md) goes to its catch, not to the trap.
+Fehlerbehandlungen werden in einem Stapel gehalten; aktiv ist also die zuletzt festgelegte, die noch nicht mit [OffError](./offerror.md) entfernt wurde. Ein Fehler innerhalb von [Try / Catch / End Try](./try.md) geht an dessen catch, nicht an die Fehlerbehandlung.
 
-If the trap itself causes an error, the trap is called again for that error, and again: the program does not stop by itself. Keep the trap simple.
+Verursacht die Fehlerbehandlung selbst einen Fehler, wird sie für diesen Fehler erneut aufgerufen, und wieder: Das Programm hält nicht von selbst an. Halte die Fehlerbehandlung einfach.
 
-### Example
+### Beispiel
 
-    # trap errors with a label
+    # Fehler mit einer Sprungmarke abfangen
     onerror nicetrap
     print 1
     print 10 / 0
     open 99, "bogus.file"
     print "Runs Anyway"
 
-    # turn trapping off, and stop at the next error (the default)
+    # Abfangen ausschalten und beim nächsten Fehler anhalten (die Voreinstellung)
     offerror
     print 2
     print 10 / 0
@@ -43,7 +43,7 @@ If the trap itself causes an error, the trap is called again for that error, and
     print "trap - line " + lasterrorline + " - error " + lasterror + " - " + lasterrormessage
     return
 
-will display
+zeigt
 
     1
     trap - line 4 - error 50 - Division by zero
@@ -53,9 +53,9 @@ will display
     2
     ERROR on line 11: Division by zero.
 
-The same with a subroutine:
+Dasselbe mit einem Unterprogramm:
 
-    # trap errors with a subroutine
+    # Fehler mit einem Unterprogramm abfangen
     onerror trap()
     print "z = " + z
     x = 10 / 0
@@ -66,21 +66,21 @@ The same with a subroutine:
        print "error " + lasterror + " on line " + lasterrorline + ": " + lasterrormessage
     end subroutine
 
-will display
+zeigt
 
     error 13 on line 3: Variable z has not been assigned a value
     z =
     error 50 on line 4: Division by zero
     x = 0.0
 
-See additional example of usage on [ThrowError](../en/throwerror.md) page.
+Ein weiteres Anwendungsbeispiel findest du auf der Seite [ThrowError](./throwerror.md).
 
-### See Also
+### Siehe auch
 
-[Error Codes](../en/errorcodes.md), [Lasterror](../en/lasterror.md), [Lasterrorextra](../en/lasterrorextra.md), [Lasterrorline](../en/lasterrorline.md), [Lasterrormessage](../en/lasterrormessage.md), [Offerror](../en/offerror.md), [Onerror](../en/onerror.md), [ThrowError](../en/throwerror.md), [Try / Catch / EndTry](../en/try.md)
+[Fehlercodes](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-### History
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.6z | New To Version |
+| 0.9.6z | Neu in dieser Version |

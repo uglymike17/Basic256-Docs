@@ -3,29 +3,29 @@ title: "Netclose"
 sidebar_label: "Netclose"
 ---
 
-## NetClose (Statement)
+## NetClose (Anweisung)
 
 ### Format
 
 **netclose**\
 **netclose** ( )\
-**netclose** [network_socket_number](../en/integerexpressions.md)\
-**netclose** ( [network_socket_number](../en/integerexpressions.md) )
+**netclose** [Netzwerk_Socketnummer](./integerexpressions.md)\
+**netclose** ( [Netzwerk_Socketnummer](./integerexpressions.md) )
 
-### Description
+### Beschreibung
 
-Close the specified network connection (socket). If [network_socket_number](../en/integerexpressions.md) is not specified socket number zero (0) will be used.
+Schließt die angegebene Netzwerkverbindung (Socket). Wird keine [Netzwerk_Socketnummer](./integerexpressions.md) angegeben, wird die Socketnummer null (0) verwendet.
 
-### Example
+### Beispiel
 
-See example of usage on [NetConnect](../en/netconnect.md) page.
+Siehe das Anwendungsbeispiel auf der Seite [NetConnect](./netconnect.md).
 
-### See Also
+### Siehe auch
 
-[Freenet](../en/freenet.md), [NetAddress](../en/netaddress.md), [NetClose](../en/netclose.md), [NetConnect](../en/netconnect.md), [NetData](../en/netdata.md), [NetListen](../en/netlisten.md), [NetRead](../en/netread.md), [NetWrite](../en/netwrite.md)
+[Freenet](./freenet.md), [NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetConnect](./netconnect.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.6.31 | New To Version |
+| 0.9.6.31 | Neu in dieser Version |

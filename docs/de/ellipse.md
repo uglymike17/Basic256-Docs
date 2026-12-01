@@ -3,24 +3,24 @@ title: "Ellipse"
 sidebar_label: "Ellipse"
 ---
 
-## Ellipse (Statement)
+## Ellipse (Anweisung)
 
 ### Format
 
-**ellipse** [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), [height](../en/numericexpressions.md)\
-**ellipse** ( [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), [height](../en/numericexpressions.md) )
+**ellipse** [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Breite](./numericexpressions.md), [Höhe](./numericexpressions.md)\
+**ellipse** ( [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Breite](./numericexpressions.md), [Höhe](./numericexpressions.md) )
 
-### Description
+### Beschreibung
 
-Draws an ellipse using the current pen and brush colors. The ellipse fills the [width](../en/numericexpressions.md) x [height](../en/numericexpressions.md) pixel rectangle whose top left corner is at [x_position](../en/numericexpressions.md),[y_position](../en/numericexpressions.md) — the same bounding box that [Rect](../en/rect.md) would draw.
+Zeichnet eine Ellipse mit den aktuellen Stift- und Pinselfarben. Die Ellipse füllt das Rechteck von [Breite](./numericexpressions.md) x [Höhe](./numericexpressions.md) Pixeln aus, dessen linke obere Ecke bei [x_Position](./numericexpressions.md),[y_Position](./numericexpressions.md) liegt – dasselbe umschließende Rechteck, das [Rect](./rect.md) zeichnen würde.
 
-The outline is drawn in the current pen color and thickness (see [PenWidth](../en/penwidth.md)) and the interior is filled with the current brush color (see [Color](../en/color.md)). Use a brush color of CLEAR to draw an un-filled ellipse.
+Der Umriss wird in der aktuellen Stiftfarbe und -breite gezeichnet (siehe [PenWidth](./penwidth.md)), das Innere wird mit der aktuellen Pinselfarbe gefüllt (siehe [Color](./color.md)). Mit der Pinselfarbe CLEAR zeichnest du eine ungefüllte Ellipse.
 
-When [width](../en/numericexpressions.md) and [height](../en/numericexpressions.md) are equal the result is a circle. Note that [Circle](../en/circle.md) is positioned by its center point and radius, while **ellipse** is positioned by the top left corner of a bounding box.
+Sind [Breite](./numericexpressions.md) und [Höhe](./numericexpressions.md) gleich, entsteht ein Kreis. Beachte, dass [Circle](./circle.md) über Mittelpunkt und Radius positioniert wird, **ellipse** dagegen über die linke obere Ecke eines umschließenden Rechtecks.
 
-The coordinates may be whole numbers or fractions. They are measured in pixels unless a [Window](../en/window.md) has been set, in which case they are in the units that window defines.
+Die Koordinaten können ganze Zahlen oder Bruchzahlen sein. Sie werden in Pixeln gemessen, es sei denn, mit [Window](./window.md) wurde ein Fenster festgelegt; dann gelten die Einheiten dieses Fensters.
 
-### Example
+### Beispiel
 
     clg
 
@@ -35,13 +35,13 @@ The coordinates may be whole numbers or fractions. They are measured in pixels u
     color blue, clear
     ellipse 200,200,120,60
 
-draws\
+zeichnet\
 ![Ellipse](@site/static/img/wiki/ellipse.png)
 
-### See Also
+### Siehe auch
 
-[Arc](../en/arc.md), [Chord](../en/chord.md), [Circle](../en/circle.md), [GetPenWidth](../en/getpenwidth.md), [Line](../en/line.md), [PenWidth](../en/penwidth.md), [Pie](../en/pie.md), [Plot](../en/plot.md), [Poly](../en/poly.md), [Rect](../en/rect.md), [Stamp](../en/stamp.md), [Window](../en/window.md)
+[Arc](./arc.md), [Chord](./chord.md), [Circle](./circle.md), [GetPenWidth](./getpenwidth.md), [Line](./line.md), [PenWidth](./penwidth.md), [Pie](./pie.md), [Plot](./plot.md), [Poly](./poly.md), [Rect](./rect.md), [Stamp](./stamp.md), [Window](./window.md)
 
-### Availability
+### Verfügbarkeit
 
-Present in BASIC-256 but not previously documented. Described here from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256) source.
+In BASIC-256 vorhanden, aber bisher nicht dokumentiert. Hier beschrieben anhand des Quellcodes des [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).

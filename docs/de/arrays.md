@@ -5,66 +5,66 @@ sidebar_label: "Arrays"
 
 ## Arrays
 
-Arrays are allocated using the [DIM](../en/dim.md) command or re-sized using [REDIM](../en/redim.md). They may hold numeric or string data. Access to specific elements in an array is accomplished by using square brackets along with the integer offset of the element, starting from zero. Arrays may also be dimensioned and accessed using two dimensions.\
-[Array lengths](../en/arraylength.md) may also be extracted using \[?\] \[?,\] and \[,?\] on the end of the array variable.
+Arrays werden mit dem Befehl [DIM](./dim.md) angelegt oder mit [REDIM](./redim.md) in der Größe verändert. Sie können Zahlen oder Zeichenketten enthalten. Auf ein bestimmtes Element eines Arrays greifst du mit eckigen Klammern und dem ganzzahligen Index des Elements zu, der bei null beginnt. Arrays können auch zweidimensional angelegt und angesprochen werden.\
+Die [Länge eines Arrays](./arraylength.md) lässt sich mit \[?\], \[?,\] und \[,?\] am Ende der Array-Variable abfragen.
 
-By default arrays may be indexed using an integer in the range of 0 to array_length-1. You may optionally change the numeric array index to a range of 1 to array_length by using the [ArrayBase](../en/arraybase.md) statement.
+Standardmäßig wird ein Array mit einer ganzen Zahl von 0 bis Arraylänge-1 indiziert. Mit der Anweisung [ArrayBase](./arraybase.md) kannst du den Index auf den Bereich 1 bis Arraylänge umstellen.
 
-### Assigning values to an array
+### Werte an ein Array zuweisen
 
-Values may be assigned to an array in one of five ways:
+Es gibt fünf Wege, einem Array Werte zuzuweisen:
 
-1\. By using the [Dim](../en/dim.md) statement to reserve space for the array in the computer’s memory and then assigning each individual element.
+1\. Mit der Anweisung [Dim](./dim.md) Platz für das Array im Speicher des Computers reservieren und dann jedem Element einzeln einen Wert zuweisen.
 
     dim a(10)
     for t = 0 to a[?]-1
         a[t] = t
     next t
 
-2\. By using a [list](../en/lists.md) to create and assign an array.
+2\. Mit einer [Liste](./lists.md) ein Array anlegen und füllen.
 
     a = {{0,1,2},{3,4,5},{6,7,8}}
 
-or
+oder
 
     b[] = {1,2,3,4}
 
-A list may be spread over several lines, one row to a line, and may carry a [remark](../en/rem.md) inside the braces.
+Eine Liste darf sich über mehrere Zeilen erstrecken, eine Zeile pro Reihe, und innerhalb der geschweiften Klammern eine [Bemerkung](./rem.md) enthalten.
 
-    a = {{0,1,2},   # the top row
+    a = {{0,1,2},   # die oberste Reihe
          {3,4,5},
          {6,7,8}}
 
-3\. By using the [Dim](../en/dim.md) statement to copy an existing array into another array.
+3\. Mit der Anweisung [Dim](./dim.md) ein vorhandenes Array in ein anderes kopieren.
 
     a = {1,2,3,4}
     dim b = a[]
 
-4\. By using the [Explode](../en/explode.md) or [Explodex](../en/explodex.md) functions to split a string into an array.
+4\. Mit den Funktionen [Explode](./explode.md) oder [Explodex](./explodex.md) eine Zeichenkette in ein Array zerlegen.
 
     a = explode("how now brown cow"," ")
 
-5\. Using the [fill](../en/fill.md) assignment operator (with or without [dim](../en/dim.md))
+5\. Mit dem Zuweisungsoperator [fill](./fill.md) (mit oder ohne [dim](./dim.md)).
 
     dim c fill "stuff"
     dim e[] fill 0
     b fill ""
     a[] fill -1
 
-### Matrix Arithmetic
+### Matrizenrechnung
 
-A two dimensional array can be read as a matrix of rows by columns, and the [Mat](../en/mat.md) statements add, subtract, multiply, transpose and invert whole arrays in one statement.
+Ein zweidimensionales Array lässt sich als Matrix aus Zeilen und Spalten lesen, und die [Mat](./mat.md)-Anweisungen addieren, subtrahieren, multiplizieren, transponieren und invertieren ganze Arrays in einer einzigen Anweisung.
 
-### Passing Arrays of Data to Builtin Functions and Statements
+### Arrays an eingebaute Funktionen und Anweisungen übergeben
 
-When passing an array of data, like to the [sound](../en/sound.md) statement, you may include an empty set of brackets \[\] after the variable name. This was added to reduce the confusion between a regular variable and a variable containing an array of values.
+Wenn du ein Array mit Daten übergibst, zum Beispiel an die Anweisung [sound](./sound.md), kannst du ein leeres Klammerpaar \[\] hinter den Variablennamen schreiben. Das wurde eingeführt, damit man eine gewöhnliche Variable und eine Variable mit einem Array von Werten nicht so leicht verwechselt.
 
-### History
+### Versionsgeschichte
 
-|            |                                              |
-|------------|----------------------------------------------|
-| 1.99.99.55 | added dim logic to copy one array to another |
-| 1.99.99.57 | added the fill assignment operator           |
-| 1.99.99.72 | added the array passing note                 |
-| 2.0.0.0    | Added ability to change array base           |
-| 2.1.2      | Lists assigning an array may span several lines |
+|            |                                                           |
+|------------|-----------------------------------------------------------|
+| 1.99.99.55 | dim kann ein Array in ein anderes kopieren                |
+| 1.99.99.57 | Zuweisungsoperator fill hinzugefügt                       |
+| 1.99.99.72 | Hinweis zur Übergabe von Arrays hinzugefügt               |
+| 2.0.0.0    | Array-Basis kann geändert werden                          |
+| 2.1.2      | Listen, die ein Array zuweisen, dürfen mehrere Zeilen umfassen |

@@ -3,29 +3,29 @@ title: "LastErrorExtra"
 sidebar_label: "LastErrorExtra"
 ---
 
-## LastErrorExtra (Function)
+## LastErrorExtra (Funktion)
 
 ### Format
 
 **lasterrorextra**\
 **lasterrorextra** ( )
 
-returns [string_expression](../en/stringexpressions.md)
+gibt [Zeichenketten_Ausdruck](./stringexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns statement specific "extra" information about the last error that was trapped. For most errors it is an empty string.
+Gibt anweisungsspezifische „Zusatzinformationen“ zum letzten abgefangenen Fehler zurück. Bei den meisten Fehlern ist das eine leere Zeichenkette.
 
-### Example
+### Beispiel
 
-See examples of usage on [OnError](../en/onerror.md) and [LastError](../en/lasterror.md) pages.
+Anwendungsbeispiele findest du auf den Seiten [OnError](./onerror.md) und [LastError](./lasterror.md).
 
-### See Also
+### Siehe auch
 
-[Error Codes](../en/errorcodes.md), [Lasterror](../en/lasterror.md), [Lasterrorextra](../en/lasterrorextra.md), [Lasterrorline](../en/lasterrorline.md), [Lasterrormessage](../en/lasterrormessage.md), [Offerror](../en/offerror.md), [Onerror](../en/onerror.md), [ThrowError](../en/throwerror.md), [Try / Catch / EndTry](../en/try.md)
+[Fehlercodes](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-### History
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.6z | New To Version |
+| 0.9.6z | Neu in dieser Version |

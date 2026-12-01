@@ -1,23 +1,23 @@
 ---
-title: "Bitwise Operators"
-sidebar_label: "Bitwise Operators"
+title: "Bitweise Operatoren"
+sidebar_label: "Bitweise Operatoren"
 ---
 
-#### Bitwise Operators
+#### Bitweise Operatoren
 
-Bitwise operators only work with long integer values (since 1.99.99.19) in the range of −9,223,372,036,854,775,808 to 9,223,372,036,854,775,807. Any attempt to use a number outside this range will produce warnings, errors, and/or unexpected results.
+Bitweise Operatoren arbeiten nur mit langen Ganzzahlwerten (seit 1.99.99.19) im Bereich von −9.223.372.036.854.775.808 bis 9.223.372.036.854.775.807. Wer eine Zahl außerhalb dieses Bereichs verwendet, bekommt Warnungen, Fehler und/oder unerwartete Ergebnisse.
 
-| Bitwise Operators |  |  |  |
+| Bitweise Operatoren |  |  |  |
 |----|----|----|----|
-| Operator | Name | Example | Comments |
-| ~ | Bitwise Negation | ~a |  |
-| & | Bitwise Conjunction | a & b | Returns the bits set in both integer a and integer b. If one or both values are strings the ampersand operator will concatenate the strings into a single string. |
-| \| | Bitwise Disjunction | a \| b | Returns the bits of integer a or integer b. |
-| \<\< | Bitwise Shift Left | a \<\< b | Returns the bits of integer a moved b places to the left. Each place doubles the value. |
-| \>\> | Bitwise Shift Right | a \>\> b | Returns the bits of integer a moved b places to the right. Each place halves the value, discarding the bits shifted off the end. |
+| Operator | Name | Beispiel | Bemerkungen |
+| ~ | Bitweise Negation | ~a |  |
+| & | Bitweises UND | a & b | Gibt die Bits zurück, die sowohl in der ganzen Zahl a als auch in der ganzen Zahl b gesetzt sind. Ist einer oder sind beide Werte Zeichenketten, verkettet das kaufmännische Und die Zeichenketten zu einer einzigen Zeichenkette. |
+| \| | Bitweises ODER | a \| b | Gibt die Bits zurück, die in der ganzen Zahl a oder in der ganzen Zahl b gesetzt sind. |
+| \<\< | Bitweise Verschiebung nach links | a \<\< b | Gibt die Bits der ganzen Zahl a um b Stellen nach links verschoben zurück. Jede Stelle verdoppelt den Wert. |
+| \>\> | Bitweise Verschiebung nach rechts | a \>\> b | Gibt die Bits der ganzen Zahl a um b Stellen nach rechts verschoben zurück. Jede Stelle halbiert den Wert; die Bits, die am Ende herausgeschoben werden, gehen verloren. |
 
-The two shift operators bind more tightly than `&` and `|` but less tightly than `+` and `-`, so `a + b << c` means `(a + b) << c`. See [Order Of Operations](./orderofoperators.md).
+Die beiden Verschiebeoperatoren binden stärker als `&` und `|`, aber schwächer als `+` und `-`, `a + b << c` bedeutet also `(a + b) << c`. Siehe [Rangfolge der Operatoren](./orderofoperators.md).
 
-A negative shift count shifts in the opposite direction, so `a << -2` gives the same result as `a >> 2`. Shifting by 64 or more places returns 0.
+Eine negative Verschiebeanzahl verschiebt in die andere Richtung, `a << -2` ergibt also dasselbe wie `a >> 2`. Eine Verschiebung um 64 oder mehr Stellen ergibt 0.
 
-Shifting works on the bit pattern of the value and does not sign extend. A right shift never carries the sign bit down, so `-8 >> 1` returns a large positive number rather than -4 — use `\` ([integer division](./arithmeticoperators.md)) when you want a halving that keeps the sign. A left shift can move a bit into the sign position and produce a negative result.
+Die Verschiebung arbeitet auf dem Bitmuster des Werts und erweitert das Vorzeichen nicht. Eine Rechtsverschiebung trägt das Vorzeichenbit nie mit nach unten, `-8 >> 1` ergibt also eine große positive Zahl statt -4 – verwende `\` ([Ganzzahldivision](./arithmeticoperators.md)), wenn du beim Halbieren das Vorzeichen behalten willst. Eine Linksverschiebung kann ein Bit an die Vorzeichenstelle schieben und so ein negatives Ergebnis liefern.

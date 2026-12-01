@@ -1,13 +1,13 @@
 ---
-title: "String Constants"
-sidebar_label: "String Constants"
+title: "Zeichenkettenkonstanten"
+sidebar_label: "Zeichenkettenkonstanten"
 ---
 
-## String Constants
+## Zeichenkettenkonstanten
 
-String constants are zero or more characters enclosed by either double quotation marks(“) or single quotation marks (’).
+Zeichenkettenkonstanten sind null oder mehr Zeichen, eingeschlossen in doppelte Anführungszeichen (") oder einfache Anführungszeichen (').
 
-### Examples
+### Beispiele
 
 |                   |
 |-------------------|

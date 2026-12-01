@@ -3,24 +3,24 @@ title: "Spriteo"
 sidebar_label: "Spriteo"
 ---
 
-## Spriteo (Function)
+## Spriteo (Funktion)
 
 ### Format
 
-**spriteo** ( *sprite_number* )
+**spriteo** ( *Spritenummer* )
 
-returns [float_expression](../en/floatexpressions.md)
+gibt [Gleitkomma_Ausdruck](./floatexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the current opacity of the sprite, from 0.0 (fully transparent) to 1.0 (fully opaque). A sprite's opacity is set with the optional sixth argument of [Spriteplace](../en/spriteplace.md) and adjusted relatively by [Spritemove](../en/spritemove.md); a newly created sprite is fully opaque (1.0).
+Gibt die aktuelle Deckkraft des Sprites zurück, von 0.0 (ganz durchsichtig) bis 1.0 (ganz deckend). Die Deckkraft eines Sprites wird mit dem optionalen sechsten Argument von [Spriteplace](./spriteplace.md) gesetzt und mit [Spritemove](./spritemove.md) relativ verändert; ein neu angelegtes Sprite ist ganz deckend (1.0).
 
-This is the opacity companion to the other sprite-property functions: [Spritex](../en/spritex.md), [Spritey](../en/spritey.md), [Spritew](../en/spritew.md), [Spriteh](../en/spriteh.md), [Spriter](../en/spriter.md) (rotation), [Sprites](../en/sprites.md) (scale), and [Spritev](../en/spritev.md) (visibility).
+Das ist das Gegenstück für die Deckkraft zu den anderen Funktionen für Sprite-Eigenschaften: [Spritex](./spritex.md), [Spritey](./spritey.md), [Spritew](./spritew.md), [Spriteh](./spriteh.md), [Spriter](./spriter.md) (Drehung), [Sprites](./sprites.md) (Skalierung) und [Spritev](./spritev.md) (Sichtbarkeit).
 
-### See Also
+### Siehe auch
 
-[Spritecollide](../en/spritecollide.md), [Spritedim](../en/spritedim.md), [Spriteh](../en/spriteh.md), [Spritehide](../en/spritehide.md), [Spriteload](../en/spriteload.md), [Spritemove](../en/spritemove.md), [Spriteo](../en/spriteo.md), [Spritepoly](../en/spritepoly.md), [Spriteplace](../en/spriteplace.md), [Spriter](../en/spriter.md), [Sprites](../en/sprites.md), [Spriteshow](../en/spriteshow.md), [Spriteslice](../en/spriteslice.md), [Spritetext](../en/spritetext.md), [Spritev](../en/spritev.md), [Spritew](../en/spritew.md), [Spritex](../en/spritex.md), [Spritey](../en/spritey.md)
+[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteo](./spriteo.md), [Spritepoly](./spritepoly.md), [Spriteplace](./spriteplace.md), [Spriter](./spriter.md), [Sprites](./sprites.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritetext](./spritetext.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
 
-### Availability
+### Verfügbarkeit
 
-Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+Dokumentiert anhand des [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).

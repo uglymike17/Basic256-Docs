@@ -3,23 +3,23 @@ title: "Volume"
 sidebar_label: "Volume"
 ---
 
-## Volume (Statement)
+## Volume (Anweisung)
 
 ### Format
 
-**volume** *posint_expr*\
-**volume** ( *posint_expr* )
+**volume** *positiver_Ganzzahl_Ausdruck*\
+**volume** ( *positiver_Ganzzahl_Ausdruck* )
 
-### Description
+### Beschreibung
 
-Adjust the amplititude of the notes played with the [Sound](../en/sound.md) command. Levels must be numeric values from 0 to 10. The default is 5.
+Stellt die Lautstärke (Amplitude) der Töne ein, die mit dem Befehl [Sound](./sound.md) gespielt werden. Die Stufen müssen Zahlen von 0 bis 10 sein. Die Voreinstellung ist 5.
 
-### See Also
+### Siehe auch
 
-[Say](../en/say.md), [Sound](../en/sound.md), [Volume](../en/volume.md), [SoundLength](../en/soundlength.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md), [SoundWait](../en/soundwait.md)
+[Say](./say.md), [Sound](./sound.md), [Volume](./volume.md), [SoundLength](./soundlength.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundWait](./soundwait.md)
 
-### History
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.5i | New To Version |
+| 0.9.5i | Neu in dieser Version |

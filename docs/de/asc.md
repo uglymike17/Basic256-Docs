@@ -3,17 +3,17 @@ title: "Asc"
 sidebar_label: "Asc"
 ---
 
-## Asc (Function)
+## Asc (Funktion)
 
 ### Format
 
-**asc** ( [string_expression](../en/stringexpressions.md) )
+**asc** ( [Zeichenketten_Ausdruck](./stringexpressions.md) )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Converts the first character in a [string_expression](../en/stringexpressions.md) expression to an integer representing it‘s UNICODE value.
+Wandelt das erste Zeichen eines [Zeichenketten-Ausdrucks](./stringexpressions.md) in eine ganze Zahl um, die seinen UNICODE-Wert darstellt.
 ^Asc^Chr^Asc^Chr^Asc^Chr^Asc^Chr^Asc^Chr^Asc^Chr^
 \|32\|SPACE\|48\|0\|64\|@\|80\|P\|96\|\`\|112\|p\|
 \|33\|!\|49\|1\|65\|A\|81\|Q\|97\|a\|113\|q\|
@@ -35,26 +35,22 @@ Converts the first character in a [string_expression](../en/stringexpressions.md
 | 46  | .   | 62  | \>  | 78  | N   | 94  | ^   | 110 | n   | 126 | ~   |
 | 47  | /   | 63  | ?   | 79  | O   | 95  | \_  | 111 | o   | 127 |     |
 
-### See Also
-
-[Chr](../en/chr.md)
-
-### Example
+### Beispiel
 
     print asc("A")
     print asc("blue")
 
-will print
+gibt aus
 
     65
     98
 
-### See Also
+### Siehe auch
 
-[Asc](../en/asc.md), [Chr](../en/chr.md), [Count](../en/count.md), [Countx](../en/countx.md), [Explode](../en/explode.md), [Explodex](../en/explodex.md), [Implode](../en/implode.md), [Instr](../en/instr.md), [Instrx](../en/instrx.md), [Left](../en/left.md), [Length](../en/length.md), [Ljust](../en/ljust.md), [Lower](../en/lower.md), [LTrim](../en/ltrim.md), [MD5](../en/md5.md), [Mid](../en/mid.md), [Midx](../en/midx.md), [Replace](../en/replace.md), [Replacex](../en/replacex.md), [Right](../en/right.md), [Rjust](../en/rjust.md), [RTrim](../en/rtrim.md), [Serialize](../en/serialize.md), [String](../en/string.md), [Trim](../en/trim.md), [Unserialize](../en/unserialize.md), [Upper](../en/upper.md), [Zfill](../en/zfill.md)
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
-### History
+### Versionsgeschichte
 
 |       |                |
 |-------|----------------|
-| 0.9.4 | New To Version |
+| 0.9.4 | Neu in dieser Version |

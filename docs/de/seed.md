@@ -3,26 +3,26 @@ title: "Seed"
 sidebar_label: "Seed"
 ---
 
-## Seed (Statement)
+## Seed (Anweisung)
 
 ### Format
 
-**seed** [start_value](../en/numericexpressions.md)\
-**seed** ( [start_value](../en/numericexpressions.md) )
+**seed** [Startwert](./numericexpressions.md)\
+**seed** ( [Startwert](./numericexpressions.md) )
 
-### Description
+### Beschreibung
 
-Initializes the random number generator [rand](../en/rand.md) to start a specific sequence of pseudo-random numbers.
+Initialisiert den Zufallszahlengenerator [rand](./rand.md), sodass er eine bestimmte Folge von Pseudozufallszahlen beginnt.
 
-The same statement also fixes the [noise](../en/noise.md) field, so a program that seeds gets both the same sequence of random numbers and the same noise landscape every time it runs. Without a **seed** statement both differ from run to run.
+Dieselbe Anweisung legt auch das [noise](./noise.md)-Feld fest. Ein Programm mit seed bekommt also bei jedem Lauf dieselbe Folge von Zufallszahlen und dieselbe Rauschlandschaft. Ohne **seed**-Anweisung sind beide von Lauf zu Lauf verschieden.
 
-### See Also
+### Siehe auch
 
-[Abs](../en/abs.md), [Acos](../en/acos.md), [Asin](../en/asin.md), [Atan](../en/atan.md), [Ceil](../en/ceil.md), [Cos](../en/cos.md), [Degrees](../en/degrees.md), [Exp](../en/exp.md), [Float](../en/float.md), [Floor](../en/floor.md), [Int](../en/int.md), [IsNumeric](../en/isnumeric.md), [Log](../en/log.md), [Log10](../en/log10.md), [Noise](../en/noise.md), [Radians](../en/radians.md), [Rand](../en/rand.md), [Round](../en/round.md), [Seed](../en/seed.md), [Sin](../en/sin.md), [Sqr](../en/sqr.md), [Tan](../en/tan.md)
+[Abs](./abs.md), [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Ceil](./ceil.md), [Cos](./cos.md), [Degrees](./degrees.md), [Exp](./exp.md), [Float](./float.md), [Floor](./floor.md), [Int](./int.md), [IsNumeric](./isnumeric.md), [Log](./log.md), [Log10](./log10.md), [Noise](./noise.md), [Radians](./radians.md), [Rand](./rand.md), [Round](./round.md), [Seed](./seed.md), [Sin](./sin.md), [Sqr](./sqr.md), [Tan](./tan.md)
 
-### History
+### Versionsgeschichte
 
 |            |                |
 |------------|----------------|
-| 1.99.99.65 | New to Version |
-| 2.1.2      | also seeds the noise field |
+| 1.99.99.65 | Neu in dieser Version |
+| 2.1.2      | legt auch das noise-Feld fest |

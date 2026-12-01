@@ -3,6 +3,6 @@ title: "Endsubroutine"
 sidebar_label: "Endsubroutine"
 ---
 
-## EndSubroutine (Statement)
+## EndSubroutine (Anweisung)
 
-See [Subroutine](../en/subroutine.md)
+Siehe [Subroutine](./subroutine.md)

@@ -3,37 +3,37 @@ title: "SoundFade"
 sidebar_label: "SoundFade"
 ---
 
-## SoundFade (Statement)
+## SoundFade (Anweisung)
 
 ### Format
 
-**soundfade** *player#*, *volume*, *seconds*\
-**soundfade** *player#*, *volume*, *seconds*, *delay*\
-**soundfade** *resource*, *volume*, *seconds*, *delay*
+**soundfade** *Player#*, *Lautstärke*, *Sekunden*\
+**soundfade** *Player#*, *Lautstärke*, *Sekunden*, *Verzögerung*\
+**soundfade** *Ressource*, *Lautstärke*, *Sekunden*, *Verzögerung*
 
-### Description
+### Beschreibung
 
-Gradually changes the volume of a sound to a new target *volume* over *seconds*, optionally waiting *delay* seconds before the fade begins. Both *seconds* and *delay* are in seconds and may be fractional.
+Ändert die Lautstärke eines Klangs innerhalb von *Sekunden* allmählich auf eine neue Ziel-*Lautstärke*, wahlweise nach einer *Verzögerung* von einigen Sekunden, bevor die Blende beginnt. *Sekunden* und *Verzögerung* werden in Sekunden angegeben und dürfen Bruchzahlen sein.
 
-- *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md).
-- *resource* is a handle from [SoundLoad](../en/soundload.md); the fade is scheduled and applied the next time that resource is played.
-- *volume* is the target level, 0 (silent) to 10 (full); values outside that range are clamped.
+- *Player#* ist die ganzzahlige Kennung, die [SoundPlayer](./soundplayer.md) zurückgibt.
+- *Ressource* ist eine Kennung von [SoundLoad](./soundload.md); die Blende wird vorgemerkt und angewendet, wenn diese Ressource das nächste Mal gespielt wird.
+- *Lautstärke* ist der Zielpegel, 0 (stumm) bis 10 (voll); Werte außerhalb dieses Bereichs werden begrenzt.
 
-If both *seconds* and *delay* are shorter than about 25 ms the change is applied immediately, exactly like [SoundVolume](../en/soundvolume.md). When the three-argument form is used, the fade starts with no delay.
+Sind *Sekunden* und *Verzögerung* beide kürzer als etwa 25 ms, wird die Änderung sofort angewendet, genau wie bei [SoundVolume](./soundvolume.md). Bei der Form mit drei Argumenten beginnt die Blende ohne Verzögerung.
 
-### Example
+### Beispiel
 
     music = soundplayer("song.mp3")
     soundvolume music, 0
     soundplay music
-    soundfade music, 10, 3.0        # fade up to full over 3 seconds
-    # ... later ...
-    soundfade music, 0, 2.0, 5.0    # after 5s, fade out over 2s
+    soundfade music, 10, 3.0        # in 3 Sekunden auf volle Lautstärke einblenden
+    # ... später ...
+    soundfade music, 0, 2.0, 5.0    # nach 5 s in 2 s ausblenden
 
-### See Also
+### Siehe auch
 
-[Sound](../en/sound.md), [SoundLoad](../en/soundload.md), [SoundLoop](../en/soundloop.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundVolume](../en/soundvolume.md), [Volume](../en/volume.md)
+[Sound](./sound.md), [SoundLoad](./soundload.md), [SoundLoop](./soundloop.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundVolume](./soundvolume.md), [Volume](./volume.md)
 
-### Availability
+### Verfügbarkeit
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 und neuer. Dokumentiert anhand des [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).

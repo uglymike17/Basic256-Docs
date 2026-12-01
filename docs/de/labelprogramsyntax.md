@@ -1,11 +1,11 @@
 ---
-title: "Label Program Syntax"
-sidebar_label: "Label Program Syntax"
+title: "Sprungmarken"
+sidebar_label: "Sprungmarken"
 ---
 
-#### Label
+#### Sprungmarke
 
-A line may optional begin with a label followed without a space with a colon to be used as a destination of a [goto](../en/goto.md), [gosub](../en/gosub.md), or [onerror](../en/onerror.md).
+Eine Zeile kann optional mit einer Sprungmarke beginnen, auf die ohne Leerzeichen ein Doppelpunkt folgt. Sie dient als Ziel für [goto](./goto.md), [gosub](./gosub.md) oder [onerror](./onerror.md).
 
     print "before"
     gosub display

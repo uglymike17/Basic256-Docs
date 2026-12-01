@@ -3,29 +3,29 @@ title: "Foreach"
 sidebar_label: "Foreach"
 ---
 
-## For Each / Next (Statement)
+## For Each / Next (Anweisung)
 
 ### Format
 
-**for each** [variable](../en/variables.md) **in** [array](../en/arrays.md)\
-(tab)[statement(s)](../en/programsyntax.md)\
-**next** [variable](../en/variables.md)
+**for each** [Variable](./variables.md) **in** [Array](./arrays.md)\
+(Tab)[Anweisung(en)](./programsyntax.md)\
+**next** [Variable](./variables.md)
 
-**for each** [key](../en/variables.md) **in** [map](../en/maps.md)\
-(tab)[statement(s)](../en/programsyntax.md)\
-**next** [variable](../en/variables.md)
+**for each** [Schlüssel](./variables.md) **in** [Map](./maps.md)\
+(Tab)[Anweisung(en)](./programsyntax.md)\
+**next** [Variable](./variables.md)
 
-**for each** [key](../en/variables.md) **-\>** [value](../en/variables.md) **in** [map](../en/maps.md)\
-(tab)[statement(s)](../en/programsyntax.md)\
-**next** [variable](../en/variables.md)
+**for each** [Schlüssel](./variables.md) **-\>** [Wert](./variables.md) **in** [Map](./maps.md)\
+(Tab)[Anweisung(en)](./programsyntax.md)\
+**next** [Variable](./variables.md)
 
-### Description
+### Beschreibung
 
-The FOREACH and NEXT commands are used to loop through the elementf of a list, an array, or a maap. Each element will be returned in the variable.
+Mit den Befehlen FOREACH und NEXT durchläuft man die Elemente einer Liste, eines Arrays oder einer Map. Jedes Element wird nacheinander in die Variable gelegt.
 
-If the array is two dimensional it will be traversed through the columns of row one then row two…
+Ist das Array zweidimensional, werden zuerst die Spalten der ersten Zeile durchlaufen, dann die der zweiten Zeile …
 
-### Example
+### Beispiel
 
     for each i in {1,2,3,4}
         print i
@@ -35,7 +35,7 @@ If the array is two dimensional it will be traversed through the columns of row 
         print i
     next i
 
-displays
+zeigt
 
     1
     2
@@ -45,12 +45,12 @@ displays
     b
     c
 
-### See Also
+### Siehe auch
 
-[Begin Case / Case / End Case](../en/case.md), [Call](../en/call.md), [Continue Do](../en/continuedo.md), [Continue For](../en/continuefor.md), [Continue While](../en/continuewhile.md), [Do / Until](../en/do.md), [End](../en/end.md), [Exit Do](../en/exitdo.md), [Exit For](../en/exitfor.md), [Exit While](../en/exitwhile.md), [For / Next](../en/for.md), [For Each / Next](../en/foreach.md), [Function](../en/function.md), [Global](../en/global.md), [Goto](../en/goto.md), [Gosub](../en/gosub.md), [If Then](../en/if.md), [Pause](../en/pause.md), [Ref](../en/ref.md), [Rem](../en/rem.md), [Return](../en/return.md), [Subroutine](../en/subroutine.md), [While / End While](../en/while.md)
+[Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.0.0.0 | New To Version |
+| 2.0.0.0 | Neu in dieser Version |

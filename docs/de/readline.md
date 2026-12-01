@@ -3,25 +3,49 @@ title: "Readline"
 sidebar_label: "Readline"
 ---
 
-## Readline (Function)
+## Readline (Funktion)
 
 ### Format
 
 **readline**\
 **readline** ( )\
-**readline** ( [open_file_number](../en/integerexpressions.md) )
+**readline** ( [offene_Dateinummer](./integerexpressions.md) )
 
-returns [string_expression](../en/stringexpressions.md)
+gibt [Zeichenketten_Ausdruck](./stringexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Reads and returns an entire line from an open file. If the file number is not specified file number zero (0) will be used.
+Liest die nächste Zeile aus einer offenen Datei und gibt sie zurück, **einschließlich des Zeilenendes**, das sie abschließt. Am Ende der Datei wird die leere Zeichenkette zurückgegeben; mit [Eof](./eof.md) findest du heraus, wann alles gelesen ist. Wird keine Dateinummer angegeben, wird die Dateinummer null (0) verwendet.
 
-### See Also
+Bei einer mit [Open](./open.md) geöffneten Datei wird das Zeilenende als einzelner Zeilenvorschub, chr(10), zurückgegeben, egal welche Zeilenenden die Datei verwendet. Eine mit [Openb](./open.md) geöffnete Datei liefert das Zeilenende genau so, wie es gespeichert ist; eine Zeile aus einer Windows-Datei endet also mit chr(13) + chr(10). Die letzte Zeile einer Datei hat kein Zeilenende, wenn die Datei nicht mit einem endet.
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+Gibst du die Zeile unverändert aus, erscheint danach eine leere Zeile. Um nur den Text zu bekommen, entferne das Zeilenende mit [Rtrim](./rtrim.md), das auch Leerzeichen am Zeilenende entfernt, oder mit [Replace](./replace.md).
 
-### History
+### Beispiel
+
+    open "lines.txt"
+    reset
+    writeline "one"
+    write "two"
+    seek 0
+    a = readline
+    b = readline
+    print length(a) + " " + asc(right(a, 1)) + " " + length(b)
+    print "[" + rtrim(a) + "]"
+    close
+
+gibt aus
+
+    4 10 3
+    [one]
+
+Die erste Zeile ist „one“ mit ihrem Zeilenende, vier Zeichen; die zweite hat kein Zeilenende, weil die Datei nicht mit einem endet.
+
+### Siehe auch
+
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
+
+### Versionsgeschichte
 
 |     |     |
 |-----|-----|

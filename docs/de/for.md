@@ -3,20 +3,20 @@ title: "For"
 sidebar_label: "For"
 ---
 
-## For / Next (Statement)
+## For / Next (Anweisung)
 
 ### Format
 
-**for** [variable](../en/variables.md) = [start_expression](../en/numericexpressions.md) **to** [stop_expression](../en/numericexpressions.md) \[ **step** [step_expression](../en/numericexpressions.md) \]\
-(tab)[statement(s)](../en/programsyntax.md)\
-**next** [variable](../en/variables.md)
+**for** [Variable](./variables.md) = [Start_Ausdruck](./numericexpressions.md) **to** [End_Ausdruck](./numericexpressions.md) \[ **step** [Schrittweite_Ausdruck](./numericexpressions.md) \]\
+(Tab)[Anweisung(en)](./programsyntax.md)\
+**next** [Variable](./variables.md)
 
-### Description
+### Beschreibung
 
-The FOR and NEXT commands are used in conjunction to execute a command or group of commands a specified number of times. When the FOR command is first encountered, the variable is set to [start_expression](../en/numericexpressions.md).\
-After each NEXT command, variable is incremented by 1 (the default), or by [step_expression](../en/numericexpressions.md) if the optional STEP is used, until the variable is greater than [stop_expression](../en/numericexpressions.md) for positive step values, or less than [stop_expression](../en/numericexpressions.md) for negative step values.
+Die Befehle FOR und NEXT werden zusammen verwendet, um einen Befehl oder eine Gruppe von Befehlen eine bestimmte Anzahl von Malen auszuführen. Beim ersten Erreichen des FOR-Befehls wird die Variable auf den [Start_Ausdruck](./numericexpressions.md) gesetzt.\
+Nach jedem NEXT-Befehl wird die Variable um 1 erhöht (die Voreinstellung) oder, wenn das optionale STEP angegeben ist, um den [Schrittweite_Ausdruck](./numericexpressions.md) – so lange, bis die Variable bei positiver Schrittweite größer als der [End_Ausdruck](./numericexpressions.md) ist oder bei negativer Schrittweite kleiner.
 
-### Example
+### Beispiel
 
     for i = 1 to 5
         print i
@@ -28,7 +28,7 @@ After each NEXT command, variable is incremented by 1 (the default), or by [step
         ? k
     next
 
-displays
+zeigt
 
     1
     2
@@ -42,12 +42,12 @@ displays
     2
     1
 
-### See Also
+### Siehe auch
 
-[Begin Case / Case / End Case](../en/case.md), [Call](../en/call.md), [Continue Do](../en/continuedo.md), [Continue For](../en/continuefor.md), [Continue While](../en/continuewhile.md), [Do / Until](../en/do.md), [End](../en/end.md), [Exit Do](../en/exitdo.md), [Exit For](../en/exitfor.md), [Exit While](../en/exitwhile.md), [For / Next](../en/for.md), [For Each / Next](../en/foreach.md), [Function](../en/function.md), [Global](../en/global.md), [Goto](../en/goto.md), [Gosub](../en/gosub.md), [If Then](../en/if.md), [Pause](../en/pause.md), [Ref](../en/ref.md), [Rem](../en/rem.md), [Return](../en/return.md), [Subroutine](../en/subroutine.md), [While / End While](../en/while.md)
+[Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
-### History
+### Versionsgeschichte
 
-|         |                                            |
-|---------|--------------------------------------------|
-| 2.0.0.0 | Variable in Next statement is now optional |
+|         |                                                  |
+|---------|--------------------------------------------------|
+| 2.0.0.0 | Die Variable in der Next-Anweisung ist jetzt optional |

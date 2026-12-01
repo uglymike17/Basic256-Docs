@@ -1,20 +1,20 @@
 ---
-title: "Boolean Constants"
-sidebar_label: "Boolean Constants"
+title: "Boolesche Konstanten"
+sidebar_label: "Boolesche Konstanten"
 ---
 
-## Boolean Constants
+## Boolesche Konstanten
 
-Boolean values represent the two values of True and false. There are defined constants *true* and *false* that represent the value 1 and 0 respectively.
+Boolesche Werte stellen die beiden Werte wahr und falsch dar. Die vordefinierten Konstanten *true* und *false* stehen für die Werte 1 und 0.
 
-### Examples
+### Beispiele
 
-| True Values | False Values |
+| Wahre Werte | Falsche Werte |
 |-------------|--------------|
 | TRUE        | FALSE        |
 | 1           | 0            |
 | -56         | 0.0          |
-| 9.9         | “” (empty string) |
+| 9.9         | “” (leere Zeichenkette) |
 | “something” |              |
 
-In a test any non-zero number is true. A string is true unless it is empty, even “0”; only the empty string is false.
+In einem Test ist jede Zahl ungleich null wahr. Eine Zeichenkette ist wahr, solange sie nicht leer ist, sogar “0”; nur die leere Zeichenkette ist falsch.

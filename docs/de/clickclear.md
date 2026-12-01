@@ -3,27 +3,27 @@ title: "Clickclear"
 sidebar_label: "Clickclear"
 ---
 
-## Clickclear (Statement)
+## Clickclear (Anweisung)
 
 ### Format
 
 **clickclear**\
 **clickclear** ( )
 
-### Description
+### Beschreibung
 
-Sets ClickB, Clickx, and Clicky to zero so that we can easily tell when the next mouse click is recorded.
+Setzt ClickB, Clickx und Clicky auf null, damit man leicht erkennen kann, wann der nächste Mausklick erfasst wird.
 
-### Example
+### Beispiel
 
-See sample program on [Clickb](../en/clickb.md).
+Siehe das Beispielprogramm unter [Clickb](./clickb.md).
 
-### See Also
+### Siehe auch
 
-[Clickb](../en/clickb.md), [Clickclear](../en/clickclear.md), [Clickx](../en/clickx.md), [Clicky](../en/clicky.md), [Mouseb](../en/mouseb.md), [Mousex](../en/mousex.md), [Mousey](../en/mousey.md),
+[Clickb](./clickb.md), [Clickclear](./clickclear.md), [Clickx](./clickx.md), [Clicky](./clicky.md), [Mouseb](./mouseb.md), [Mousex](./mousex.md), [Mousey](./mousey.md),
 
-### History
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.4d | New To Version |
+| 0.9.4d | Neu in dieser Version |

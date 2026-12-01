@@ -3,35 +3,35 @@ title: "Imgload"
 sidebar_label: "Imgload"
 ---
 
-## Imgload (Statement)
+## Imgload (Anweisung)
 
 ### Format
 
-**imgload** [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [file_name](../en/stringexpressions.md)\
-**imgload** ( [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [file_name](../en/stringexpressions.md) )\
-**imgload** [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [scale_expression](../en/floatexpressions.md), [file_name](../en/stringexpressions.md)\
-**imgload** ( [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [scale_expression](../en/floatexpressions.md), [file_name](../en/stringexpressions.md) )\
-**imgload** [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [scale_expression](../en/floatexpressions.md), [rotation_expression](../en/floatexpressions.md), [file_name](../en/stringexpressions.md)\
-**imgload** ( [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [scale_expression](../en/floatexpressions.md), [rotation_expression](../en/floatexpressions.md), [file_name](../en/stringexpressions.md) )\
+**imgload** [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Dateiname](./stringexpressions.md)\
+**imgload** ( [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Dateiname](./stringexpressions.md) )\
+**imgload** [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Skalierungs_Ausdruck](./floatexpressions.md), [Dateiname](./stringexpressions.md)\
+**imgload** ( [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Skalierungs_Ausdruck](./floatexpressions.md), [Dateiname](./stringexpressions.md) )\
+**imgload** [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Skalierungs_Ausdruck](./floatexpressions.md), [Drehungs_Ausdruck](./floatexpressions.md), [Dateiname](./stringexpressions.md)\
+**imgload** ( [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Skalierungs_Ausdruck](./floatexpressions.md), [Drehungs_Ausdruck](./floatexpressions.md), [Dateiname](./stringexpressions.md) )\
 
-### Description
+### Beschreibung
 
-Load an image or picture from a file and paint it on the Graphics Output Window.\
-The parameters [x_position](../en/numericexpressions.md) and [y_position](../en/numericexpressions.md) represent the location on the screen for the CENTER of the loaded image. This behaviour is different than all of the other graphics statements. The axis of rotation will also be this CENTER point.\
-The Imgload starement will read in most common image file formats including: BMP (Windows Bitmap), GIF (Graphic Interchange Format),JPG/JPEG (Joint Photographic Experts Group), and PNG (Portable Network Graphics).\
-Optionally scales size of the loaded image by the defined scale (1=normal size). Also optionally rotates the image by a specified angle around the images center (clockwise in radians).
+Lädt ein Bild oder Foto aus einer Datei und malt es in das Grafikfenster.\
+Die Parameter [x_Position](./numericexpressions.md) und [y_Position](./numericexpressions.md) geben die Stelle auf dem Bildschirm an, an der der MITTELPUNKT des geladenen Bildes liegt. Das unterscheidet sich von allen anderen Grafikanweisungen. Auch die Drehachse liegt in diesem MITTELPUNKT.\
+Die Anweisung Imgload liest die gängigsten Bilddateiformate, darunter BMP (Windows Bitmap), GIF (Graphic Interchange Format), JPG/JPEG (Joint Photographic Experts Group) und PNG (Portable Network Graphics).\
+Optional wird das geladene Bild um die angegebene Skalierung vergrößert oder verkleinert (1 = normale Größe). Ebenfalls optional wird das Bild um einen angegebenen Winkel um seinen Mittelpunkt gedreht (im Uhrzeigersinn, im Bogenmaß).
 
-The coordinates may be whole numbers or fractions. They are measured in pixels unless a [Window](../en/window.md) has been set, in which case they are in the units that window defines.
+Die Koordinaten können ganze Zahlen oder Bruchzahlen sein. Sie werden in Pixeln gemessen, es sei denn, mit [Window](./window.md) wurde ein Fenster festgelegt; dann gelten die Einheiten dieses Fensters.
 
-The picture itself is always measured in pixels. A window places its centre and does not make it any larger or smaller, in the same way that it leaves [PenWidth](../en/penwidth.md) and [Font](../en/font.md) alone. Use the scale argument above to change the size an image is painted at.
+Das Bild selbst wird immer in Pixeln gemessen. Ein Fenster legt seinen Mittelpunkt fest, macht es aber weder größer noch kleiner, genauso wie es [PenWidth](./penwidth.md) und [Font](./font.md) unverändert lässt. Mit dem Skalierungsargument oben änderst du die Größe, in der ein Bild gemalt wird.
 
-### See Also
+### Siehe auch
 
-[Font](../en/font.md), [Imgload](../en/imgload.md), [Imgsave](../en/imgsave.md), [PenWidth](../en/penwidth.md), [Window](../en/window.md)
+[Font](./font.md), [Imgload](./imgload.md), [Imgsave](./imgsave.md), [PenWidth](./penwidth.md), [Window](./window.md)
 
-### History
+### Versionsgeschichte
 
-|        |                                                       |
-|--------|-------------------------------------------------------|
-| 0.9.6l | New to Version                                        |
-| 2.3    | The centre may be given in [Window](../en/window.md) units |
+|        |                                                            |
+|--------|------------------------------------------------------------|
+| 0.9.6l | Neu in dieser Version                                      |
+| 2.3    | Der Mittelpunkt kann in [Window](./window.md)-Einheiten angegeben werden |

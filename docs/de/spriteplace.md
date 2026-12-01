@@ -3,34 +3,34 @@ title: "Spriteplace"
 sidebar_label: "Spriteplace"
 ---
 
-## Spriteplace (Statement)
+## Spriteplace (Anweisung)
 
 ### Format
 
-**spriteplace** *sprite_number*, [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md)\
-**spriteplace** ( *sprite_number*, [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md) )\
-**spriteplace** *sprite_number*, [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [scale_expression](../en/floatexpressions.md)\
-**spriteplace** ( *sprite_number*, [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [scale_expression](../en/floatexpressions.md) )\
-**spriteplace** *sprite_number*, [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [scale_expression](../en/floatexpressions.md), [rotate_expression](../en/floatexpressions.md)\
-**spriteplace** ( *sprite_number*, [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [scale_expression](../en/floatexpressions.md), [rotate_expression](../en/floatexpressions.md) )
+**spriteplace** *Spritenummer*, [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md)\
+**spriteplace** ( *Spritenummer*, [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md) )\
+**spriteplace** *Spritenummer*, [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Skalierungs_Ausdruck](./floatexpressions.md)\
+**spriteplace** ( *Spritenummer*, [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Skalierungs_Ausdruck](./floatexpressions.md) )\
+**spriteplace** *Spritenummer*, [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Skalierungs_Ausdruck](./floatexpressions.md), [Drehungs_Ausdruck](./floatexpressions.md)\
+**spriteplace** ( *Spritenummer*, [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Skalierungs_Ausdruck](./floatexpressions.md), [Drehungs_Ausdruck](./floatexpressions.md) )
 
-### Description
+### Beschreibung
 
-Place the center of a sprite at a specific location on the screen (x,y). Like [Imgload](../en/imgload.md) sprite positioning is relative to the center of the sprite and not the top left corner as with most other graphical statements.\
+Setzt den Mittelpunkt eines Sprites an eine bestimmte Stelle des Bildschirms (x,y). Wie bei [Imgload](./imgload.md) bezieht sich die Position eines Sprites auf seinen Mittelpunkt und nicht, wie bei den meisten anderen Grafikanweisungen, auf die linke obere Ecke.\
 \
-Optionally the sprite may be rotated or scaled by defining optional the [rotate_expression](../en/floatexpressions.md) and [scale_expression](../en/floatexpressions.md) parameters. The degree [rotate_expression](../en/floatexpressions.md) is measured in radians.
+Optional kann das Sprite mit den Parametern [Drehungs_Ausdruck](./floatexpressions.md) und [Skalierungs_Ausdruck](./floatexpressions.md) gedreht oder skaliert werden. Der [Drehungs_Ausdruck](./floatexpressions.md) wird im Bogenmaß angegeben.
 
-### Example
+### Beispiel
 
-See [Spritedim](../en/spritedim.md)
+Siehe [Spritedim](./spritedim.md)
 
-### See Also
+### Siehe auch
 
-[Spritecollide](../en/spritecollide.md), [Spritedim](../en/spritedim.md), [Spriteh](../en/spriteh.md), [Spritehide](../en/spritehide.md), [Spriteload](../en/spriteload.md), [Spritemove](../en/spritemove.md), [Spriteo](../en/spriteo.md), [Spritepoly](../en/spritepoly.md), [Spriteplace](../en/spriteplace.md), [Spriter](../en/spriter.md), [Sprites](../en/sprites.md), [Spriteshow](../en/spriteshow.md), [Spriteslice](../en/spriteslice.md), [Spritetext](../en/spritetext.md), [Spritev](../en/spritev.md), [Spritew](../en/spritew.md), [Spritex](../en/spritex.md), [Spritey](../en/spritey.md)
+[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteo](./spriteo.md), [Spritepoly](./spritepoly.md), [Spriteplace](./spriteplace.md), [Spriter](./spriter.md), [Sprites](./sprites.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritetext](./spritetext.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
 
-### History
+### Versionsgeschichte
 
-|          |                        |
-|----------|------------------------|
-| 0.9.6n   | New To Version         |
-| 0.9.9.15 | Added rotate and scale |
+|          |                                         |
+|----------|-----------------------------------------|
+| 0.9.6n   | Neu in dieser Version                   |
+| 0.9.9.15 | Drehen und Skalieren hinzugefügt        |

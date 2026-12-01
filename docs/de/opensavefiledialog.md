@@ -3,36 +3,36 @@ title: "Opensavefiledialog"
 sidebar_label: "Opensavefiledialog"
 ---
 
-## OpenFialDialog (Function) and SaveFileDialog (Function)
+## OpenFileDialog (Funktion) und SaveFileDialog (Funktion)
 
 ### Format
 
-**openfiledialog** ( [prompt](../en/stringexpressions.md), [path](../en/stringexpressions.md), [filter](../en/stringexpressions.md) )\
-**savefiledialog** ( [prompt](../en/stringexpressions.md), [path](../en/stringexpressions.md), [filter](../en/stringexpressions.md) )\
-returns [file_name](../en/stringexpressions.md) or “” if no file was selected.
+**openfiledialog** ( [Eingabeaufforderung](./stringexpressions.md), [Pfad](./stringexpressions.md), [Filter](./stringexpressions.md) )\
+**savefiledialog** ( [Eingabeaufforderung](./stringexpressions.md), [Pfad](./stringexpressions.md), [Filter](./stringexpressions.md) )\
+gibt [Dateiname](./stringexpressions.md) zurück oder “”, wenn keine Datei ausgewählt wurde.
 
-### Description
+### Beschreibung
 
-Displays a system dialog that allows a user to select an existing file (open/save) or a new file name (save). The function has three parameters: 1) a prompt message that will be displayed in the top of the dialog window, 2) the path or filename where the dialog box opens to, and 3) a string containing filters for specific file types.
+Zeigt einen Dialog des Systems an, in dem der Benutzer eine vorhandene Datei (Öffnen/Speichern) oder einen neuen Dateinamen (Speichern) auswählen kann. Die Funktion hat drei Parameter: 1) eine Meldung, die oben im Dialogfenster angezeigt wird, 2) den Pfad oder Dateinamen, bei dem sich der Dialog öffnet, und 3) eine Zeichenkette mit Filtern für bestimmte Dateitypen.
 
-If the path is the empty string ’’ then the current folder will be opened. Filters may be specified in the format “name (\*.ext \*.ext…)” if multiple filters are desired you must use two semicolons to separate them.
+Ist der Pfad die leere Zeichenkette ’’, wird der aktuelle Ordner geöffnet. Filter werden im Format „Name (\*.ext \*.ext…)“ angegeben; sollen es mehrere sein, werden sie durch zwei Semikolons getrennt.
 
-#### - Example
+#### - Beispiel
 
     f = openfiledialog("",".","Images (*.png *.xpm *.jpg);;Text files (*.txt);;XML files (*.xml)")
     print f
 
-### Permissions
+### Berechtigungen
 
-A path returned by either of these functions was chosen by the user, and may
-afterwards be opened without a further question even when it lies outside the
-program's own folder. This is the tidy way for a program to work on a file
-somewhere else on the computer. See [File and Folder Permissions](../en/filepermissions.md).
+Einen Pfad, den eine dieser Funktionen zurückgibt, hat der Benutzer selbst gewählt;
+er kann danach ohne weitere Rückfrage geöffnet werden, auch wenn er außerhalb des
+eigenen Ordners des Programms liegt. So arbeitet ein Programm sauber mit einer Datei
+an anderer Stelle auf dem Computer. Siehe [Datei- und Ordnerberechtigungen](./filepermissions.md).
 
-### See Also
+### Siehe auch
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### New To Version
+### Neu in Version
 
 2.0.0.6

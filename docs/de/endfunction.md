@@ -3,6 +3,6 @@ title: "Endfunction"
 sidebar_label: "Endfunction"
 ---
 
-## EndFunction (Statement)
+## EndFunction (Anweisung)
 
-See [Function](../en/function.md)
+Siehe [Function](./function.md)

@@ -3,20 +3,20 @@ title: "Prompt"
 sidebar_label: "Prompt"
 ---
 
-## Prompt (Function)
+## Prompt (Funktion)
 
 ### Format
 
-**prompt** ( [prompt](../en/expressions.md) )\
-**prompt** ( [prompt](../en/expressions.md) , *default_expr*)
+**prompt** ( [Eingabeaufforderung](./expressions.md) )\
+**prompt** ( [Eingabeaufforderung](./expressions.md) , *Vorgabe_Ausdruck*)
 
-returns [string_expression](../en/stringexpressions.md)
+gibt [Zeichenketten_Ausdruck](./stringexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-This function displays a message box with an input box and returns a string value of what the user typed in the box. You may set the default value by setting a second string argument.
+Diese Funktion zeigt ein Meldungsfenster mit einem Eingabefeld an und gibt als Zeichenkette zurück, was der Benutzer in das Feld getippt hat. Mit einem zweiten Zeichenketten-Argument kannst du den Vorgabewert festlegen.
 
-### Example
+### Beispiel
 
     a$ = prompt("What state do you live?","KY")
     if a$ = "KY" then
@@ -25,15 +25,15 @@ This function displays a message box with an input box and returns a string valu
        print "Somewhere Else"
     end if
 
-draws\
+zeigt\
 ![Prompt](@site/static/img/wiki/prompt.png)
 
-### See Also
+### Siehe auch
 
-[Alert](../en/alert.md), [Confirm](../en/confirm.md), [Input](../en/input.md), [Input Float](../en/input.md), [Input Integer](../en/input.md), [Input String](../en/input.md), [Key](../en/key.md), [Keypressed](../en/keypressed.md), [Prompt](../en/prompt.md)
+[Alert](./alert.md), [Confirm](./confirm.md), [Input](./input.md), [Input Float](./input.md), [Input Integer](./input.md), [Input String](./input.md), [Key](./key.md), [Keypressed](./keypressed.md), [Prompt](./prompt.md)
 
-### History
+### Versionsgeschichte
 
 |          |                 |
 |----------|-----------------|
-| 0.9.9.42 | added statement |
+| 0.9.9.42 | Anweisung hinzugefügt |

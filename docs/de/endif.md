@@ -3,6 +3,6 @@ title: "Endif"
 sidebar_label: "Endif"
 ---
 
-## EndIf (Statement)
+## EndIf (Anweisung)
 
-See [If](../en/if.md)
+Siehe [If](./if.md)

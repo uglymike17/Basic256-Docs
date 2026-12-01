@@ -3,29 +3,29 @@ title: "LastErrorLine"
 sidebar_label: "LastErrorLine"
 ---
 
-## LastErrorLine (Function)
+## LastErrorLine (Funktion)
 
 ### Format
 
 **lasterrorline**\
 **lasterrorline** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the line number in the program where the last trapped runtime error happened. For an error inside a [Subroutine](../en/subroutine.md) or [Function](../en/function.md), it is the line inside it.
+Gibt die Zeilennummer im Programm zurück, in der der letzte abgefangene Laufzeitfehler aufgetreten ist. Bei einem Fehler in einer [Subroutine](./subroutine.md) oder [Function](./function.md) ist es die Zeile darin.
 
-### Example
+### Beispiel
 
-See examples of usage on [OnError](../en/onerror.md) and [LastError](../en/lasterror.md) pages.
+Anwendungsbeispiele findest du auf den Seiten [OnError](./onerror.md) und [LastError](./lasterror.md).
 
-### See Also
+### Siehe auch
 
-[Error Codes](../en/errorcodes.md), [Lasterror](../en/lasterror.md), [Lasterrorextra](../en/lasterrorextra.md), [Lasterrorline](../en/lasterrorline.md), [Lasterrormessage](../en/lasterrormessage.md), [Offerror](../en/offerror.md), [Onerror](../en/onerror.md), [ThrowError](../en/throwerror.md), [Try / Catch / EndTry](../en/try.md)
+[Fehlercodes](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-### History
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.6z | New To Version |
+| 0.9.6z | Neu in dieser Version |

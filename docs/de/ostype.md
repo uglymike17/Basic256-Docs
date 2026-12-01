@@ -3,27 +3,27 @@ title: "Ostype"
 sidebar_label: "Ostype"
 ---
 
-## Ostype (Function)
+## Ostype (Funktion)
 
 ### Format
 
 **ostype**\
 **ostype** ( )\
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns a number representing the operating system/software environment that this BASIC256 executable file was compiled for.
+Gibt eine Zahl zurück, die für das Betriebssystem bzw. die Softwareumgebung steht, für die diese BASIC256-Programmdatei übersetzt wurde.
 
-| Return Values    |       |
+| Rückgabewerte    |       |
 |------------------|-------|
-| Constant         | Value |
+| Konstante        | Wert  |
 | OSTYPE_WINDOWS   | 0     |
 | OSTYPE_LINUX     | 1     |
 | OSTYPE_MACINTOSH | 2     |
 | OSTYPE_ANDROID   | 3     |
 
-### Example
+### Beispiel
 
     print "You are using a ";
     if ostype() = 0 then
@@ -33,18 +33,18 @@ Returns a number representing the operating system/software environment that thi
     end if
     print " machine."
 
-Will display something like
+zeigt etwa
 
     You are using a non-windows machine.
 
-### See Also
+### Siehe auch
 
-[EditVisible](../en/editvisible.md), [GraphToolBarVisible](../en/graphtoolbarvisible.md), [GraphVisible](../en/graphvisible.md), [Include](../en/include.md),[MainToolbarVisible](../en/maintoolbarvisible.md), [Maximize](../en/maximize.md), [OutputToolBarVisible](../en/outputtoolbarvisible.md), [OutputVisible](../en/outputvisible.md), [RegexMinimal](../en/regexminimal.md), [Ostype](../en/ostype.md), [System](../en/system.md), [Version](../en/version.md)
+[EditVisible](./editvisible.md), [GraphToolBarVisible](./graphtoolbarvisible.md), [GraphVisible](./graphvisible.md), [Include](./include.md),[MainToolbarVisible](./maintoolbarvisible.md), [Maximize](./maximize.md), [OutputToolBarVisible](./outputtoolbarvisible.md), [OutputVisible](./outputvisible.md), [RegexMinimal](./regexminimal.md), [Ostype](./ostype.md), [System](./system.md), [Version](./version.md)
 
-### History
+### Versionsgeschichte
 
-|            |                       |
-|------------|-----------------------|
-| 0.9.6.58   | New To Version        |
-| 1.0.1.0    | Added Android         |
-| 1.99.99.58 | Added Named Constants |
+|            |                                  |
+|------------|----------------------------------|
+| 0.9.6.58   | Neu in dieser Version            |
+| 1.0.1.0    | Android hinzugefügt              |
+| 1.99.99.58 | Benannte Konstanten hinzugefügt  |

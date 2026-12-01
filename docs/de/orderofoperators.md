@@ -1,28 +1,28 @@
 ---
-title: "Order of Operations"
-sidebar_label: "Order of Operations"
+title: "Rangfolge der Operatoren"
+sidebar_label: "Rangfolge der Operatoren"
 ---
 
-#### Order of Operations
+#### Rangfolge der Operatoren
 
-Operators are evaluated according to a strict set of rules. These rules are called the “Order of Operations”.
+Operatoren werden nach festen Regeln ausgewertet. Diese Regeln heißen „Rangfolge der Operatoren“.
 
-| Order of Operations |  |  |
+| Rangfolge der Operatoren |  |  |
 |----|----|----|
-| Level | Operators | Category/Description |
-| 1 | ( ) | Grouping |
-| 2 | ^ | Exponent |
-| 3 | \- ~ | Unary Minus and Bitwise Negation (NOT) |
-| 4 | \* / \\ % mod | Multiplication, Division, Integer Division, and Remainder (Mod) |
-| 5 | \+ - | Addition/Concatenation, and Subtraction |
-| 6 | \<\< \>\> | Bitwise Shift Left and Right |
-| 7 | & \| | Bitwise And and Bitwise Or |
-| 8 | cross | Vector Cross Product |
-| 9 | dot | Vector Dot Product |
-| 10 | \< \<= \> \>= = \<\> | Comparison (Numeric and String) |
-| 11 | NOT | Not |
-| 12 | AND | Logical And |
-| 13 | OR XOR | Logical Or and Logical Exclusive Or |
-| 14 | ; | Concatenation |
+| Stufe | Operatoren | Kategorie/Beschreibung |
+| 1 | ( ) | Gruppierung |
+| 2 | ^ | Potenz |
+| 3 | \- ~ | Unäres Minus und bitweise Negation (NOT) |
+| 4 | \* / \\ % mod | Multiplikation, Division, Ganzzahldivision und Rest (Mod) |
+| 5 | \+ - | Addition/Verkettung und Subtraktion |
+| 6 | \<\< \>\> | Bitweise Verschiebung nach links und rechts |
+| 7 | & \| | Bitweises UND und bitweises ODER |
+| 8 | cross | Vektorielles Kreuzprodukt |
+| 9 | dot | Skalarprodukt von Vektoren |
+| 10 | \< \<= \> \>= = \<\> | Vergleich (Zahlen und Zeichenketten) |
+| 11 | NOT | Nicht |
+| 12 | AND | Logisches UND |
+| 13 | OR XOR | Logisches ODER und logisches exklusives ODER |
+| 14 | ; | Verkettung |
 
-The concatenation operator `;` binds more loosely than every other operator, so `a ; b or c` is evaluated as `a ; (b or c)`. Use parentheses when you mean `(a ; b) or c`.
+Der Verkettungsoperator `;` bindet schwächer als alle anderen Operatoren, `a ; b or c` wird also als `a ; (b or c)` ausgewertet. Setze Klammern, wenn du `(a ; b) or c` meinst.

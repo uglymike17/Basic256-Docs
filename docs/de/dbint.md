@@ -3,38 +3,38 @@ title: "Dbint"
 sidebar_label: "Dbint"
 ---
 
-## DBInt (Function)
+## DBInt (Funktion)
 
 ### Format
 
-**dbint** ( [numeric_expression](../en/numericexpressions.md) )\
-**dbint** ( [database_number](../en/integerexpressions.md) , [numeric_expression](../en/numericexpressions.md) )\
-**dbint** ( [database_number](../en/integerexpressions.md) , [database_recordset_number](../en/integerexpressions.md) , [numeric_expression](../en/numericexpressions.md) )\
-**dbint** ( [string_expression](../en/stringexpressions.md) )\
-**dbint** ( [database_number](../en/integerexpressions.md) , [string_expression](../en/stringexpressions.md) )\
-**dbint** ( [database_number](../en/integerexpressions.md) , [database_recordset_number](../en/integerexpressions.md) , [string_expression](../en/stringexpressions.md) )\
-returns [integer_expression](../en/integerexpressions.md)
+**dbint** ( [numerischer_Ausdruck](./numericexpressions.md) )\
+**dbint** ( [Datenbanknummer](./integerexpressions.md) , [numerischer_Ausdruck](./numericexpressions.md) )\
+**dbint** ( [Datenbanknummer](./integerexpressions.md) , [Datensatzgruppennummer](./integerexpressions.md) , [numerischer_Ausdruck](./numericexpressions.md) )\
+**dbint** ( [Zeichenketten_Ausdruck](./stringexpressions.md) )\
+**dbint** ( [Datenbanknummer](./integerexpressions.md) , [Zeichenketten_Ausdruck](./stringexpressions.md) )\
+**dbint** ( [Datenbanknummer](./integerexpressions.md) , [Datensatzgruppennummer](./integerexpressions.md) , [Zeichenketten_Ausdruck](./stringexpressions.md) )\
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Return an integer value from the specified column number or name of the current row of the open recordset. If the field is a NULL value the integer number 0 will be returned. NULL may be tested for by using the [DBNull](../en/dbnull.md) function.
+Gibt einen ganzzahligen Wert aus der angegebenen Spaltennummer oder dem angegebenen Spaltennamen der aktuellen Zeile der offenen Datensatzgruppe zurück. Ist das Feld NULL, wird die ganze Zahl 0 zurückgegeben. Auf NULL kannst du mit der Funktion [DBNull](./dbnull.md) prüfen.
 
-### Example
+### Beispiel
 
-See example of usage on [DBOpen](../en/dbopen.md) page.
+Siehe das Anwendungsbeispiel auf der Seite [DBOpen](./dbopen.md).
 
-### See Also
+### Siehe auch
 
-*(See [en:start](../en/start.md).)*&noheader)
+[DBClose](./dbclose.md), [DBCloseSet](./dbcloseset.md), [DBExecute](./dbexecute.md), [DBFloat](./dbfloat.md), [DBNull](./dbnull.md), [DBOpen](./dbopen.md), [DBOpenSet](./dbopenset.md), [DBRow](./dbrow.md), [DBString](./dbstring.md)
 
-### External Links
+### Externe Links
 
-More information about databases in general and SQLite specifically can be found at [SQLite Home Page](http://sqlite.org) and [SQL at Wikipedia](http://en.wikipedia.org/wiki/SQL).
+Mehr über Datenbanken im Allgemeinen und SQLite im Besonderen findest du auf der [SQLite-Homepage](http://sqlite.org) und bei [SQL in der Wikipedia](https://de.wikipedia.org/wiki/SQL).
 
-### History
+### Versionsgeschichte
 
-|          |                                              |
-|----------|----------------------------------------------|
-| 0.9.6y   | New to Version                               |
-| 0.9.9.19 | Added ability to have 8 database connections |
-| 0.9.9.22 | Added column name or alias                   |
+|          |                                                     |
+|----------|-----------------------------------------------------|
+| 0.9.6y   | Neu in dieser Version                               |
+| 0.9.9.19 | Bis zu 8 Datenbankverbindungen möglich              |
+| 0.9.9.22 | Spaltenname oder Alias hinzugefügt                  |

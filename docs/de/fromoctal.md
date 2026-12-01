@@ -3,32 +3,32 @@ title: "Fromoctal"
 sidebar_label: "Fromoctal"
 ---
 
-## FromOctal (Function)
+## FromOctal (Funktion)
 
 ### Format
 
-FromOctal ( [string_expression](../en/stringexpressions.md) )
+**FromOctal** ( [Zeichenketten_Ausdruck](./stringexpressions.md) )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-This function returns an integer number represented by the Octal (base 8) string.
+Diese Funktion gibt die ganze Zahl zurück, die durch die oktale Zeichenkette (Basis 8) dargestellt wird.
 
-### Example
+### Beispiel
 
     print FromOctal("33")
 
-Results in
+ergibt
 
     27
 
-### See Also
+### Siehe auch
 
-[FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md),[ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md)
+[FromBinary](./frombinary.md), [FromHex](./fromhex.md), [FromOctal](./fromoctal.md), [FromRadix](./fromradix.md),[ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToOctal](./tooctal.md), [ToRadix](./toradix.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.9.45 | New To Version |
+| 0.9.9.45 | Neu in dieser Version |

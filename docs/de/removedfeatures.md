@@ -1,14 +1,14 @@
 ---
-title: "Removed Features"
-sidebar_label: "Removed Features"
+title: "Entfernte Funktionen"
+sidebar_label: "Entfernte Funktionen"
 ---
 
-## Removed Features and Statements
+## Entfernte Funktionen und Anweisungen
 
-Sometimes during the evolution of a program (and many systems) it becomes apparent that features that were added at one point have become unnecessary or must be radically changed to support the future. This page lists the changes that fall into that category.
+Im Lauf der Entwicklung eines Programms (und vieler Systeme) zeigt sich manchmal, dass Funktionen, die irgendwann hinzugefügt wurden, überflüssig geworden sind oder grundlegend geändert werden müssen, um die weitere Entwicklung zu ermöglichen. Diese Seite listet die Änderungen dieser Art auf.
 
-| Statements and Features Removed |  |  |
+| Entfernte Anweisungen und Funktionen |  |  |
 |----|----|----|
-| Version | Statement(s) | Discussion |
-| 0.9.9.26 | **color** *red*, *blue*, *green* -and- **color** ( *red*, *blue*, *green* ) | This form of the color statement was deprecated and should be replaced with “**color** **rgb** ( *red*, *blue*, *green* ) |
-| 0.9.9.45 | **decimal** *n* | The decimal statement was used to specify the maximum number of decimal digits to show when displaying a floating point number. In the re-write to support the display of very large and really small numbers in scientific notation this feature was removed. |
+| Version | Anweisung(en) | Erläuterung |
+| 0.9.9.26 | **color** *Rot*, *Blau*, *Grün* – und – **color** ( *Rot*, *Blau*, *Grün* ) | Diese Form der Anweisung color wurde für veraltet erklärt und sollte durch „**color** **rgb** ( *Rot*, *Blau*, *Grün* )“ ersetzt werden. |
+| 0.9.9.45 | **decimal** *n* | Mit der Anweisung decimal wurde die Höchstzahl an Nachkommastellen bei der Anzeige einer Gleitkommazahl festgelegt. Bei der Überarbeitung, mit der sehr große und sehr kleine Zahlen in wissenschaftlicher Schreibweise angezeigt werden können, wurde diese Funktion entfernt. |

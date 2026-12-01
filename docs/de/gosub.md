@@ -3,21 +3,21 @@ title: "Gosub"
 sidebar_label: "Gosub"
 ---
 
-## Gosub (Statement)
+## Gosub (Anweisung)
 
 ### Format
 
-**gosub** [label](../en/labelprogramsyntax.md)\
+**gosub** [Sprungmarke](./labelprogramsyntax.md)\
 \
-label:\
-[statement(s)](../en/programsyntax.md)\
+Sprungmarke:\
+[Anweisung(en)](./programsyntax.md)\
 **return**
 
-### Description
+### Beschreibung
 
-Jumps to the specified label. Upon encountering a [Return](../en/return.md) statement the program will continue at the line following the Gosub. Gosubs may call other gosubs but all variables are shared.
+Springt zur angegebenen Sprungmarke. Trifft das Programm auf eine [Return](./return.md)-Anweisung, macht es in der Zeile nach dem Gosub weiter. Gosubs dürfen andere Gosubs aufrufen, aber alle Variablen werden gemeinsam benutzt.
 
-### Example
+### Beispiel
 
     a$ = "Hello"
     gosub double
@@ -35,15 +35,15 @@ Jumps to the specified label. Upon encountering a [Return](../en/return.md) stat
     b = b * 3
     return
 
-will display\
+zeigt\
 
     HelloHello
     9
 
-### See Also
+### Siehe auch
 
-[Begin Case / Case / End Case](../en/case.md), [Call](../en/call.md), [Continue Do](../en/continuedo.md), [Continue For](../en/continuefor.md), [Continue While](../en/continuewhile.md), [Do / Until](../en/do.md), [End](../en/end.md), [Exit Do](../en/exitdo.md), [Exit For](../en/exitfor.md), [Exit While](../en/exitwhile.md), [For / Next](../en/for.md), [For Each / Next](../en/foreach.md), [Function](../en/function.md), [Global](../en/global.md), [Goto](../en/goto.md), [Gosub](../en/gosub.md), [If Then](../en/if.md), [Pause](../en/pause.md), [Ref](../en/ref.md), [Rem](../en/rem.md), [Return](../en/return.md), [Subroutine](../en/subroutine.md), [While / End While](../en/while.md)
+[Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
-### Notes
+### Hinweise
 
-As of version 0.9.9.2 [Goto](../en/goto.md), [Gosub](../en/gosub.md), and labels can not be used in [Function](../en/function.md) and [Subroutine](../en/subroutine.md) definitions.
+Seit Version 0.9.9.2 können [Goto](./goto.md), [Gosub](./gosub.md) und Sprungmarken nicht in den Definitionen von [Function](./function.md) und [Subroutine](./subroutine.md) verwendet werden.

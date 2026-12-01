@@ -3,24 +3,26 @@ title: "TextCol"
 sidebar_label: "TextCol"
 ---
 
-## TextCol (Function)
+## TextCol (Funktion)
 
 ### Format
 
 **textcol**\
 **textcol** ( )
 
-### Description
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-Returns the column the next [Print](../en/print.md) will write in, counting from zero.
+### Beschreibung
 
-It reports where the *program* is about to print, not wherever you may have clicked in the window with the mouse. That is what makes
+Gibt die Spalte zurück, in die das nächste [Print](./print.md) schreibt, ab null gezählt.
+
+Gemeldet wird, wo das *Programm* gleich ausgibt, nicht die Stelle, an die du vielleicht mit der Maus ins Fenster geklickt hast. Deshalb ist
 
     locate textcol, textrow
 
-a statement that does nothing at all: it puts the cursor back exactly where it already was.
+eine Anweisung, die gar nichts tut: Sie setzt den Cursor genau dorthin zurück, wo er schon war.
 
-Read together with [TextRow](../en/textrow.md) it lets a program note a spot, print somewhere else, and come back to it:
+Zusammen mit [TextRow](./textrow.md) kann sich ein Programm eine Stelle merken, woanders etwas ausgeben und dann zurückkehren:
 
     c = textcol
     r = textrow
@@ -29,10 +31,10 @@ Read together with [TextRow](../en/textrow.md) it lets a program note a spot, pr
     locate c, r
 
 :::note
-All the arguments of a [Print](../en/print.md) are worked out before any of them reach the window, so **textcol** inside a [Print](../en/print.md) reports the position as it was *before* that [Print](../en/print.md) began, not as it moves along the line. If you want to report where a line ended, read **textcol** on the line after it.
+Alle Argumente eines [Print](./print.md) werden berechnet, bevor eines davon das Fenster erreicht. **textcol** innerhalb eines [Print](./print.md) meldet deshalb die Position, wie sie *vor* diesem [Print](./print.md) war, und nicht, wie sie sich entlang der Zeile bewegt. Willst du melden, wo eine Zeile geendet hat, lies **textcol** in der Zeile danach.
 :::
 
-### Example
+### Beispiel
 
     textfont "Courier New", 12
     cls
@@ -45,12 +47,12 @@ All the arguments of a [Print](../en/print.md) are worked out before any of them
     locate 12, 3
     print "and textcol now reads " + textcol + " after locate"
 
-### See Also
+### Siehe auch
 
-[Locate](../en/locate.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextColor](../en/textcolor.md), [TextFont](../en/textfont.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Locate](./locate.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextColor](./textcolor.md), [TextFont](./textfont.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Neu in dieser Version |

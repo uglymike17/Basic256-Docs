@@ -3,21 +3,21 @@ title: "KeyPressed"
 sidebar_label: "KeyPressed"
 ---
 
-## KeyPressed (Function)
+## KeyPressed (Funktion)
 
 ### Format
 
-**keypressed** ( [expression](../en/expressions.md) )
+**keypressed** ( [Ausdruck](./expressions.md) )
 
-return [boolean_expression](../en/booleanexpressions.md) or [integer_expression](../en/integerexpressions.md)
+gibt [boolescher_Ausdruck](./booleanexpressions.md) oder [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-The KeyPressed function returns a true or false value if a key is currently pressed, or returns the number of keys that are currently being pressed. Unlike the [key](../en/key.md) function that clears the keyboard buffer, the KeyPressed function does not. This allows for the creation of much more responsive games and other uses of the keyboard.
+Die Funktion KeyPressed gibt wahr oder falsch zurück, je nachdem, ob eine Taste gerade gedrückt ist, oder sie gibt die Anzahl der gerade gedrückten Tasten zurück. Anders als die Funktion [key](./key.md), die den Tastaturpuffer leert, tut KeyPressed das nicht. So lassen sich viel reaktionsschnellere Spiele und andere Anwendungen der Tastatur bauen.
 
-See the [key](../en/key.md) function for a list of common key codes or see [here](https://doc.qt.io/qt-6/qt.html#Key-enum) for a complete list codes.
+Eine Liste gängiger Tastencodes findest du bei der Funktion [key](./key.md), eine vollständige Liste [hier](https://doc.qt.io/qt-6/qt.html#Key-enum).
 
-### Example
+### Beispiel
 
     ar_down=16777237
     ar_up=16777235
@@ -36,21 +36,21 @@ See the [key](../en/key.md) function for a list of common key codes or see [here
        if keypressed(ar_up) then y = y - 1
        if keypressed(ar_right) then x = x + 1
        if keypressed(ar_left) then x = x - 1
-       # keep x and y in bounds 0-300
+       # x und y im Bereich 0-300 halten
        x = (x + 300) % 300
        y = (y + 300) % 300
-       # draw ball
+       # Ball zeichnen
        clg
        circle x,y,10
        refresh
     end while
 
-### See Also
+### Siehe auch
 
-[Alert](../en/alert.md), [Confirm](../en/confirm.md), [Input](../en/input.md), [Input Float](../en/input.md), [Input Integer](../en/input.md), [Input String](../en/input.md), [Key](../en/key.md), [Keypressed](../en/keypressed.md), [Prompt](../en/prompt.md)
+[Alert](./alert.md), [Confirm](./confirm.md), [Input](./input.md), [Input Float](./input.md), [Input Integer](./input.md), [Input String](./input.md), [Key](./key.md), [Keypressed](./keypressed.md), [Prompt](./prompt.md)
 
-### History
+### Versionsgeschichte
 
 |            |                |
 |------------|----------------|
-| 1.99.99.26 | New To Version |
+| 1.99.99.26 | Neu in dieser Version |

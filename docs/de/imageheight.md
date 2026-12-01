@@ -3,31 +3,31 @@ title: "ImageHeight"
 sidebar_label: "ImageHeight"
 ---
 
-## ImageHeight (Function)
+## ImageHeight (Funktion)
 
 ### Format
 
-**imageheight** ( [internal_image_identifier](../en/stringexpressions.md))
+**imageheight** ( [interne_Bildkennung](./stringexpressions.md))
 
-returns [height](../en/integerexpressions.md)
+gibt [Höhe](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the height of an image in memory.
+Gibt die Höhe eines Bildes im Speicher zurück.
 
-### Example
+### Beispiel
 
-    # shows the size of a selected image file (does not display)
+    # zeigt die Größe einer ausgewählten Bilddatei (das Bild wird nicht angezeigt)
     f = openfiledialog("","","Image Files (*.png *.jpg *.bmp)")
     a = imageload(f)
     print imagewidth(a), imageheight(a)
 
-### See Also
+### Siehe auch
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### History
+### Versionsgeschichte
 
 |      |                |
 |------|----------------|
-| 1.99 | New to Version |
+| 1.99 | Neu in dieser Version |

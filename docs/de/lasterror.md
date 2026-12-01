@@ -3,22 +3,22 @@ title: "LastError"
 sidebar_label: "LastError"
 ---
 
-## LastError (Function)
+## LastError (Funktion)
 
 ### Format
 
 **lasterror**\
 **lasterror** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the number of the last runtime error or warning that was trapped with [Try / Catch / EndTry](../en/try.md) or [OnError](../en/onerror.md). It keeps that value until the next error, also after the catch or the trap has finished. Before any error it returns 0.
+Gibt die Nummer des letzten Laufzeitfehlers oder der letzten Warnung zurück, die mit [Try / Catch / EndTry](./try.md) oder [OnError](./onerror.md) abgefangen wurde. Der Wert bleibt bis zum nächsten Fehler erhalten, auch nachdem catch oder die Fehlerbehandlung fertig ist. Vor dem ersten Fehler wird 0 zurückgegeben.
 
-Warnings have numbers from 65536 up. The numbers are listed on the [Error Codes](../en/errorcodes.md) page, and most of them have a constant, so a program can test for example `lasterror = error_divzero`.
+Warnungen haben Nummern ab 65536. Die Nummern stehen auf der Seite [Fehlercodes](./errorcodes.md), und die meisten haben eine Konstante, sodass ein Programm zum Beispiel `lasterror = error_divzero` prüfen kann.
 
-### Example
+### Beispiel
 
     print lasterror
     try
@@ -28,20 +28,20 @@ Warnings have numbers from 65536 up. The numbers are listed on the [Error Codes]
     end try
     print lasterror + " on line " + lasterrorline + ": " + lasterrormessage
 
-will display
+zeigt
 
     0
     caught
     50 on line 3: Division by zero
 
-See more examples of usage on [OnError](../en/onerror.md) and [ThrowError](../en/throwerror.md) pages.
+Weitere Anwendungsbeispiele findest du auf den Seiten [OnError](./onerror.md) und [ThrowError](./throwerror.md).
 
-### See Also
+### Siehe auch
 
-[Error Codes](../en/errorcodes.md), [Lasterror](../en/lasterror.md), [Lasterrorextra](../en/lasterrorextra.md), [Lasterrorline](../en/lasterrorline.md), [Lasterrormessage](../en/lasterrormessage.md), [Offerror](../en/offerror.md), [Onerror](../en/onerror.md), [ThrowError](../en/throwerror.md), [Try / Catch / EndTry](../en/try.md)
+[Fehlercodes](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-### History
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.6z | New To Version |
+| 0.9.6z | Neu in dieser Version |

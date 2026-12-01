@@ -1,15 +1,15 @@
 ---
-title: "Error Code Constants"
-sidebar_label: "Error Code Constants"
+title: "Fehlercode-Konstanten"
+sidebar_label: "Fehlercode-Konstanten"
 ---
 
-## Error Code Constants
+## Fehlercode-Konstanten
 
-Every error and warning number has a name, such as ERROR_DIVZERO (50) or WARNING_VARNOTASSIGNED (65549). Most of these names are also constants in BASIC-256, so a program can compare [LastError](../en/lasterror.md) with a name instead of a number. Like all constants they may be written in small letters.
+Jede Fehler- und Warnungsnummer hat einen Namen, etwa ERROR_DIVZERO (50) oder WARNING_VARNOTASSIGNED (65549). Die meisten dieser Namen sind in BASIC-256 auch Konstanten, ein Programm kann [LastError](./lasterror.md) also mit einem Namen statt mit einer Nummer vergleichen. Wie alle Konstanten dürfen sie kleingeschrieben werden.
 
-The full list of numbers, names and messages is on the [Error Codes](../en/errorcodes.md) page. The names marked † there have only a number, not a constant.
+Die vollständige Liste der Nummern, Namen und Meldungen steht auf der Seite [Fehlercodes](./errorcodes.md). Die dort mit † markierten Namen haben nur eine Nummer, keine Konstante.
 
-### Example
+### Beispiel
 
     try
        print 1 / 0
@@ -19,18 +19,18 @@ The full list of numbers, names and messages is on the [Error Codes](../en/error
     print error_divzero
     print warning_varnotassigned
 
-will display
+zeigt
 
     division by zero
     50
     65549
 
-### See Also
+### Siehe auch
 
-[Error Codes](../en/errorcodes.md), [Lasterror](../en/lasterror.md), [Lasterrorextra](../en/lasterrorextra.md), [Lasterrorline](../en/lasterrorline.md), [Lasterrormessage](../en/lasterrormessage.md), [Offerror](../en/offerror.md), [Onerror](../en/onerror.md), [ThrowError](../en/throwerror.md), [Try / Catch / EndTry](../en/try.md)
+[Fehlercodes](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-### History
+### Versionsgeschichte
 
-|         |                        |
-|---------|------------------------|
-| 2.0.0.0 | Added to Documentation |
+|         |                               |
+|---------|-------------------------------|
+| 2.0.0.0 | Zur Dokumentation hinzugefügt |

@@ -3,34 +3,34 @@ title: "Exp"
 sidebar_label: "Exp"
 ---
 
-## Exp (Function)
+## Exp (Funktion)
 
 ### Format
 
-**exp** ( [numeric_expression](../en/numericexpressions.md) )
+**exp** ( [numerischer_Ausdruck](./numericexpressions.md) )
 
-returns [float_expression](../en/floatexpressions.md)
+gibt [Gleitkomma_Ausdruck](./floatexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the base of the natural logarithm *e* (approx: 2.718282) raised to the specified power. This is the inverse of the [Log](../en/log.md) function.
+Gibt die Basis des natürlichen Logarithmus *e* (etwa 2.718282) hoch der angegebenen Zahl zurück. Das ist die Umkehrung der Funktion [Log](./log.md).
 
-### Example
+### Beispiel
 
     print exp(1)
     print exp(log(10))
 
-will print
+gibt aus
 
     2.718282
     10
 
-### See Also
+### Siehe auch
 
-[Abs](../en/abs.md), [Acos](../en/acos.md), [Asin](../en/asin.md), [Atan](../en/atan.md), [Ceil](../en/ceil.md), [Cos](../en/cos.md), [Degrees](../en/degrees.md), [Exp](../en/exp.md), [Float](../en/float.md), [Floor](../en/floor.md), [Int](../en/int.md), [IsNumeric](../en/isnumeric.md), [Log](../en/log.md), [Log10](../en/log10.md), [Radians](../en/radians.md), [Rand](../en/rand.md), [Round](../en/round.md), [Seed](../en/seed.md), [Sin](../en/sin.md), [Sqr](../en/sqr.md), [Tan](../en/tan.md)
+[Abs](./abs.md), [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Ceil](./ceil.md), [Cos](./cos.md), [Degrees](./degrees.md), [Exp](./exp.md), [Float](./float.md), [Floor](./floor.md), [Int](./int.md), [IsNumeric](./isnumeric.md), [Log](./log.md), [Log10](./log10.md), [Radians](./radians.md), [Rand](./rand.md), [Round](./round.md), [Seed](./seed.md), [Sin](./sin.md), [Sqr](./sqr.md), [Tan](./tan.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.6.51 | New To Version |
+| 0.9.6.51 | Neu in dieser Version |

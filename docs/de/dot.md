@@ -7,50 +7,50 @@ sidebar_label: "Dot"
 
 ### Format
 
-[vectorA](../en/arrays.md) **dot** [vectorB](../en/arrays.md)
+[VektorA](./arrays.md) **dot** [VektorB](./arrays.md)
 
-returns [float_expression](../en/floatexpressions.md) or [integer_expression](../en/integerexpressions.md) depending on the type of the elements.
+gibt [Gleitkomma_Ausdruck](./floatexpressions.md) oder [Ganzzahl_Ausdruck](./integerexpressions.md) zurück, je nach Typ der Elemente.
 
-### Description
+### Beschreibung
 
-Returns the dot product of two vectors — the two [arrays](../en/arrays.md) multiplied element by element and added up. It is zero exactly when the two vectors are at right angles to each other.
+Gibt das Skalarprodukt zweier Vektoren zurück – die beiden [Arrays](./arrays.md) werden Element für Element multipliziert und die Produkte addiert. Es ist genau dann null, wenn die beiden Vektoren senkrecht aufeinander stehen.
 
-Both vectors must hold the same number of elements, but they need not be the same shape: a row, a column, or whatever [Mat Trn](../en/mat.md) hands back all count as vectors, because the elements are read in the order they are stored.
+Beide Vektoren müssen gleich viele Elemente haben, aber nicht dieselbe Form: Eine Zeile, eine Spalte oder was immer [Mat Trn](./mat.md) zurückgibt, zählt als Vektor, weil die Elemente in der Reihenfolge gelesen werden, in der sie gespeichert sind.
 
-If every element of both vectors is a whole number the answer is a whole number, and a fraction anywhere makes the answer a fraction.
+Sind alle Elemente beider Vektoren ganze Zahlen, ist das Ergebnis eine ganze Zahl; eine Bruchzahl irgendwo macht das Ergebnis zu einer Bruchzahl.
 
-**dot** binds more tightly than a comparison and less tightly than **[cross](../en/cross.md)**, so `a dot b cross c` is `a dot (b cross c)` and `a dot b = 0` is `(a dot b) = 0`.
+**dot** bindet stärker als ein Vergleich und schwächer als **[cross](./cross.md)**, `a dot b cross c` ist also `a dot (b cross c)` und `a dot b = 0` ist `(a dot b) = 0`.
 
-### Example
+### Beispiel
 
     print {1,2,3} dot {4,5,6}
     print {3,4} dot {3,4}
 
-    # the cosine of the angle between two vectors
+    # der Kosinus des Winkels zwischen zwei Vektoren
     a = {1,0}
     b = {0,1}
     print (a dot b) / (norm(a) * norm(b))
 
-will print
+gibt aus
 
     32
     25
     0
 
-### Errors
+### Fehler
 
-| Error | Cause |
+| Fehler | Ursache |
 |----|----|
-| 136 | An operand is not an array. |
-| 137 | The two vectors have different numbers of elements. |
-| 139 | An element of the vector has never been given a value. |
+| 136 | Ein Operand ist kein Array. |
+| 137 | Die beiden Vektoren haben unterschiedlich viele Elemente. |
+| 139 | Einem Element des Vektors wurde nie ein Wert gegeben. |
 
-### See Also
+### Siehe auch
 
-[Arrays](../en/arrays.md), [Cross](../en/cross.md), [Mat](../en/mat.md), [Norm](../en/norm.md), [Unit](../en/unit.md), [Vector Operators](../en/vectoroperators.md)
+[Arrays](./arrays.md), [Cross](./cross.md), [Mat](./mat.md), [Norm](./norm.md), [Unit](./unit.md), [Vektoroperatoren](./vectoroperators.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.2     | New To Version |
+| 2.2     | Neu in dieser Version |

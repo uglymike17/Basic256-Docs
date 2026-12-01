@@ -3,34 +3,34 @@ title: "System"
 sidebar_label: "System"
 ---
 
-## System (Statement)
+## System (Anweisung)
 
 ### Format
 
-**system** [expression](../en/expressions.md)\
-**system** ( [expression](../en/expressions.md) )
+**system** [Ausdruck](./expressions.md)\
+**system** ( [Ausdruck](./expressions.md) )
 
-### Description
+### Beschreibung
 
-Run a command or another program and wait until it has finished. WARNING: This can be a very dangerous statement. Only use it if you know what you are doing.
+Führt einen Befehl oder ein anderes Programm aus und wartet, bis es fertig ist. WARNUNG: Das kann eine sehr gefährliche Anweisung sein. Benutze sie nur, wenn du weißt, was du tust.
 
-The program named first in the string is started directly, with the rest of the string as its arguments. No terminal window is opened and no command shell is used, and whatever the command prints is thrown away. Commands that are built into a shell rather than being programs of their own -- **dir**, **copy** and **del** on Windows -- need the shell to be named: system "cmd /c dir > files.txt" writes the list of files to files.txt, while system "dir" silently does nothing.
+Das Programm, das als Erstes in der Zeichenkette steht, wird direkt gestartet, mit dem Rest der Zeichenkette als Argumenten. Es wird kein Terminalfenster geöffnet und keine Befehls-Shell verwendet, und was der Befehl ausgibt, wird verworfen. Befehle, die in eine Shell eingebaut und keine eigenen Programme sind – unter Windows **dir**, **copy** und **del** –, brauchen die Shell ausdrücklich: system "cmd /c dir > files.txt" schreibt die Liste der Dateien in files.txt, während system "dir" stillschweigend nichts tut.
 
-The statement is switched off unless Preferences/Advanced/"Allow SYSTEM statement" allows it. With **Do not allow**, the default, it stops the program with the error "You do not have permission to use this statement/function." With **Ask confirmation from user**, BASIC256 shows the command and asks first; a program run with --silent cannot be asked and is refused. **Allow** runs every command without asking.
+Die Anweisung ist abgeschaltet, solange sie nicht unter Einstellungen/Erweitert/„SYSTEM-Anweisung erlauben“ erlaubt ist. Mit **Nicht erlauben**, der Voreinstellung, hält sie das Programm mit dem Fehler „You do not have permission to use this statement/function.“ an. Mit **Benutzer um Bestätigung bitten** zeigt BASIC256 den Befehl an und fragt vorher; ein Programm, das mit --silent läuft, kann nicht gefragt werden und wird abgewiesen. **Erlauben** führt jeden Befehl ohne Rückfrage aus.
 
-### Example
+### Beispiel
 
     system "notepad"
     print "Notepad has been closed."
 
-On Windows, opens Notepad and prints the message once Notepad is closed again.
+Öffnet unter Windows den Editor (Notepad) und gibt die Meldung aus, sobald er wieder geschlossen ist.
 
-### See Also
+### Siehe auch
 
-[EditVisible](../en/editvisible.md), [GraphToolBarVisible](../en/graphtoolbarvisible.md), [GraphVisible](../en/graphvisible.md), [Include](../en/include.md),[MainToolbarVisible](../en/maintoolbarvisible.md), [Maximize](../en/maximize.md), [OutputToolBarVisible](../en/outputtoolbarvisible.md), [OutputVisible](../en/outputvisible.md), [RegexMinimal](../en/regexminimal.md), [Ostype](../en/ostype.md), [System](../en/system.md), [Version](../en/version.md)
+[EditVisible](./editvisible.md), [GraphToolBarVisible](./graphtoolbarvisible.md), [GraphVisible](./graphvisible.md), [Include](./include.md),[MainToolbarVisible](./maintoolbarvisible.md), [Maximize](./maximize.md), [OutputToolBarVisible](./outputtoolbarvisible.md), [OutputVisible](./outputvisible.md), [RegexMinimal](./regexminimal.md), [Ostype](./ostype.md), [System](./system.md), [Version](./version.md)
 
-### History
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.5h | New To Version |
+| 0.9.5h | Neu in dieser Version |

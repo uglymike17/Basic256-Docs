@@ -3,20 +3,20 @@ title: "Round"
 sidebar_label: "Round"
 ---
 
-## Round (Function)
+## Round (Funktion)
 
 ### Format
 
-**round** ( [Numeric_expression](../en/numericexpressions.md) )\
-**round** ( [Numeric_expression](../en/numericexpressions.md), [Integer_expression](../en/numericexpressions.md) )\
+**round** ( [numerischer_Ausdruck](./numericexpressions.md) )\
+**round** ( [numerischer_Ausdruck](./numericexpressions.md), [Ganzzahl_Ausdruck](./numericexpressions.md) )\
 
-return [Numeric_expression](../en/numericexpressions.md)
+gibt [numerischer_Ausdruck](./numericexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-This function rounds a floating point number. The optional second argument (an integer) defines how many decimal places to round to.
+Diese Funktion rundet eine Gleitkommazahl. Das optionale zweite Argument (eine ganze Zahl) gibt an, auf wie viele Nachkommastellen gerundet wird.
 
-### Example
+### Beispiel
 
     a = 3.1415926535
     print round(a)
@@ -31,12 +31,12 @@ This function rounds a floating point number. The optional second argument (an i
     3.142
     3.1416
 
-### See Also
+### Siehe auch
 
-[Abs](../en/abs.md), [Acos](../en/acos.md), [Asin](../en/asin.md), [Atan](../en/atan.md), [Ceil](../en/ceil.md), [Cos](../en/cos.md), [Degrees](../en/degrees.md), [Exp](../en/exp.md), [Float](../en/float.md), [Floor](../en/floor.md), [Int](../en/int.md), [IsNumeric](../en/isnumeric.md), [Log](../en/log.md), [Log10](../en/log10.md), [Radians](../en/radians.md), [Rand](../en/rand.md), [Round](../en/round.md), [Seed](../en/seed.md), [Sin](../en/sin.md), [Sqr](../en/sqr.md), [Tan](../en/tan.md)
+[Abs](./abs.md), [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Ceil](./ceil.md), [Cos](./cos.md), [Degrees](./degrees.md), [Exp](./exp.md), [Float](./float.md), [Floor](./floor.md), [Int](./int.md), [IsNumeric](./isnumeric.md), [Log](./log.md), [Log10](./log10.md), [Radians](./radians.md), [Rand](./rand.md), [Round](./round.md), [Seed](./seed.md), [Sin](./sin.md), [Sqr](./sqr.md), [Tan](./tan.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.0.0.0 | New To Version |
+| 2.0.0.0 | Neu in dieser Version |

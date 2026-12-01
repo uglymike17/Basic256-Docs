@@ -3,31 +3,31 @@ title: "Unit"
 sidebar_label: "Unit"
 ---
 
-## Unit (Function)
+## Unit (Funktion)
 
 ### Format
 
-**unit** ( [vector](../en/arrays.md) )
+**unit** ( [Vektor](./arrays.md) )
 
-returns an [array](../en/arrays.md).
+gibt ein [Array](./arrays.md) zurück.
 
-### Description
+### Beschreibung
 
-Returns the same vector scaled to length one — a direction with the distance taken out of it. Every element of the vector held in the [array](../en/arrays.md) is divided by the length of the vector, which is what **[norm](../en/norm.md)** gives.
+Gibt denselben Vektor auf die Länge eins gebracht zurück – eine Richtung, aus der die Entfernung herausgenommen ist. Jedes Element des Vektors im [Array](./arrays.md) wird durch die Länge des Vektors geteilt, die **[norm](./norm.md)** liefert.
 
-The answer keeps the shape of the vector it was given, and every element of it is a decimal number.
+Das Ergebnis behält die Form des übergebenen Vektors, und jedes seiner Elemente ist eine Dezimalzahl.
 
-This is what a program wants whenever something should move at a set speed however far away its target is: **unit** of the gap between two points is a step of exactly one toward the target, so multiplying it by a speed moves that far and no further.
+Das braucht ein Programm immer dann, wenn sich etwas mit einer festen Geschwindigkeit bewegen soll, egal wie weit sein Ziel entfernt ist: **unit** des Abstands zwischen zwei Punkten ist ein Schritt der Länge genau eins in Richtung Ziel; mit einer Geschwindigkeit multipliziert, bewegt er also genau so weit und nicht weiter.
 
-**unit** of a vector with no length — one whose elements are all zero — is an error, because there is no direction to give back. Where that can happen, check the length with **[norm](../en/norm.md)** first, or catch the error with [Try](../en/try.md).
+**unit** eines Vektors ohne Länge – eines, dessen Elemente alle null sind – ist ein Fehler, weil es keine Richtung zurückzugeben gibt. Wo das passieren kann, prüfe vorher die Länge mit **[norm](./norm.md)** oder fange den Fehler mit [Try](./try.md) ab.
 
-### Example
+### Beispiel
 
     u = unit({3,4})
     print u[0,0]; ","; u[0,1]
     print norm(u)
 
-    # move ball_x, ball_y three pixels toward target_x, target_y
+    # ball_x, ball_y drei Pixel in Richtung target_x, target_y bewegen
     gap = {target_x - ball_x, target_y - ball_y}
     if norm(gap) > 0 then
        step = unit(gap)
@@ -35,25 +35,25 @@ This is what a program wants whenever something should move at a set speed howev
        ball_y = ball_y + step[0,1] * 3
     end if
 
-will print
+gibt aus
 
     0.6,0.8
     1.0
 
-### Errors
+### Fehler
 
-| Error | Cause |
+| Fehler | Ursache |
 |----|----|
-| 136 | The value passed is not an array. |
-| 139 | An element of the vector has never been given a value. |
-| 140 | The vector has no length, so it has no direction. |
+| 136 | Der übergebene Wert ist kein Array. |
+| 139 | Einem Element des Vektors wurde nie ein Wert gegeben. |
+| 140 | Der Vektor hat keine Länge und deshalb keine Richtung. |
 
-### See Also
+### Siehe auch
 
-[Arrays](../en/arrays.md), [Cross](../en/cross.md), [Dot](../en/dot.md), [Norm](../en/norm.md), [Try](../en/try.md), [Vector Operators](../en/vectoroperators.md)
+[Arrays](./arrays.md), [Cross](./cross.md), [Dot](./dot.md), [Norm](./norm.md), [Try](./try.md), [Vektoroperatoren](./vectoroperators.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.2     | New To Version |
+| 2.2     | Neu in dieser Version |

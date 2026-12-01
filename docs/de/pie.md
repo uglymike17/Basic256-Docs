@@ -3,27 +3,27 @@ title: "Pie"
 sidebar_label: "Pie"
 ---
 
-## Pie (Statement)
+## Pie (Anweisung)
 
 ### Format
 
-**pie** [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), [height](../en/numericexpressions.md), [start_angle](../en/numericexpressions.md), [width_angle](../en/numericexpressions.md)\
-**pie** ( [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), [height](../en/numericexpressions.md), [start_angle](../en/numericexpressions.md), [width_angle](../en/numericexpressions.md) )\
-**pie** [center_x_position](../en/numericexpressions.md), [center_y_position](../en/numericexpressions.md), [radius](../en/numericexpressions.md), [start_angle](../en/numericexpressions.md), [width_angle](../en/numericexpressions.md)\
-**pie** ( [center_x_position](../en/numericexpressions.md), [center_y_position](../en/numericexpressions.md), [radius](../en/numericexpressions.md), [start_angle](../en/numericexpressions.md), [width_angle](../en/numericexpressions.md) )
+**pie** [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Breite](./numericexpressions.md), [Höhe](./numericexpressions.md), [Startwinkel](./numericexpressions.md), [Öffnungswinkel](./numericexpressions.md)\
+**pie** ( [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Breite](./numericexpressions.md), [Höhe](./numericexpressions.md), [Startwinkel](./numericexpressions.md), [Öffnungswinkel](./numericexpressions.md) )\
+**pie** [Mittelpunkt_x_Position](./numericexpressions.md), [Mittelpunkt_y_Position](./numericexpressions.md), [Radius](./numericexpressions.md), [Startwinkel](./numericexpressions.md), [Öffnungswinkel](./numericexpressions.md)\
+**pie** ( [Mittelpunkt_x_Position](./numericexpressions.md), [Mittelpunkt_y_Position](./numericexpressions.md), [Radius](./numericexpressions.md), [Startwinkel](./numericexpressions.md), [Öffnungswinkel](./numericexpressions.md) )
 
-### Description
+### Beschreibung
 
-Draws a pie shaped slice inside the rectangle defined by a bounding rectangle (defined by [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), and [height](../en/numericexpressions.md)) or by a square bounding a circle (defined by [center_x_position](../en/numericexpressions.md), [center_y_position](../en/numericexpressions.md), [radius](../en/numericexpressions.md)). The angles are defined from the 12 o’clock position in a clockwise direction in radians.
+Zeichnet ein tortenstückförmiges Segment innerhalb eines umschließenden Rechtecks (festgelegt durch [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Breite](./numericexpressions.md) und [Höhe](./numericexpressions.md)) oder innerhalb eines Quadrats, das einen Kreis umschließt (festgelegt durch [Mittelpunkt_x_Position](./numericexpressions.md), [Mittelpunkt_y_Position](./numericexpressions.md) und [Radius](./numericexpressions.md)). Die Winkel werden im Bogenmaß angegeben und von der 12-Uhr-Position aus im Uhrzeigersinn gemessen.
 
-The coordinates may be whole numbers or fractions. They are measured in pixels unless a [Window](../en/window.md) has been set, in which case they are in the units that window defines.
+Die Koordinaten können ganze Zahlen oder Bruchzahlen sein. Sie werden in Pixeln gemessen, es sei denn, mit [Window](./window.md) wurde ein Fenster festgelegt; dann gelten die Einheiten dieses Fensters.
 
-### Example
+### Beispiel
 
     # pie_chart.kbs
     # 2012-12-29 j.m.reneau
     #
-    # example of pie statement added on 0.9.9.25
+    # Beispiel für die Anweisung pie, hinzugefügt in 0.9.9.25
 
     dim data(5)
     data = {1,3,5,7,10}
@@ -38,25 +38,25 @@ The coordinates may be whole numbers or fractions. They are measured in pixels u
     font "Arial", 20,100
     startangle = 0
     for n = 0 to data[?]-1
-       # calculate the with of the pie slice in radians
+       # die Breite des Tortenstücks im Bogenmaß berechnen
        slicesize = 2*pi*data[n]/total
        color colors[n]
        pie 50,50,200,200,startangle,slicesize
-       # draw the value's number  outside the pie
+       # die Zahl des Werts außerhalb der Torte schreiben
        text 140+sin(startangle+slicesize*.5)*120, 140-cos(startangle+slicesize*.5)*120, data[n]
        startangle += slicesize
     next n
 
-draws\
+zeichnet\
 ![Pie_Chart](@site/static/img/wiki/pie_chart.png)
 
-### See Also
+### Siehe auch
 
-[Arc](../en/arc.md), [Chord](../en/chord.md), [Circle](../en/circle.md), [GetPenWidth](../en/getpenwidth.md), [Line](../en/line.md), [PenWidth](../en/penwidth.md), [Pie](../en/pie.md), [Plot](../en/plot.md), [Poly](../en/poly.md), [Rect](../en/rect.md), [Stamp](../en/stamp.md), [Window](../en/window.md)
+[Arc](./arc.md), [Chord](./chord.md), [Circle](./circle.md), [GetPenWidth](./getpenwidth.md), [Line](./line.md), [PenWidth](./penwidth.md), [Pie](./pie.md), [Plot](./plot.md), [Poly](./poly.md), [Rect](./rect.md), [Stamp](./stamp.md), [Window](./window.md)
 
-### History
+### Versionsgeschichte
 
-|            |                                         |
-|------------|-----------------------------------------|
-| 0.9.9.25   | New To Version                          |
-| 1.99.99.65 | Added bounding square defined by circle |
+|            |                                                        |
+|------------|--------------------------------------------------------|
+| 0.9.9.25   | Neu in dieser Version                                  |
+| 1.99.99.65 | Umschließendes Quadrat über einen Kreis hinzugefügt    |

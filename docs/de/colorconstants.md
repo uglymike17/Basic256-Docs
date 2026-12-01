@@ -1,9 +1,9 @@
 ---
-title: "Color Constants"
-sidebar_label: "Color Constants"
+title: "Farbkonstanten"
+sidebar_label: "Farbkonstanten"
 ---
 
-| Color Constant (Name) | ARGB Values | HSV Values | Integer |  |
+| Farbkonstante (Name) | ARGB-Werte | HSV-Werte | Ganzzahl |  |
 |----|----|----|----|----|
 | BLACK | 255, 0, 0, 0 | 0, 0, 0 | 4278190080 | ![Black](@site/static/img/wiki/color_black.png) |
 | WHITE | 255, 255, 255, 255 | 0, 0, 100 | 4294967295 | ![White](@site/static/img/wiki/color_white.png) |
@@ -25,6 +25,6 @@ sidebar_label: "Color Constants"
 | DARKGREY / DARKGRAY | 255, 128, 128 ,128 | 0, 0, 50 | 4286611584 | ![darkgrey](@site/static/img/wiki/color_darkgrey.png) |
 | CLEAR | 0, 0, 0, 0 | 0, 0, 0, 0 | 0 |  |
 
-The HSV values are the hue, saturation and value to give [hsv](./hsv.md) to get exactly the same colour back (CLEAR has a fourth, the alpha). The ARGB values are the alpha, red, green and blue, the last three being what [rgb](./rgb.md) takes.
+Die HSV-Werte sind Farbton, Sättigung und Hellwert, die man [hsv](./hsv.md) übergeben muss, um genau dieselbe Farbe zurückzubekommen (CLEAR hat als vierten Wert noch Alpha). Die ARGB-Werte sind Alpha, Rot, Grün und Blau; die letzten drei sind das, was [rgb](./rgb.md) erwartet.
 
-Both spellings of grey are accepted, in any mix of upper and lower case: **GREY** and **GRAY** are the same constant, and so are **DARKGREY** and **DARKGRAY**. Every other constant above has one spelling only.
+Beide Schreibweisen von Grau werden akzeptiert, in beliebiger Groß- und Kleinschreibung: **GREY** und **GRAY** sind dieselbe Konstante, ebenso **DARKGREY** und **DARKGRAY**. Alle anderen Konstanten oben haben nur eine Schreibweise.

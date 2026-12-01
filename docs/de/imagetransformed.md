@@ -3,36 +3,36 @@ title: "ImageTransformed"
 sidebar_label: "ImageTransformed"
 ---
 
-## ImageTransformed (Statement)
+## ImageTransformed (Anweisung)
 
 ### Format
 
-**imagetransformed** [image](../en/stringexpressions.md), [x1](../en/integerexpressions.md), [y1](../en/integerexpressions.md), [x2](../en/integerexpressions.md), [y2](../en/integerexpressions.md), [x3](../en/integerexpressions.md), [y3](../en/integerexpressions.md), [x4](../en/integerexpressions.md), [y4](../en/integerexpressions.md)\
-**imagetransformed** [image](../en/stringexpressions.md), [x1](../en/integerexpressions.md), [y1](../en/integerexpressions.md), [x2](../en/integerexpressions.md), [y2](../en/integerexpressions.md), [x3](../en/integerexpressions.md), [y3](../en/integerexpressions.md), [x4](../en/integerexpressions.md), [y4](../en/integerexpressions.md), [opacity](../en/floatexpressions.md)
+**imagetransformed** [Bild](./stringexpressions.md), [x1](./integerexpressions.md), [y1](./integerexpressions.md), [x2](./integerexpressions.md), [y2](./integerexpressions.md), [x3](./integerexpressions.md), [y3](./integerexpressions.md), [x4](./integerexpressions.md), [y4](./integerexpressions.md)\
+**imagetransformed** [Bild](./stringexpressions.md), [x1](./integerexpressions.md), [y1](./integerexpressions.md), [x2](./integerexpressions.md), [y2](./integerexpressions.md), [x3](./integerexpressions.md), [y3](./integerexpressions.md), [x4](./integerexpressions.md), [y4](./integerexpressions.md), [Deckkraft](./floatexpressions.md)
 
-### Description
+### Beschreibung
 
-Draws an image held in memory onto the graphics output, warped so that its four corners are mapped to the four points you supply. This lets you skew an image into any quadrilateral — for perspective effects, projected walls, and so on. The stored image is not changed.
+Zeichnet ein Bild aus dem Speicher verzerrt in die Grafikausgabe, sodass seine vier Ecken auf die vier angegebenen Punkte fallen. So lässt sich ein Bild in jedes beliebige Viereck verziehen – für Perspektiveffekte, projizierte Wände und Ähnliches. Das gespeicherte Bild wird nicht verändert.
 
-The corner points are given in this order:
+Die Eckpunkte werden in dieser Reihenfolge angegeben:
 
-1. (*x1*, *y1*) — top-left corner of the image
-2. (*x2*, *y2*) — top-right corner
-3. (*x3*, *y3*) — bottom-right corner
-4. (*x4*, *y4*) — bottom-left corner
+1. (*x1*, *y1*) – linke obere Ecke des Bildes
+2. (*x2*, *y2*) – rechte obere Ecke
+3. (*x3*, *y3*) – rechte untere Ecke
+4. (*x4*, *y4*) – linke untere Ecke
 
-*opacity* ranges from 0.0 (invisible) to 1.0 (opaque) and defaults to 1.0. Smoothing follows [ImageSmooth](../en/imagesmooth.md).
+*Deckkraft* reicht von 0.0 (unsichtbar) bis 1.0 (deckend), Voreinstellung 1.0. Die Glättung richtet sich nach [ImageSmooth](./imagesmooth.md).
 
-### Example
+### Beispiel
 
     a = imageload("poster.png")
-    # lean the poster into the distance
+    # das Plakat in die Ferne kippen
     imagetransformed a, 50, 20, 250, 60, 260, 220, 40, 200
 
-### See Also
+### Siehe auch
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Verfügbarkeit
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 und neuer. Dokumentiert anhand des [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).

@@ -3,27 +3,29 @@ title: "TextChar"
 sidebar_label: "TextChar"
 ---
 
-## TextChar (Function)
+## TextChar (Funktion)
 
 ### Format
 
-**textchar** ( [column](../en/integerexpressions.md), [row](../en/integerexpressions.md) )
+**textchar** ( [Spalte](./integerexpressions.md), [Zeile](./integerexpressions.md) )
 
-### Description
+gibt [Zeichenketten_Ausdruck](./stringexpressions.md) zurück
 
-Returns the single character standing at a square of the character screen, as a string. Columns and rows are counted from zero, the same way round as [Locate](../en/locate.md).
+### Beschreibung
 
-This is how a program reads back what is already drawn -- useful for a game that needs to know what is in the square it is about to move into, and the same idea as `SCREEN$` on the ZX Spectrum or reading the screen memory on a Commodore 64. A square nothing has been printed to holds a space.
+Gibt das einzelne Zeichen, das auf einem Feld des Zeichenbildschirms steht, als Zeichenkette zurück. Spalten und Zeilen werden ab null gezählt, in derselben Richtung wie bei [Locate](./locate.md).
 
-An **empty string** is returned when there is nothing to read:
+So liest ein Programm zurück, was schon gezeichnet ist – nützlich für ein Spiel, das wissen muss, was in dem Feld steht, in das es gleich zieht; es ist dieselbe Idee wie `SCREEN$` beim ZX Spectrum oder das Lesen des Bildschirmspeichers beim Commodore 64. Ein Feld, in das nichts ausgegeben wurde, enthält ein Leerzeichen.
 
-- when the column or row is off the edge of the screen;
-- when the window is not a fixed screen, that is when [TextScreen](../en/textscreen.md) has not been used, because the ordinary scrolling window has no squares to read;
-- when the program is being run with `--silent`, which has no window at all.
+Eine **leere Zeichenkette** wird zurückgegeben, wenn es nichts zu lesen gibt:
 
-**textchar** reads the screen as it is *now*. After the screen has scrolled it reports what has moved into the square, not what was printed there to begin with.
+- wenn die Spalte oder Zeile außerhalb des Bildschirms liegt;
+- wenn das Fenster kein fester Bildschirm ist, also wenn [TextScreen](./textscreen.md) nicht verwendet wurde, denn das gewöhnliche scrollende Fenster hat keine Felder zum Lesen;
+- wenn das Programm mit `--silent` läuft und es überhaupt kein Fenster gibt.
 
-### Example
+**textchar** liest den Bildschirm so, wie er *jetzt* ist. Nachdem der Bildschirm gescrollt hat, meldet es, was in das Feld nachgerückt ist, nicht was ursprünglich dort ausgegeben wurde.
+
+### Beispiel
 
     textscreen 20, 8
     textcolor rgb(255,220,0)
@@ -39,14 +41,14 @@ An **empty string** is returned when there is nothing to read:
     print "a square that was never printed to holds [" + textchar(0,7) + "]"
     print "off the screen gives [" + textchar(99,99) + "]"
 
-will print
+gibt aus
 
     the square at 4,2 holds [H]
     the square at 8,2 holds [O]
     a square that was never printed to holds [ ]
     off the screen gives []
 
-Reading a whole row back is a loop over the columns:
+Eine ganze Zeile liest man mit einer Schleife über die Spalten zurück:
 
     row$ = ""
     for c = 0 to 19
@@ -54,12 +56,12 @@ Reading a whole row back is a loop over the columns:
     next c
     print "row 2 reads: " + row$
 
-### See Also
+### Siehe auch
 
-[Chr](../en/chr.md), [Locate](../en/locate.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextFont](../en/textfont.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Chr](./chr.md), [Locate](./locate.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextFont](./textfont.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Neu in dieser Version |

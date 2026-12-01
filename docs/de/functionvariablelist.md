@@ -1,10 +1,10 @@
 ---
-title: "Function Variable List"
-sidebar_label: "Function Variable List"
+title: "Funktionsvariablenliste"
+sidebar_label: "Funktionsvariablenliste"
 ---
 
-#### Function and Subroutine Variable List
+#### Variablenliste von Funktionen und Unterprogrammen
 
-When a function or Subroutine is defined a list of variables to “catch” the values being sent from where it is called from. These variables are local, even if they have the same name as other variables (outside the function/subroutine) the outside values will not change.
+Wenn eine Funktion oder ein Unterprogramm definiert wird, gibt man eine Liste von Variablen an, die die Werte „auffangen“, die von der aufrufenden Stelle geschickt werden. Diese Variablen sind lokal: Auch wenn sie denselben Namen haben wie andere Variablen (außerhalb der Funktion/des Unterprogramms), ändern sich die Werte draußen nicht.
 
-Subroutine variables may a list of zero or more, comma separated, variables. Arrays and variables may be passed by reference using the Ref definition.
+Die Variablen eines Unterprogramms sind eine Liste aus null oder mehr Variablen, durch Kommas getrennt. Arrays und Variablen können mit der Angabe Ref als Referenz übergeben werden.

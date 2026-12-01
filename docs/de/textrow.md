@@ -3,28 +3,30 @@ title: "TextRow"
 sidebar_label: "TextRow"
 ---
 
-## TextRow (Function)
+## TextRow (Funktion)
 
 ### Format
 
 **textrow**\
 **textrow** ( )
 
-### Description
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-Returns the row the next [Print](../en/print.md) will write in, counting from zero.
+### Beschreibung
 
-Like [TextCol](../en/textcol.md) it reports where the *program* is about to print, not wherever you may have clicked in the window, so
+Gibt die Zeile zurück, in die das nächste [Print](./print.md) schreibt, ab null gezählt.
+
+Wie [TextCol](./textcol.md) meldet es, wo das *Programm* gleich ausgibt, nicht die Stelle, an die du vielleicht ins Fenster geklickt hast; also lässt
 
     locate textcol, textrow
 
-leaves the cursor exactly where it already was.
+den Cursor genau dort, wo er schon war.
 
-In the ordinary text window the row number grows as the window fills, and a row is a printed line -- what you get from a [Print](../en/print.md) that ends without a semicolon -- and not a line that has been wrapped to fit the width. The number therefore means the same thing whether or not word wrap is switched on.
+Im normalen Textfenster wächst die Zeilennummer, während sich das Fenster füllt, und eine Zeile ist eine ausgegebene Zeile – das, was ein [Print](./print.md) ohne abschließendes Semikolon ergibt – und keine Zeile, die zum Einpassen in die Breite umgebrochen wurde. Die Nummer bedeutet deshalb dasselbe, ob der Zeilenumbruch eingeschaltet ist oder nicht.
 
-In a window fixed by [TextScreen](../en/textscreen.md) the row can never be more than one less than the height of the screen. Once the screen is full it stays on the last row and the screen scrolls up underneath it.
+In einem mit [TextScreen](./textscreen.md) festgelegten Fenster kann die Zeile nie größer sein als die Höhe des Bildschirms minus eins. Ist der Bildschirm voll, bleibt sie auf der letzten Zeile, und der Bildschirm scrollt darunter nach oben.
 
-### Example
+### Beispiel
 
     textfont "Courier New", 12
     cls
@@ -36,7 +38,7 @@ In a window fixed by [TextScreen](../en/textscreen.md) the row can never be more
     locate 0, 10
     print "after locate 0,10 textrow is " + textrow
 
-    # note a spot, go away, and come back to it
+    # eine Stelle merken, weggehen und dorthin zurückkehren
     c = textcol
     r = textrow
     locate 0, 15
@@ -44,12 +46,12 @@ In a window fixed by [TextScreen](../en/textscreen.md) the row can never be more
     locate c, r
     print "...back where we were"
 
-### See Also
+### Siehe auch
 
-[Locate](../en/locate.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextFont](../en/textfont.md), [TextScreen](../en/textscreen.md)
+[Locate](./locate.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextFont](./textfont.md), [TextScreen](./textscreen.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Neu in dieser Version |

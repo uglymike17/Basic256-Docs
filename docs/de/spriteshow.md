@@ -3,27 +3,27 @@ title: "Spriteshow"
 sidebar_label: "Spriteshow"
 ---
 
-## Spriteshow (Statement)
+## Spriteshow (Anweisung)
 
 ### Format
 
-**spriteshow** *sprite_number*\
-**spriteshow** ( *sprite_number* )
+**spriteshow** *Spritenummer*\
+**spriteshow** ( *Spritenummer* )
 
-### Description
+### Beschreibung
 
-Show a hidden sprite.
+Zeigt ein verborgenes Sprite an.
 
-### Example
+### Beispiel
 
-See [Spritedim](../en/spritedim.md)
+Siehe [Spritedim](./spritedim.md)
 
-### See Also
+### Siehe auch
 
-[Spritecollide](../en/spritecollide.md), [Spritedim](../en/spritedim.md), [Spriteh](../en/spriteh.md), [Spritehide](../en/spritehide.md), [Spriteload](../en/spriteload.md), [Spritemove](../en/spritemove.md), [Spriteo](../en/spriteo.md), [Spritepoly](../en/spritepoly.md), [Spriteplace](../en/spriteplace.md), [Spriter](../en/spriter.md), [Sprites](../en/sprites.md), [Spriteshow](../en/spriteshow.md), [Spriteslice](../en/spriteslice.md), [Spritetext](../en/spritetext.md), [Spritev](../en/spritev.md), [Spritew](../en/spritew.md), [Spritex](../en/spritex.md), [Spritey](../en/spritey.md)
+[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteo](./spriteo.md), [Spritepoly](./spritepoly.md), [Spriteplace](./spriteplace.md), [Spriter](./spriter.md), [Sprites](./sprites.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritetext](./spritetext.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
 
-### History
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.6n | New To Version |
+| 0.9.6n | Neu in dieser Version |

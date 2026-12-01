@@ -3,28 +3,28 @@ title: "Spritemove"
 sidebar_label: "Spritemove"
 ---
 
-## Spritemove (Statement)
+## Spritemove (Anweisung)
 
 ### Format
 
-**spritemove** *sprite_number*, [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md)\
-**spritemove** ( *sprite_number*, [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md) )\
-**spritemove** *sprite_number*, [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [scale_expression](../en/floatexpressions.md)\
-**spritemove** ( *sprite_number*, [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [scale_expression](../en/floatexpressions.md) )\
-**spritemove** *sprite_number*, [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [scale_expression](../en/floatexpressions.md), [rotate_expression](../en/floatexpressions.md)\
-**spritemove** ( *sprite_number*, [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [scale_expression](../en/floatexpressions.md), [rotate_expression](../en/floatexpressions.md) )
+**spritemove** *Spritenummer*, [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md)\
+**spritemove** ( *Spritenummer*, [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md) )\
+**spritemove** *Spritenummer*, [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Skalierungs_Ausdruck](./floatexpressions.md)\
+**spritemove** ( *Spritenummer*, [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Skalierungs_Ausdruck](./floatexpressions.md) )\
+**spritemove** *Spritenummer*, [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Skalierungs_Ausdruck](./floatexpressions.md), [Drehungs_Ausdruck](./floatexpressions.md)\
+**spritemove** ( *Spritenummer*, [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Skalierungs_Ausdruck](./floatexpressions.md), [Drehungs_Ausdruck](./floatexpressions.md) )
 
-### Description
+### Beschreibung
 
-Move a sprite from its current position by the specified number of pixels. Motion will be limited to the current screen. Optionally the sprite may be rotated or scaled by defining optional the *rrotate_expr* and [scale_expression](../en/floatexpressions.md) parameters. The degree [rotate_expression](../en/floatexpressions.md) is measured in radians. Rotation and scaling are relative to the previous state of the sprite.
+Bewegt ein Sprite von seiner aktuellen Position um die angegebene Anzahl Pixel. Das Sprite wird am Bildschirmrand nicht angehalten: Es kann teilweise oder ganz aus dem Bildschirm herauswandern; ein Programm, das es sichtbar halten will, muss also selbst [Spritex](./spritex.md) und [Spritey](./spritey.md) prüfen. Optional kann das Sprite mit den Parametern [Drehungs_Ausdruck](./floatexpressions.md) und [Skalierungs_Ausdruck](./floatexpressions.md) gedreht oder skaliert werden. Der [Drehungs_Ausdruck](./floatexpressions.md) wird im Bogenmaß angegeben. Drehung und Skalierung beziehen sich auf den vorigen Zustand des Sprites.
 
-### See Also
+### Siehe auch
 
-[Spritecollide](../en/spritecollide.md), [Spritedim](../en/spritedim.md), [Spriteh](../en/spriteh.md), [Spritehide](../en/spritehide.md), [Spriteload](../en/spriteload.md), [Spritemove](../en/spritemove.md), [Spriteo](../en/spriteo.md), [Spritepoly](../en/spritepoly.md), [Spriteplace](../en/spriteplace.md), [Spriter](../en/spriter.md), [Sprites](../en/sprites.md), [Spriteshow](../en/spriteshow.md), [Spriteslice](../en/spriteslice.md), [Spritetext](../en/spritetext.md), [Spritev](../en/spritev.md), [Spritew](../en/spritew.md), [Spritex](../en/spritex.md), [Spritey](../en/spritey.md)
+[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteo](./spriteo.md), [Spritepoly](./spritepoly.md), [Spriteplace](./spriteplace.md), [Spriter](./spriter.md), [Sprites](./sprites.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritetext](./spritetext.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
 
-### History
+### Versionsgeschichte
 
-|          |                        |
-|----------|------------------------|
-| 0.9.6n   | New To Version         |
-| 0.9.9.15 | Rotate and scale added |
+|          |                                         |
+|----------|-----------------------------------------|
+| 0.9.6n   | Neu in dieser Version                   |
+| 0.9.9.15 | Drehen und Skalieren hinzugefügt        |

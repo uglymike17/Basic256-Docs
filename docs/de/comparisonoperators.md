@@ -1,18 +1,18 @@
 ---
-title: "Comparison Operators"
-sidebar_label: "Comparison Operators"
+title: "Vergleichsoperatoren"
+sidebar_label: "Vergleichsoperatoren"
 ---
 
-#### Comparison Operators
+#### Vergleichsoperatoren
 
-Comparison operators compare two values and return a [Boolean](./booleanconstants.md) (true/false) value. These Operators are most commonly used in statements like [If](./if.md), [Case](./case.md) and [While](./while.md).
+Vergleichsoperatoren vergleichen zwei Werte und geben einen [booleschen](./booleanconstants.md) Wert (wahr/falsch) zurück. Diese Operatoren werden meist in Anweisungen wie [If](./if.md), [Case](./case.md) und [While](./while.md) verwendet.
 
-| Comparison Operators |  |  |  |
+| Vergleichsoperatoren |  |  |  |
 |----|----|----|----|
-| Operator | Name | Example | Comments |
-| = | Equal | a = b | Returns true if two values are equal |
-| \< | Less Than | a \< b |  |
-| \> | Greater Than | a \> b |  |
-| \<= | Less Than or Equal | a \<= b |  |
-| \>= | Greater Than or Equal | a \>= b |  |
-| \<\> | Not Equal | a \<\> b |  |
+| Operator | Name | Beispiel | Bemerkungen |
+| = | Gleich | a = b | Gibt wahr zurück, wenn beide Werte gleich sind |
+| \< | Kleiner als | a \< b |  |
+| \> | Größer als | a \> b |  |
+| \<= | Kleiner oder gleich | a \<= b |  |
+| \>= | Größer oder gleich | a \>= b |  |
+| \<\> | Ungleich | a \<\> b |  |

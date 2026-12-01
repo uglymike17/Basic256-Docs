@@ -3,35 +3,35 @@ title: "Count"
 sidebar_label: "Count"
 ---
 
-## Count (Function)
+## Count (Funktion)
 
 ### Format
 
-**count** ( [haystack_string_expression](../en/stringexpressions.md) , [needle_string_expression](../en/stringexpressions.md) )\
-**count** ( [haystack_string_expression](../en/stringexpressions.md) , [needle_string_expression](../en/stringexpressions.md) , [boolean_expression](../en/booleanexpressions.md))
+**count** ( [Heuhaufen_Zeichenketten_Ausdruck](./stringexpressions.md) , [Nadel_Zeichenketten_Ausdruck](./stringexpressions.md) )\
+**count** ( [Heuhaufen_Zeichenketten_Ausdruck](./stringexpressions.md) , [Nadel_Zeichenketten_Ausdruck](./stringexpressions.md) , [boolescher_Ausdruck](./booleanexpressions.md))
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Return the count of the string *needle* in the string *haystack*. You may also specify an optional third value, a boolean value to specify that the search will treat upper and lower case letters the same.
+Gibt zurück, wie oft die Zeichenkette *Nadel* in der Zeichenkette *Heuhaufen* vorkommt. Optional kannst du einen dritten Wert angeben: einen booleschen Wert, mit dem bei der Suche Groß- und Kleinbuchstaben gleich behandelt werden.
 
-### Example
+### Beispiel
 
     print count("Hello", "lo")
     print count("Buffalo buffalo buffalo.","BUFFALO",true)
 
-will display
+zeigt
 
     1
     3
 
-### See Also
+### Siehe auch
 
-[Asc](../en/asc.md), [Chr](../en/chr.md), [Count](../en/count.md), [Countx](../en/countx.md), [Explode](../en/explode.md), [Explodex](../en/explodex.md), [Implode](../en/implode.md), [Instr](../en/instr.md), [Instrx](../en/instrx.md), [Left](../en/left.md), [Length](../en/length.md), [Ljust](../en/ljust.md), [Lower](../en/lower.md), [LTrim](../en/ltrim.md), [MD5](../en/md5.md), [Mid](../en/mid.md), [Midx](../en/midx.md), [Replace](../en/replace.md), [Replacex](../en/replacex.md), [Right](../en/right.md), [Rjust](../en/rjust.md), [RTrim](../en/rtrim.md), [Serialize](../en/serialize.md), [String](../en/string.md), [Trim](../en/trim.md), [Unserialize](../en/unserialize.md), [Upper](../en/upper.md), [Zfill](../en/zfill.md)
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.6.55 | New to Version |
+| 0.9.6.55 | Neu in dieser Version |

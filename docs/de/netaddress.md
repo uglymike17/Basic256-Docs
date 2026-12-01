@@ -3,29 +3,29 @@ title: "Netaddress"
 sidebar_label: "Netaddress"
 ---
 
-## NetAddress (Function)
+## NetAddress (Funktion)
 
 ### Format
 
 **netaddress**\
 **netaddress** ( )
 
-returns [string_expression](../en/stringexpressions.md)
+gibt [Zeichenketten_Ausdruck](./stringexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns a string with the IPv4 address of this machine on the local network.
+Gibt eine Zeichenkette mit der IPv4-Adresse dieses Rechners im lokalen Netzwerk zurück.
 
-### Example
+### Beispiel
 
-See example of usage on [NetConnect](../en/netconnect.md) page.
+Siehe das Anwendungsbeispiel auf der Seite [NetConnect](./netconnect.md).
 
-### See Also
+### Siehe auch
 
-[Freenet](../en/freenet.md), [NetAddress](../en/netaddress.md), [NetClose](../en/netclose.md), [NetConnect](../en/netconnect.md), [NetData](../en/netdata.md), [NetListen](../en/netlisten.md), [NetRead](../en/netread.md), [NetWrite](../en/netwrite.md)
+[Freenet](./freenet.md), [NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetConnect](./netconnect.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.6.35 | New To Version |
+| 0.9.6.35 | Neu in dieser Version |

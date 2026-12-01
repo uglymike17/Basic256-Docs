@@ -3,36 +3,36 @@ title: "Setsetting"
 sidebar_label: "Setsetting"
 ---
 
-## SetSetting (Statement)
+## SetSetting (Anweisung)
 
 ### Format
 
-**setsetting** [program_name](../en/stringexpressions.md), [setting_key_name](../en/stringexpressions.md), [string_expression](../en/stringexpressions.md)\
-**setsetting** ( [program_name](../en/stringexpressions.md), [setting_key_name](../en/stringexpressions.md), [string_expression](../en/stringexpressions.md) )
+**setsetting** [Programmname](./stringexpressions.md), [Einstellungsschlüssel](./stringexpressions.md), [Zeichenketten_Ausdruck](./stringexpressions.md)\
+**setsetting** ( [Programmname](./stringexpressions.md), [Einstellungsschlüssel](./stringexpressions.md), [Zeichenketten_Ausdruck](./stringexpressions.md) )
 
-### Description
+### Beschreibung
 
-Save a [string_expression](../en/stringexpressions.md) to the system registry (or other persistent storage). The [program_name](../en/stringexpressions.md) and [setting_key_name](../en/stringexpressions.md) are used to categorize and to make sure that settings accessed when needed and not accidentally changed by another program.
+Speichert einen [Zeichenketten_Ausdruck](./stringexpressions.md) in der Registrierung des Systems (oder einem anderen dauerhaften Speicher). [Programmname](./stringexpressions.md) und [Einstellungsschlüssel](./stringexpressions.md) dienen dazu, die Einstellungen einzuordnen und sicherzustellen, dass sie bei Bedarf gefunden und nicht versehentlich von einem anderen Programm geändert werden.
 
-The saved value will be available to other BASIC-256 programs and should remain available for an extended period.
+Der gespeicherte Wert steht auch anderen BASIC-256-Programmen zur Verfügung und sollte lange erhalten bleiben.
 
-This statement may be disabled because of potential system security issues. Availability may be configured in the IDE by going to the Edit\>Preferences menu.
+Diese Anweisung kann wegen möglicher Sicherheitsprobleme gesperrt sein. Ob sie verfügbar ist, lässt sich in der Entwicklungsumgebung im Menü Bearbeiten\>Einstellungen festlegen.
 
-### Example
+### Beispiel
 
     setsetting "thisprogram", "testsetting", "value of setting"
     print getsetting("thisprogram", "testsetting")
 
-will print
+gibt aus
 
     value of setting
 
-### See Also
+### Siehe auch
 
-[GetSetting](../en/getsetting.md)
+[GetSetting](./getsetting.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.6.38 | New To Version |
+| 0.9.6.38 | Neu in dieser Version |

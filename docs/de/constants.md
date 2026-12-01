@@ -1,47 +1,48 @@
 ---
-title: "Constants"
-sidebar_label: "Constants"
+title: "Konstanten"
+sidebar_label: "Konstanten"
 ---
 
-## Constants
+## Konstanten
 
-## Numeric Constants
+## Numerische Konstanten
 
-Numeric constants are any numeric characters, preceded by an optional minus sign to indicate negative numbers, and an optional decimal followed by more numeric characters to indicate floating point values. Numbers come in two types: 1) integers and 2) decimal numbers.
+Numerische Konstanten bestehen aus Ziffern, wahlweise mit vorangestelltem Minuszeichen für negative Zahlen und wahlweise mit einem Dezimalpunkt und weiteren Ziffern für Gleitkommawerte. Es gibt zwei Arten von Zahlen: 1) ganze Zahlen und 2) Dezimalzahlen.
 
-Examples include:
+Beispiele:
 
-| Integer Numbers |
+| Ganze Zahlen    |
 |-----------------|
 | 10              |
 | -2345           |
 | 0               |
 
-Positive integer values may also be expressed in binary (base 2), octal (base 8), and hexadecimal (base 16). Precede binary values with 0b (0b1110 = 14), octal with 0o (0o177 = 127), and hexadecimal with 0x (0xff = 255).
+Positive ganze Zahlen können auch binär (Basis 2), oktal (Basis 8) und hexadezimal (Basis 16) geschrieben werden. Binärwerten wird 0b vorangestellt (0b1110 = 14), Oktalwerten 0o (0o177 = 127) und Hexadezimalwerten 0x (0xff = 255).
 
-| Decimal Numbers |
+| Dezimalzahlen   |
 |-----------------|
 | -234.567        |
 | 56.87           |
 | 0.0123          |
 | PI              |
 
-Very large and small numbers may also be represented in scientific E notation (added in version 0.9.9.46). <http://en.wikipedia.org/wiki/Scientific_notation>
+Sehr große und sehr kleine Zahlen können auch in wissenschaftlicher E-Schreibweise dargestellt werden (hinzugefügt in Version 0.9.9.46). <https://de.wikipedia.org/wiki/Wissenschaftliche_Notation>
 
-| Scientific E Notation |                |
+| Wissenschaftliche E-Schreibweise |               |
 |-----------------------|----------------|
-| E Notation            | Decimal Number |
+| E-Schreibweise        | Dezimalzahl    |
 | 2e0                   | 2              |
 | 3e2                   | 300            |
 | 1.234e10              | 12340000000    |
 | -5.3e4                | -53000         |
 | 2e-1                  | 0.2            |
 | 5.12e-9               | 0.00000000512  |
-## String Constants
 
-String constants are zero or more characters enclosed by either double quotation marks(“) or single quotation marks (’).
+## Zeichenkettenkonstanten
 
-### Examples
+Zeichenkettenkonstanten sind null oder mehr Zeichen, eingeschlossen in doppelte Anführungszeichen (") oder einfache Anführungszeichen (').
+
+### Beispiele
 
 |                   |
 |-------------------|
@@ -49,25 +50,26 @@ String constants are zero or more characters enclosed by either double quotation
 | “Tuesday Rocks”   |
 | ‘123’             |
 | “it is Smith’s”   |
-## Boolean Constants
 
-Boolean values represent the two values of True and false. There are defined constants *true* and *false* that represent the value 1 and 0 respectively. In a test any non-zero number is true, and a string is true unless it is empty.
+## Boolesche Konstanten
 
-### Examples
+Boolesche Werte stellen die beiden Werte wahr und falsch dar. Die vordefinierten Konstanten *true* und *false* stehen für die Werte 1 und 0. In einem Test ist jede Zahl ungleich null wahr, und eine Zeichenkette ist wahr, solange sie nicht leer ist.
 
-| True Values | False Values |
+### Beispiele
+
+| Wahre Werte | Falsche Werte |
 |-------------|--------------|
 | TRUE        | FALSE        |
 | 1           | 0            |
 | -56         | 0.0          |
-| 9.9         | “” (empty string) |
+| 9.9         | “” (leere Zeichenkette) |
 | “something” |              |
 
-#### Color Constants and RGB values
+#### Farbkonstanten und RGB-Werte
 
-These values are used by the [Color](./color.md) statement, can be created with the [RGB](./rgb.md), and are returned by the [GetBrushColor](./getbrushcolor.md), [GetColor](./getcolor.md), and [pixel](./pixel.md) functions.
+Diese Werte werden von der Anweisung [Color](./color.md) verwendet, können mit [RGB](./rgb.md) erzeugt werden und werden von den Funktionen [GetBrushColor](./getbrushcolor.md), [GetColor](./getcolor.md) und [pixel](./pixel.md) zurückgegeben.
 
-| Color Constant (Name) | ARGB Values | Integer |  |
+| Farbkonstante (Name) | ARGB-Werte | Ganzzahl |  |
 |----|----|----|----|
 | BLACK | 255, 0, 0, 0 | 4278190080 | ![Black](@site/static/img/wiki/color_black.png) |
 | WHITE | 255, 255, 255, 255 | 4294967295 | ![White](@site/static/img/wiki/color_white.png) |
@@ -89,30 +91,30 @@ These values are used by the [Color](./color.md) statement, can be created with 
 | DARKGREY / DARKGRAY | 255, 128, 128 ,128 | 4286611584 | ![darkgrey](@site/static/img/wiki/color_darkgrey.png) |
 | CLEAR | 0, 0, 0, 0 | 0 |  |
 
-#### Variable and Expression Types
+#### Variablen- und Ausdruckstypen
 
-These constants can be used to represent the numeric values returned by the [TypeOf](./typeof.md) function.
+Diese Konstanten stehen für die Zahlenwerte, die die Funktion [TypeOf](./typeof.md) zurückgibt.
 
-| Return Values   |       |                     |
+| Rückgabewerte   |       |                     |
 |-----------------|-------|---------------------|
-| Constant        | Value | Type                |
-| TYPE_UNASSIGNED | 0     | Unassigned Variable |
-| TYPE_INT        | 1     | Integer             |
-| TYPE_FLOAT      | 2     | Decimal Number      |
-| TYPE_STRING     | 3     | String              |
-| TYPE_ARRAY      | 4     | Array Variable      |
-| TYPE_REF        | 5     | Variable Reference  |
+| Konstante       | Wert  | Typ                 |
+| TYPE_UNASSIGNED | 0     | Variable ohne Wert  |
+| TYPE_INT        | 1     | Ganze Zahl          |
+| TYPE_FLOAT      | 2     | Dezimalzahl         |
+| TYPE_STRING     | 3     | Zeichenkette        |
+| TYPE_ARRAY      | 4     | Array-Variable      |
+| TYPE_REF        | 5     | Variablenreferenz   |
 | TYPE_MAP        | 6     | Map                 |
 
-#### Error Codes and Constants
+#### Fehlercodes und Konstanten
 
-This is a list of runtime error code numbers returned by the [LastError](./lasterror.md) function and text error messages returned by the [LastErrorMessage](./lasterrormessage.md) function.
+Dies ist eine Liste der Laufzeitfehlernummern, die die Funktion [LastError](./lasterror.md) zurückgibt, und der Fehlertexte, die die Funktion [LastErrorMessage](./lasterrormessage.md) zurückgibt. Die Fehlertexte stehen hier so, wie BASIC-256 sie anzeigt, also auf Englisch.
 
-##### Non Trappable Errors
+##### Nicht abfangbare Fehler
 
 |  |  |  |
 |----|----|----|
-| Error \# |  | Error Description |
+| Fehler \# |  | Fehlerbeschreibung |
 | -1 | ERROR_NOSUCHLABEL | No such label %VARNAME% |
 | -2 | ERROR_NEXTNOFOR | Next without FOR |
 | -3 | ERROR_NOTARRAY | Variable %VARNAME% is not an array |
@@ -122,11 +124,11 @@ This is a list of runtime error code numbers returned by the [LastError](./laste
 | -8 | ERROR_BADCALLFUNCTION | Function was not called correctly |
 | -9 | ERROR_BADCALLSUBROUTINE | Subroutine was not called correctly |
 
-##### Trappable Errors
+##### Abfangbare Fehler
 
 |  |  |  |
 |----|----|----|
-| Error \# |  | Error Description |
+| Fehler \# |  | Fehlerbeschreibung |
 | 5 | ERROR_FILENUMBER | Invalid File Number |
 | 6 | ERROR_FILEOPEN | Unable to open file |
 | 7 | ERROR_FILENOTOPEN | File not open |
@@ -196,11 +198,11 @@ This is a list of runtime error code numbers returned by the [LastError](./laste
 | 81 | ERROR_INTEGERRANGE | Number exceeds integer range () |
 | 65535 | ERROR_NOTIMPLEMENTED | “Feature not implemented in this environment.” |
 
-##### Warnings
+##### Warnungen
 
 |  |  |  |
 |----|----|----|
-| Error \# |  | Error Description |
+| Fehler \# |  | Fehlerbeschreibung |
 | 65536+ERROR_TYPECONV | WARNING_TYPECONV | Unable to convert string to number, zero used |
 | 65536+ERROR_WAVNOTSEEKABLE | WARNING_WAVNOTSEEKABLE | Media file is not seekable |
 | 65536+ERROR_WAVNODURATION | WARNING_WAVNODURATION | Duration is not available for media file |
@@ -208,62 +210,62 @@ This is a list of runtime error code numbers returned by the [LastError](./laste
 | 65536+ERROR_LONGRANGE | WARNING_LONGRANGE | Number exceeds long integer range () |
 | 65536+ERROR_INTEGERRANGE | WARNING_INTEGERRANGE | Number exceeds integer range () |
 
-#### Mouse Button Constants
+#### Maustastenkonstanten
 
-These constants can be used to represent the numeric values returned by the [Clickb](./clickb.md) and [Mouseb](./mouseb.md) functions. If a user has pressed more than one button the values will be added together when returned.
+Diese Konstanten stehen für die Zahlenwerte, die die Funktionen [Clickb](./clickb.md) und [Mouseb](./mouseb.md) zurückgeben. Hat der Benutzer mehr als eine Taste gedrückt, werden die Werte addiert zurückgegeben.
 
-| Return Values           |       |
+| Rückgabewerte           |       |
 |-------------------------|-------|
-| Constant                | Value |
+| Konstante               | Wert  |
 | MOUSEBUTTON_NONE        | 0     |
 | MOUSEBUTTON_LEFT        | 1     |
 | MOUSEBUTTON_RIGHT       | 2     |
 | MOUSEBUTTON_CENTER      | 4     |
 | MOUSEBUTTON_DOUBLECLICK | 32    |
 
-#### Image Save Type Constants
+#### Konstanten für Bildformate
 
-These constants can be used to tell the [ImgSave](./imgsave.md) statement which format to save the graphics window into.
+Mit diesen Konstanten teilst du der Anweisung [ImgSave](./imgsave.md) mit, in welchem Format das Grafikfenster gespeichert werden soll.
 
-| Return Values |       |
+| Rückgabewerte |       |
 |---------------|-------|
-| Constant      | Value |
+| Konstante     | Wert  |
 | IMAGETYPE_BMP | “BMP” |
 | IMAGETYPE_JPG | “JPG” |
 | IMAGETYPE_PNG | “PNG” |
 
-#### Operating System Type Constants
+#### Konstanten für Betriebssystemtypen
 
-These constants can be used to represent the numeric values returned by the [OsType](./ostype.md) function.
+Diese Konstanten stehen für die Zahlenwerte, die die Funktion [OsType](./ostype.md) zurückgibt.
 
-| Return Values    |       |
+| Rückgabewerte    |       |
 |------------------|-------|
-| Constant         | Value |
+| Konstante        | Wert  |
 | OSTYPE_WINDOWS   | 0     |
 | OSTYPE_LINUX     | 1     |
 | OSTYPE_MACINTOSH | 2     |
 | OSTYPE_ANDROID   | 3     |
 
-#### GetSlice Constants
+#### GetSlice-Konstanten
 
-These constants can be used to specify the action of the [GetSlice](./getslice.md) statement.
+Mit diesen Konstanten legst du fest, was die Anweisung [GetSlice](./getslice.md) tut.
 
-| Graphics Layers Values |       |
+| Werte der Grafikebenen |       |
 |------------------------|-------|
-| Constant               | Value |
+| Konstante              | Wert  |
 | SLICE_ALL              | 0     |
 | SLICE_PAINT            | 1     |
 | SLICE_SPRITE           | 2     |
 
-#### Links to Separate Pages
+#### Links zu den einzelnen Seiten
 
-- [Numeric Constants](./numericconstants.md)
-- [String Constants](./stringconstants.md)
-- [Boolean Constants](./booleanconstants.md)
-- [Color Constants](./colorconstants.md)
-- [Error Codes and Constants](./errorcodesconstants.md)
-- [Variable and Expression Types](./typeofconstants.md)
-- [Mouse Button Constants](./mousebuttonconstants.md)
-- [Image Save Type Constants](./imagetypeconstants.md)
-- [Operating System Type Constants](./ostypeconstants.md)
-- [GetSlice Constants](./sliceconstants.md)
+- [Numerische Konstanten](./numericconstants.md)
+- [Zeichenkettenkonstanten](./stringconstants.md)
+- [Boolesche Konstanten](./booleanconstants.md)
+- [Farbkonstanten](./colorconstants.md)
+- [Fehlercodes und Konstanten](./errorcodesconstants.md)
+- [Variablen- und Ausdruckstypen](./typeofconstants.md)
+- [Maustastenkonstanten](./mousebuttonconstants.md)
+- [Konstanten für Bildformate](./imagetypeconstants.md)
+- [Konstanten für Betriebssystemtypen](./ostypeconstants.md)
+- [GetSlice-Konstanten](./sliceconstants.md)

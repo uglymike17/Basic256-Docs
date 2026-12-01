@@ -3,23 +3,23 @@ title: "Font"
 sidebar_label: "Font"
 ---
 
-## Font (Statement)
+## Font (Anweisung)
 
 ### Format
 
-font [font_name](../en/stringexpressions.md), [font_size_in_point](../en/floatexpressions.md), [font_weight](../en/floatexpressions.md)\
-font ( [font_name](../en/stringexpressions.md), [font_size_in_point](../en/floatexpressions.md), [font_weight](../en/floatexpressions.md) )
+**font** [Schriftname](./stringexpressions.md), [Schriftgröße_in_Punkt](./floatexpressions.md), [Schriftstärke](./floatexpressions.md)\
+**font** ( [Schriftname](./stringexpressions.md), [Schriftgröße_in_Punkt](./floatexpressions.md), [Schriftstärke](./floatexpressions.md) )
 
-### Description
+### Beschreibung
 
-Sets the font used by the text command to [font_name](../en/stringexpressions.md). The size that the font will be draw on on the screen is defined in points (1/72“). The third value represents the line weight (from 1 to 100) used in drawing the text on the screen. Typical weights are: Light=25, Normal=50, and Bold=75.
+Legt die Schrift, die der Befehl text verwendet, auf [Schriftname](./stringexpressions.md) fest. Die Größe, in der die Schrift auf dem Bildschirm gezeichnet wird, wird in Punkt (1/72 Zoll) angegeben. Der dritte Wert gibt die Strichstärke (von 1 bis 100) an, mit der der Text gezeichnet wird. Übliche Stärken sind: Leicht=25, Normal=50 und Fett=75.
 
 |                                                  |
 |--------------------------------------------------|
-| ![Common Windows Fonts](@site/static/img/wiki/commonwindowsfonts.png) |
-| Common Windows Fonts                             |
+| ![Gängige Windows-Schriften](@site/static/img/wiki/commonwindowsfonts.png) |
+| Gängige Windows-Schriften                        |
 
-### Example
+### Beispiel
 
     color grey
     rect 0,0,graphwidth,graphheight
@@ -30,13 +30,13 @@ Sets the font used by the text command to [font_name](../en/stringexpressions.md
     font "Tahoma",28,100
     text 10,200,"This is BOLD!"
 
-Will draw.\
+zeichnet\
 ![fonttext.png](@site/static/img/wiki/en/fonttext.png)
 
-### See Also
+### Siehe auch
 
-[Font](../en/font.md), [Text](../en/text.md), [TextHeight](../en/textheight.md), [TextWidth](../en/textwidth.md)
+[Font](./font.md), [Text](./text.md), [TextHeight](./textheight.md), [TextWidth](./textwidth.md)
 
-### New To Version
+### Neu in Version
 
 0.9.4

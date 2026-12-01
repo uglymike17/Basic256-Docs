@@ -5,11 +5,11 @@ sidebar_label: "Maps"
 
 ## Maps
 
-Maps, also known ad dictionaries in Python, are created using the [Map](../en/map.md) statement. They may hold numeric or string data. Access to specific elements in a map is accomplished by using square brackets along with the string key associated with the element.
+Maps, in Python auch als Dictionaries bekannt, werden mit der Anweisung [Map](./map.md) angelegt. Sie können Zahlen oder Zeichenketten enthalten. Auf ein bestimmtes Element einer Map greifst du mit eckigen Klammern und dem Zeichenketten-Schlüssel des Elements zu.
 
-You may use the [Array length](../en/arraylength.md) \[?\] operator or the [Length](../en/length.md) function.
+Du kannst den Operator [Array-Länge](./arraylength.md) \[?\] oder die Funktion [Length](./length.md) verwenden.
 
-Internally maps are stores in alphabetic order. You may easily loop through a map using the [For Next](../en/fornext.md) statement.
+Intern werden Maps in alphabetischer Reihenfolge gespeichert. Mit der Anweisung [For Next](./fornext.md) kannst du eine Map bequem durchlaufen.
 
     map grades
 
@@ -25,15 +25,15 @@ Internally maps are stores in alphabetic order. You may easily loop through a ma
 
     ? "the class average is", total/length(grades)
 
-displays
+zeigt
 
     bob           90
     jimmy         76
     mary          96
     the class average is        87.3333333333
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.0.0.0 | New to version |
+| 2.0.0.0 | Neu in dieser Version |

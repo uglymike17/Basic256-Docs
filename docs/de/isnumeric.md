@@ -3,41 +3,41 @@ title: "Isnumeric"
 sidebar_label: "Isnumeric"
 ---
 
-## IsNumeric (Function)
+## IsNumeric (Funktion)
 
 ### Format
 
-**isnumeric** ( [expression](../en/expressions.md) )
+**isnumeric** ( [Ausdruck](./expressions.md) )
 
-return [boolean_expression](../en/booleanexpressions.md)
+gibt [boolescher_Ausdruck](./booleanexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-The IsNumeric function returns true if the expression is an integer, a floating point number, or if it is a string that can be directly converted to a number. Otherwise it returns false.
+Die Funktion IsNumeric gibt wahr zurück, wenn der Ausdruck eine ganze Zahl oder eine Gleitkommazahl ist oder eine Zeichenkette, die sich direkt in eine Zahl umwandeln lässt. Sonst gibt sie falsch zurück.
 
-The following Numeric strings are valid: “123”, “-345”, “234.234324”, “-34234.123”, “-2.567e7”, and “6.7888E-8”.
+Folgende numerische Zeichenketten sind gültig: “123”, “-345”, “234.234324”, “-34234.123”, “-2.567e7” und “6.7888E-8”.
 
-A string with spaces around the number, with a thousands separator, or with any other character in it is not numeric: “ 42”, “1,500” and “12abc” all return false. The empty string is not numeric either.
+Eine Zeichenkette mit Leerzeichen um die Zahl, mit einem Tausendertrennzeichen oder mit irgendeinem anderen Zeichen darin ist nicht numerisch: “ 42”, “1,500” und “12abc” geben alle falsch zurück. Auch die leere Zeichenkette ist nicht numerisch.
 
-### Example
+### Beispiel
 
     print isnumeric("12")
     print isnumeric("1,5")
     print isnumeric(3.5)
 
-will display
+zeigt
 
     1
     0
     1
 
-### See Also
+### Siehe auch
 
-[Abs](../en/abs.md), [Acos](../en/acos.md), [Asin](../en/asin.md), [Atan](../en/atan.md), [Ceil](../en/ceil.md), [Cos](../en/cos.md), [Degrees](../en/degrees.md), [Exp](../en/exp.md), [Float](../en/float.md), [Floor](../en/floor.md), [Int](../en/int.md), [IsNumeric](../en/isnumeric.md), [Log](../en/log.md), [Log10](../en/log10.md), [Radians](../en/radians.md), [Rand](../en/rand.md), [Round](../en/round.md), [Seed](../en/seed.md), [Sin](../en/sin.md), [Sqr](../en/sqr.md), [Tan](../en/tan.md)
+[Abs](./abs.md), [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Ceil](./ceil.md), [Cos](./cos.md), [Degrees](./degrees.md), [Exp](./exp.md), [Float](./float.md), [Floor](./floor.md), [Int](./int.md), [IsNumeric](./isnumeric.md), [Log](./log.md), [Log10](./log10.md), [Radians](./radians.md), [Rand](./rand.md), [Round](./round.md), [Seed](./seed.md), [Sin](./sin.md), [Sqr](./sqr.md), [Tan](./tan.md)
 
-### History
+### Versionsgeschichte
 
-|            |                |
-|------------|----------------|
-| 1.99.99.20 | New To Version |
-| 2.3.2      | A string with another character where the decimal point could go, such as “1,5” or “1x5”, is no longer numeric |
+|            |                       |
+|------------|-----------------------|
+| 1.99.99.20 | Neu in dieser Version |
+| 2.3.2      | Eine Zeichenkette mit einem anderen Zeichen an der Stelle, wo der Dezimalpunkt stehen könnte, etwa “1,5” oder “1x5”, ist nicht mehr numerisch |

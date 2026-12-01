@@ -3,25 +3,53 @@ title: "Writeline"
 sidebar_label: "Writeline"
 ---
 
-## Writeline (Statement)
+## Writeline (Anweisung)
 
 ### Format
 
-**writeline** [string_expression](../en/stringexpressions.md)\
-**writeline** ( [string_expression](../en/stringexpressions.md) )\
-**writeline** [open_file_number](../en/integerexpressions.md), [string_expression](../en/stringexpressions.md)\
-**writeline** ( [open_file_number](../en/integerexpressions.md), [string_expression](../en/stringexpressions.md) )
+**writeline** [Zeichenketten_Ausdruck](./stringexpressions.md)\
+**writeline** ( [Zeichenketten_Ausdruck](./stringexpressions.md) )\
+**writeline** [offene_Dateinummer](./integerexpressions.md), [Zeichenketten_Ausdruck](./stringexpressions.md)\
+**writeline** ( [offene_Dateinummer](./integerexpressions.md), [Zeichenketten_Ausdruck](./stringexpressions.md) )
 
-### Description
+### Beschreibung
 
-Writes [string_expression](../en/stringexpressions.md) append with a newline character to the end of an open file. If the file number is not specified file number zero (0) will be used.
+Schreibt den [Zeichenketten_Ausdruck](./stringexpressions.md) mit einem Zeilenende an der Stelle des Dateizeigers in eine offene Datei und setzt den Zeiger direkt hinter das Geschriebene. Wird keine Dateinummer angegeben, wird die Dateinummer null (0) verwendet.
 
-### See Also
+[Open](./open.md) setzt den Dateizeiger an den Anfang der Datei; das Schreiben in eine Datei, die schon Text enthält, überschreibt diesen also von vorn. Um Zeilen hinter dem vorhandenen Text anzufügen, setze den Zeiger zuerst mit **seek size** ans Ende (siehe [Seek](./seek.md) und [Size](./size.md)). Um den alten Text zu verwerfen und neu anzufangen, nimm [Reset](./reset.md).
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+Bei einer mit [Open](./open.md) geöffneten Datei ist das Zeilenende das des Betriebssystems: unter Windows zwei Zeichen, Wagenrücklauf und Zeilenvorschub, anderswo ein einzelner Zeilenvorschub.
 
-### History
+### Beispiel
+
+    open "list.txt"
+    reset
+    writeline "apples"
+    writeline "bread"
+    close
+
+    open "list.txt"
+    # ohne dieses seek würde writeline "apples" überschreiben
+    seek size
+    writeline "cheese"
+    seek 0
+    while not eof
+       print rtrim(readline)
+    end while
+    close
+
+gibt aus
+
+    apples
+    bread
+    cheese
+
+### Siehe auch
+
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
+
+### Versionsgeschichte
 
 |       |                |
 |-------|----------------|
-| 0.9.4 | New To Version |
+| 0.9.4 | Neu in dieser Version |

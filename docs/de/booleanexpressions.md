@@ -1,88 +1,88 @@
 ---
-title: "Boolean Expressions"
-sidebar_label: "Boolean Expressions"
+title: "Boolesche Ausdrücke"
+sidebar_label: "Boolesche Ausdrücke"
 ---
 
-## Boolean Expressions
+## Boolesche Ausdrücke
 
-A Boolean expression is an expression that answers a true or false question.
+Ein boolescher Ausdruck ist ein Ausdruck, der eine Ja-Nein-Frage beantwortet, also wahr oder falsch ist.
 
-BASIC-256 has no separate Boolean type. True is the whole number **1** and false is the whole number **0** (see [Boolean Constants](../en/booleanconstants.md)), so a Boolean expression is an integer expression whose value happens to be one of those two. The answer can therefore be stored in a variable, printed, or even added up.
+BASIC-256 hat keinen eigenen booleschen Typ. Wahr ist die ganze Zahl **1** und falsch die ganze Zahl **0** (siehe [Boolesche Konstanten](./booleanconstants.md)). Ein boolescher Ausdruck ist also ein Ganzzahl-Ausdruck, dessen Wert zufällig einer dieser beiden ist. Die Antwort kann deshalb in einer Variable gespeichert, ausgegeben oder sogar aufsummiert werden.
 
     print 3 > 2
     print 3 = 2
     print (3 > 2) + (4 > 3)
 
-displays
+zeigt
 
     1
     0
     2
 
-Boolean expressions are built with [Comparison Operators](../en/comparisonoperators.md), [Logical Operators](../en/logicaloperators.md), the constants **true** and **false**, and any function that answers a true or false question, such as [Exists](../en/exists.md) or [IsNumeric](../en/isnumeric.md).
+Boolesche Ausdrücke werden mit [Vergleichsoperatoren](./comparisonoperators.md), [logischen Operatoren](./logicaloperators.md), den Konstanten **true** und **false** und mit jeder Funktion gebildet, die eine Ja-Nein-Frage beantwortet, etwa [Exists](./exists.md) oder [IsNumeric](./isnumeric.md).
 
-### When a Value Counts as True
+### Wann ein Wert als wahr gilt
 
-Anywhere a true or false value is expected — in an [If](../en/if.md), a [While](../en/while.md) or an [Until](../en/do.md), or on either side of NOT, AND, OR and XOR — any value may be used. It is judged like this:
-
-|  |  |
-|----|----|
-| Value | Counts as |
-| A whole number | True when it is not zero. |
-| A decimal number | True when it differs from zero by more than 0.00000001. A smaller number, such as 0.000000001, counts as **false**. |
-| A string | True when it is not empty. Every non-empty string is true, including “0” and “false”. |
-| A variable that has never been assigned | False. |
-| An array or a map | Not allowed. The program stops with “Unable to convert to a Boolean”. |
-
-### How Two Values are Compared
-
-What a comparison actually compares depends on the types of the two values:
+Überall, wo ein Wahrheitswert erwartet wird – in einem [If](./if.md), einem [While](./while.md) oder einem [Until](./do.md) oder auf einer Seite von NOT, AND, OR und XOR –, darf jeder Wert stehen. Er wird so beurteilt:
 
 |  |  |
 |----|----|
-| Both values | Are compared |
-| Two whole numbers | Exactly. |
-| Two strings | Character by character, using the character codes. The comparison is case sensitive and “Z” comes before “a”. |
-| Anything else | As decimal numbers, and they count as equal when they differ by no more than 0.00000001. |
+| Wert | Gilt als |
+| Eine ganze Zahl | Wahr, wenn sie nicht null ist. |
+| Eine Dezimalzahl | Wahr, wenn sie um mehr als 0.00000001 von null abweicht. Eine kleinere Zahl wie 0.000000001 gilt als **falsch**. |
+| Eine Zeichenkette | Wahr, wenn sie nicht leer ist. Jede nicht leere Zeichenkette ist wahr, auch “0” und “false”. |
+| Eine Variable, der nie ein Wert zugewiesen wurde | Falsch. |
+| Ein Array oder eine Map | Nicht erlaubt. Das Programm hält mit „Unable to convert to a Boolean“ an. |
 
-The last row also covers a string compared against a number: the string is converted to a number first, and a string that is not a number counts as 0 and reports “Unable to convert to a number”.
+### Wie zwei Werte verglichen werden
+
+Was ein Vergleich tatsächlich vergleicht, hängt von den Typen der beiden Werte ab:
+
+|  |  |
+|----|----|
+| Beide Werte | Werden verglichen |
+| Zwei ganze Zahlen | Exakt. |
+| Zwei Zeichenketten | Zeichen für Zeichen anhand der Zeichencodes. Der Vergleich unterscheidet Groß- und Kleinschreibung, und “Z” kommt vor “a”. |
+| Alles andere | Als Dezimalzahlen; sie gelten als gleich, wenn sie um höchstens 0.00000001 voneinander abweichen. |
+
+Die letzte Zeile gilt auch, wenn eine Zeichenkette mit einer Zahl verglichen wird: Die Zeichenkette wird zuerst in eine Zahl umgewandelt, und eine Zeichenkette, die keine Zahl ist, zählt als 0 und meldet „Unable to convert to a number“.
 
     print "10" = 10
     print "abc" < "abd"
     print "Z" < "a"
     print 0.1 + 0.2 = 0.3
 
-displays
+zeigt
 
     1
     1
     1
     1
 
-The last line is not what most programming languages give. 0.1 + 0.2 is not exactly 0.3 in binary arithmetic, but the difference is far smaller than 0.00000001, so BASIC-256 calls the two equal.
+Die letzte Zeile ist nicht das, was die meisten Programmiersprachen liefern. 0.1 + 0.2 ist in binärer Arithmetik nicht exakt 0.3, aber der Unterschied ist weit kleiner als 0.00000001, deshalb hält BASIC-256 die beiden für gleich.
 
-### Both Sides are Always Evaluated
+### Beide Seiten werden immer ausgewertet
 
-AND and OR do not stop early. Both sides are worked out before the operator is applied, even when the left-hand side has already settled the answer. A function call on the right of an AND therefore always happens.
+AND und OR hören nicht vorzeitig auf. Beide Seiten werden berechnet, bevor der Operator angewendet wird, auch wenn die linke Seite die Antwort schon festlegt. Ein Funktionsaufruf rechts von einem AND findet deshalb immer statt.
 
-### Not the Same as the Bit Operators
+### Nicht dasselbe wie die Bit-Operatoren
 
-NOT, AND, OR and XOR work on the truth of a whole value. The [Bitwise Operators](../en/bitwiseoperators.md) work on the individual bits of a number. They are not interchangeable:
+NOT, AND, OR und XOR arbeiten mit dem Wahrheitswert eines ganzen Werts. Die [bitweisen Operatoren](./bitwiseoperators.md) arbeiten mit den einzelnen Bits einer Zahl. Sie sind nicht austauschbar:
 
     print 6 and 3
     print 6 & 3
 
-displays
+zeigt
 
     1
     2
 
-Six and three are both non-zero, so both are true and “6 and 3” is true. The bits of six (110) and three (011) have only one bit in common, so “6 & 3” is two.
+Sechs und drei sind beide ungleich null, also beide wahr, und „6 and 3“ ist wahr. Die Bits von sechs (110) und drei (011) haben nur ein Bit gemeinsam, deshalb ergibt „6 & 3“ zwei.
 
-### See Also
+### Siehe auch
 
-[Bitwise Operators](../en/bitwiseoperators.md), [Boolean Constants](../en/booleanconstants.md), [Case](../en/case.md), [Comparison Operators](../en/comparisonoperators.md), [Do / Until](../en/do.md), [Expressions](../en/expressions.md), [If](../en/if.md), [IsNumeric](../en/isnumeric.md), [Logical Operators](../en/logicaloperators.md), [String Expressions](../en/stringexpressions.md), [Variables](../en/variables.md), [While](../en/while.md)
+[Bitweise Operatoren](./bitwiseoperators.md), [Boolesche Konstanten](./booleanconstants.md), [Case](./case.md), [Vergleichsoperatoren](./comparisonoperators.md), [Do / Until](./do.md), [Ausdrücke](./expressions.md), [If](./if.md), [IsNumeric](./isnumeric.md), [Logische Operatoren](./logicaloperators.md), [Zeichenketten-Ausdrücke](./stringexpressions.md), [Variablen](./variables.md), [While](./while.md)
 
-### Availability
+### Verfügbarkeit
 
-Present in BASIC-256 but never described — this page was empty. Written from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256) source.
+In BASIC-256 vorhanden, aber nie beschrieben – diese Seite war leer. Geschrieben anhand des Quellcodes des [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).

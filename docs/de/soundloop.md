@@ -3,38 +3,38 @@ title: "SoundLoop"
 sidebar_label: "SoundLoop"
 ---
 
-## SoundLoop (Statement)
+## SoundLoop (Anweisung)
 
 ### Format
 
-**soundloop** *player#*, *count*\
-**soundloop** *resource*, *count*\
-**soundloop** *count*
+**soundloop** *Player#*, *Anzahl*\
+**soundloop** *Ressource*, *Anzahl*\
+**soundloop** *Anzahl*
 
-### Description
+### Beschreibung
 
-Sets how many times a sound will repeat.
+Legt fest, wie oft ein Klang wiederholt wird.
 
-- **soundloop** *player#*, *count* — sets the repeat count for a sound instance, where *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md).
-- **soundloop** *resource*, *count* — sets the default repeat count for a resource loaded with [SoundLoad](../en/soundload.md); every future play of that resource uses this count.
-- **soundloop** *count* — applies to the most recently played sound.
+- **soundloop** *Player#*, *Anzahl* – setzt die Wiederholungsanzahl für eine Klanginstanz; *Player#* ist die ganzzahlige Kennung, die [SoundPlayer](./soundplayer.md) zurückgibt.
+- **soundloop** *Ressource*, *Anzahl* – setzt die voreingestellte Wiederholungsanzahl für eine mit [SoundLoad](./soundload.md) geladene Ressource; jede spätere Wiedergabe dieser Ressource verwendet diese Anzahl.
+- **soundloop** *Anzahl* – gilt für den zuletzt gespielten Klang.
 
-A *count* of 1 plays the sound once (the default). A count of 2 plays it twice, and so on. A count of **0 repeats the sound indefinitely** until it is stopped with [SoundStop](../en/soundstop.md).
+Eine *Anzahl* von 1 spielt den Klang einmal (die Voreinstellung), 2 spielt ihn zweimal und so weiter. Eine Anzahl von **0 wiederholt den Klang endlos**, bis er mit [SoundStop](./soundstop.md) angehalten wird.
 
-Set the loop count before starting playback (or on a resource before it is played).
+Setze die Wiederholungsanzahl, bevor die Wiedergabe beginnt (bzw. bei einer Ressource, bevor sie gespielt wird).
 
-### Example
+### Beispiel
 
     beat = soundplayer("drum.wav")
-    soundloop beat, 0        # loop forever
+    soundloop beat, 0        # endlos wiederholen
     soundplay beat
     pause 10.0
     soundstop beat
 
-### See Also
+### Siehe auch
 
-[Sound](../en/sound.md), [SoundLoad](../en/soundload.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundStop](../en/soundstop.md)
+[Sound](./sound.md), [SoundLoad](./soundload.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundStop](./soundstop.md)
 
-### Availability
+### Verfügbarkeit
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 und neuer. Dokumentiert anhand des [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).

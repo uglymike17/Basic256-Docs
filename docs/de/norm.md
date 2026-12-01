@@ -3,36 +3,36 @@ title: "Norm"
 sidebar_label: "Norm"
 ---
 
-## Norm (Function)
+## Norm (Funktion)
 
 ### Format
 
-**norm** ( [vector](../en/arrays.md) )
+**norm** ( [Vektor](./arrays.md) )
 
-returns [float_expression](../en/floatexpressions.md).
+gibt [Gleitkomma_Ausdruck](./floatexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the length of a vector held in an [array](../en/arrays.md) — the square root of the sum of the squares of its elements, which is the same as the square root of **v [dot](../en/dot.md) v**.
+Gibt die Länge eines Vektors in einem [Array](./arrays.md) zurück – die Quadratwurzel aus der Summe der Quadrate seiner Elemente, also dasselbe wie die Quadratwurzel aus **v [dot](./dot.md) v**.
 
-Any number of elements will do, and the shape does not matter: the elements are read in the order they are stored, so a row, a column, or whatever [Mat Trn](../en/mat.md) hands back all count as vectors.
+Jede Anzahl von Elementen ist möglich, und die Form spielt keine Rolle: Die Elemente werden in der gespeicherten Reihenfolge gelesen, sodass eine Zeile, eine Spalte oder was immer [Mat Trn](./mat.md) zurückgibt, als Vektor zählt.
 
-The answer is always a decimal number, even where it comes out whole, because a square root is not a whole number except by accident.
+Das Ergebnis ist immer eine Dezimalzahl, auch wenn es glatt aufgeht, denn eine Quadratwurzel ist nur zufällig eine ganze Zahl.
 
-**norm** gives the length; **[unit](../en/unit.md)** gives the direction.
+**norm** liefert die Länge, **[unit](./unit.md)** die Richtung.
 
-### Example
+### Beispiel
 
     print norm({3,4})
     print norm({2,3,6})
     print norm({0,0,0})
 
-    # a length is the square root of the dot product of a vector with itself
+    # eine Länge ist die Quadratwurzel des Skalarprodukts eines Vektors mit sich selbst
     v = {1,2,3}
     print norm(v)
     print sqr(v dot v)
 
-will print
+gibt aus
 
     5.0
     7.0
@@ -40,19 +40,19 @@ will print
     3.74165738677
     3.74165738677
 
-### Errors
+### Fehler
 
-| Error | Cause |
+| Fehler | Ursache |
 |----|----|
-| 136 | The value passed is not an array. |
-| 139 | An element of the vector has never been given a value. |
+| 136 | Der übergebene Wert ist kein Array. |
+| 139 | Einem Element des Vektors wurde nie ein Wert gegeben. |
 
-### See Also
+### Siehe auch
 
-[Arrays](../en/arrays.md), [Cross](../en/cross.md), [Dot](../en/dot.md), [Sqr](../en/sqr.md), [Unit](../en/unit.md), [Vector Operators](../en/vectoroperators.md)
+[Arrays](./arrays.md), [Cross](./cross.md), [Dot](./dot.md), [Sqr](./sqr.md), [Unit](./unit.md), [Vektoroperatoren](./vectoroperators.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.2     | New To Version |
+| 2.2     | Neu in dieser Version |

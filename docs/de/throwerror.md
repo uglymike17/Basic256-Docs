@@ -3,20 +3,20 @@ title: "ThrowError"
 sidebar_label: "ThrowError"
 ---
 
-## ThrowError (Statement)
+## ThrowError (Anweisung)
 
 ### Format
 
-**throwerror** *int_expr*\
-**throwerror** ( *int_expr* )
+**throwerror** *Ganzzahl_Ausdruck*\
+**throwerror** ( *Ganzzahl_Ausdruck* )
 
-### Description
+### Beschreibung
 
-Cause a runtime error to occur, with the number given. It is handled like any other error: it can be caught with [Try / Catch / EndTry](../en/try.md) or an [OnError](../en/onerror.md) trap, and without one the program stops. Thrown from inside a [Subroutine](../en/subroutine.md) or [Function](../en/function.md), it jumps right out of it to the catch.
+Löst einen Laufzeitfehler mit der angegebenen Nummer aus. Er wird wie jeder andere Fehler behandelt: Er lässt sich mit [Try / Catch / EndTry](./try.md) oder einer [OnError](./onerror.md)-Fehlerbehandlung abfangen, und ohne diese hält das Programm an. Wird er innerhalb einer [Subroutine](./subroutine.md) oder [Function](./function.md) ausgelöst, springt er direkt aus ihr heraus zum catch.
 
-Use a number that BASIC-256 does not use itself (see [Error Codes](../en/errorcodes.md)), for example 1000 or more: [LastErrorMessage](../en/lasterrormessage.md) then returns "User thrown error number". A number that BASIC-256 already uses gets that error's message.
+Nimm eine Nummer, die BASIC-256 selbst nicht verwendet (siehe [Fehlercodes](./errorcodes.md)), zum Beispiel 1000 oder mehr: [LastErrorMessage](./lasterrormessage.md) gibt dann „User thrown error number“ zurück. Eine Nummer, die BASIC-256 schon verwendet, bekommt die Meldung dieses Fehlers.
 
-### Example
+### Beispiel
 
     for speed = 50 to 150 step 50
        try
@@ -32,13 +32,13 @@ Use a number that BASIC-256 does not use itself (see [Error Codes](../en/errorco
        print "speed set to " + s
     end subroutine
 
-will display
+zeigt
 
     speed set to 50
     speed set to 100
     error 1001: User thrown error number
 
-With an [OnError](../en/onerror.md) trap:
+Mit einer [OnError](./onerror.md)-Fehlerbehandlung:
 
     onerror errortrap
     print "before error"
@@ -50,18 +50,18 @@ With an [OnError](../en/onerror.md) trap:
     print "error " + lasterror + " happened"
     return
 
-will display
+zeigt
 
     before error
     error 99 happened
     after error
 
-### See Also
+### Siehe auch
 
-[Error Codes](../en/errorcodes.md), [Lasterror](../en/lasterror.md), [Lasterrorextra](../en/lasterrorextra.md), [Lasterrorline](../en/lasterrorline.md), [Lasterrormessage](../en/lasterrormessage.md), [Offerror](../en/offerror.md), [Onerror](../en/onerror.md), [ThrowError](../en/throwerror.md), [Try / Catch / EndTry](../en/try.md)
+[Fehlercodes](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.6.75 | New To Version |
+| 0.9.6.75 | Neu in dieser Version |

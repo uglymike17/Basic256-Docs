@@ -3,20 +3,20 @@ title: "Locate"
 sidebar_label: "Locate"
 ---
 
-## Locate (Statement)
+## Locate (Anweisung)
 
 ### Format
 
-**locate** [column](../en/integerexpressions.md), [row](../en/integerexpressions.md)\
-**locate** ( [column](../en/integerexpressions.md), [row](../en/integerexpressions.md) )
+**locate** [Spalte](./integerexpressions.md), [Zeile](./integerexpressions.md)\
+**locate** ( [Spalte](./integerexpressions.md), [Zeile](./integerexpressions.md) )
 
-### Description
+### Beschreibung
 
-Moves the text cursor in the text output window, so that the next [Print](../en/print.md) puts its characters where you say rather than at the end of what is already there.
+Bewegt den Textcursor im Textfenster, sodass das nächste [Print](./print.md) seine Zeichen dorthin setzt, wo du es sagst, statt ans Ende dessen, was schon dasteht.
 
-Columns and rows are counted **from zero**, the same way round and the same way up as the graphics window: **locate** 0, 0 is the top left corner, the first number is across and the second is down.
+Spalten und Zeilen werden **ab null** gezählt, in derselben Richtung wie im Grafikfenster: **locate** 0, 0 ist die linke obere Ecke, die erste Zahl geht nach rechts und die zweite nach unten.
 
-What is printed after a **locate** *replaces* the characters it lands on instead of pushing them along. That is what lets a program rewrite one spot over and over -- a score, a clock, a counter -- without having to redraw everything around it:
+Was nach einem **locate** ausgegeben wird, *ersetzt* die Zeichen, auf denen es landet, statt sie weiterzuschieben. Dadurch kann ein Programm eine Stelle immer wieder neu schreiben – einen Punktestand, eine Uhr, einen Zähler –, ohne alles drumherum neu zeichnen zu müssen:
 
     for n = 1 to 10
        locate 10, 5
@@ -24,22 +24,22 @@ What is printed after a **locate** *replaces* the characters it lands on instead
        pause 0.2
     next n
 
-Rows and columns that do not exist yet are filled in with blanks, so **locate** always lands where it was asked to even on an empty window. In a window fixed by [TextScreen](../en/textscreen.md) there is nothing to fill in and nothing to grow into, so a column or row outside the screen is moved to the nearest one that is on it.
+Zeilen und Spalten, die es noch nicht gibt, werden mit Leerzeichen aufgefüllt; **locate** landet also auch in einem leeren Fenster immer dort, wo es hin sollte. In einem mit [TextScreen](./textscreen.md) festgelegten Fenster gibt es nichts aufzufüllen und keinen Platz zum Wachsen, deshalb wird eine Spalte oder Zeile außerhalb des Bildschirms auf die nächstgelegene auf dem Bildschirm gesetzt.
 
-[Print](../en/print.md) on its own is unaffected. With the cursor at the end of the text, which is where [Print](../en/print.md) leaves it, there is nothing to replace and nothing to notice.
+[Print](./print.md) allein ist davon nicht betroffen. Steht der Cursor am Ende des Textes, wo [Print](./print.md) ihn hinterlässt, gibt es nichts zu ersetzen und nichts zu bemerken.
 
-[TextCol](../en/textcol.md) and [TextRow](../en/textrow.md) read the position back.
+[TextCol](./textcol.md) und [TextRow](./textrow.md) lesen die Position zurück.
 
 :::note
-In the ordinary text window a column is one *character* and not a fixed distance across the window, so a box drawn with **locate**, or columns of figures lined up with it, only come out straight in a fixed-width font -- [TextFont](../en/textfont.md) "Courier New", say. Use [TextScreen](../en/textscreen.md) if you want a column to be a column whatever the font is.
+Im normalen Textfenster ist eine Spalte ein *Zeichen* und kein fester Abstand quer über das Fenster. Ein mit **locate** gezeichneter Kasten oder damit ausgerichtete Zahlenspalten werden deshalb nur mit einer Schrift fester Breite gerade – zum Beispiel [TextFont](./textfont.md) "Courier New". Nimm [TextScreen](./textscreen.md), wenn eine Spalte unabhängig von der Schrift eine Spalte sein soll.
 :::
 
-### Example
+### Beispiel
 
     textfont "Courier New", 12
     cls
 
-    # a box drawn by moving the cursor, not by padding out strings
+    # ein Kasten, gezeichnet durch Bewegen des Cursors, nicht durch Auffüllen von Zeichenketten
     locate 4, 2
     print "+--------------+";
     for r = 3 to 6
@@ -55,12 +55,12 @@ In the ordinary text window a column is one *character* and not a fixed distance
     locate 0, 9
     print "the box was drawn by position alone"
 
-### See Also
+### Siehe auch
 
-[Cls](../en/cls.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextFont](../en/textfont.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Cls](./cls.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextFont](./textfont.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### Versionsgeschichte
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Neu in dieser Version |

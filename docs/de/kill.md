@@ -3,26 +3,29 @@ title: "Kill"
 sidebar_label: "Kill"
 ---
 
-## Kill (Statement)
+## Kill (Anweisung)
 
 ### Format
 
-**kill** [file_name](../en/stringexpressions.md)\
-**kill** ( [file_name](../en/stringexpressions.md) )\
+**kill** [Dateiname](./stringexpressions.md)\
+**kill** ( [Dateiname](./stringexpressions.md) )\
 
-### Description
+### Beschreibung
 
-Delete the specified [file_name](../en/stringexpressions.md) from the system.
+Löscht die angegebene Datei [Dateiname](./stringexpressions.md) aus dem System.
 
-### Permissions
+### Berechtigungen
 
-The file being deleted is checked. A file in the program's own folder, or below
-it, is deleted with no question asked; a file elsewhere on the computer asks the
-user's permission, and the statement fails with `ERROR_PERMISSION` if that is
-refused. See [File and Folder Permissions](../en/filepermissions.md).
+Die Datei, die gelöscht wird, wird geprüft. Eine Datei im eigenen Ordner des
+Programms oder darunter wird ohne Rückfrage gelöscht; bei einer Datei an anderer
+Stelle auf dem Computer wird der Benutzer um Erlaubnis gefragt, und lehnt er ab,
+scheitert die Anweisung mit `ERROR_PERMISSION`. Siehe
+[Datei- und Ordnerberechtigungen](./filepermissions.md).
 
-### See Also
+### Siehe auch
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### History
+### Versionsgeschichte
+
+

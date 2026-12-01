@@ -3,21 +3,21 @@ title: "SoundSampleRate"
 sidebar_label: "SoundSampleRate"
 ---
 
-## SoundSampleRate (Function)
+## SoundSampleRate (Funktion)
 
 ### Format
 
 **soundsamplerate**
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the sample rate, in samples per second (Hz), used by the sound system to generate and play audio. This is the rate at which the raw sample values passed to [SoundLoadRaw](../en/soundloadraw.md) and custom waveforms in [SoundWaveform](../en/soundwaveform.md) are played back — one array element per sample at this rate.
+Gibt die Abtastrate in Abtastwerten pro Sekunde (Hz) zurück, mit der das Tonsystem Audio erzeugt und abspielt. Mit dieser Rate werden die rohen Abtastwerte abgespielt, die an [SoundLoadRaw](./soundloadraw.md) übergeben werden, ebenso eigene Wellenformen in [SoundWaveform](./soundwaveform.md) – ein Array-Element pro Abtastwert bei dieser Rate.
 
-### Example
+### Beispiel
 
-    rem build one second of a 440 Hz sine wave as raw samples
+    rem eine Sekunde einer Sinuswelle mit 440 Hz als rohe Abtastwerte bauen
     sr = soundsamplerate
     dim wave(sr)
     for i = 0 to sr - 1
@@ -26,10 +26,10 @@ Returns the sample rate, in samples per second (Hz), used by the sound system to
     tone$ = soundloadraw(wave[])
     sound tone$
 
-### See Also
+### Siehe auch
 
-[Sound](../en/sound.md), [SoundLoadRaw](../en/soundloadraw.md), [SoundWaveform](../en/soundwaveform.md)
+[Sound](./sound.md), [SoundLoadRaw](./soundloadraw.md), [SoundWaveform](./soundwaveform.md)
 
-### Availability
+### Verfügbarkeit
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 und neuer. Dokumentiert anhand des [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).

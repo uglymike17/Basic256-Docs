@@ -3,22 +3,22 @@ title: "Portout"
 sidebar_label: "Portout"
 ---
 
-## PortOut (Statement)
+## PortOut (Anweisung)
 
 ### Format
 
-**portout** *io port number*, [integer_expression](../en/integerexpressions.md)
-**portout** ( *io port number*, [integer_expression](../en/integerexpressions.md) )
+**portout** *E/A-Portnummer*, [Ganzzahl_Ausdruck](./integerexpressions.md)
+**portout** ( *E/A-Portnummer*, [Ganzzahl_Ausdruck](./integerexpressions.md) )
 
-### Description
+### Beschreibung
 
-Writes value (0-255) to system I/O port.
+Schreibt einen Wert (0–255) auf einen E/A-Port des Systems.
 
-Reading and writing system I/O ports can be dangerous and can cause unpredictable results. This statement may be disabled because of potential system security issues. Availability may be configured in the IDE by going to the Edit\>Preferences menu.
+Das Lesen und Schreiben von E/A-Ports des Systems kann gefährlich sein und unvorhersehbare Folgen haben. Diese Anweisung kann wegen möglicher Sicherheitsprobleme gesperrt sein. Ob sie verfügbar ist, lässt sich in der Entwicklungsumgebung im Menü Bearbeiten\>Einstellungen festlegen.
 
-Only available in Windows port. It is disabled by default after version 2.0.0. If you need this functionality, ou may install the inpout32.dll libraries from <http://www.highrez.co.uk/Downloads/InpOut32/> and compile from source.
+Nur in der Windows-Version verfügbar. Seit Version 2.0.0 ist sie standardmäßig abgeschaltet. Wenn du diese Funktion brauchst, kannst du die Bibliotheken inpout32.dll von <http://www.highrez.co.uk/Downloads/InpOut32/> installieren und BASIC-256 aus dem Quellcode übersetzen.
 
-### Example
+### Beispiel
 
     for y = 0 to 255
        portout 0x378,y
@@ -26,14 +26,14 @@ Only available in Windows port. It is disabled by default after version 2.0.0. I
        pause .1
     next
 
-will output the numbers 0-255 to the standard first printer port and print the value of the status register.
+gibt die Zahlen 0–255 auf der üblichen ersten Druckerschnittstelle aus und zeigt jeweils den Wert des Statusregisters an.
 
-### See Also
+### Siehe auch
 
-[PortIn](../en/portin.md), [PortOut](../en/portout.md)
+[PortIn](./portin.md), [PortOut](./portout.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.6.41 | New To Version |
+| 0.9.6.41 | Neu in dieser Version |

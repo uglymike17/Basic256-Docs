@@ -1,18 +1,18 @@
 ---
-title: "Compiler Error Codes"
-sidebar_label: "Compiler Error Codes"
+title: "Compiler-Fehlercodes"
+sidebar_label: "Compiler-Fehlercodes"
 ---
 
-## Compiler Error Codes
+## Compiler-Fehlercodes
 
-### Description
+### Beschreibung
 
-This is a list of errors that will be reported when a program is run. Once an error is encountered compiling is stopped and the program will not be executed.
+Dies ist eine Liste der Fehler, die beim Starten eines Programms gemeldet werden. Sobald ein Fehler gefunden wird, wird das Übersetzen abgebrochen, und das Programm wird nicht ausgeführt. Die Fehlermeldungen stehen hier so, wie BASIC-256 sie anzeigt, also auf Englisch.
 
-| Error \# |  | Error Message | Description |
+| Fehler \# |  | Fehlermeldung | Beschreibung |
 |----|----|----|----|
 | 0 | COMPERR_NONE |  |  |
-| 1 | COMPERR_SYNTAX | Syntax Error | General compiler message when a statement is not formatted correctly. |
+| 1 | COMPERR_SYNTAX | Syntax Error | Allgemeine Compilermeldung, wenn eine Anweisung nicht korrekt formatiert ist. |
 | 2 | COMPERR_ENDIF | END IF without matching IF |  |
 | 3 | COMPERR_ELSE | ELSE without matching IF |  |
 | 4 | COMPERR_ENDWHILE | END WHILE without matching WHILE |  |
@@ -49,8 +49,8 @@ This is a list of errors that will be reported when a program is run. Once an er
 | 38 | COMPERR_BEGINCASENOEND |  |  |
 | 39 | COMPERR_CASENOEND |  |  |
 
-### History
+### Versionsgeschichte
 
-|           |                                                    |
-|-----------|----------------------------------------------------|
-| 1.99.99.9 | Corrected and updated list of compiler error codes |
+|           |                                                              |
+|-----------|--------------------------------------------------------------|
+| 1.99.99.9 | Liste der Compiler-Fehlercodes korrigiert und aktualisiert   |

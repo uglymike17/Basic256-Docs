@@ -3,23 +3,23 @@ title: "Freenet"
 sidebar_label: "Freenet"
 ---
 
-## FreeNet (Function)
+## FreeNet (Funktion)
 
 ### Format
 
 **freenet**\
 **freenet** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-BASIC256 allows for multiple network connections to be opened at a single time. The **freenet** function returns a free network [network_socket_number](../en/integerexpressions.md) that you can use in your next [NetConnect](../en/netconnect.md) statement. Once a connection is closed, **freenet** will return that [network_socket_number](../en/integerexpressions.md) to the list of available connection numbers and may reissue that number.
+In BASIC256 können mehrere Netzwerkverbindungen gleichzeitig geöffnet sein. Die Funktion **freenet** gibt eine freie [Netzwerk_Socketnummer](./integerexpressions.md) zurück, die du in deiner nächsten [NetConnect](./netconnect.md)-Anweisung verwenden kannst. Wird eine Verbindung geschlossen, gibt **freenet** diese [Netzwerk_Socketnummer](./integerexpressions.md) wieder in die Liste der verfügbaren Verbindungsnummern zurück und kann sie erneut vergeben.
 
-### See Also
+### Siehe auch
 
-[Freenet](../en/freenet.md), [NetAddress](../en/netaddress.md), [NetClose](../en/netclose.md), [NetConnect](../en/netconnect.md), [NetData](../en/netdata.md), [NetListen](../en/netlisten.md), [NetRead](../en/netread.md), [NetWrite](../en/netwrite.md)
+[Freenet](./freenet.md), [NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetConnect](./netconnect.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
 
-### History
+### Versionsgeschichte
 
-0.9.9.17 - New\
+0.9.9.17 – Neu\

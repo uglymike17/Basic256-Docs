@@ -3,29 +3,29 @@ title: "LastErrorMessage"
 sidebar_label: "LastErrorMessage"
 ---
 
-## LastErrorMessage (Function)
+## LastErrorMessage (Funktion)
 
 ### Format
 
 **lasterrormessage**\
 **lasterrormessage** ( )
 
-returns [string_expression](../en/stringexpressions.md)
+gibt [Zeichenketten_Ausdruck](./stringexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the message of the last trapped runtime error or warning, the same text BASIC-256 shows when the error is not trapped, without the "ERROR on line" part. The messages are listed on the [Error Codes](../en/errorcodes.md) page.
+Gibt die Meldung des letzten abgefangenen Laufzeitfehlers oder der letzten Warnung zurück – denselben Text, den BASIC-256 anzeigt, wenn der Fehler nicht abgefangen wird, ohne den Teil „ERROR on line“. Die Meldungen stehen auf der Seite [Fehlercodes](./errorcodes.md).
 
-### Example
+### Beispiel
 
-See examples of usage on [OnError](../en/onerror.md) and [LastError](../en/lasterror.md) pages.
+Anwendungsbeispiele findest du auf den Seiten [OnError](./onerror.md) und [LastError](./lasterror.md).
 
-### See Also
+### Siehe auch
 
-[Error Codes](../en/errorcodes.md), [Lasterror](../en/lasterror.md), [Lasterrorextra](../en/lasterrorextra.md), [Lasterrorline](../en/lasterrorline.md), [Lasterrormessage](../en/lasterrormessage.md), [Offerror](../en/offerror.md), [Onerror](../en/onerror.md), [ThrowError](../en/throwerror.md), [Try / Catch / EndTry](../en/try.md)
+[Fehlercodes](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-### History
+### Versionsgeschichte
 
 |        |                |
 |--------|----------------|
-| 0.9.6z | New To Version |
+| 0.9.6z | Neu in dieser Version |

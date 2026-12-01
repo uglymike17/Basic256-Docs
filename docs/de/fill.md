@@ -3,37 +3,37 @@ title: "Fill"
 sidebar_label: "Fill"
 ---
 
-## Fill (Statement)
+## Fill (Anweisung)
 
 ### Format
 
-#### Create a One Dimensional Array and Fill With a Value
+#### Ein eindimensionales Array anlegen und mit einem Wert füllen
 
-**dim** [variable](../en/variables.md) ( [array_size](../en/integerexpressions.md) ) **fill** [expression](../en/expressions.md)\
-**dim** [variable](../en/variables.md) \[ [array_size](../en/integerexpressions.md) \] **fill** [expression](../en/expressions.md)
+**dim** [Variable](./variables.md) ( [Arraygröße](./integerexpressions.md) ) **fill** [Ausdruck](./expressions.md)\
+**dim** [Variable](./variables.md) \[ [Arraygröße](./integerexpressions.md) \] **fill** [Ausdruck](./expressions.md)
 
-#### Create a Two Dimensional Array and Fill With a Value
+#### Ein zweidimensionales Array anlegen und mit einem Wert füllen
 
-**dim** [variable](../en/variables.md) ( [array_size_rows](../en/integerexpressions.md) , [array_size_columns](../en/integerexpressions.md)) **fill** [expression](../en/expressions.md)\
-**dim** [variable](../en/variables.md) \[ [array_size_rows](../en/integerexpressions.md) , [array_size_columns](../en/integerexpressions.md)\] **fill** [expression](../en/expressions.md)
+**dim** [Variable](./variables.md) ( [Anzahl_Zeilen](./integerexpressions.md) , [Anzahl_Spalten](./integerexpressions.md)) **fill** [Ausdruck](./expressions.md)\
+**dim** [Variable](./variables.md) \[ [Anzahl_Zeilen](./integerexpressions.md) , [Anzahl_Spalten](./integerexpressions.md)\] **fill** [Ausdruck](./expressions.md)
 
-#### Fill an Existing Array With a Single Value
+#### Ein vorhandenes Array mit einem einzigen Wert füllen
 
-**dim** [variable](../en/variables.md) **fill** [expression](../en/expressions.md)\
-**dim** [variable](../en/variables.md)\[\] **fill** [expression](../en/expressions.md)\
-[variable](../en/variables.md) **fill** [expression](../en/expressions.md)\
-[variable](../en/variables.md)\[\] **fill** [expression](../en/expressions.md)
+**dim** [Variable](./variables.md) **fill** [Ausdruck](./expressions.md)\
+**dim** [Variable](./variables.md)\[\] **fill** [Ausdruck](./expressions.md)\
+[Variable](./variables.md) **fill** [Ausdruck](./expressions.md)\
+[Variable](./variables.md)\[\] **fill** [Ausdruck](./expressions.md)
 
-### Description
+### Beschreibung
 
-Fills a newly dimensioned or previously dimensioned array with a single value.
+Füllt ein neu angelegtes oder bereits vorhandenes Array mit einem einzigen Wert.
 
-### See Also
+### Siehe auch
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Mat](../en/mat.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Mat](./mat.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)
 
-### History
+### Versionsgeschichte
 
 |            |                |
 |------------|----------------|
-| 1.99.99.56 | New to version |
+| 1.99.99.56 | Neu in dieser Version |

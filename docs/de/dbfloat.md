@@ -3,39 +3,39 @@ title: "Dbfloat"
 sidebar_label: "Dbfloat"
 ---
 
-## DBFloat (Function)
+## DBFloat (Funktion)
 
 ### Format
 
-**dbfloat** ( [numeric_expression](../en/numericexpressions.md) )\
-**dbfloat** ( [database_number](../en/integerexpressions.md) , [numeric_expression](../en/numericexpressions.md) )\
-**dbfloat** ( [database_number](../en/integerexpressions.md) , [database_recordset_number](../en/integerexpressions.md) , [numeric_expression](../en/numericexpressions.md) )\
-**dbfloat** ( [string_expression](../en/stringexpressions.md) )\
-**dbfloat** ( [database_number](../en/integerexpressions.md) , [string_expression](../en/stringexpressions.md) )\
-**dbfloat** ( [database_number](../en/integerexpressions.md) , [database_recordset_number](../en/integerexpressions.md) , [string_expression](../en/stringexpressions.md) )
+**dbfloat** ( [numerischer_Ausdruck](./numericexpressions.md) )\
+**dbfloat** ( [Datenbanknummer](./integerexpressions.md) , [numerischer_Ausdruck](./numericexpressions.md) )\
+**dbfloat** ( [Datenbanknummer](./integerexpressions.md) , [Datensatzgruppennummer](./integerexpressions.md) , [numerischer_Ausdruck](./numericexpressions.md) )\
+**dbfloat** ( [Zeichenketten_Ausdruck](./stringexpressions.md) )\
+**dbfloat** ( [Datenbanknummer](./integerexpressions.md) , [Zeichenketten_Ausdruck](./stringexpressions.md) )\
+**dbfloat** ( [Datenbanknummer](./integerexpressions.md) , [Datensatzgruppennummer](./integerexpressions.md) , [Zeichenketten_Ausdruck](./stringexpressions.md) )
 
-returns [float_expression](../en/floatexpressions.md)
+gibt [Gleitkomma_Ausdruck](./floatexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Return a floating point (decimal value) from the specified column number or name of the current row of the open recordset. If the field is a NULL value the decimal number 0.0 will be returned. NULL may be tested for by using the [DBNull](../en/dbnull.md) function.
+Gibt eine Gleitkommazahl (einen Dezimalwert) aus der angegebenen Spaltennummer oder dem angegebenen Spaltennamen der aktuellen Zeile der offenen Datensatzgruppe zurück. Ist das Feld NULL, wird die Dezimalzahl 0.0 zurückgegeben. Auf NULL kannst du mit der Funktion [DBNull](./dbnull.md) prüfen.
 
-### Example
+### Beispiel
 
-See example of usage on [DBOpen](../en/dbopen.md) page.
+Siehe das Anwendungsbeispiel auf der Seite [DBOpen](./dbopen.md).
 
-### See Also
+### Siehe auch
 
-*(See [en:start](../en/start.md).)*&noheader)
+[DBClose](./dbclose.md), [DBCloseSet](./dbcloseset.md), [DBExecute](./dbexecute.md), [DBInt](./dbint.md), [DBNull](./dbnull.md), [DBOpen](./dbopen.md), [DBOpenSet](./dbopenset.md), [DBRow](./dbrow.md), [DBString](./dbstring.md)
 
-### External Links
+### Externe Links
 
-More information about databases in general and SQLite specifically can be found at [SQLite Home Page](http://sqlite.org) and [SQL at Wikipedia](http://en.wikipedia.org/wiki/SQL).
+Mehr über Datenbanken im Allgemeinen und SQLite im Besonderen findest du auf der [SQLite-Homepage](http://sqlite.org) und bei [SQL in der Wikipedia](https://de.wikipedia.org/wiki/SQL).
 
-### History
+### Versionsgeschichte
 
-|          |                                              |
-|----------|----------------------------------------------|
-| 0.9.6y   | New to Version                               |
-| 0.9.9.19 | Added ability to have 8 database connections |
-| 0.9.9.22 | Added column name or alias                   |
+|          |                                                     |
+|----------|-----------------------------------------------------|
+| 0.9.6y   | Neu in dieser Version                               |
+| 0.9.9.19 | Bis zu 8 Datenbankverbindungen möglich              |
+| 0.9.9.22 | Spaltenname oder Alias hinzugefügt                  |

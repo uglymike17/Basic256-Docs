@@ -1,26 +1,26 @@
 ---
-title: "Arithmetic Operators"
-sidebar_label: "Arithmetic Operators"
+title: "Arithmetische Operatoren"
+sidebar_label: "Arithmetische Operatoren"
 ---
 
-#### Arithmetic Operators
+#### Arithmetische Operatoren
 
-Arithmetic operators are simply the operations of simple math with integer and floating point numbers.
+Arithmetische Operatoren sind die Rechenarten der einfachen Mathematik mit ganzen Zahlen und Gleitkommazahlen.
 
-| Arithmetic Operators |  |  |  |
+| Arithmetische Operatoren |  |  |  |
 |----|----|----|----|
-| Operator | Name | Example | Comments |
-| \+ | Addition | a + b | Add two numeric values. If both are an integer, then the result will be an integer. If one or both are floating point numbers then the result will be floating point. If one or both values are strings the plus operator will concatenate the strings. |
-| \- | Subtraction | a - b | Subtract two numeric values. If both were integer and the operation did not overflow then an integer will be returned else a floating point number will be the result. |
-| \* | Multiplication | a \* b | Multiply the two numbers. If both were integer and the operation did not overflow then an integer will be returned else a floating point number will be the result. |
-| / | Division | a / b | Returns a floating point number of times that b goes into a. |
-| \\ | Integer Division | a \\ b | Returns the number of whole times that b goes into a. |
-| % | Modulo | a % b | Returns the remainder of the integer division of a and b. |
-| mod | Modulo | a mod b | Returns the remainder of the integer division of a and b. Word form of `%`. |
+| Operator | Name | Beispiel | Bemerkungen |
+| \+ | Addition | a + b | Addiert zwei numerische Werte. Sind beide ganze Zahlen, ist das Ergebnis eine ganze Zahl. Ist einer oder sind beide Werte Gleitkommazahlen, ist das Ergebnis eine Gleitkommazahl. Ist einer oder sind beide Werte Zeichenketten, verkettet der Plus-Operator die Zeichenketten. |
+| \- | Subtraktion | a - b | Subtrahiert zwei numerische Werte. Waren beide ganze Zahlen und gab es keinen Überlauf, wird eine ganze Zahl zurückgegeben, sonst eine Gleitkommazahl. |
+| \* | Multiplikation | a \* b | Multipliziert die beiden Zahlen. Waren beide ganze Zahlen und gab es keinen Überlauf, wird eine ganze Zahl zurückgegeben, sonst eine Gleitkommazahl. |
+| / | Division | a / b | Gibt als Gleitkommazahl zurück, wie oft b in a passt. |
+| \\ | Ganzzahldivision | a \\ b | Gibt zurück, wie oft b ganz in a passt. |
+| % | Modulo | a % b | Gibt den Rest der Ganzzahldivision von a durch b zurück. |
+| mod | Modulo | a mod b | Gibt den Rest der Ganzzahldivision von a durch b zurück. Wortform von `%`. |
 
-### History
+### Versionsgeschichte
 
-|         |                                             |
-|---------|---------------------------------------------|
-| 2.0.0.0 | Added ‘mod’ alias for modulo.               |
-| 2.2     | ‘mod’ may be written in any capitalisation. |
+|         |                                                         |
+|---------|---------------------------------------------------------|
+| 2.0.0.0 | Alias ‚mod‘ für Modulo hinzugefügt.                     |
+| 2.2     | ‚mod‘ darf in beliebiger Groß-/Kleinschreibung stehen. |

@@ -3,26 +3,26 @@ title: "Hour"
 sidebar_label: "Hour"
 ---
 
-## Hour (Function)
+## Hour (Funktion)
 
 ### Format
 
-hour\
-hour()
+**hour**\
+**hour**()
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the current system clock’s hour of the day (0-23).
+Gibt die aktuelle Stunde des Tages (0–23) laut Systemuhr zurück.
 
-### Example
+### Beispiel
 
-    # display nice date
+    # ein schönes Datum anzeigen
     dim months$(12)
     months$ = {"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"}
     print year + "-" + months$[month] + "-" + right("0" + day, 2)
-    # display pretty time
+    # eine hübsche Uhrzeit anzeigen
     h = hour
     if h > 12 then
     h = h - 12
@@ -33,17 +33,17 @@ Returns the current system clock’s hour of the day (0-23).
     if h = 0 then h = 12
     print  right("0" + h, 2) + "-" + right("0" + minute, 2) + "-" + right("0" + second, 2) + " " + ampm$
 
-Will print something like.\
+gibt etwa Folgendes aus\
 
     2010-July-15
     10-00-02 PM
 
-### See Also
+### Siehe auch
 
-[Day](../en/day.md), [Hour](../en/hour.md), [Minute](../en/minute.md), [Month](../en/month.md), [Msec](../en/msec.md), [Second](../en/second.md), [Year](../en/year.md)
+[Day](./day.md), [Hour](./hour.md), [Minute](./minute.md), [Month](./month.md), [Msec](./msec.md), [Second](./second.md), [Year](./year.md)
 
-### History
+### Versionsgeschichte
 
 |       |                |
 |-------|----------------|
-| 0.9.4 | New To Version |
+| 0.9.4 | Neu in dieser Version |

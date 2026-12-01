@@ -3,30 +3,30 @@ title: "SoundID"
 sidebar_label: "SoundID"
 ---
 
-## SoundID (Function)
+## SoundID (Funktion)
 
 ### Format
 
 **soundid**
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the id of the most recently played sound. This is the same id [SoundPlayer](../en/soundplayer.md) returns, but it lets you capture the id of a sound started with the simpler [SoundPlay](../en/soundplay.md) statement, so you can address it afterwards with [SoundStop](../en/soundstop.md), [SoundLength](../en/soundlength.md), and the other functions that take a *player#*.
+Gibt die Kennung des zuletzt gespielten Klangs zurück. Das ist dieselbe Kennung, die [SoundPlayer](./soundplayer.md) zurückgibt; so kannst du aber auch die Kennung eines Klangs festhalten, der mit der einfacheren Anweisung [SoundPlay](./soundplay.md) gestartet wurde, und ihn danach mit [SoundStop](./soundstop.md), [SoundLength](./soundlength.md) und den anderen Funktionen ansprechen, die eine *Player#* erwarten.
 
-### Example
+### Beispiel
 
     soundplay "song.mp3"
-    music = soundid          # capture the id of what just started
+    music = soundid          # die Kennung dessen festhalten, was gerade gestartet ist
     pause 2.0
     print soundposition(music)
     soundstop music
 
-### See Also
+### Siehe auch
 
-[Sound](../en/sound.md), [SoundLength](../en/soundlength.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundPosition](../en/soundposition.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md)
+[Sound](./sound.md), [SoundLength](./soundlength.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundPosition](./soundposition.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md)
 
-### Availability
+### Verfügbarkeit
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 und neuer. Dokumentiert anhand des [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).

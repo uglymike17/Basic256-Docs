@@ -3,30 +3,30 @@ title: "Netread"
 sidebar_label: "Netread"
 ---
 
-## NetRead (Function)
+## NetRead (Funktion)
 
 ### Format
 
 **netread**\
 **netread** ( )\
-**netread** ( [network_socket_number](../en/integerexpressions.md) )
+**netread** ( [Netzwerk_Socketnummer](./integerexpressions.md) )
 
-returns [string_expression](../en/stringexpressions.md)
+gibt [Zeichenketten_Ausdruck](./stringexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Read data from the specified network connection and return it as a string. This function will wait until data is received. If [network_socket_number](../en/integerexpressions.md) is not specified socket number zero (0) will be used.
+Liest Daten von der angegebenen Netzwerkverbindung und gibt sie als Zeichenkette zurück. Die Funktion wartet, bis Daten empfangen werden. Wird keine [Netzwerk_Socketnummer](./integerexpressions.md) angegeben, wird die Socketnummer null (0) verwendet.
 
-### Example
+### Beispiel
 
-See example of usage on [NetConnect](../en/netconnect.md) page.
+Siehe das Anwendungsbeispiel auf der Seite [NetConnect](./netconnect.md).
 
-### See Also
+### Siehe auch
 
-[Freenet](../en/freenet.md), [NetAddress](../en/netaddress.md), [NetClose](../en/netclose.md), [NetConnect](../en/netconnect.md), [NetData](../en/netdata.md), [NetListen](../en/netlisten.md), [NetRead](../en/netread.md), [NetWrite](../en/netwrite.md)
+[Freenet](./freenet.md), [NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetConnect](./netconnect.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.6.31 | New To Version |
+| 0.9.6.31 | Neu in dieser Version |

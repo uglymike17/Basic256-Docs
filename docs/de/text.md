@@ -3,20 +3,20 @@ title: "Text"
 sidebar_label: "Text"
 ---
 
-## Text (Statement)
+## Text (Anweisung)
 
 ### Format
 
-**text** [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [string_expression](../en/stringexpressions.md)\
-**text** ( [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [string_expression](../en/stringexpressions.md) )
+**text** [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Zeichenketten_Ausdruck](./stringexpressions.md)\
+**text** ( [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md), [Zeichenketten_Ausdruck](./stringexpressions.md) )
 
-### Description
+### Beschreibung
 
-Paints a text string on the Graphics Output Window at [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md) using the current color and font.
+Malt eine Zeichenkette mit der aktuellen Farbe und Schrift bei [x_Position](./numericexpressions.md), [y_Position](./numericexpressions.md) in das Grafikfenster.
 
-The coordinates may be whole numbers or fractions. They are measured in pixels unless a [Window](../en/window.md) has been set, in which case they are in the units that window defines.
+Die Koordinaten können ganze Zahlen oder Bruchzahlen sein. Sie werden in Pixeln gemessen, es sei denn, mit [Window](./window.md) wurde ein Fenster festgelegt; dann gelten die Einheiten dieses Fensters.
 
-### Example
+### Beispiel
 
     color grey
     rect 0,0,graphwidth,graphheight
@@ -27,15 +27,15 @@ The coordinates may be whole numbers or fractions. They are measured in pixels u
     font "Tahoma",28,100
     text 10,200,"This is BOLD!"
 
-Will draw.\
+zeichnet\
 ![fonttext.png](@site/static/img/wiki/en/fonttext.png)
 
-### See Also
+### Siehe auch
 
-[Font](../en/font.md), [Text](../en/text.md), [TextHeight](../en/textheight.md), [TextWidth](../en/textwidth.md), [Window](../en/window.md)
+[Font](./font.md), [Text](./text.md), [TextHeight](./textheight.md), [TextWidth](./textwidth.md), [Window](./window.md)
 
-### History
+### Versionsgeschichte
 
 |       |                |
 |-------|----------------|
-| 0.9.4 | New To Version |
+| 0.9.4 | Neu in dieser Version |

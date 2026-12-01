@@ -3,47 +3,47 @@ title: "Clickb"
 sidebar_label: "Clickb"
 ---
 
-## Clickb (Function)
+## Clickb (Funktion)
 
 ### Format
 
 **clickb**\
 **clickb** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+gibt [Ganzzahl_Ausdruck](./integerexpressions.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the buttons that the user last clicked on the mouse (if over the graphic output). Returns 0 if no click has been recorded.
+Gibt die Maustasten zurück, die der Benutzer zuletzt geklickt hat (wenn der Mauszeiger über der Grafikausgabe war). Gibt 0 zurück, wenn kein Klick erfasst wurde.
 
-| Return Values           |       |
+| Rückgabewerte           |       |
 |-------------------------|-------|
-| Constant                | Value |
+| Konstante               | Wert  |
 | MOUSEBUTTON_NONE        | 0     |
 | MOUSEBUTTON_LEFT        | 1     |
 | MOUSEBUTTON_RIGHT       | 2     |
 | MOUSEBUTTON_CENTER      | 4     |
 | MOUSEBUTTON_DOUBLECLICK | 32    |
 
-### Example
+### Beispiel
 
-    # clear any prior mouse click
+    # einen früheren Mausklick löschen
     clickclear
-    # wait for the user to click the mouse
+    # warten, bis der Benutzer mit der Maus klickt
     print "click mouse on the graphics output"
     while clickb = 0
       pause .01
     endwhile
-    # show where the user clicked
+    # zeigen, wo der Benutzer geklickt hat
     print "The user clicked at (" + clickx + "," + clicky + ")"
 
-### See Also
+### Siehe auch
 
-[Clickb](../en/clickb.md), [Clickclear](../en/clickclear.md), [Clickx](../en/clickx.md), [Clicky](../en/clicky.md), [Mouseb](../en/mouseb.md), [Mousex](../en/mousex.md), [Mousey](../en/mousey.md),
+[Clickb](./clickb.md), [Clickclear](./clickclear.md), [Clickx](./clickx.md), [Clicky](./clicky.md), [Mouseb](./mouseb.md), [Mousex](./mousex.md), [Mousey](./mousey.md),
 
-### History
+### Versionsgeschichte
 
-|            |                       |
-|------------|-----------------------|
-| 0.9.4d     | New To Version        |
-| 1.99.99.58 | Added Named Constants |
+|            |                                  |
+|------------|----------------------------------|
+| 0.9.4d     | Neu in dieser Version            |
+| 1.99.99.58 | Benannte Konstanten hinzugefügt  |

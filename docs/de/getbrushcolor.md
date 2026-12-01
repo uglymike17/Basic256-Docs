@@ -3,34 +3,34 @@ title: "Getbrushcolor"
 sidebar_label: "Getbrushcolor"
 ---
 
-## GetBrushColor (Function)
+## GetBrushColor (Funktion)
 
 ### Format
 
-getbrushcolor\
-getbrushcolor()
+**getbrushcolor**\
+**getbrushcolor**()
 
-returns [rgb_expression](../en/rgb.md)
+gibt [RGB_Ausdruck](./rgb.md) zurück
 
-### Description
+### Beschreibung
 
-Returns the ARGB value of the current drawing brush color (last set by color statement). ARGB is calculated by the formula ( (a \* 256 + r) \* 256 + g) \* 256 + b where alpha, red, green, and blue are between 0 and 255. A colour with an alpha of 128 or more, which includes every solid colour, comes out as a negative number, as it does from [Rgb](../en/rgb.md), so the value can be given straight back to [Color](../en/color.md). If the brush has been set to CLEAR, 0 is returned. A program starts with a black brush, -16777216.
+Gibt den ARGB-Wert der aktuellen Pinselfarbe zurück (zuletzt mit der Anweisung color gesetzt). ARGB wird nach der Formel ( (a \* 256 + r) \* 256 + g) \* 256 + b berechnet, wobei Alpha, Rot, Grün und Blau zwischen 0 und 255 liegen. Eine Farbe mit einem Alpha von 128 oder mehr – dazu gehört jede deckende Farbe – kommt als negative Zahl heraus, genau wie bei [Rgb](./rgb.md), sodass der Wert direkt an [Color](./color.md) zurückgegeben werden kann. Ist der Pinsel auf CLEAR gesetzt, wird 0 zurückgegeben. Ein Programm beginnt mit einem schwarzen Pinsel, -16777216.
 
-### Example
+### Beispiel
 
     color red, blue
     print getbrushcolor
 
-will print
+gibt aus
 
     -16776961
 
-### See Also
+### Siehe auch
 
-[Color](../en/color.md), [GetBrushColor](../en/getbrushcolor.md), [GetColor](../en/getcolor.md), [Rgb](../en/rgb.md)
+[Color](./color.md), [GetBrushColor](./getbrushcolor.md), [GetColor](./getcolor.md), [Rgb](./rgb.md)
 
-### History
+### Versionsgeschichte
 
 |          |                |
 |----------|----------------|
-| 0.9.9.28 | New to version |
+| 0.9.9.28 | Neu in dieser Version |
