@@ -11,7 +11,7 @@ slug: /languages
 
 New to BASIC-256? Read the [Introduction to BASIC256](/introduction) first, or [run it in your browser](https://run.basic256.org) straight away.
 
-### Choose a language / Choisissez la langue / Kies de taal / Elige el idioma / भाषा चुनें / Выберите язык / Sprache wählen
+### Choose a language / Choisissez la langue / Kies de taal / Elige el idioma / भाषा चुनें / Выберите язык / Sprache wählen / Escolha o idioma
 
 |  | Language | Translated |
 |----|----|----|
@@ -21,6 +21,7 @@ New to BASIC-256? Read the [Introduction to BASIC256](/introduction) first, or [
 | ![es](@site/static/img/wiki/es.png) | [Español](./es/start.md) | Complete for BASIC-256 2.3 |
 | ![hi](@site/static/img/wiki/hi.png) | [हिन्दी](./hi/start.md) | Complete for BASIC-256 2.3 |
 | ![de](@site/static/img/wiki/de.png) | [Deutsch](./de/start.md) | Complete for BASIC-256 2.3 |
+| ![pt](@site/static/img/wiki/pt.png) | [Português](./pt/start.md) | Complete for BASIC-256 2.3 |
 | ![ru](@site/static/img/wiki/ru.png) | [Русский](./ru/start.md) | Just under half |
 
 Every language has every page: a page that has not been translated yet is shown in English, so nothing is missing whichever language you pick.
@@ -33,8 +34,9 @@ Every language has every page: a page that has not been translated yet is shown 
 - The **Spanish** translation is complete as well: every page, including everything added up to BASIC-256 2.3, has been translated. It was written in November 2026.
 - The **Hindi** translation is complete as well: every page, including everything added up to BASIC-256 2.3, has been translated. It was written in November 2026.
 - The **German** translation is complete as well: every page, including everything added up to BASIC-256 2.3, has been translated. It was begun on the old wiki and rewritten from the English documentation in December 2026, replacing the old partial pages.
+- The **Portuguese** translation is complete as well: every page, including everything added up to BASIC-256 2.3, has been translated into European Portuguese, matching the Portuguese menus of the IDE. It was written in December 2026.
 - The **Russian** translation was made on the old wiki and covers part of the language. Statements and functions added since version 2.1 are documented in English only there for now.
-- Portuguese, Romanian and Greek were listed on the old wiki but were never written. A translation into any language is welcome: see [Contributing](#contributing) below.
+- Romanian and Greek were listed on the old wiki but were never written. A translation into any language is welcome: see [Contributing](#contributing) below.
 
 ### Remarque
 
@@ -59,6 +61,10 @@ La documentación en inglés es la referencia. La traducción al español es com
 ### Hinweis
 
 Die englische Dokumentation ist die Referenz. Die deutsche Übersetzung ist vollständig: Alle Seiten sind übersetzt, einschließlich allem, was bis BASIC-256 2.3 hinzugekommen ist. Sie wurde im Dezember 2026 auf Grundlage der englischen Dokumentation neu geschrieben und ersetzt die alten, unvollständigen Seiten aus dem Wiki. Codebeispiele und Fehlermeldungen stehen so da, wie sie in BASIC-256 erscheinen, und die Schlüsselwörter bleiben englisch. Wenn du einen Fehler oder einen Satz findest, der besser sein könnte, sag uns Bescheid (siehe Contributing unten).
+
+### Observação
+
+A documentação em inglês é a referência. A tradução para português é completa: todas as páginas estão traduzidas, incluindo tudo o que foi acrescentado até ao BASIC-256 2.3. Foi escrita em dezembro de 2026, em português europeu, com os mesmos nomes de menus e opções que o IDE em português. Os exemplos de código e as mensagens de erro aparecem tal como surgem no BASIC-256, e as palavras-chave continuam em inglês. Se encontrar um erro ou uma frase que possa ficar melhor, avise-nos (veja Contributing abaixo).
 
 ### Contributing
 
