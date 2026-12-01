@@ -15,9 +15,7 @@ devuelve [expresión_cadena](./stringexpressions.md)
 
 Devuelve la [expresión_cadena](./stringexpressions.md) con todas las letras convertidas a minúsculas.
 
-### Véase también
-
-[Upper](./upper.md)
+### Ejemplo
 
     print lower("BlUe!")
 

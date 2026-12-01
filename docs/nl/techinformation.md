@@ -11,11 +11,11 @@ BASIC-256 programma’s worden eerst gecompileerd naar byte code met behulp van 
 
 Houd er rekening mee dat BASIC-256 is een onderwijstaal voor de kinderen (doelgroep leeftijd 7-9), en dat we dus graag zoveel mogelijk wegblijven van geavanceerde concepten. Hoewel het leuk zou zijn om van BASIC-256 een krachtige high-level taal te maken, zijn er al veel beter talen die er zijn om die behoefte te vullen: Python, Scheme.
 
-=====To Do =====
+### To Do
 
 - Real-time foutcontrole in de editor (parse elke regel vlak na het getypt)
 
-=====Het leven van een BASIC-256-programma =====
+### Het leven van een BASIC-256-programma
 
 - BASIC-programma ontleed in tokens door LEX
 - LEX feeds tokens te YACC
@@ -23,7 +23,7 @@ Houd er rekening mee dat BASIC-256 is een onderwijstaal voor de kinderen (doelgr
 - Als er geen syntax fouten optreden, de C + + deel van het programma interpreteert de byte-code een instructie per keer, met behulp van een stack machine
 - Looptijd fouten te stoppen uitvoering van het programma en een foutmelding op het scherm
 
-=====Grafische uitvoer =====
+### Grafische uitvoer
 
 Alle grafische functies worden uitgevoerd op een buffer, die vervolgens onmiddellijk op het scherm na elke operatie wordt geschreven. Dit is opzettelijk inefficiënt. De “snelle” manier om dit te doen zou zijn om een ​​aparte weergave draad die een display routine wanneer het klaar is, of alle rendering te doen in het display routine oproepen.
 

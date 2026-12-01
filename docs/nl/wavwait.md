@@ -9,8 +9,10 @@ sidebar_label: "Wavwait"
 
 ### Formaat
 
-**wavwait** *bestandsnaam*\
-==== Beschrijving ====
+**wavwait** *bestandsnaam*
+
+### Beschrijving
+
 Wacht tot het WAV audio bestand volledig afgespeeld is .
 
 ### Zie Ook

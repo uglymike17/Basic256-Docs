@@ -11,8 +11,10 @@ sidebar_label: "Clg"
 **clg** [nombre_de_color](./colorconstants.md)\
 **clg** ( [nombre_de_color](./colorconstants.md) )\
 **clg** [expresión_rgb](./rgb.md)\
-**clg** ( [expresión_rgb](./rgb.md) )\
-==== Descripción ====
+**clg** ( [expresión_rgb](./rgb.md) )
+
+### Descripción
+
 Borra la ventana de gráficos o la pinta del color indicado.
 
 ### Véase también

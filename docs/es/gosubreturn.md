@@ -40,7 +40,8 @@ mostrará\
     HelloHello
     9
 
-==== Véase también ====
+### Véase también
+
 [Goto](./goto.md), [Return](./return.md)
 
 ### Notas

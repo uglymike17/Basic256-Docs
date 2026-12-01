@@ -15,10 +15,6 @@ devuelve [expresión_cadena](./stringexpressions.md)
 
 Convierte la [expresión](./expressions.md) entera en una cadena de un solo carácter, el que tiene ese valor UNICODE.
 
-### Véase también
-
-[Asc](./asc.md)
-
 ### Ejemplo
 
     print chr(66)+chr(111)+chr(111)+chr(33)

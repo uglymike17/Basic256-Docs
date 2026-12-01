@@ -5,7 +5,7 @@ sidebar_label: "Replacex"
 
 ## Replacex
 
-### Formato
+### Format
 
 **replacex** ( *haystack* , *regex* , *tostring* )
 

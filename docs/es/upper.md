@@ -15,10 +15,6 @@ devuelve [expresión_cadena](./stringexpressions.md)
 
 Devuelve la [expresión_cadena](./stringexpressions.md) con todas las letras convertidas a mayúsculas.
 
-### Véase también
-
-[Lower](./lower.md)
-
 ### Ejemplo
 
     print upper("BlUe!")

@@ -4705,8 +4705,10 @@ FIXME *correcte gegevens om wav bestand af te spelen in linux*
 
 ### Formaat
 
-**wavstop** *bestandsnaam*\
-==== Beschrijving ====
+**wavstop** *bestandsnaam*
+
+### Beschrijving
+
 Deze functie stopt het spelen van het WAV audio bestand .
 
 ### Zie Ook
