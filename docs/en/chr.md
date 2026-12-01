@@ -15,10 +15,6 @@ returns [string_expression](./stringexpressions.md)
 
 Converts the integer [expression](./expressions.md) into a single character string expression with the UNICODE value of the number.
 
-### See Also
-
-[Asc](./asc.md)
-
 ### Example
 
     print chr(66)+chr(111)+chr(111)+chr(33)

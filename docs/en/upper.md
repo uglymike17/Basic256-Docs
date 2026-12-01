@@ -15,10 +15,6 @@ returns [string_expression](./stringexpressions.md)
 
 Returns [string_expression](./stringexpressions.md) with all alphabetic characters converted to upper case.
 
-### See Also
-
-[Lower](./lower.md)
-
 ### Example
 
     print upper("BlUe!")

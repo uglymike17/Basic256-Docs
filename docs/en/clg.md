@@ -11,8 +11,10 @@ sidebar_label: "Clg"
 **clg** [color_name](./colorconstants.md)\
 **clg** ( [color_name](./colorconstants.md) )\
 **clg** [rgb_expression](./rgb.md)\
-**clg** ( [rgb_expression](./rgb.md) )\
-==== Description ====
+**clg** ( [rgb_expression](./rgb.md) )
+
+### Description
+
 Clears the graphics output window or sets it to the specified color.
 
 ### See Also

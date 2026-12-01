@@ -15,9 +15,7 @@ returns [string_expression](./stringexpressions.md)
 
 Returns [string_expression](./stringexpressions.md) with all alphabetic characters converted to lower case.
 
-### See Also
-
-[Upper](./upper.md)
+### Example
 
     print lower("BlUe!")
 

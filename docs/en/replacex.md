@@ -5,7 +5,7 @@ sidebar_label: "Replacex"
 
 ## Replacex (Function)
 
-### Formato
+### Format
 
 **replacex** ( [haystack_string_expression](./stringexpressions.md) , [regular_expression](./regularexpressions.md) , [string_expression](./stringexpressions.md) )
 
