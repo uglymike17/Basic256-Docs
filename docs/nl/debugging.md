@@ -14,16 +14,43 @@ Doet een programma niet wat je verwacht, dan laat de debugger van de IDE je meek
 | Voer Uit | F5 | voert het programma gewoon uit |
 | Fouten Opsporen | Ctrl+F5 | start het programma in de debugger, stil voor de eerste regel |
 | Stap vooruit | F11 | voert één regel uit en stopt weer |
+| Stap over | F10 | voert de hele regel uit, met elke GOSUB, subroutine of functie die hij aanroept, en stopt bij de volgende regel |
+| Stap uit | Shift+F11 | gaat door tot de GOSUB, subroutine of functie waar het programma in zit is teruggekeerd |
 | Voer uit tot | Ctrl+F11 | gaat door tot het volgende onderbrekingspunt |
 | Pauzeren | F6 | zet een lopend programma stil bij de eerstvolgende regel die het bereikt |
 | Stoppen | Shift+F5 | beëindigt het programma |
 | Alle onderbrekingspunten wissen | | haalt alle onderbrekingspunten uit het programma |
 
-Fouten Opsporen, Stap vooruit, Voer uit tot, Pauzeren en Stoppen staan ook op de hoofdwerkbalk.
+Fouten Opsporen, Stap vooruit, Voer uit tot, Pauzeren en Stoppen staan ook op de hoofdwerkbalk. Stap over en Stap uit staan alleen in het menu Voer Uit.
 
 ### Onderbrekingspunten
 
 Klik in de grijze strook naast een regelnummer om een onderbrekingspunt te zetten: er verschijnt een rode stip, en **Voer uit tot** stopt vlak voordat die regel wordt uitgevoerd. Klik nog eens op de stip om hem weg te halen. Je kunt onderbrekingspunten zetten voordat je het programma start en terwijl de debugger stilstaat, maar niet tijdens een gewone uitvoering.
+
+### Stap vooruit, Stap over en Stap uit
+
+De drie stapopdrachten verschillen alleen in wat ze doen met een [Gosub](./gosub.md), een aanroep van een subroutine met [Call](./call.md) of een [Function](./function.md):
+
+- **Stap vooruit** gaat erin en stopt bij de eerste regel ervan.
+- **Stap over** voert de hele regel uit, met alles wat hij aanroept, en stopt bij de volgende regel.
+- **Stap uit** gaat door tot de GOSUB, subroutine of functie waar het programma in zit is teruggekeerd, en stopt weer bij de regel die hem aanriep. Zo zie je wat er met de uitkomst gebeurt. Je kunt hem alleen kiezen als het programma in zo'n aanroep stilstaat.
+
+Zo werkt het: de debugger houdt bij hoe diep het programma in aanroepen zit. Elke GOSUB, elke CALL en elke functieaanroep telt er één bij, en elke RETURN (of END SUBROUTINE, END FUNCTION) haalt er één af; het hoofdprogramma zit op diepte 0. Als je op **Stap over** drukt, onthoudt de debugger op welke diepte hij stilstaat en gaat hij door tot een regel op die diepte of minder. **Stap uit** gaat door tot een regel op een kleinere diepte. Omdat alleen de diepte telt, werkt het ook bij een functie die zichzelf aanroept: Stap over op een regel die hem aanroept, voert alle aanroepen daarbinnen uit, hoeveel het er ook zijn. Stap over op de laatste regel van een functie gaat terug naar de regel die hem aanriep, net als Stap uit.
+
+Allebei stoppen ze onderweg toch bij een onderbrekingspunt of een fout, en ze gaan met de snelheid foutopsporing uit de voorkeuren, net als **Voer uit tot**.
+
+    total = 0
+    for i = 1 to 3
+       total = total + square(i)
+    next i
+    print total
+    end
+
+    function square(n)
+       return n * n
+    end function
+
+Start het met **Fouten Opsporen** en druk op **Stap vooruit** tot regel 3 oplicht, en dan nog één keer op **Stap vooruit**: de debugger gaat square in en stopt bij return n * n. Druk op **Stap uit** en hij staat weer op regel 3, waar de uitkomst bij total wordt opgeteld. Druk je op regel 3 in plaats daarvan op **Stap over**, dan loopt square zonder te stoppen en stopt de debugger op regel 4.
 
 ### De Variabelen Verklikker
 
@@ -76,4 +103,4 @@ Start het met **Fouten Opsporen** en druk een paar keer op **Stap vooruit** terw
 
 ### Beschikbaarheid
 
-Pauzeren, stoppen bij een fout, Voer uit tot op volle snelheid en het terugkomen van de editor als de debugger stilstaat horen bij het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256), en kwamen erbij in BASIC-256 2.4.
+Pauzeren, stoppen bij een fout, Voer uit tot op volle snelheid, het terugkomen van de editor als de debugger stilstaat, Stap over en Stap uit horen bij het [BASIC-256 v2.1-vervolgproject](https://github.com/uglymike17/basic256), en kwamen erbij in BASIC-256 2.3.3.

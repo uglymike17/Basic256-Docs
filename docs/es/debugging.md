@@ -14,16 +14,43 @@ Cuando un programa no hace lo que esperas, el depurador del IDE te deja verlo tr
 | Ejecutar | F5 | ejecuta el programa de forma normal |
 | Depurar | Ctrl+F5 | inicia el programa en el depurador, parado antes de su primera línea |
 | Paso | F11 | ejecuta una línea y se vuelve a parar |
+| Paso a paso por procedimientos | F10 | ejecuta la línea entera, con cualquier GOSUB, subrutina o función a la que llame, y se para en la línea siguiente |
+| Paso a paso para salir | Mayús+F11 | sigue hasta que el GOSUB, la subrutina o la función en la que está el programa haya vuelto |
 | Ejecutar hasta | Ctrl+F11 | sigue hasta el siguiente punto de interrupción |
 | Pausa | F6 | para un programa en marcha en la siguiente línea a la que llegue |
 | Stop | Mayús+F5 | termina el programa |
 | Quitar todos los puntos de interrupción | | quita todos los puntos de interrupción del programa |
 
-Depurar, Paso, Ejecutar hasta, Pausa y Stop también están en la barra de herramientas principal.
+Depurar, Paso, Ejecutar hasta, Pausa y Stop también están en la barra de herramientas principal. Paso a paso por procedimientos y Paso a paso para salir solo están en el menú Ejecutar.
 
 ### Puntos de interrupción
 
 Haz clic en la franja gris junto al número de una línea para poner un punto de interrupción: aparece un punto rojo, y **Ejecutar hasta** se para justo antes de que se ejecute esa línea. Haz clic otra vez en el punto para quitarlo. Los puntos de interrupción se pueden poner antes de ejecutar y mientras el depurador está parado, pero no durante una ejecución normal.
+
+### Paso, Paso a paso por procedimientos y Paso a paso para salir
+
+Las tres órdenes de paso solo se diferencian en lo que hacen con un [Gosub](./gosub.md), una llamada a una subrutina con [Call](./call.md) o una [Function](./function.md):
+
+- **Paso** entra en ella y se para en su primera línea.
+- **Paso a paso por procedimientos** ejecuta la línea entera, con todo lo que llama, y se para en la línea siguiente.
+- **Paso a paso para salir** sigue hasta que el GOSUB, la subrutina o la función en la que está el programa haya vuelto, y se para otra vez en la línea que la llamó, para que veas qué pasa con el resultado. Solo se puede elegir cuando el programa está parado dentro de una de ellas.
+
+Cómo funciona: el depurador lleva la cuenta de lo hondo que está el programa en llamadas. Cada GOSUB, cada CALL y cada llamada a una función suma uno, y cada RETURN (o END SUBROUTINE, END FUNCTION) resta uno; el programa principal está en la profundidad 0. Cuando pulsas **Paso a paso por procedimientos**, el depurador apunta la profundidad en la que está parado y sigue hasta llegar a una línea con esa profundidad o menos. **Paso a paso para salir** sigue hasta llegar a una línea con menos profundidad. Como solo cuenta la profundidad, también funciona con una función que se llama a sí misma: un paso por procedimientos en una línea que la llama ejecuta todas las llamadas de dentro, sean cuantas sean. Un paso por procedimientos en la última línea de una función vuelve a la línea que la llamó, igual que Paso a paso para salir.
+
+Los dos se siguen parando en un punto de interrupción o en un error por el camino, y avanzan a la velocidad de depuración de las preferencias, igual que **Ejecutar hasta**.
+
+    total = 0
+    for i = 1 to 3
+       total = total + square(i)
+    next i
+    print total
+    end
+
+    function square(n)
+       return n * n
+    end function
+
+Inícialo con **Depurar** y pulsa **Paso** hasta que la línea 3 quede resaltada, y luego **Paso** una vez más: el depurador entra en square y se para en return n * n. Pulsa **Paso a paso para salir** y vuelve a estar en la línea 3, donde el resultado se suma a total. Si en la línea 3 pulsas **Paso a paso por procedimientos**, square se ejecuta sin pararse y el depurador se para en la línea 4.
 
 ### La ventana de inspección de variables
 
@@ -76,4 +103,4 @@ Inícialo con **Depurar** y pulsa **Paso** unas cuantas veces mientras miras tot
 
 ### Disponibilidad
 
-La pausa, la parada en un error, Ejecutar hasta a toda velocidad y la vuelta del editor cuando se para el depurador forman parte del [proyecto de continuación de BASIC-256 v2.1](https://github.com/uglymike17/basic256), y se añadieron en BASIC-256 2.4.
+La pausa, la parada en un error, Ejecutar hasta a toda velocidad, la vuelta del editor cuando se para el depurador, Paso a paso por procedimientos y Paso a paso para salir forman parte del [proyecto de continuación de BASIC-256 v2.1](https://github.com/uglymike17/basic256), y se añadieron en BASIC-256 2.3.3.

@@ -14,16 +14,43 @@ Wenn ein Programm nicht tut, was du erwartest, kannst du ihm mit dem Debugger de
 | Ausführen | F5 | das Programm normal ausführen |
 | Debuggen | Strg+F5 | das Programm im Debugger starten, angehalten vor seiner ersten Zeile |
 | Einzelschritt | F11 | eine Zeile ausführen und wieder anhalten |
+| Prozedurschritt | F10 | die ganze Zeile ausführen, samt jedem GOSUB, Unterprogramm und jeder Funktion, die sie aufruft, und an der nächsten Zeile anhalten |
+| Ausführen bis Rücksprung | Umschalt+F11 | weiterlaufen, bis das GOSUB, das Unterprogramm oder die Funktion, in der das Programm gerade ist, zurückgekehrt ist |
 | Ausführen bis | Strg+F11 | weiterlaufen bis zum nächsten Haltepunkt |
 | Pause | F6 | ein laufendes Programm an der nächsten Zeile anhalten, die es erreicht |
 | Stopp | Umschalt+F5 | das Programm beenden |
 | Alle Haltepunkte entfernen | | jeden Haltepunkt aus dem Programm entfernen |
 
-Debuggen, Einzelschritt, Ausführen bis, Pause und Stopp gibt es auch in der Hauptsymbolleiste.
+Debuggen, Einzelschritt, Ausführen bis, Pause und Stopp gibt es auch in der Hauptsymbolleiste. Prozedurschritt und Ausführen bis Rücksprung gibt es nur im Menü Ausführen.
 
 ### Haltepunkte
 
 Klicke in den grauen Streifen neben einer Zeilennummer, um einen Haltepunkt zu setzen: Ein roter Punkt erscheint, und **Ausführen bis** hält kurz vor dieser Zeile an. Ein erneuter Klick auf den Punkt entfernt ihn. Haltepunkte lassen sich vor einem Lauf setzen und während der Debugger angehalten ist, aber nicht während eines normalen Laufs.
+
+### Einzelschritt, Prozedurschritt und Ausführen bis Rücksprung
+
+Die drei Schrittbefehle unterscheiden sich nur darin, was sie mit einem [Gosub](./gosub.md), einem Aufruf eines Unterprogramms mit [Call](./call.md) oder einer [Function](./function.md) machen:
+
+- **Einzelschritt** geht hinein und hält an der ersten Zeile darin an.
+- **Prozedurschritt** führt die ganze Zeile aus, mit allem, was sie aufruft, und hält an der nächsten Zeile an.
+- **Ausführen bis Rücksprung** läuft weiter, bis das GOSUB, das Unterprogramm oder die Funktion, in der das Programm gerade ist, zurückgekehrt ist, und hält wieder an der Zeile an, die es aufgerufen hat. So siehst du, was mit dem Ergebnis passiert. Diesen Befehl kannst du nur wählen, wenn das Programm in einem solchen Aufruf angehalten ist.
+
+So funktioniert es: Der Debugger zählt mit, wie tief das Programm in Aufrufen steckt. Jedes GOSUB, jedes CALL und jeder Funktionsaufruf zählt eins dazu, jedes RETURN (oder END SUBROUTINE, END FUNCTION) eins weg; das Hauptprogramm hat die Tiefe 0. Wenn du **Prozedurschritt** drückst, merkt sich der Debugger die Tiefe, bei der er angehalten hat, und läuft weiter bis zu einer Zeile mit derselben oder einer kleineren Tiefe. **Ausführen bis Rücksprung** läuft weiter bis zu einer Zeile mit kleinerer Tiefe. Weil nur die Tiefe zählt, klappt das auch bei einer Funktion, die sich selbst aufruft: Ein Prozedurschritt auf einer Zeile, die sie aufruft, führt alle Aufrufe darin aus, egal wie viele es sind. Ein Prozedurschritt auf der letzten Zeile einer Funktion führt, genau wie Ausführen bis Rücksprung, zurück zu der Zeile, die sie aufgerufen hat.
+
+Beide halten unterwegs trotzdem an einem Haltepunkt oder bei einem Fehler an, und sie laufen mit der Debug-Geschwindigkeit aus den Einstellungen, wie **Ausführen bis**.
+
+    total = 0
+    for i = 1 to 3
+       total = total + square(i)
+    next i
+    print total
+    end
+
+    function square(n)
+       return n * n
+    end function
+
+Starte es mit **Debuggen** und drücke **Einzelschritt**, bis Zeile 3 hervorgehoben ist, dann noch einmal **Einzelschritt**: Der Debugger geht in square hinein und hält bei return n * n an. Drücke **Ausführen bis Rücksprung**, und er ist wieder an Zeile 3, wo das Ergebnis zu total addiert wird. Drückst du an Zeile 3 stattdessen **Prozedurschritt**, läuft square ohne anzuhalten durch, und der Debugger hält an Zeile 4 an.
 
 ### Das Fenster Variablen-Beobachtung
 
@@ -76,4 +103,4 @@ Starte es mit **Debuggen** und drücke ein paar Mal **Einzelschritt**, während 
 
 ### Verfügbarkeit
 
-Pause, das Anhalten bei einem Fehler, Ausführen bis mit voller Geschwindigkeit und das Anzeigen des Editors, wenn der Debugger anhält, gehören zum [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256) und wurden in BASIC-256 2.4 hinzugefügt.
+Pause, das Anhalten bei einem Fehler, Ausführen bis mit voller Geschwindigkeit, das Anzeigen des Editors, wenn der Debugger anhält, Prozedurschritt und Ausführen bis Rücksprung gehören zum [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256) und wurden in BASIC-256 2.3.3 hinzugefügt.

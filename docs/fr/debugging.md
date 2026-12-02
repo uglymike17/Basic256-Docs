@@ -14,16 +14,43 @@ Quand un programme ne fait pas ce que tu attends, le débogueur de l'IDE te perm
 | Exécuter | F5 | exécute le programme normalement |
 | Déboguer | Ctrl+F5 | lance le programme dans le débogueur, arrêté avant sa première ligne |
 | Pas à pas | F11 | exécute une ligne et s'arrête de nouveau |
+| Pas à pas principal | F10 | exécute toute la ligne, avec chaque GOSUB, sous-programme ou fonction qu'elle appelle, et s'arrête sur la ligne suivante |
+| Pas à pas sortant | Maj+F11 | continue jusqu'à ce que le GOSUB, le sous-programme ou la fonction où se trouve le programme soit revenu |
 | Exécuter jusqu'à | Ctrl+F11 | continue jusqu'au prochain point d'arrêt |
 | Pause | F6 | arrête un programme en cours à la prochaine ligne qu'il atteint |
 | Stop | Maj+F5 | termine le programme |
 | Supprimer tous les points d'arrêt | | retire tous les points d'arrêt du programme |
 
-Déboguer, Pas à pas, Exécuter jusqu'à, Pause et Stop se trouvent aussi dans la barre d'outils principale.
+Déboguer, Pas à pas, Exécuter jusqu'à, Pause et Stop se trouvent aussi dans la barre d'outils principale. Pas à pas principal et Pas à pas sortant se trouvent seulement dans le menu Exécuter.
 
 ### Points d'arrêt
 
 Clique dans la bande grise à côté d'un numéro de ligne pour poser un point d'arrêt : un point rouge apparaît, et **Exécuter jusqu'à** s'arrête juste avant que cette ligne s'exécute. Clique de nouveau sur le point pour le retirer. Les points d'arrêt se posent avant une exécution et pendant que le débogueur est arrêté, mais pas pendant une exécution normale.
+
+### Pas à pas, Pas à pas principal et Pas à pas sortant
+
+Les trois commandes pas à pas ne diffèrent que par ce qu'elles font d'un [Gosub](./gosub.md), d'un appel à un sous-programme avec [Call](./call.md) ou d'une [Function](./function.md) :
+
+- **Pas à pas** y entre et s'arrête sur sa première ligne.
+- **Pas à pas principal** exécute toute la ligne, avec tout ce qu'elle appelle, et s'arrête sur la ligne suivante.
+- **Pas à pas sortant** continue jusqu'à ce que le GOSUB, le sous-programme ou la fonction où se trouve le programme soit revenu, et s'arrête de nouveau sur la ligne qui l'a appelé, pour que tu voies ce que devient le résultat. On ne peut le choisir que quand le programme est arrêté à l'intérieur de l'un d'eux.
+
+Comment ça marche : le débogueur compte à quelle profondeur le programme se trouve dans les appels. Chaque GOSUB, chaque CALL et chaque appel de fonction ajoute un, et chaque RETURN (ou END SUBROUTINE, END FUNCTION) en retire un ; le programme principal est à la profondeur 0. Quand tu appuies sur **Pas à pas principal**, le débogueur note la profondeur où il est arrêté et continue jusqu'à une ligne à cette profondeur ou moins. **Pas à pas sortant** continue jusqu'à une ligne à une profondeur plus petite. Comme seule la profondeur compte, cela marche aussi avec une fonction qui s'appelle elle-même : un Pas à pas principal sur une ligne qui l'appelle exécute tous les appels à l'intérieur, quel que soit leur nombre. Un Pas à pas principal sur la dernière ligne d'une fonction revient à la ligne qui l'a appelée, exactement comme Pas à pas sortant.
+
+Les deux s'arrêtent quand même sur un point d'arrêt ou une erreur en chemin, et ils avancent à la vitesse de débogage réglée dans les préférences, comme **Exécuter jusqu'à**.
+
+    total = 0
+    for i = 1 to 3
+       total = total + square(i)
+    next i
+    print total
+    end
+
+    function square(n)
+       return n * n
+    end function
+
+Lance-le avec **Déboguer** et appuie sur **Pas à pas** jusqu'à ce que la ligne 3 soit en surbrillance, puis une fois de plus sur **Pas à pas** : le débogueur entre dans square et s'arrête sur return n * n. Appuie sur **Pas à pas sortant** et il est de retour sur la ligne 3, où le résultat est ajouté à total. Si tu appuies plutôt sur **Pas à pas principal** sur la ligne 3, square s'exécute sans s'arrêter et le débogueur s'arrête sur la ligne 4.
 
 ### La fenêtre Suivi de variables
 
@@ -76,4 +103,4 @@ Lance-le avec **Déboguer** et appuie quelques fois sur **Pas à pas** en survei
 
 ### Disponibilité
 
-La pause, l'arrêt sur une erreur, Exécuter jusqu'à à pleine vitesse et le retour de l'éditeur quand le débogueur s'arrête font partie du [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256) et ont été ajoutés dans BASIC-256 2.4.
+La pause, l'arrêt sur une erreur, Exécuter jusqu'à à pleine vitesse, le retour de l'éditeur quand le débogueur s'arrête, Pas à pas principal et Pas à pas sortant font partie du [projet de continuation BASIC-256 v2.1](https://github.com/uglymike17/basic256) et ont été ajoutés dans BASIC-256 2.3.3.

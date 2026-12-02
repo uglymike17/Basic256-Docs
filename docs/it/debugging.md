@@ -14,16 +14,43 @@ Quando un programma non fa quello che ti aspetti, il debugger dell'IDE ti permet
 | Esegui | F5 | esegue il programma normalmente |
 | Debug | Ctrl+F5 | avvia il programma nel debugger, fermo prima della sua prima riga |
 | Passo | F11 | esegue una riga e si ferma di nuovo |
+| Esegui istruzione/routine | F10 | esegue tutta la riga, con ogni GOSUB, subroutine o funzione che chiama, e si ferma sulla riga successiva |
+| Esci da istruzione/routine | Maiusc+F11 | prosegue finché il GOSUB, la subroutine o la funzione in cui si trova il programma non è tornato |
 | Esegui fino a | Ctrl+F11 | prosegue fino al prossimo punto di interruzione |
 | Pausa | F6 | ferma un programma in esecuzione alla prossima riga che raggiunge |
 | Stop | Maiusc+F5 | termina il programma |
 | Rimuovi tutti i punti di interruzione | | toglie tutti i punti di interruzione dal programma |
 
-Debug, Passo, Esegui fino a, Pausa e Stop si trovano anche sulla barra degli strumenti principale.
+Debug, Passo, Esegui fino a, Pausa e Stop si trovano anche sulla barra degli strumenti principale. Esegui istruzione/routine ed Esci da istruzione/routine si trovano solo nel menu Esegui.
 
 ### Punti di interruzione
 
 Fai clic nella striscia grigia accanto al numero di una riga per mettere un punto di interruzione: compare un punto rosso, e **Esegui fino a** si ferma subito prima che quella riga venga eseguita. Fai di nuovo clic sul punto per toglierlo. I punti di interruzione si possono mettere prima di un'esecuzione e mentre il debugger è fermo, ma non durante un'esecuzione normale.
+
+### Passo, Esegui istruzione/routine ed Esci da istruzione/routine
+
+I tre comandi per avanzare differiscono solo in quello che fanno con un [Gosub](./gosub.md), una chiamata a una subroutine con [Call](./call.md) o una [Function](./function.md):
+
+- **Passo** ci entra e si ferma sulla sua prima riga.
+- **Esegui istruzione/routine** esegue tutta la riga, con tutto quello che chiama, e si ferma sulla riga successiva.
+- **Esci da istruzione/routine** prosegue finché il GOSUB, la subroutine o la funzione in cui si trova il programma non è tornato, e si ferma di nuovo sulla riga che l'ha chiamato, così vedi che cosa succede al risultato. Si può scegliere solo quando il programma è fermo dentro uno di essi.
+
+Come funziona: il debugger tiene il conto di quanto il programma è in profondità nelle chiamate. Ogni GOSUB, ogni CALL e ogni chiamata di funzione aggiunge uno, e ogni RETURN (o END SUBROUTINE, END FUNCTION) toglie uno; il programma principale è a profondità 0. Quando premi **Esegui istruzione/routine**, il debugger annota la profondità a cui è fermo e prosegue fino a una riga a quella profondità o meno. **Esci da istruzione/routine** prosegue fino a una riga a profondità minore. Visto che conta solo la profondità, funziona anche con una funzione che chiama sé stessa: Esegui istruzione/routine su una riga che la chiama esegue tutte le chiamate interne, quante che siano. Esegui istruzione/routine sull'ultima riga di una funzione torna alla riga che l'ha chiamata, proprio come Esci da istruzione/routine.
+
+Tutti e due si fermano comunque su un punto di interruzione o su un errore lungo la strada, e avanzano alla velocità di debug impostata nelle preferenze, come **Esegui fino a**.
+
+    total = 0
+    for i = 1 to 3
+       total = total + square(i)
+    next i
+    print total
+    end
+
+    function square(n)
+       return n * n
+    end function
+
+Avvialo con **Debug** e premi **Passo** finché la riga 3 non è evidenziata, poi ancora una volta **Passo**: il debugger entra in square e si ferma su return n * n. Premi **Esci da istruzione/routine** ed è di nuovo sulla riga 3, dove il risultato viene sommato a total. Se invece sulla riga 3 premi **Esegui istruzione/routine**, square viene eseguita senza fermarsi e il debugger si ferma sulla riga 4.
 
 ### La finestra di osservazione variabili
 
@@ -76,4 +103,4 @@ Avvialo con **Debug** e premi **Passo** qualche volta guardando total nella fine
 
 ### Disponibilità
 
-La pausa, l'arresto su un errore, Esegui fino a a piena velocità e la ricomparsa dell'editor quando il debugger si ferma fanno parte del [progetto di continuazione di BASIC-256 v2.1](https://github.com/uglymike17/basic256) e sono stati aggiunti in BASIC-256 2.4.
+La pausa, l'arresto su un errore, Esegui fino a a piena velocità, la ricomparsa dell'editor quando il debugger si ferma, Esegui istruzione/routine ed Esci da istruzione/routine fanno parte del [progetto di continuazione di BASIC-256 v2.1](https://github.com/uglymike17/basic256) e sono stati aggiunti in BASIC-256 2.3.3.

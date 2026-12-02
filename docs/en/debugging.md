@@ -14,16 +14,43 @@ When a program does not do what you expect, the debugger in the IDE lets you wat
 | Run | F5 | run the program normally |
 | Debug | Ctrl+F5 | start the program in the debugger, stopped before its first line |
 | Step | F11 | run one line and stop again |
+| Step Over | F10 | run the whole line, including any GOSUB, subroutine or function it calls, and stop on the next line |
+| Step Out | Shift+F11 | run on until the GOSUB, subroutine or function the program is in has returned |
 | Run to | Ctrl+F11 | run on until the next breakpoint |
 | Pause | F6 | stop a running program at the next line it reaches |
 | Stop | Shift+F5 | end the program |
 | Clear all breakpoints | | remove every breakpoint from the program |
 
-Debug, Step, Run to, Pause and Stop are on the main toolbar too.
+Debug, Step, Run to, Pause and Stop are on the main toolbar too. Step Over and Step Out are in the Run menu only.
 
 ### Breakpoints
 
 Click in the grey strip beside a line number to set a breakpoint: a red dot appears, and **Run to** stops just before that line runs. Click the dot again to remove it. Breakpoints can be set before a run and while the debugger is stopped, but not during a normal Run.
+
+### Step, Step Over and Step Out
+
+The three step commands differ only in what they do with a [Gosub](./gosub.md), a [Call](./call.md) to a subroutine or a [Function](./function.md):
+
+- **Step** goes into it, and stops on its first line.
+- **Step Over** runs the whole line, including everything it calls, and stops on the next line.
+- **Step Out** runs on until the GOSUB, subroutine or function the program is in has returned, and stops back on the line that called it, so you can see what happens to the result. It can only be chosen while the program is stopped inside one.
+
+How it works: the debugger keeps count of how deep the program is in calls. Every GOSUB, CALL or function call adds one, and every RETURN (or END SUBROUTINE, END FUNCTION) takes one away; the main program is at depth 0. When you press **Step Over**, the debugger notes the depth it is stopped at and runs on until it reaches a line at that depth or less. **Step Out** runs on until it reaches a line at a smaller depth. Because only the depth counts, a function that calls itself works too: Step Over on a line that calls it runs all the calls inside, however many there are. Step Over on the last line of a function goes back to the line that called it, just like Step Out.
+
+Both still stop at a breakpoint or an error on the way, and they go at the debugging speed set in Preferences, like **Run to**.
+
+    total = 0
+    for i = 1 to 3
+       total = total + square(i)
+    next i
+    print total
+    end
+
+    function square(n)
+       return n * n
+    end function
+
+Start it with **Debug** and press **Step** until line 3 is highlighted, then press **Step** once more: the debugger goes into square and stops on return n * n. Press **Step Out** and it is back on line 3, where the result is added to total. Press **Step Over** on line 3 instead, and square runs without stopping; the debugger stops on line 4.
 
 ### The Variable Watch window
 
@@ -76,4 +103,4 @@ Start it with **Debug** and press **Step** a few times while you watch total in 
 
 ### Availability
 
-Pause, stopping on an error, full-speed Run to and showing the editor when the debugger stops are part of the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256), and were added in BASIC-256 2.4.
+Pause, stopping on an error, full-speed Run to, showing the editor when the debugger stops, Step Over and Step Out are part of the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256), and were added in BASIC-256 2.3.3.
