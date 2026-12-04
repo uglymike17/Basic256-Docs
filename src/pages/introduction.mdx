@@ -27,6 +27,16 @@ This project is the actively maintained continuation of the original BASIC256, b
 - Lots of example programs
 - Simple BASIC syntax
 - Free and open source (GPL3)
+- A free 600+ page ebook tutorial, [*A Guide to BASIC256*](https://basic256.org/book/), that teaches programming step by step with 245 example programs
+
+## What's new in BASIC256 2.3.3
+
+- The documentation is now complete in eight languages: every page can be read in English, Dutch, French, German, Hindi, Italian, Portuguese and Spanish (see [Choose a Language](/docs/languages)). French and Dutch were brought up to date, German was rewritten, and Hindi, Italian, Portuguese and Spanish are new. Russian covers part of the language, and the rest is shown in English.
+- F1 opens the help page for the word under the cursor in the language the IDE is shown in, for Dutch, French, German, Hindi, Italian, Portuguese, Russian and Spanish. Any other language opens the English page.
+- The Variable Watch window is now fully translated in Dutch, French, German, Italian, Portuguese, Russian and Spanish, and the new debugger commands are translated into all eight languages.
+- The debugger gains Step Over (F10), Step Out (Shift+F11) and Pause (F6). Step Over runs the current line, including any GOSUB, subroutine or function it calls, and stops at the next one; Step Out runs until the current call returns; Pause stops a running program where it is. See [Debugging in the IDE](/docs/en/debugging).
+- With the debugging speed in Preferences at Fast, Run to runs to the breakpoint at full speed, and a Debug run that hits an error stops on that line instead of ending, so the variables can still be looked at.
+- The Variable Watch window shows the first 1000 elements of an array or map and the first 1000 characters of a string, so a huge value no longer holds up a Debug run; map elements appear as they are assigned, and every variable is shown when a program pauses.
 
 ## What's new in BASIC256 2.3.2
 
@@ -416,13 +426,15 @@ The GitHub repository [uglymike17/basic256](https://github.com/uglymike17/basic2
 - BASIC256 v2.3.0 has a major upgrade to the Text Output window (fonts, colors, cursor placement, console emulation etc) and makes the product more resilient to bad actors.
 - BASIC256 v2.3.1 adds a GUI toolkit module, gives the module routines their own prefixes, adds ARRAYADD and an IDE that turns dark with the system.
 - BASIC256 v2.3.2 adds a Hindi IDE, completes the IDE translations in seven more languages, speeds up graphics without FASTGRAPHICS and fixes the bugs found while writing *A Guide to BASIC256*.
+- BASIC256 v2.3.3 completes the documentation in eight languages, opens F1 help in the IDE's language and brings Step Over, Step Out, Pause and a faster debugger.
 
 ## Roadmap
 
 Development continues with an emphasis on educational value while preserving backward compatibility.
 
 - Packaging (BASIC256 is already in Debian and Raspbian)
-- More standard modules (like a BTK2-like graphical module)
+- More standard modules
+- Autocomplete and syntax checking in the IDE
 - More/Better/Updated examples
 - Education tutorials
 - New language features when using modules would be too slow.

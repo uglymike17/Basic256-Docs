@@ -17,22 +17,26 @@ const FeatureList = [
     ),
   },
   {
-    title: 'Learn by Example',
-    img: 'img/wiki/gamesballoons.png',
+    title: 'A 600+ page free textbook!',
+    img: 'img/wiki/book_cover.png',
+    link: 'https://basic256.org/book/',
     description: (
       <>
-        BASIC-256 comes with ready-to-run Examples, on the desktop and in
-        the browser, from simple games to sprite animation and generative art.
+        <em>A guide to BASIC256</em> teaches programming step by step, from
+        your first PRINT to games, sound, sprites and modules, with 245
+        example programs. Download it free, whole or chapter by chapter.
       </>
     ),
   },
   {
     title: 'In Your Language',
     img: 'img/wiki/jmreneau_mobius.png',
+    link: '/docs/languages',
     description: (
       <>
-        Documentation available in English, French, German, Dutch, and
-        Russian, migrated from the original BASIC-256 wiki.
+        Every page in English, Dutch, French, German, Hindi, Italian,
+        Portuguese and Spanish, with Russian under way. Press F1 in the IDE
+        to open help in the language the IDE is shown in.
       </>
     ),
   },
