@@ -25,6 +25,10 @@ const FeatureList = [
         <em>A guide to BASIC256</em> teaches programming step by step, from
         your first PRINT to games, sound, sprites and modules, with 245
         example programs. Download it free, whole or chapter by chapter.
+        Now also in Spanish:{' '}
+        <Link to="https://drive.google.com/file/d/1mKGnTx6lptpwbg97s19CwSof9tH8Q7Ei/view?usp=drive_link">
+          <em>Una Guía para BASIC256</em>
+        </Link>.
       </>
     ),
   },
