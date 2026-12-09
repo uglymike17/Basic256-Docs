@@ -1,38 +1,82 @@
 ---
-title: "String bewerkingen"
-sidebar_label: "String bewerkingen"
+title: "Werken met strings"
+sidebar_label: "Werken met strings"
 ---
 
-# String bewerkingen
+## Werken met strings (overzicht)
 
-## Waarom
+Een **string** is een stuk tekst: een woord, een zin, een naam of zelfs één letter. Op deze pagina vind je alle functies om met strings te werken: stukken eruit halen, zoeken, vervangen, opsplitsen en netjes opmaken. Klik op een naam om de volledige uitleg met een voorbeeld te lezen.
 
-Als je met de computer iets met woorden wil doen, heeft de computer een aantal functies nodig om met de woorden en letters te leren spelen en werken.
+Een paar dingen om te weten voor je begint:
 
-## Welke opdrachten hebben we?
+- Twee strings plak je aan elkaar met `+` of `&`: `"Hallo " + naam$`.
+- De letters van een string tellen vanaf **1**: in `"BASIC"` is de B letter 1.
+- De functies waarvan de naam op een **x** eindigt (Instrx, Countx, Midx, Replacex, Explodex), zoeken met een **reguliere uitdrukking**: een patroon zoals "drie cijfers na elkaar". Met [RegexMinimal](./regexminimal.md) stel je in hoeveel tekst zo'n patroon neemt.
 
-| Opdracht | Wat doet het |
+### Stukken uit een string halen
+
+| Functie | Wat doet het |
 |----|----|
-| [Asc](./asc.md) | Geef de ASCII waarde van een karakter |
-| [Chr](./chr.md) | Geef het karakter van de ASCII waarde terug |
-| [Decimal](./decimal.md) | hoeveel cijfers na de komma wil je zien? |
-| [Instr](./instr.md) | Een naald in een hooiberg zoeken…. |
-| [Instrx](./instrx.md) | Een speciale naald in een hooiberg zoeken…. |
-| [Count](./count.md) | hoeveel keer vind je mijn naald? |
-| [Countx](./countx.md) | hoeveel keer vind je mijn *speciale* naald? |
-| [Explode](./explode.md) | een string mooi splitsen |
-| [Explodex](./explodex.md) | een sting mooi *speciaal* splitsen |
-| [Implode](./implode.md) | apparte array elementen in één string plakken |
-| [Left](./left.md) | het linkergedeelte van een string |
-| [Length](./length.md) | hoe lang is een string? |
-| [Lower](./lower.md) | vervangt hoodletters door kleine letters |
-| [Mid](./mid.md) | neemt een middelste deel uit een string |
-| [MD5](./md5.md) | Berekent een soort unieke onkraakbare code !!! Supergeheim! |
-| [Replace](./replace.md) | de ene sting wordt door een andere vervangen |
-| [Replacex](./replacex.md) | de ene sting wordt door een andere vervangen, ’t zelfde als het vorige, maar moeilijker (=) |
-| [Right](./right.md) | als je enkel het rechste gedeelte van de string wil |
-| [String](./string.md) | om getallen om te zetten in een string. |
-| [Upper](./upper.md) | ALLEMAAL HOODLETTERS…. |
+| [Left](./left.md) | Een aantal letters van links. |
+| [Length](./length.md) | Hoe lang is een string? |
+| [Mid](./mid.md) | Een stuk uit het midden. |
+| [Midx](./midx.md) | Het eerste stuk dat bij een patroon past. |
+| [Right](./right.md) | Een aantal letters van rechts. |
+
+### Zoeken en tellen
+
+| Functie | Wat doet het |
+|----|----|
+| [Count](./count.md) | Hoeveel keer staat de naald in de hooiberg? |
+| [Countx](./countx.md) | Hoeveel keer past een patroon in de hooiberg? |
+| [Instr](./instr.md) | Waar staat de naald in de hooiberg? |
+| [Instrx](./instrx.md) | Waar past een patroon in de hooiberg? |
+
+### Vervangen en veranderen
+
+| Functie | Wat doet het |
+|----|----|
+| [Lower](./lower.md) | Alles in kleine letters. |
+| [Replace](./replace.md) | Vervangt een stuk tekst door een ander. |
+| [Replacex](./replacex.md) | Vervangt alles wat bij een patroon past. |
+| [Upper](./upper.md) | ALLES IN HOOFDLETTERS. |
+
+### Opsplitsen en samenvoegen
+
+| Functie | Wat doet het |
+|----|----|
+| [Explode](./explode.md) | Knipt een string in stukken op een scheidingsteken en geeft een tabel terug. |
+| [Explodex](./explodex.md) | Knipt een string in stukken op een patroon. |
+| [Implode](./implode.md) | Plakt de elementen van een tabel samen tot één string. |
+
+### Netjes opmaken
+
+| Functie | Wat doet het |
+|----|----|
+| [Ljust](./ljust.md) | Links uitlijnen: vult rechts aan tot een vaste lengte. |
+| [LTrim](./ltrim.md) | Haalt de spaties links weg. |
+| [Rjust](./rjust.md) | Rechts uitlijnen: vult links aan tot een vaste lengte. |
+| [RTrim](./rtrim.md) | Haalt de spaties rechts weg. |
+| [Trim](./trim.md) | Haalt de spaties aan beide kanten weg. |
+| [Zfill](./zfill.md) | Vult links aan met nullen: `007`. |
+
+### Letters, codes en getallen
+
+| Functie | Wat doet het |
+|----|----|
+| [Asc](./asc.md) | De code van een letter (bijvoorbeeld 65 voor A). |
+| [Chr](./chr.md) | De letter bij een code (bijvoorbeeld A bij 65). |
+| [String](./string.md) | Maakt van een getal een string. |
+
+Om van een string weer een getal te maken, gebruik je [Int](./int.md) of [Float](./float.md). [IsNumeric](./isnumeric.md) vertelt je eerst of dat kan.
+
+### Andere
+
+| Functie | Wat doet het |
+|----|----|
+| [MD5](./md5.md) | Maakt een "vingerafdruk" van een string: een code die verandert als er ook maar één letter anders is. |
+| [Serialize](./serialize.md) | Zet een hele tabel om in één string, bijvoorbeeld om te bewaren in een bestand. |
+| [Unserialize](./unserialize.md) | Maakt van zo'n string weer een tabel. |
 
 ------------------------------------------------------------------------
 

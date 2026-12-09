@@ -24,6 +24,9 @@ Deze documentatie is geschreven voor iedereen die met BASIC-256 begint te progra
 - [Opties voor de opdrachtregel](./commandline.md)
 - [Foutcodes van de compiler](./compileerrorcodes.md)
 - [Grafische functies (overzicht)](./a_real_dali.md)
+- [Lezen en schrijven met bestanden (overzicht)](./write_and_read.md)
+- [Werken met strings (overzicht)](./stringcommand.md)
+- [Wiskundige functies (overzicht)](./mathematical.md)
 - [Het tekstuitvoervenster (overzicht)](./textoutputwindow.md)
 - [GUI-toolkit (overzicht)](./toolkit.md)
 - [Schildpadgrafiek (overzicht)](./turtle.md)
@@ -78,6 +81,8 @@ Deze documentatie is geschreven voor iedereen die met BASIC-256 begint te progra
 [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
 #### Invoer en uitvoer met bestanden en de seriële poort
+
+[Lezen en schrijven met bestanden](./write_and_read.md) (overzicht)
 
 [Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Toestemming voor bestanden](./filepermissions.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
@@ -135,6 +140,8 @@ Deze documentatie is geschreven voor iedereen die met BASIC-256 begint te progra
 
 #### Wiskunde
 
+[Wiskundige functies](./mathematical.md) (overzicht)
+
 [Abs](./abs.md), [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Ceil](./ceil.md), [Cos](./cos.md), [Degrees](./degrees.md), [Exp](./exp.md), [Float](./float.md), [Floor](./floor.md), [Int](./int.md), [IsNumeric](./isnumeric.md), [Log](./log.md), [Log10](./log10.md), [Noise](./noise.md), [Radians](./radians.md), [Rand](./rand.md), [Round](./round.md), [Seed](./seed.md), [Sin](./sin.md), [Sqr](./sqr.md), [Tan](./tan.md)
 
 #### Vectoren en matrices
@@ -162,6 +169,8 @@ Deze documentatie is geschreven voor iedereen die met BASIC-256 begint te progra
 [Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
 #### Werken met strings
+
+[Werken met strings](./stringcommand.md) (overzicht)
 
 [Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
