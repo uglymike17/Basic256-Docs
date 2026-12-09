@@ -62,10 +62,10 @@ Chaque module fourni a une routine d’aide qui affiche son contenu dans la fen�
 
     include "math.kbs"
 
-    print ma_hypot(3, 4)            # 5  -- longueur de l’hypoténuse
-    print ma_clamp(15, 0, 10)       # 10 -- limiter à un intervalle
+    print ma_hypot(3, 4)            # 5.0 -- longueur de l’hypoténuse
+    print ma_clamp(15, 0, 10)       # 10  -- limiter à un intervalle
     print ma_randint(1, 6)          # un lancer de dé au hasard, de 1 à 6
-    print ma_map(5, 0, 10, 0, 100)  # 50 -- passer de 0..10 à 0..100
+    print ma_map(5, 0, 10, 0, 100)  # 50.0 -- passer de 0..10 à 0..100
 
 **Utilitaires pour les tableaux**
 

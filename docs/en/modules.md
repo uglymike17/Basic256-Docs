@@ -62,10 +62,10 @@ Each bundled module has a help routine that prints its contents in the [Text Out
 
     include "math.kbs"
 
-    print ma_hypot(3, 4)            # 5  -- length of the hypotenuse
-    print ma_clamp(15, 0, 10)       # 10 -- constrain to a range
+    print ma_hypot(3, 4)            # 5.0 -- length of the hypotenuse
+    print ma_clamp(15, 0, 10)       # 10  -- constrain to a range
     print ma_randint(1, 6)          # a random dice roll, 1 to 6
-    print ma_map(5, 0, 10, 0, 100)  # 50 -- rescale from 0..10 to 0..100
+    print ma_map(5, 0, 10, 0, 100)  # 50.0 -- rescale from 0..10 to 0..100
 
 **Array helpers**
 

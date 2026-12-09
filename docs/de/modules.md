@@ -62,10 +62,10 @@ Jedes mitgelieferte Modul hat eine Hilfe-Routine, die seinen Inhalt im [Textausg
 
     include "math.kbs"
 
-    print ma_hypot(3, 4)            # 5  -- Länge der Hypotenuse
-    print ma_clamp(15, 0, 10)       # 10 -- auf einen Bereich begrenzen
+    print ma_hypot(3, 4)            # 5.0 -- Länge der Hypotenuse
+    print ma_clamp(15, 0, 10)       # 10  -- auf einen Bereich begrenzen
     print ma_randint(1, 6)          # ein zufälliger Würfelwurf, 1 bis 6
-    print ma_map(5, 0, 10, 0, 100)  # 50 -- von 0..10 auf 0..100 umrechnen
+    print ma_map(5, 0, 10, 0, 100)  # 50.0 -- von 0..10 auf 0..100 umrechnen
 
 **Hilfsfunktionen für Arrays**
 

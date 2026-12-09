@@ -62,10 +62,10 @@ Cada módulo incluido tiene una rutina de ayuda que muestra su contenido en la [
 
     include "math.kbs"
 
-    print ma_hypot(3, 4)            # 5  -- longitud de la hipotenusa
-    print ma_clamp(15, 0, 10)       # 10 -- limitar a un intervalo
+    print ma_hypot(3, 4)            # 5.0 -- longitud de la hipotenusa
+    print ma_clamp(15, 0, 10)       # 10  -- limitar a un intervalo
     print ma_randint(1, 6)          # una tirada de dado al azar, de 1 a 6
-    print ma_map(5, 0, 10, 0, 100)  # 50 -- pasar de la escala 0..10 a 0..100
+    print ma_map(5, 0, 10, 0, 100)  # 50.0 -- pasar de la escala 0..10 a 0..100
 
 **Funciones para arrays**
 

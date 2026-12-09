@@ -62,10 +62,10 @@ Ogni modulo fornito ha una routine di aiuto che stampa il suo contenuto nella [f
 
     include "math.kbs"
 
-    print ma_hypot(3, 4)            # 5  -- lunghezza dell'ipotenusa
-    print ma_clamp(15, 0, 10)       # 10 -- limita a un intervallo
+    print ma_hypot(3, 4)            # 5.0 -- lunghezza dell'ipotenusa
+    print ma_clamp(15, 0, 10)       # 10  -- limita a un intervallo
     print ma_randint(1, 6)          # un lancio di dado casuale, da 1 a 6
-    print ma_map(5, 0, 10, 0, 100)  # 50 -- riscala da 0..10 a 0..100
+    print ma_map(5, 0, 10, 0, 100)  # 50.0 -- riscala da 0..10 a 0..100
 
 **Funzioni per gli array**
 

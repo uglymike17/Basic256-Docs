@@ -62,10 +62,10 @@ Elke meegeleverde module heeft een hulproutine die haar inhoud print in het [Tek
 
     include "math.kbs"
 
-    print ma_hypot(3, 4)            # 5  -- length of the hypotenuse
-    print ma_clamp(15, 0, 10)       # 10 -- constrain to a range
-    print ma_randint(1, 6)          # a random dice roll, 1 to 6
-    print ma_map(5, 0, 10, 0, 100)  # 50 -- rescale from 0..10 to 0..100
+    print ma_hypot(3, 4)            # 5.0 -- de schuine zijde van een driehoek
+    print ma_clamp(15, 0, 10)       # 10  -- binnen 0 tot 10 gehouden
+    print ma_randint(1, 6)          # een dobbelsteen: 1 tot en met 6
+    print ma_map(5, 0, 10, 0, 100)  # 50.0 -- van 0..10 omgerekend naar 0..100
 
 **Hulpjes voor tabellen**
 

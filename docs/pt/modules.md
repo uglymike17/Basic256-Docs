@@ -62,10 +62,10 @@ Cada módulo incluído tem uma rotina de ajuda que mostra o seu conteúdo na [á
 
     include "math.kbs"
 
-    print ma_hypot(3, 4)            # 5  -- comprimento da hipotenusa
-    print ma_clamp(15, 0, 10)       # 10 -- limitar a um intervalo
+    print ma_hypot(3, 4)            # 5.0 -- comprimento da hipotenusa
+    print ma_clamp(15, 0, 10)       # 10  -- limitar a um intervalo
     print ma_randint(1, 6)          # um lançamento de dado, de 1 a 6
-    print ma_map(5, 0, 10, 0, 100)  # 50 -- mudar a escala de 0..10 para 0..100
+    print ma_map(5, 0, 10, 0, 100)  # 50.0 -- mudar a escala de 0..10 para 0..100
 
 **Funções para arrays**
 
