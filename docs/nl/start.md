@@ -23,6 +23,7 @@ Deze documentatie is geschreven voor iedereen die met BASIC-256 begint te progra
 - [Fout- en waarschuwingscodes tijdens de uitvoering](./errorcodes.md)
 - [Opties voor de opdrachtregel](./commandline.md)
 - [Foutcodes van de compiler](./compileerrorcodes.md)
+- [Grafische functies (overzicht)](./a_real_dali.md)
 - [Het tekstuitvoervenster (overzicht)](./textoutputwindow.md)
 - [GUI-toolkit (overzicht)](./toolkit.md)
 - [Schildpadgrafiek (overzicht)](./turtle.md)
@@ -81,6 +82,8 @@ Deze documentatie is geschreven voor iedereen die met BASIC-256 begint te progra
 [Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Toestemming voor bestanden](./filepermissions.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
 #### Grafiek
+
+[Grafische functies](./a_real_dali.md) (overzicht)
 
 ##### Grafiek - kleuren
 
