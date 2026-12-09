@@ -19,7 +19,7 @@ De test wordt uitgevoerd na de uitvoering van de opdracht(en).
 
 ### Zie ook
 
-[For / Next](./fornext.md), [While / End While](./whileendwhile.md)
+[For / Next](./fornext.md), [While / End While](./while.md)
 
 ### Voorbeeld
 
@@ -45,4 +45,4 @@ Geeft volgend resultaat
 
 ------------------------------------------------------------------------
 
-[vorige](./fornext.md) \| [Programma Controle](./programcontrol.md) \| [volgende](./end.md)
+[vorige](./fornext.md) \| [volgende](./end.md)

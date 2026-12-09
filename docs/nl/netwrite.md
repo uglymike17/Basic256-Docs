@@ -30,4 +30,4 @@ Uitgewerkt voorbeeld op [NetConnect](./netconnect.md).
 
 ------------------------------------------------------------------------
 
-[vorige](./netread.md) \| [Netwerk](./network.md)
+[vorige](./netread.md)

@@ -98,4 +98,4 @@ toont dan
 
 ------------------------------------------------------------------------
 
-[vorige](./netclose.md) \| [Netwerk](./network.md) \| [volgende](./netdata.md)
+[vorige](./netclose.md) \| [volgende](./netdata.md)

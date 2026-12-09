@@ -27,4 +27,4 @@ Volg het voorbeeld van de [foutboodschappen lijst](./errorcodes.md)
 
 ------------------------------------------------------------------------
 
-[vorige](./lasterrormessage.md) \| [Foutafhandeling](./errorhandling.md) \| [volgende](./onerror.md)
+[vorige](./lasterrormessage.md) \| [volgende](./onerror.md)

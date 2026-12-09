@@ -32,4 +32,4 @@ Meer informatie over databases in het algemetn en SQLite in het bijzonder vind j
 
 ------------------------------------------------------------------------
 
-[Databank](./databases.md) \| [volgende](./dbcloseset.md)
+[volgende](./dbcloseset.md)

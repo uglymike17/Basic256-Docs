@@ -27,4 +27,4 @@ Uitgewerkt voorbeeld vind je op de [DBOpen](./dbopen.md) pagina.
 
 ------------------------------------------------------------------------
 
-[vorige](./dbrow.md) \| [Databank](./databases.md)
+[vorige](./dbrow.md)

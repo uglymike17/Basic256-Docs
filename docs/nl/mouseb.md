@@ -32,4 +32,4 @@ De functie geeft de huidige knop weer die ingedrukt wordt, naar analogie van [cl
 
 ------------------------------------------------------------------------
 
-[vorige](./clicky.md) \| [Muisbesturing](./mouse_interaction.md) \| [volgende](./mousex.md)
+[vorige](./clicky.md) \| [volgende](./mousex.md)

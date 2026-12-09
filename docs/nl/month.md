@@ -50,4 +50,4 @@ Op nieuwjaar 2013 wordt dan volgende getoond
 
 ------------------------------------------------------------------------
 
-[vorige](./day.md) \| [Datum en Uur](./datehour.md) \| [volgende](./year.md)
+[vorige](./day.md) \| [volgende](./year.md)

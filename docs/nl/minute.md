@@ -48,4 +48,4 @@ Toont ongeveer zo iets.\
 
 ------------------------------------------------------------------------
 
-[vorige](./hour.md) \| [Datum en Uur](./datehour.md) \| [volgende](./second.md)
+[vorige](./hour.md) \| [volgende](./second.md)

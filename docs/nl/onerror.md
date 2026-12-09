@@ -29,4 +29,4 @@ Volg het voorbeeld van de [foutboodschappen lijst](./errorcodes.md)
 
 ------------------------------------------------------------------------
 
-[vorige](./offerror.md) \| [Foutafhandeling](./errorhandling.md)
+[vorige](./offerror.md)

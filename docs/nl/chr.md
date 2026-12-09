@@ -33,4 +33,4 @@ toont dan
 
 ------------------------------------------------------------------------
 
-[vorige](./asc.md) \| [Stringbewerkingen](./stringcommand.md) \| [volgende](./decimal.md)
+[vorige](./asc.md) \| [Stringbewerkingen](./stringcommand.md)

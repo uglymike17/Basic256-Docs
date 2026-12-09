@@ -35,4 +35,4 @@ maakt eenzelfde geluid geduren 1/10 seconde en telkens luider.
 
 ------------------------------------------------------------------------
 
-[vorige](./sound.md) \| [Geluid](./sound_commands.md) \| [volgende](./wavplay.md)
+[vorige](./sound.md) \| [volgende](./wavplay.md)

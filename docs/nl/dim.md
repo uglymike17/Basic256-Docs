@@ -47,4 +47,4 @@ wordt dan
 
 ------------------------------------------------------------------------
 
-[Tabellen](./arraycommands.md) \| [volgende](./redim.md)
+[volgende](./redim.md)

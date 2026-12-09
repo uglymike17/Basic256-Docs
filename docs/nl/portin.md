@@ -31,4 +31,4 @@ Het voorbeeld staat op de [PortOut](./portout.md) pagina.
 
 ------------------------------------------------------------------------
 
-[vorige](./setsettings.md) \| [Speciale Opdrachten](./miscellaneous.md) \| [volgende](./portout.md)
+[vorige](./setsetting.md) \| [volgende](./portout.md)

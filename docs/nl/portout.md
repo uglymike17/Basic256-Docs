@@ -37,4 +37,4 @@ gaat de getallen 0-255 naar de eerste standaard printer poort sturen en de waard
 
 ------------------------------------------------------------------------
 
-[vorige](./portin.md) \| [Speciale Opdrachten](./miscellaneous.md)
+[vorige](./portin.md)

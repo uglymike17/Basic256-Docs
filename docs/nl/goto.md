@@ -50,4 +50,4 @@ zal het volgende tonen
 
 ------------------------------------------------------------------------
 
-[vorige](./goto.md) \| [Programma Controle](./programcontrol.md) \| [volgende](./fornext.md)
+[vorige](./goto.md) \| [volgende](./fornext.md)

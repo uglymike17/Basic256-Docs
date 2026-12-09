@@ -25,10 +25,6 @@ print " Maar dit niet. Dit komt op de tweede regel."
 
 ![print.png](@site/static/img/wiki/nl/print.png)
 
-### Zie Ook
-
-[Decimal](./decimal.md)
-
 ------------------------------------------------------------------------
 
-[vorige](./key.md) \| [klavier en tekst](./keyboard.md) \| [volgende](./cls.md)
+[vorige](./key.md) \| [volgende](./cls.md)

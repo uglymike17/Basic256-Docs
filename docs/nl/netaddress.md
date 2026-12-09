@@ -30,4 +30,4 @@ print "Mijn netwerk adress is:" + netaddress
 
 ------------------------------------------------------------------------
 
-[Netwerk](./network.md) \| [volgende](./netclose.md)
+[volgende](./netclose.md)

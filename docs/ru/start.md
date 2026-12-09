@@ -10,7 +10,6 @@ sidebar_label: "Start"
 - [Строковые константы](./stringconstants.md)
 - [Переменные](./variables.md)
 - [Массивы](./arrays.md)
-- [Безымянные массивы](./anonymousarrays.md)
 - [Операторы](./operators.md)
 - [Отладка в IDE](./debugging.md)
 - [Коды ошибок](./errorcodes.md)
@@ -26,7 +25,7 @@ sidebar_label: "Start"
 - [FastGraphics](./fastgraphics.md), [Fill](../en/fill.md), [Float](./float.md), [Floor](./floor.md), [Font](./font.md), [For Each / Next](../en/foreach.md), [For / Next](./fornext.md), [Freedb](../en/freedb.md), [Freedbset](../en/freedbset.md), [Freefile](../en/freefile.md), [Freenet](../en/freenet.md), [FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md), [Function](../en/function.md)
 - [GetBrushColor](../en/getbrushcolor.md), [GetClipboardImage](../en/getclipboardimage.md), [GetClipboardString](../en/getclipboardstring.md), [GetColor](./getcolor.md), [GetPenWidth](../en/getpenwidth.md), [GetSetting](./getsetting.md), [GetSlice](./getslice.md), [Global](../en/global.md), [Gosub](./gosubreturn.md), [Goto](./goto.md), [Graphheight](./graphheight.md), [Graphsize](./graphsize.md), [GraphToolBarVisible](../en/graphtoolbarvisible.md), [GraphVisible](../en/graphvisible.md), [Graphwidth](./graphwidth.md)
 - [Hour](./hour.md)
-- [If Then](./ifthen.md), [ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Imgload](./imgload.md), [Imgsave](./imgsave.md), [Implode](../en/implode.md), [Include](../en/include.md), [Input](./input.md), [Input Float](./input.md), [Input Integer](./input.md), [Input String](./input.md), [Instr](./instr.md), [Instrx](./instrx.md), [Int](./int.md), [IsNumeric](../en/isnumeric.md)
+- [If Then](./if.md), [ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Imgload](./imgload.md), [Imgsave](./imgsave.md), [Implode](../en/implode.md), [Include](../en/include.md), [Input](./input.md), [Input Float](./input.md), [Input Integer](./input.md), [Input String](./input.md), [Instr](./instr.md), [Instrx](./instrx.md), [Int](./int.md), [IsNumeric](../en/isnumeric.md)
 - [Key](./key.md), [Keypressed](../en/keypressed.md), [Kill](./kill.md)
 - [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Left](./left.md), [Length](./length.md), [Line](./line.md), [Ljust](../en/ljust.md), [Log](./log.md), [Log10](./log10.md), [Lower](./lower.md), [LTrim](../en/ltrim.md)
 - [MainToolBarVisible](../en/maintoolbarvisible.md), [Map](../en/map.md), [Maximize](../en/maximize.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](../en/midx.md), [Minute](./minute.md), [mkdir](../en/mkdir.md), [Month](./month.md), [Mouseb](./mouseb.md), [Mousex](./mousex.md), [Mousey](./mousey.md), [Msec](../en/msec.md)
@@ -38,7 +37,7 @@ sidebar_label: "Start"
 - [Tan](./tan.md), [Text](./text.md), [TextHeight](../en/textheight.md), [TextWidth](../en/textwidth.md), [Then](../en/then.md), [ThrowError](../en/throwerror.md), [ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md), [Trim](../en/trim.md), [Try / Catch / End Try](../en/try.md), [TypeOf](../en/typeof.md)
 - [Unassign](../en/unassign.md), [Unload](../en/unload.md), [Unserialize](../en/unserialize.md), [Until](../en/until.md), [Upper](./upper.md)
 - [VariableWatch](../en/variablewatch.md), [Version](../en/version.md), [Volume](./volume.md)
-- [WAVlength](../en/wavlength.md), [WAVpause](../en/wavpause.md), [WAVplay](./wavplay.md), [WAVpos](../en/wavpos.md), [WAVseek](../en/wavseek.md), [WAVstate](../en/wavstate.md), [WAVstop](./wavstop.md), [WAVwait](./wavwait.md), [While / End While](./whileendwhile.md), [Write](./write.md), [Writebyte](../en/writebyte.md), [Writeline](./writeline.md)
+- [WAVlength](../en/wavlength.md), [WAVpause](../en/wavpause.md), [WAVplay](./wavplay.md), [WAVpos](../en/wavpos.md), [WAVseek](../en/wavseek.md), [WAVstate](../en/wavstate.md), [WAVstop](./wavstop.md), [WAVwait](./wavwait.md), [While / End While](./while.md), [Write](./write.md), [Writebyte](../en/writebyte.md), [Writeline](./writeline.md)
 - [Year](./year.md)
 - [Zfill](../en/zfill.md)
 
@@ -62,9 +61,9 @@ sidebar_label: "Start"
 Работа с сетью**\
 [NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetConnect](./netconnect.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)\**
 Управление программой**\
-[Do / Until](./dountil.md), [End](./end.md), [For / Next](./fornext.md), [Goto](./goto.md), [Gosub / Return](./gosubreturn.md), [If / Then](./ifthen.md), [Pause](./pause.md), [Rem](./rem.md), [While / End While](./whileendwhile.md)\**
+[Do / Until](./dountil.md), [End](./end.md), [For / Next](./fornext.md), [Goto](./goto.md), [Gosub / Return](./gosubreturn.md), [If / Then](./if.md), [Pause](./pause.md), [Rem](./rem.md), [While / End While](./while.md)\**
 Работа со строками**\
-[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Decimal](./decimal.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Lower](./lower.md), [MD5](./md5.md), [Mid](./mid.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [String](./string.md), [Upper](./upper.md)\**
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Lower](./lower.md), [MD5](./md5.md), [Mid](./mid.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [String](./string.md), [Upper](./upper.md)\**
 Звук**\
 [Say](./say.md), [Sound](./sound.md), [Volume](./volume.md)\**
 Время и дата**\

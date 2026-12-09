@@ -49,4 +49,4 @@ Dit voorbeeld komt uit het boek *“So You Want to Learn to Program”?* van (Ja
 
 ------------------------------------------------------------------------
 
-[vorige](./say.md) \| [Geluid](./sound_commands.md) \| [volgende](./volume.md)
+[vorige](./say.md) \| [volgende](./volume.md)

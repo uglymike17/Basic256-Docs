@@ -28,4 +28,4 @@ Volg het voorbeeld van de [foutboodschappen lijst](./errorcodes.md)
 
 ------------------------------------------------------------------------
 
-[vorige](./lasterror.md) \| [Foutafhandeling](./errorhandling.md) \| [volgende](./lasterrorline.md)
+[vorige](./lasterror.md) \| [volgende](./lasterrorline.md)

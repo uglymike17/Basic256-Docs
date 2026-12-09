@@ -21,4 +21,4 @@ Voert een commando of een ander programma uit en wacht tot het klaar is. Er word
 
 ------------------------------------------------------------------------
 
-[Speciale Opdrachten](./miscellaneous.md) \| [volgende](./ostype.md)
+[volgende](./ostype.md)

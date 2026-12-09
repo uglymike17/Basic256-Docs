@@ -36,11 +36,11 @@ dan toont de computer het volgende:
     Dit is de eerste lijn
     En dit is de tweede.
 
-Je hebt ook de mogelijkheid om de uitvoering van het [programma te beïnvloeden, aan te sturen,](./programcontrol.md) door een aantal speciale operatoren:
+Je hebt ook de mogelijkheid om de uitvoering van het programma te beïnvloeden, aan te sturen, door een aantal speciale operatoren:
 
 - [Goto](./goto.md) (verwijzing naar een andere plaats in het programma),
-- [If / Then](./ifthen.md) (voorwaarden om iets te doen),
-- [For / Next](./fornext.md), [Do / Until](./dountil.md), [While / End While](./whileendwhile.md) (verschillende keren hetzelfde laten doen),
+- [If / Then](./if.md) (voorwaarden om iets te doen),
+- [For / Next](./fornext.md), [Do / Until](./dountil.md), [While / End While](./while.md) (verschillende keren hetzelfde laten doen),
 - [Gosub / Return](./gosubreturn.md) (subroutines)
 
 ## Commentaar toevoegen aan je programma

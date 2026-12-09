@@ -53,4 +53,4 @@ Voor // print ” eten.” // wordt uitgevoerd wordt eerst alles van *haaldelijs
 
 ------------------------------------------------------------------------
 
-[vorige](./end.md) \| [Programma Controle](./programcontrol.md) \| [volgende](./ifthen.md)
+[vorige](./end.md) \| [volgende](./if.md)

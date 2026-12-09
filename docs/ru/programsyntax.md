@@ -18,8 +18,8 @@ sidebar_label: "Programsyntax"
 Кроме того, существуют операторы, позволяющие изменять последовательный порядок выполнения команд:
 
 - [Goto](./goto.md) (переход по метке),
-- [If / Then](./ifthen.md) (проверка условия),
-- [For / Next](./fornext.md), [Do / Until](./dountil.md), [While / End While](./whileendwhile.md) (циклы),
+- [If / Then](./if.md) (проверка условия),
+- [For / Next](./fornext.md), [Do / Until](./dountil.md), [While / End While](./while.md) (циклы),
 - [Gosub / Return](./gosubreturn.md) (подпрограммы)
 
 .

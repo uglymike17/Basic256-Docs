@@ -31,4 +31,4 @@ wavstop
 
 ------------------------------------------------------------------------
 
-[vorige](./wavplay.md) \| [Geluid](./sound_commands.md) \| [volgende](./wavwait.md)
+[vorige](./wavplay.md) \| [volgende](./wavwait.md)

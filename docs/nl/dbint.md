@@ -27,4 +27,4 @@ Uitgewerkt voorbeeld vind je op de [DBOpen](./dbopen.md) pagina.
 
 ------------------------------------------------------------------------
 
-[vorige](./dbfloat.md) \| [Databank](./databases.md) \| [volgende](./dbopen.md)
+[vorige](./dbfloat.md) \| [volgende](./dbopen.md)

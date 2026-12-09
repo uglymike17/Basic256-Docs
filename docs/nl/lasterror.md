@@ -28,4 +28,4 @@ Voorbeeld is terug te vinden op de [foutboodschappenpagina](./errorcodes.md)
 
 ------------------------------------------------------------------------
 
-[Foutafhandeling](./errorhandling.md) \| [volgende](./lasterrorextra.md)
+[volgende](./lasterrorextra.md)

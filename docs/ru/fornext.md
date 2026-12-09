@@ -17,4 +17,4 @@ sidebar_label: "Fornext"
 
 #### Смотри также:
 
-[Do / Until](./dountil.md), [While / End While](./whileendwhile.md)
+[Do / Until](./dountil.md), [While / End While](./while.md)

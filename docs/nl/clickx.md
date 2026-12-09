@@ -28,4 +28,4 @@ Zie voorbeeld bij [Clickb](./clickb.md).
 
 ------------------------------------------------------------------------
 
-[vorige](./clickclear.md) \| [Muisbesturing](./mouse_interaction.md) \| [volgende](./clicky.md)
+[vorige](./clickclear.md) \| [volgende](./clicky.md)

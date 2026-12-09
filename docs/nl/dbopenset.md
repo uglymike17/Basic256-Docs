@@ -34,4 +34,4 @@ mislukt de opdracht met `ERROR_PERMISSION`. Zie [File and Folder Permissions](./
 
 ------------------------------------------------------------------------
 
-[vorige](./dbopen.md) \| [Databank](./databases.md) \| [volgende](./dbrow.md)
+[vorige](./dbopen.md) \| [volgende](./dbrow.md)

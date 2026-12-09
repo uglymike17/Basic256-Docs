@@ -52,4 +52,4 @@ alles wat het schrijft in een bestand terechtkomt.
 
 ------------------------------------------------------------------------
 
-[vorige](./editvisible.md) \| [Speciale Opdrachten](./miscellaneous.md) \| [volgende](./getsetting.md)
+[vorige](./editvisible.md) \| [volgende](./getsetting.md)

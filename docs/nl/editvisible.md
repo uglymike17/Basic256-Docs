@@ -34,4 +34,4 @@ editvisible(true)
 
 ------------------------------------------------------------------------
 
-[vorige](./ostype.md) \| [Speciale Opdrachten](./miscellaneous.md) \| [volgende](./commandline.md)
+[vorige](./ostype.md) \| [volgende](./commandline.md)

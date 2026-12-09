@@ -32,4 +32,4 @@ Print "en heb nu na 20 seconden gedaan"
 
 ------------------------------------------------------------------------
 
-[vorige](./ifthen.md) \| [Programma Controle](./programcontrol.md) \| [volgende](./comment.md)
+[vorige](./if.md) \| [volgende](./rem.md)

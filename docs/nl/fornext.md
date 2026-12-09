@@ -38,8 +38,8 @@ geeft als resultaat
 
 ### Zie ook
 
-[Do / Until](./dountil.md), [While / End While](./whileendwhile.md)
+[Do / Until](./dountil.md), [While / End While](./while.md)
 
 ------------------------------------------------------------------------
 
-[vorige](./goto.md) \| [Programma Controle](./programcontrol.md) \| [volgende](./dountil.md)
+[vorige](./goto.md) \| [volgende](./dountil.md)

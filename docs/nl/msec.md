@@ -33,4 +33,4 @@ print "dit programma wordt al " + msec + " milliseconden uitgevoerd."
 
 ------------------------------------------------------------------------
 
-[vorige](./second.md) \| [Datum en Uur](./datehour.md)
+[vorige](./second.md)

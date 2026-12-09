@@ -45,4 +45,4 @@ Heb je gemerkt dat de comuter de leestekens en getallen goed uitspreekt? En dat 
 
 ------------------------------------------------------------------------
 
-[Geluid](./sound_commands.md) \| [volgende](./sound.md)
+[volgende](./sound.md)

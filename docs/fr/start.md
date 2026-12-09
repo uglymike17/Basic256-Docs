@@ -15,7 +15,6 @@ sidebar_label: "Start"
 - [Les tableaux (Arrays)](./arrays.md)
   - [Éléments](./arrayelements.md)
   - [Listes de tableau - valeurs à 1 et 2 dimensions](./lists.md)
-  - [Les tableaux "anonymes" (Anonymous Arrays)](./anonymousarrays.md)
 - [Maps](./maps.md)
   - [Éléments](./mapelements.md)
   - [Listes de map - clés et valeurs](./maplist.md)
@@ -197,4 +196,3 @@ sidebar_label: "Start"
 
 - [Fonctionnalités et Instructions enlevées](./removedfeatures.md)
 - [Configuration requise](./systemrequirements.md)
-- [Informations techniques](./techinformation.md)

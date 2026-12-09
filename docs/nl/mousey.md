@@ -26,4 +26,4 @@ De functie geeft de y-coördinaat terug van de plaats waar u nu met de muis staa
 
 ------------------------------------------------------------------------
 
-[vorige](./mousex.md) \| [Muisbesturing](./mouse_interaction.md)
+[vorige](./mousex.md)

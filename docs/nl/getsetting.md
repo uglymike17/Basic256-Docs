@@ -20,7 +20,7 @@ Deze functie kan standaard af staan omdat er potentieel gevaar is voor de veilgi
 
 ### Zie Ook
 
-[SetSetting](./setsettings.md)
+[SetSetting](./setsetting.md)
 
 ### Voorbeeld
 
@@ -39,4 +39,4 @@ toont dan
 
 ------------------------------------------------------------------------
 
-[vorige](./commandline.md) \| [Speciale Opdrachten](./miscellaneous.md) \| [volgende](./setsettings.md)
+[vorige](./commandline.md) \| [volgende](./setsetting.md)

@@ -42,4 +42,4 @@ zal het volgende tonen
 
 ------------------------------------------------------------------------
 
-[vorige](./system.md) \| [Speciale Opdrachten](./miscellaneous.md) \| [volgende](./editvisible.md)
+[vorige](./system.md) \| [volgende](./editvisible.md)

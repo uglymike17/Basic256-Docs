@@ -29,4 +29,4 @@ Zoals je ziet, wordt de volgende opdracht niet meer uitgevoerd.
 
 ------------------------------------------------------------------------
 
-[vorige](./dountil.md) \| [Programma Controle](./programcontrol.md) \| [volgende](./gosubreturn.md)
+[vorige](./dountil.md) \| [volgende](./gosubreturn.md)

@@ -62,4 +62,4 @@ In BASIC256 ziet het er op de volgende manier uit:
 
 ![array.png](@site/static/img/wiki/nl/array.png)
 
-[vorige](./variables.md) \| [Begin](./start.md) \| [volgende](./anonymousarrays.md)
+[vorige](./variables.md) \| [Begin](./start.md)

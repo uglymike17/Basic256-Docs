@@ -93,4 +93,4 @@ Het resultaat is waar als “A” waar is en “B” onwaar, of als “A” onwa
 | 11 | OR | Logische OF |
 | 12 | XOR | Logische Exclusive OF |
 
-[vorige](./anonymousarrays.md) \| [Begin](./start.md) \| [volgende](./errorcodes.md)
+[Begin](./start.md) \| [volgende](./errorcodes.md)

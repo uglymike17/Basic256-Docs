@@ -36,4 +36,4 @@ mislukt de opdracht met `ERROR_PERMISSION`. Zie [File and Folder Permissions](./
 
 ------------------------------------------------------------------------
 
-[vorige](./dbcloseset.md) \| [Databank](./databases.md) \| [volgende](./dbfloat.md)
+[vorige](./dbcloseset.md) \| [volgende](./dbfloat.md)

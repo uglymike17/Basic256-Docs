@@ -35,4 +35,4 @@ geeft volgend resultaat\|
 
 ------------------------------------------------------------------------
 
-[Datum en Uur](./datehour.md) \| [volgende](./month.md)
+[volgende](./month.md)

@@ -35,4 +35,4 @@ toont dan
 
 ------------------------------------------------------------------------
 
-[vorige](./month.md) \| [Datum en Uur](./datehour.md) \| [volgende](./hour.md)
+[vorige](./month.md) \| [volgende](./hour.md)

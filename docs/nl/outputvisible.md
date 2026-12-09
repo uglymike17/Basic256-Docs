@@ -31,4 +31,4 @@ print "Dit zie je niet meer...."
 0.9.6.65
 
 —-
-[vorige](./cls.md) \| [klavier en tekst](./keyboard.md)
+[vorige](./cls.md)

@@ -29,4 +29,4 @@ Het uitgewerkt voorbeeld vind je bij [DBOpen](./dbopen.md).
 
 ------------------------------------------------------------------------
 
-[vorige](./dbopenset.md) \| [Databank](./databases.md) \| [volgende](./dbstring.md)
+[vorige](./dbopenset.md) \| [volgende](./dbstring.md)

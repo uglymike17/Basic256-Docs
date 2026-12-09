@@ -42,4 +42,4 @@ geeft dan
 
 ------------------------------------------------------------------------
 
-[vorige](./decimal.md) \| [Stringbewerkingen](./stringcommand.md) \| [volgende](./instrx.md)
+[Stringbewerkingen](./stringcommand.md) \| [volgende](./instrx.md)

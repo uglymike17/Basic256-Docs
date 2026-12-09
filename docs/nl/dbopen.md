@@ -74,4 +74,4 @@ Meer informatie over database en SQLLite vind je op [SQLite Home Page](http://sq
 
 ------------------------------------------------------------------------
 
-[vorige](./dbint.md) \| [Databank](./databases.md) \| [volgende](./dbopenset.md)
+[vorige](./dbint.md) \| [volgende](./dbopenset.md)

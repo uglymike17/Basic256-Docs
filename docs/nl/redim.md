@@ -33,4 +33,4 @@ uit te werken
 
 ------------------------------------------------------------------------
 
-[volgende](./dim.md)\| [Tabellen](./arraycommands.md)
+[volgende](./dim.md)

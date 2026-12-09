@@ -36,4 +36,4 @@ andere machines zet je aan in de voorkeuren. Zie
 
 ------------------------------------------------------------------------
 
-[vorige](./netdata.md) \| [Netwerk](./network.md) \| [volgende](./netread.md)
+[vorige](./netdata.md) \| [volgende](./netread.md)

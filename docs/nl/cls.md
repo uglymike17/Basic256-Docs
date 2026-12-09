@@ -23,4 +23,4 @@ Deze opdracht wist de informatie die in het teskstvenster staat.
 
 ------------------------------------------------------------------------
 
-[vorige](./print.md) \| [klavier en tekst](./keyboard.md) \| [volgende](./outputvisible.md)
+[vorige](./print.md) \| [volgende](./outputvisible.md)

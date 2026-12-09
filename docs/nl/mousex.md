@@ -26,4 +26,4 @@ De functie geeft de x-coördinaat terug van de plaats waar u nu met de muis staa
 
 ------------------------------------------------------------------------
 
-[vorige](./mouseb.md) \| [Muisbesturing](./mouse_interaction.md) \| [volgende](./mousey.md)
+[vorige](./mouseb.md) \| [volgende](./mousey.md)

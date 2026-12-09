@@ -28,4 +28,4 @@ zie voorbeeld bij [DBOpen](./dbopen.md).
 
 ------------------------------------------------------------------------
 
-[vorige](./dbclose.md) \| [Databank](./databases.md) \| [volgende](./dbexecute.md)
+[vorige](./dbclose.md) \| [volgende](./dbexecute.md)

@@ -36,4 +36,4 @@ FIXME *correcte gegevens om wav bestand af te spelen in linux*
 
 ------------------------------------------------------------------------
 
-[vorige](./volume.md) \| [Geluid](./sound_commands.md) \| [volgende](./wavstop.md)
+[vorige](./volume.md) \| [volgende](./wavstop.md)

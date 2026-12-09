@@ -35,4 +35,4 @@ print "Hello " + naam$ + ". Ik denk dat je " + leeftijd$ + " jaar oud bent. Klop
 
 ------------------------------------------------------------------------
 
-[Klavier en Tekst](./keyboard.md) \| [volgende](./key.md)
+[volgende](./key.md)

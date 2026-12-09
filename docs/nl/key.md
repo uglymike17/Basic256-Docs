@@ -32,4 +32,4 @@ if a = 47 then print a
 
 ------------------------------------------------------------------------
 
-[vorige](./input.md) \| [klavier en tekst](./keyboard.md) \| [volgende](./print.md)
+[vorige](./input.md) \| [volgende](./print.md)

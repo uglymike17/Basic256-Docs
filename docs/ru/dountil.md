@@ -17,7 +17,7 @@ sidebar_label: "Dountil"
 
 #### Смотри также:
 
-[For / Next](./fornext.md), [While / End While](./whileendwhile.md)
+[For / Next](./fornext.md), [While / End While](./while.md)
 
 #### Пример:
 

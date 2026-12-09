@@ -56,4 +56,4 @@ Het lukt maar niet om iets 2 knoppen tegelijk aan te klikken. Lukt het u?
 
 ------------------------------------------------------------------------
 
-[Muisbesturing](./mouse_interaction.md) \| [volgende](./clickclear.md)
+[volgende](./clickclear.md)

@@ -27,4 +27,4 @@ UItgewerkt voorbeeld vind je op de [DBOpen](./dbopen.md) pagina.
 
 ------------------------------------------------------------------------
 
-[vorige](./dbexecute.md) \| [Databank](./databases.md) \| [volgende](./dbint.md)
+[vorige](./dbexecute.md) \| [volgende](./dbint.md)
