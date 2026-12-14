@@ -3,41 +3,41 @@ title: "Isnumeric"
 sidebar_label: "Isnumeric"
 ---
 
-## IsNumeric (Function)
+## IsNumeric (Функция)
 
-### Format
+### Формат
 
-**isnumeric** ( [expression](../en/expressions.md) )
+**isnumeric** ( [выражение](./expressions.md) )
 
-return [boolean_expression](../en/booleanexpressions.md)
+возвращает [логическое_выражение](./booleanexpressions.md)
 
-### Description
+### Описание
 
-The IsNumeric function returns true if the expression is an integer, a floating point number, or if it is a string that can be directly converted to a number. Otherwise it returns false.
+Функция IsNumeric возвращает истину, если выражение — целое или дробное число либо строка, которую можно прямо преобразовать в число. Иначе она возвращает ложь.
 
-The following Numeric strings are valid: “123”, “-345”, “234.234324”, “-34234.123”, “-2.567e7”, and “6.7888E-8”.
+Правильными числовыми строками являются, например: “123”, “-345”, “234.234324”, “-34234.123”, “-2.567e7” и “6.7888E-8”.
 
-A string with spaces around the number, with a thousands separator, or with any other character in it is not numeric: “ 42”, “1,500” and “12abc” all return false. The empty string is not numeric either.
+Строка с пробелами вокруг числа, с разделителем тысяч или с любым другим символом числом не считается: “ 42”, “1,500” и “12abc” — все возвращают ложь. Пустая строка тоже не числовая.
 
-### Example
+### Пример
 
     print isnumeric("12")
     print isnumeric("1,5")
     print isnumeric(3.5)
 
-will display
+выведет
 
     1
     0
     1
 
-### See Also
+### См. также
 
-[Abs](../en/abs.md), [Acos](../en/acos.md), [Asin](../en/asin.md), [Atan](../en/atan.md), [Ceil](../en/ceil.md), [Cos](../en/cos.md), [Degrees](../en/degrees.md), [Exp](../en/exp.md), [Float](../en/float.md), [Floor](../en/floor.md), [Int](../en/int.md), [IsNumeric](../en/isnumeric.md), [Log](../en/log.md), [Log10](../en/log10.md), [Radians](../en/radians.md), [Rand](../en/rand.md), [Round](../en/round.md), [Seed](../en/seed.md), [Sin](../en/sin.md), [Sqr](../en/sqr.md), [Tan](../en/tan.md)
+[Abs](./abs.md), [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Ceil](./ceil.md), [Cos](./cos.md), [Degrees](./degrees.md), [Exp](./exp.md), [Float](./float.md), [Floor](./floor.md), [Int](./int.md), [IsNumeric](./isnumeric.md), [Log](./log.md), [Log10](./log10.md), [Radians](./radians.md), [Rand](./rand.md), [Round](./round.md), [Seed](./seed.md), [Sin](./sin.md), [Sqr](./sqr.md), [Tan](./tan.md)
 
-### History
+### История
 
 |            |                |
 |------------|----------------|
-| 1.99.99.20 | New To Version |
-| 2.3.2      | A string with another character where the decimal point could go, such as “1,5” or “1x5”, is no longer numeric |
+| 1.99.99.20 | Новое в этой версии |
+| 2.3.2      | Строка с другим символом на месте десятичной точки, например “1,5” или “1x5”, больше не считается числом |

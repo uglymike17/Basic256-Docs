@@ -3,30 +3,30 @@ title: "Typeof"
 sidebar_label: "Typeof"
 ---
 
-## TypeOf (Function)
+## TypeOf (Функция)
 
-### Format
+### Формат
 
-**typeof** ( expression )\
-**typeof** ( variable )\
-returns [integer_expression](../en/integerexpressions.md)
+**typeof** ( выражение )\
+**typeof** ( переменная )\
+возвращает [целое_выражение](./integerexpressions.md)
 
-### Description
+### Описание
 
-Returns a number representing the type of value that was passed.
+Возвращает число, обозначающее тип переданного значения.
 
-| Return Values   |       |                     |
+| Возвращаемые значения |       |                     |
 |-----------------|-------|---------------------|
-| Constant        | Value | Type                |
-| TYPE_UNASSIGNED | 0     | Unassigned Variable |
-| TYPE_INT        | 1     | Integer             |
-| TYPE_FLOAT      | 2     | Decimal Number      |
-| TYPE_STRING     | 3     | String              |
-| TYPE_ARRAY      | 4     | Array Variable      |
-| TYPE_REF        | 5     | Variable Reference  |
+| Константа       | Значение | Тип              |
+| TYPE_UNASSIGNED | 0     | Неприсвоенная переменная |
+| TYPE_INT        | 1     | Целое число         |
+| TYPE_FLOAT      | 2     | Дробное число       |
+| TYPE_STRING     | 3     | Строка              |
+| TYPE_ARRAY      | 4     | Переменная-массив   |
+| TYPE_REF        | 5     | Ссылка на переменную |
 | TYPE_MAP        | 6     | Map                 |
 
-### Example
+### Пример
 
     print typeof(a)
     print typeof(1)
@@ -35,7 +35,7 @@ Returns a number representing the type of value that was passed.
     dim b(99)
     print typeof(b)
 
-Will display something like
+выведет что-то вроде
 
     0
     1
@@ -43,13 +43,13 @@ Will display something like
     3
     4
 
-### See Also
+### См. также
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)
 
-### History
+### История
 
 |           |                |
 |-----------|----------------|
-| 1.99.99.8 | New To Version |
-| 2.0.0.0   | Added Map      |
+| 1.99.99.8 | Новое в этой версии |
+| 2.0.0.0   | Добавлен map |

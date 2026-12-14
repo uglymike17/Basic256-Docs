@@ -3,21 +3,25 @@ title: "Graphwidth"
 sidebar_label: "Graphwidth"
 ---
 
-### Graphwidth
+## Graphwidth (Функция)
 
-#### Формат:
+### Формат
 
-**graphwidth**\
-**graphwidth**()
+graphwidth\
+graphwidth()
 
-#### Описание:
+возвращает [целое_выражение](./integerexpressions.md)
 
-Возвращает ширину (размер по x) текущего окна для вывода графики.
+### Описание
 
-#### Смотри также:
+Возвращает ширину (размер по x) текущего окна графики.
 
-[Graphheight](./graphheight.md), [Graphsize](./graphsize.md)
+### См. также
 
-#### Впервые в версии:
+[Clg](./clg.md), [FastGraphics](./fastgraphics.md), [Graphheight](./graphheight.md), [Graphsize](./graphsize.md), [Graphwidth](./graphwidth.md), [Refresh](./refresh.md)
 
-0.9.3
+### История
+
+|       |                |
+|-------|----------------|
+| 0.9.3 | Новое в этой версии |

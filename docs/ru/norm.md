@@ -3,36 +3,36 @@ title: "Norm"
 sidebar_label: "Norm"
 ---
 
-## Norm (Function)
+## Norm (Функция)
 
-### Format
+### Формат
 
-**norm** ( [vector](../en/arrays.md) )
+**norm** ( [вектор](./arrays.md) )
 
-returns [float_expression](../en/floatexpressions.md).
+возвращает [дробное_выражение](./floatexpressions.md).
 
-### Description
+### Описание
 
-Returns the length of a vector held in an [array](../en/arrays.md) — the square root of the sum of the squares of its elements, which is the same as the square root of **v [dot](../en/dot.md) v**.
+Возвращает длину вектора, хранящегося в [массиве](./arrays.md), — квадратный корень из суммы квадратов его элементов, то есть то же, что квадратный корень из **v [dot](./dot.md) v**.
 
-Any number of elements will do, and the shape does not matter: the elements are read in the order they are stored, so a row, a column, or whatever [Mat Trn](../en/mat.md) hands back all count as vectors.
+Число элементов может быть любым, и форма не важна: элементы читаются в том порядке, в каком хранятся, так что строка, столбец или то, что возвращает [Mat Trn](./mat.md), — всё считается векторами.
 
-The answer is always a decimal number, even where it comes out whole, because a square root is not a whole number except by accident.
+Ответ всегда дробный, даже когда получается целым, потому что квадратный корень бывает целым лишь случайно.
 
-**norm** gives the length; **[unit](../en/unit.md)** gives the direction.
+**norm** даёт длину; **[unit](./unit.md)** даёт направление.
 
-### Example
+### Пример
 
     print norm({3,4})
     print norm({2,3,6})
     print norm({0,0,0})
 
-    # a length is the square root of the dot product of a vector with itself
+    # длина — это квадратный корень из скалярного произведения вектора на себя
     v = {1,2,3}
     print norm(v)
     print sqr(v dot v)
 
-will print
+выведет
 
     5.0
     7.0
@@ -40,19 +40,19 @@ will print
     3.74165738677
     3.74165738677
 
-### Errors
+### Ошибки
 
-| Error | Cause |
+| Ошибка | Причина |
 |----|----|
-| 136 | The value passed is not an array. |
-| 139 | An element of the vector has never been given a value. |
+| 136 | Переданное значение не является массивом. |
+| 139 | Элементу вектора ни разу не было присвоено значение. |
 
-### See Also
+### См. также
 
-[Arrays](../en/arrays.md), [Cross](../en/cross.md), [Dot](../en/dot.md), [Sqr](../en/sqr.md), [Unit](../en/unit.md), [Vector Operators](../en/vectoroperators.md)
+[Arrays](./arrays.md), [Cross](./cross.md), [Dot](./dot.md), [Sqr](./sqr.md), [Unit](./unit.md), [Векторные операции](./vectoroperators.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 2.2     | New To Version |
+| 2.2     | Новое в этой версии |

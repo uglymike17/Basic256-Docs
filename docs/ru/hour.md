@@ -3,43 +3,47 @@ title: "Hour"
 sidebar_label: "Hour"
 ---
 
-### Hour
+## Hour (Функция)
 
-#### Формат:
+### Формат
 
-**hour**\
-**hour**()
+hour\
+hour()
 
-#### Описание:
+возвращает [целое_выражение](./integerexpressions.md)
 
-Возвращает количество часов (0-23) текущей системной даты.
+### Описание
 
-#### Смотри также:
+Возвращает текущий час суток по системным часам (0–23).
 
-[Day](./day.md), [Hour](./hour.md), [Minute](./minute.md), [Month](./month.md), [Second](./second.md), [Year](./year.md)
+### Пример
 
-#### Пример:
-
-    # показать чудесную дату
+    # вывести дату красиво
     dim months$(12)
-    months$ = {"Января", "Февраля", "Марта", "Апреля", "Мая", "Июня", "Июля", "Августа", "Сентября", "Октября", "Ноября", "Декабря"}
+    months$ = {"January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"}
     print year + "-" + months$[month] + "-" + right("0" + day, 2)
-    # display pretty time
+    # вывести время красиво
     h = hour
     if h > 12 then
-      h = h - 12
-      ampm$ = "PM"
+    h = h - 12
+    ampm$ = "PM"
     else
-      ampm$ = "AM"
+    ampm$ = "AM"
     end if
     if h = 0 then h = 12
     print  right("0" + h, 2) + "-" + right("0" + minute, 2) + "-" + right("0" + second, 2) + " " + ampm$
 
-Будет напечатано примерно так
+выведет что-то вроде\
 
-    2010-Июля-15
+    2010-July-15
     10-00-02 PM
 
-#### Впервые в версии:
+### См. также
 
-0.9.4
+[Day](./day.md), [Hour](./hour.md), [Minute](./minute.md), [Month](./month.md), [Msec](./msec.md), [Second](./second.md), [Year](./year.md)
+
+### История
+
+|       |                |
+|-------|----------------|
+| 0.9.4 | Новое в этой версии |

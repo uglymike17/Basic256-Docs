@@ -3,36 +3,36 @@ title: "Dbnull"
 sidebar_label: "Dbnull"
 ---
 
-## DBNull (Function)
+## DBNull (Функция)
 
-### Format
+### Формат
 
-**dbnull** ( [numeric_expression](../en/numericexpressions.md) )\
-**dbnull** ( [database_number](../en/integerexpressions.md) , [numeric_expression](../en/numericexpressions.md) )\
-**dbnull** ( [database_number](../en/integerexpressions.md) , [database_recordset_number](../en/integerexpressions.md) , [numeric_expression](../en/numericexpressions.md) )\
-**dbnull** ( [string_expression](../en/stringexpressions.md) )\
-**dbnull** ( [database_number](../en/integerexpressions.md) , [string_expression](../en/stringexpressions.md) )\
-**dbnull** ( [database_number](../en/integerexpressions.md) , [database_recordset_number](../en/integerexpressions.md) , [string_expression](../en/stringexpressions.md) )\
-returns [boolean_expression](../en/booleanexpressions.md)
+**dbnull** ( [числовое_выражение](./numericexpressions.md) )\
+**dbnull** ( [номер_базы_данных](./integerexpressions.md) , [числовое_выражение](./numericexpressions.md) )\
+**dbnull** ( [номер_базы_данных](./integerexpressions.md) , [номер_набора_записей](./integerexpressions.md) , [числовое_выражение](./numericexpressions.md) )\
+**dbnull** ( [строковое_выражение](./stringexpressions.md) )\
+**dbnull** ( [номер_базы_данных](./integerexpressions.md) , [строковое_выражение](./stringexpressions.md) )\
+**dbnull** ( [номер_базы_данных](./integerexpressions.md) , [номер_набора_записей](./integerexpressions.md) , [строковое_выражение](./stringexpressions.md) )\
+возвращает [логическое_выражение](./booleanexpressions.md)
 
-### Description
+### Описание
 
-Return a [true](../en/booleanexpressions.md) if the specified column number or name of the current row of the open recordset is a NULL vale. If the field contains a value a [false](../en/booleanexpressions.md) will be returned.
+Возвращает [true](./booleanexpressions.md), если в столбце с указанным номером или именем в текущей строке открытого набора записей находится значение NULL. Если поле содержит значение, возвращается [false](./booleanexpressions.md).
 
-### Example
+### Пример
 
-See example of usage on [DBOpen](../en/dbopen.md) page.
+См. пример использования на странице [DBOpen](./dbopen.md).
 
-### See Also
+### См. также
 
-*(See [en:start](../en/start.md).)*&noheader)
+*(См. [содержание](./start.md).)*
 
-### External Links
+### Внешние ссылки
 
-More information about databases in general and SQLite specifically can be found at [SQLite Home Page](http://sqlite.org) and [SQL at Wikipedia](http://en.wikipedia.org/wiki/SQL).
+Больше сведений о базах данных вообще и об SQLite в частности можно найти на [домашней странице SQLite](http://sqlite.org) и в статье [SQL в Википедии](http://en.wikipedia.org/wiki/SQL).
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.9.23 | New to Version |
+| 0.9.9.23 | Новое в этой версии |

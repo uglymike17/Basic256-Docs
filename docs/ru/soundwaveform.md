@@ -3,48 +3,48 @@ title: "SoundWaveform"
 sidebar_label: "SoundWaveform"
 ---
 
-## SoundWaveform (Statement)
+## SoundWaveform (Оператор)
 
-### Format
+### Формат
 
-**soundwaveform** *number*\
-**soundwaveform** [array\[](../en/arrays.md)\]\
-**soundwaveform** [array\[](../en/arrays.md)\], *logic*
+**soundwaveform** *число*\
+**soundwaveform** [массив\[](./arrays.md)\]\
+**soundwaveform** [массив\[](./arrays.md)\], *логика*
 
-### Description
+### Описание
 
-Chooses the shape of the wave used to generate tones by [Sound](../en/sound.md), [SoundPlay](../en/soundplay.md), and [SoundLoad](../en/soundload.md). It affects tones generated *after* it is called; it has no effect on media files or raw sounds.
+Выбирает форму волны, по которой генерируются тоны в [Sound](./sound.md), [SoundPlay](./soundplay.md) и [SoundLoad](./soundload.md). Действует на тоны, сгенерированные *после* вызова; на медиафайлы и необработанные звуки не влияет.
 
-**Built-in waveforms** — pass a *number*:
+**Встроенные формы волны** — передайте *число*:
 
-| Number | Waveform |
+| Число | Форма волны |
 |--------|----------|
-| 0 | Sine (the default) |
-| 1 | Square |
-| 2 | Triangle |
-| 3 | Sawtooth |
-| 4 | Pulse |
+| 0 | Синусоида (по умолчанию) |
+| 1 | Прямоугольная |
+| 2 | Треугольная |
+| 3 | Пилообразная |
+| 4 | Импульсная |
 
-**Custom waveform** — pass a one-dimensional array describing one full cycle of the wave. There are two interpretations, selected by the optional *logic* flag (default false / off):
+**Собственная форма волны** — передайте одномерный массив, описывающий один полный период волны. Есть два толкования, которые выбираются необязательным флагом *логика* (по умолчанию false, выключен):
 
-- *logic* off — the array is a list of raw amplitude values (each -1.0 to 1.0) sampled evenly across one cycle. Passing exactly [SoundSampleRate](../en/soundsamplerate.md) values defines the cycle sample-for-sample.
-- *logic* on — the array is a list of *amplitude, length* breakpoints (`a1, len1, a2, len2, ...`); the wave is drawn by interpolating straight lines between the amplitudes, with each segment given its relative length.
+- *логика* выключена — массив содержит необработанные значения амплитуды (каждое от -1.0 до 1.0), равномерно распределённые по одному периоду. Если передать ровно [SoundSampleRate](./soundsamplerate.md) значений, период задаётся отсчёт за отсчётом.
+- *логика* включена — массив содержит точки *амплитуда, длина* (`a1, len1, a2, len2, ...`); волна строится прямыми линиями между амплитудами, и каждому отрезку отводится его относительная длина.
 
-### Example
+### Пример
 
-    soundwaveform 1        # square wave
+    soundwaveform 1        # прямоугольная волна
     sound 440, 500
 
-    rem custom triangle from breakpoints (logic form)
+    rem собственная треугольная волна по точкам (логическая форма)
     soundwaveform {-1, 1, 1, 1, -1, 0}, true
     sound 440, 500
 
-    soundwaveform 0        # back to the default sine
+    soundwaveform 0        # снова синусоида по умолчанию
 
-### See Also
+### См. также
 
-[Sound](../en/sound.md), [SoundEnvelope](../en/soundenvelope.md), [SoundHarmonics](../en/soundharmonics.md), [SoundLoadRaw](../en/soundloadraw.md), [SoundSampleRate](../en/soundsamplerate.md)
+[Sound](./sound.md), [SoundEnvelope](./soundenvelope.md), [SoundHarmonics](./soundharmonics.md), [SoundLoadRaw](./soundloadraw.md), [SoundSampleRate](./soundsamplerate.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

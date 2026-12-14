@@ -1,20 +1,20 @@
 ---
-title: "Boolean Constants"
-sidebar_label: "Boolean Constants"
+title: "Логические константы"
+sidebar_label: "Логические константы"
 ---
 
-## Boolean Constants
+## Логические константы
 
-Boolean values represent the two values of True and false. There are defined constants *true* and *false* that represent the value 1 and 0 respectively.
+Логические значения — это два значения: истина (true) и ложь (false). Определены константы *true* и *false*, которые означают значения 1 и 0 соответственно.
 
-### Examples
+### Примеры
 
-| True Values | False Values |
+| Истинные значения | Ложные значения |
 |-------------|--------------|
 | TRUE        | FALSE        |
 | 1           | 0            |
 | -56         | 0.0          |
-| 9.9         | “” (empty string) |
+| 9.9         | “” (пустая строка) |
 | “something” |              |
 
-In a test any non-zero number is true. A string is true unless it is empty, even “0”; only the empty string is false.
+В проверке любое ненулевое число считается истиной. Строка — истина, если она не пустая, даже “0”; ложна только пустая строка.

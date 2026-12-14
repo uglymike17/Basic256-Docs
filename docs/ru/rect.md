@@ -3,27 +3,42 @@ title: "Rect"
 sidebar_label: "Rect"
 ---
 
-### Rect
+## Rect (Оператор)
 
-#### Формат:
+### Формат
 
-**rect** x, y, ширина, высота\
-**rect**( x, y, ширина, высота )
+**rect** [позиция_x](./numericexpressions.md),[позиция_y](./numericexpressions.md),[ширина](./numericexpressions.md),[высота](./numericexpressions.md)\
+**rect** ( [позиция_x](./numericexpressions.md), [позиция_y](./numericexpressions.md), [ширина](./numericexpressions.md), [высота](./numericexpressions.md) )
 
-#### Описание:
+### Описание
 
-Рисует прямоугольник размером *ширина* х *высота*, заполненный текущим цветом. Левый верхний угол прямоугольника имеет координаты x,y.
+Рисует прямоугольник размером [ширина](./numericexpressions.md) x [высота](./numericexpressions.md) пикселей текущими цветами пера и кисти. Левый верхний угол находится в точке [позиция_x](./numericexpressions.md),[позиция_y](./numericexpressions.md).
 
-#### Пример:
+Координаты могут быть целыми или дробными. Они измеряются в пикселях, если не задано окно [Window](./window.md); в этом случае они измеряются в единицах этого окна.
 
-    color white
-    rect 0,0,500,500
+### Пример
+
+    clg
+
     color red
     rect 50,50,150,150
-    color blue
-    rect 100,100,150,150
-    color green
-    rect 10,140,280,20
 
-Будет изображено\
-\<img src=“images\rect.png” alt=“Rect”\>
+    penwidth 10
+    color blue, yellow
+    rect 100,100,150,150
+
+    color green, clear
+    rect 10,130,280,40
+
+рисует\
+![rect.png](@site/static/img/wiki/rect.png)
+
+### См. также
+
+[Arc](./arc.md), [Chord](./chord.md), [Circle](./circle.md), [GetPenWidth](./getpenwidth.md), [Line](./line.md), [PenWidth](./penwidth.md), [Pie](./pie.md), [Plot](./plot.md), [Poly](./poly.md), [Rect](./rect.md), [Stamp](./stamp.md), [Window](./window.md)
+
+### История
+
+|     |     |
+|-----|-----|
+|     |     |

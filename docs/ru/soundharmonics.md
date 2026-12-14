@@ -3,42 +3,42 @@ title: "SoundHarmonics"
 sidebar_label: "SoundHarmonics"
 ---
 
-## SoundHarmonics (Statement)
+## SoundHarmonics (Оператор)
 
-### Format
+### Формат
 
-**soundharmonics** *harmonic*, *amplitude*\
-**soundharmonics** [array\[](../en/arrays.md)\]\
+**soundharmonics** *гармоника*, *амплитуда*\
+**soundharmonics** [массив\[](./arrays.md)\]\
 **soundharmonics**
 
-### Description
+### Описание
 
-Adds overtones to generated tones by mixing in whole-number multiples of the fundamental frequency, giving a richer timbre. It affects tones generated *after* it is called.
+Добавляет к генерируемым тонам обертоны, подмешивая частоты, кратные основной, — тембр становится богаче. Действует на тоны, сгенерированные *после* вызова.
 
-- *harmonic* is an integer of 1 or more: 1 is the fundamental (the note itself), 2 is one octave up, 3 is an octave and a fifth, and so on.
-- *amplitude* is that harmonic's relative strength, 0.0 to 1.0.
+- *гармоника* — целое число от 1: 1 — основной тон (сама нота), 2 — на октаву выше, 3 — октава и квинта и так далее.
+- *амплитуда* — относительная сила этой гармоники, от 0.0 до 1.0.
 
-The fundamental (harmonic 1) always exists — it may be set to any amplitude, including 0.0. Setting any *other* harmonic to amplitude 0.0 removes it.
+Основной тон (гармоника 1) есть всегда — ему можно задать любую амплитуду, в том числе 0.0. Если задать амплитуду 0.0 любой *другой* гармонике, она удаляется.
 
-**Array form** — set several at once as *harmonic, amplitude* pairs: `h1, a1, h2, a2, ...` (a single row, or a two-column array).
+**Форма с массивом** — задаёт сразу несколько пар *гармоника, амплитуда*: `h1, a1, h2, a2, ...` (одна строка или массив из двух столбцов).
 
-**No arguments** — clears all added harmonics, restoring the plain fundamental.
+**Без аргументов** — убирает все добавленные гармоники, оставляя чистый основной тон.
 
-### Example
+### Пример
 
-    soundharmonics 2, 0.5       # add the octave at half strength
-    soundharmonics 3, 0.25      # add the fifth above that
+    soundharmonics 2, 0.5       # добавить октаву с половинной силой
+    soundharmonics 3, 0.25      # добавить квинту над ней
     sound 220, 1000
-    soundharmonics              # back to a pure tone
+    soundharmonics              # снова чистый тон
 
-    rem the same, set together
+    rem то же самое, заданное сразу
     soundharmonics {2, 0.5, 3, 0.25}
     sound 220, 1000
 
-### See Also
+### См. также
 
-[Sound](../en/sound.md), [SoundEnvelope](../en/soundenvelope.md), [SoundWaveform](../en/soundwaveform.md)
+[Sound](./sound.md), [SoundEnvelope](./soundenvelope.md), [SoundWaveform](./soundwaveform.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

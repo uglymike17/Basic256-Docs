@@ -1,37 +1,37 @@
 ---
-title: "Command Line Options"
-sidebar_label: "Command Line Options"
+title: "Параметры командной строки"
+sidebar_label: "Параметры командной строки"
 ---
 
-## Command Line Options
+## Параметры командной строки
 
-### Description
+### Описание
 
-When you run BASIC256 from the command line (shell or cmd) you may specify options to change the User Interface (UI) and how it behaves. The options are listed in the table below. Every option has a short form and one or more long forms; both do exactly the same thing.
+При запуске BASIC256 из командной строки (оболочки или cmd) можно указать параметры, меняющие пользовательский интерфейс и его поведение. Параметры перечислены в таблице ниже. У каждого параметра есть короткая форма и одна или несколько длинных; обе делают в точности одно и то же.
 
 |  |  |
 |----|----|
-| Option | Description/Usage |
-| -h, --help | Show the list of options and exit. On Windows -? does the same. |
-| --help-all | As --help, but also lists the options Qt itself understands. |
-| -v, --version | Show the BASIC256 version and exit. |
-| -l, --lang, --language *language* | Set Language/Locale. Translations are supplied for “de”, “en”, “es”, “fr”, “it”, “nl”, “pt” and “ru”. A locale that names a region, such as “nl_BE”, falls back to the language part. Without this option the system locale is used. |
-| -r, --run | Load and Run program showing the code and allowing user to re-run the code. |
-| -a, --app, --application | Load and run the program in application mode, closing BASIC-256 once the program completes. |
-| -g, --graph | Load and run the program showing only the Graphics Output window. |
-| -t, --text | Load and run the program showing only the Text Output window. |
-| -f, --full | With -r, -a, -g or -t: resize the window to the full available screen. Ignored on its own. |
-| -s, --silent | Run the program with no GUI at all. PRINT output goes to standard output, errors go to standard error, and the exit status of the process says whether the program succeeded. Requires a file name, and cannot be combined with -r, -a, -g or -t. |
+| Параметр | Описание/использование |
+| -h, --help | Показать список параметров и выйти. В Windows то же делает -?. |
+| --help-all | Как --help, но дополнительно перечисляет параметры, которые понимает сама библиотека Qt. |
+| -v, --version | Показать версию BASIC256 и выйти. |
+| -l, --lang, --language *язык* | Задать язык/локаль. Переводы есть для “de”, “en”, “es”, “fr”, “it”, “nl”, “pt” и “ru”. Если локаль содержит регион, например “nl_BE”, используется её языковая часть. Без этого параметра берётся локаль системы. |
+| -r, --run | Загрузить и запустить программу, показывая код и позволяя пользователю запустить её снова. |
+| -a, --app, --application | Загрузить и запустить программу в режиме приложения; BASIC-256 закроется, когда программа завершится. |
+| -g, --graph | Загрузить и запустить программу, показывая только окно вывода графики. |
+| -t, --text | Загрузить и запустить программу, показывая только окно ввода-вывода текста. |
+| -f, --full | Вместе с -r, -a, -g или -t: развернуть окно на весь доступный экран. Сам по себе игнорируется. |
+| -s, --silent | Запустить программу вообще без графического интерфейса. Вывод PRINT идёт в стандартный вывод, ошибки — в стандартный поток ошибок, а код завершения процесса сообщает, успешно ли выполнилась программа. Требует имя файла и не сочетается с -r, -a, -g или -t. |
 
-A BASIC256 program name may also be specified on the command line, but it must end with the <u>*.kbs*</u> extension. This file will be loaded into the Edit window and automatically ran of the -r option is also specified.
+В командной строке можно также указать имя программы BASIC256, но оно должно оканчиваться расширением <u>*.kbs*</u>. Этот файл будет загружен в окно редактора и автоматически запущен, если указан и параметр -r.
 
-The -a, -g and -t options are the ones to use to run a program like an application, without showing the code. Be aware that the [GraphVisible](../en/graphvisible.md), [EditVisible](../en/editvisible.md) and [OutputVisible](../en/outputvisible.md) statements inside a program are carried out while it runs, so a program may put back a window the option had hidden.
+Параметры -a, -g и -t нужны, чтобы запускать программу как приложение, не показывая код. Учтите, что операторы [GraphVisible](./graphvisible.md), [EditVisible](./editvisible.md) и [OutputVisible](./outputvisible.md) внутри программы выполняются во время её работы, так что программа может снова показать окно, которое параметр скрыл.
 
-Without a file name to run, -r, -a, -g and -t are ignored and the normal IDE opens. -s is stricter: it reports the problem on standard error and stops with an exit status of 1, which is also what happens when the file cannot be loaded or the program ends with an error. A program that runs to the end exits with a status of 0.
+Без имени файла параметры -r, -a, -g и -t игнорируются и открывается обычная среда разработки. Параметр -s строже: он сообщает о проблеме в стандартный поток ошибок и завершается с кодом 1 — так же, как когда файл не удаётся загрузить или программа заканчивается ошибкой. Программа, дошедшая до конца, завершается с кодом 0.
 
-On Windows, BASIC256 is a windowed program rather than a console one. It writes the output of --help and --version, and the messages and PRINT output of -s, to the console it was started from; started from Explorer or a shortcut there is no such console and that text has nowhere to go.
+В Windows BASIC256 — оконная, а не консольная программа. Вывод --help и --version, а также сообщения и вывод PRINT в режиме -s она пишет в консоль, из которой была запущена; при запуске из Проводника или по ярлыку такой консоли нет, и этому тексту некуда деться.
 
-### Example
+### Пример
 
     basic256 -r hello.kbs
 
@@ -39,18 +39,16 @@ On Windows, BASIC256 is a windowed program rather than a console one. It writes 
 
     basic256 -s makeindex.kbs > index.txt
 
-runs a program in the IDE, then fills the screen with just the graphics of a
-program, and finally runs a program with no windows at all and captures what it
-prints in a file.
+сначала запускает программу в среде разработки, затем заполняет экран одной только графикой программы и, наконец, запускает программу вообще без окон и сохраняет то, что она печатает, в файл.
 
-### See Also
+### См. также
 
-[EditVisible](../en/editvisible.md), [GraphVisible](../en/graphvisible.md), [OutputVisible](../en/outputvisible.md)
+[EditVisible](./editvisible.md), [GraphVisible](./graphvisible.md), [OutputVisible](./outputvisible.md)
 
-### History
+### История
 
 |            |                     |
 |------------|---------------------|
-| 0.9.6.67   | New to version      |
-| 1.99.99.55 | added the -a option |
-| 2.1        | added the -g, -t, -f and -s options, and documented --help, --version and the long forms of the older options |
+| 0.9.6.67   | Новое в этой версии |
+| 1.99.99.55 | добавлен параметр -a |
+| 2.1        | добавлены параметры -g, -t, -f и -s; описаны --help, --version и длинные формы старых параметров |

@@ -3,31 +3,31 @@ title: "Unit"
 sidebar_label: "Unit"
 ---
 
-## Unit (Function)
+## Unit (Функция)
 
-### Format
+### Формат
 
-**unit** ( [vector](../en/arrays.md) )
+**unit** ( [вектор](./arrays.md) )
 
-returns an [array](../en/arrays.md).
+возвращает [массив](./arrays.md).
 
-### Description
+### Описание
 
-Returns the same vector scaled to length one — a direction with the distance taken out of it. Every element of the vector held in the [array](../en/arrays.md) is divided by the length of the vector, which is what **[norm](../en/norm.md)** gives.
+Возвращает тот же вектор, приведённый к длине один, — направление, из которого убрано расстояние. Каждый элемент вектора, хранящегося в [массиве](./arrays.md), делится на длину вектора, которую даёт **[norm](./norm.md)**.
 
-The answer keeps the shape of the vector it was given, and every element of it is a decimal number.
+Ответ сохраняет форму переданного вектора, и каждый его элемент — дробное число.
 
-This is what a program wants whenever something should move at a set speed however far away its target is: **unit** of the gap between two points is a step of exactly one toward the target, so multiplying it by a speed moves that far and no further.
+Это то, что нужно программе всякий раз, когда что-то должно двигаться с заданной скоростью, как бы далеко ни была цель: **unit** от разности двух точек — это шаг длиной ровно один в сторону цели, так что, умножив его на скорость, получаем перемещение ровно на столько и не дальше.
 
-**unit** of a vector with no length — one whose elements are all zero — is an error, because there is no direction to give back. Where that can happen, check the length with **[norm](../en/norm.md)** first, or catch the error with [Try](../en/try.md).
+**unit** от вектора без длины — все элементы которого равны нулю — ошибка, потому что направления, которое можно вернуть, нет. Где это может случиться, сначала проверьте длину через **[norm](./norm.md)** или перехватите ошибку с помощью [Try](./try.md).
 
-### Example
+### Пример
 
     u = unit({3,4})
     print u[0,0]; ","; u[0,1]
     print norm(u)
 
-    # move ball_x, ball_y three pixels toward target_x, target_y
+    # сдвинуть ball_x, ball_y на три пикселя к target_x, target_y
     gap = {target_x - ball_x, target_y - ball_y}
     if norm(gap) > 0 then
        step = unit(gap)
@@ -35,25 +35,25 @@ This is what a program wants whenever something should move at a set speed howev
        ball_y = ball_y + step[0,1] * 3
     end if
 
-will print
+выведет
 
     0.6,0.8
     1.0
 
-### Errors
+### Ошибки
 
-| Error | Cause |
+| Ошибка | Причина |
 |----|----|
-| 136 | The value passed is not an array. |
-| 139 | An element of the vector has never been given a value. |
-| 140 | The vector has no length, so it has no direction. |
+| 136 | Переданное значение не является массивом. |
+| 139 | Элементу вектора ни разу не было присвоено значение. |
+| 140 | У вектора нет длины, а значит, нет и направления. |
 
-### See Also
+### См. также
 
-[Arrays](../en/arrays.md), [Cross](../en/cross.md), [Dot](../en/dot.md), [Norm](../en/norm.md), [Try](../en/try.md), [Vector Operators](../en/vectoroperators.md)
+[Arrays](./arrays.md), [Cross](./cross.md), [Dot](./dot.md), [Norm](./norm.md), [Try](./try.md), [Векторные операции](./vectoroperators.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 2.2     | New To Version |
+| 2.2     | Новое в этой версии |

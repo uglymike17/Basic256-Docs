@@ -3,34 +3,34 @@ title: "Frombinary"
 sidebar_label: "Frombinary"
 ---
 
-## FromBinary (Function)
+## FromBinary (Функция)
 
-### Format
+### Формат
 
-**frombinary** ( [string_expression](../en/stringexpressions.md) )
+**frombinary** ( [строковое_выражение](./stringexpressions.md) )
 
-returns [integer_expression](../en/integerexpressions.md)
+возвращает [целое_выражение](./integerexpressions.md)
 
-### Description
+### Описание
 
-This function returns an integer number represented by the binary (base 2) string.
+Эта функция возвращает целое число, записанное двоичной (основание 2) строкой.
 
-### Example
+### Пример
 
     print frombinary("11")
     print frombinary("1001101")
 
-displays\
+выводит\
 
     3
     77
 
-### See Also
+### См. также
 
-[FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md),[ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md)
+[FromBinary](./frombinary.md), [FromHex](./fromhex.md), [FromOctal](./fromoctal.md), [FromRadix](./fromradix.md),[ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToOctal](./tooctal.md), [ToRadix](./toradix.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.9.45 | New To Version |
+| 0.9.9.45 | Новое в этой версии |

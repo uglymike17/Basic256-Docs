@@ -3,21 +3,25 @@ title: "Graphheight"
 sidebar_label: "Graphheight"
 ---
 
-### Graphheight
+## Graphheight (Функция)
 
-#### Формат:
+### Формат
 
-**graphheight**\
-**graphheight**()
+graphheight\
+graphheight()
 
-#### Описание:
+возвращает [целое_выражение](./integerexpressions.md)
 
-Возвращает высоту (размер по y) текущего окна для вывода графики.
+### Описание
 
-#### Смотри также:
+Возвращает высоту (размер по y) текущего окна графики.
 
-[Graphsize](./graphsize.md), [Graphwidth](./graphwidth.md)
+### См. также
 
-#### Впервые в версии:
+[Clg](./clg.md), [FastGraphics](./fastgraphics.md), [Graphheight](./graphheight.md), [Graphsize](./graphsize.md), [Graphwidth](./graphwidth.md), [Refresh](./refresh.md)
 
-0.9.3
+### История
+
+|       |                |
+|-------|----------------|
+| 0.9.3 | Новое в этой версии |

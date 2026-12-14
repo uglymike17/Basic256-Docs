@@ -1,23 +1,23 @@
 ---
-title: "Bitwise Operators"
-sidebar_label: "Bitwise Operators"
+title: "Побитовые операции"
+sidebar_label: "Побитовые операции"
 ---
 
-#### Bitwise Operators
+#### Побитовые операции
 
-Bitwise operators only work with long integer values (since 1.99.99.19) in the range of −9,223,372,036,854,775,808 to 9,223,372,036,854,775,807. Any attempt to use a number outside this range will produce warnings, errors, and/or unexpected results.
+Побитовые операции работают только с длинными целыми (начиная с 1.99.99.19) в диапазоне от −9 223 372 036 854 775 808 до 9 223 372 036 854 775 807. Попытка использовать число вне этого диапазона приведёт к предупреждениям, ошибкам и/или неожиданным результатам.
 
-| Bitwise Operators |  |  |  |
+| Побитовые операции |  |  |  |
 |----|----|----|----|
-| Operator | Name | Example | Comments |
-| ~ | Bitwise Negation | ~a |  |
-| & | Bitwise Conjunction | a & b | Returns the bits set in both integer a and integer b. If one or both values are strings the ampersand operator will concatenate the strings into a single string. |
-| \| | Bitwise Disjunction | a \| b | Returns the bits of integer a or integer b. |
-| \<\< | Bitwise Shift Left | a \<\< b | Returns the bits of integer a moved b places to the left. Each place doubles the value. |
-| \>\> | Bitwise Shift Right | a \>\> b | Returns the bits of integer a moved b places to the right. Each place halves the value, discarding the bits shifted off the end. |
+| Операция | Название | Пример | Комментарий |
+| ~ | Побитовое отрицание | ~a |  |
+| & | Побитовое И | a & b | Возвращает биты, установленные и в целом a, и в целом b. Если одно или оба значения — строки, амперсанд соединяет их в одну строку. |
+| \| | Побитовое ИЛИ | a \| b | Возвращает биты, установленные в целом a или в целом b. |
+| \<\< | Сдвиг влево | a \<\< b | Возвращает биты целого a, сдвинутые на b позиций влево. Каждая позиция удваивает значение. |
+| \>\> | Сдвиг вправо | a \>\> b | Возвращает биты целого a, сдвинутые на b позиций вправо. Каждая позиция уменьшает значение вдвое, а выдвинутые за край биты теряются. |
 
-The two shift operators bind more tightly than `&` and `|` but less tightly than `+` and `-`, so `a + b << c` means `(a + b) << c`. See [Order Of Operations](./orderofoperators.md).
+Обе операции сдвига связывают сильнее, чем `&` и `|`, но слабее, чем `+` и `-`, поэтому `a + b << c` означает `(a + b) << c`. См. [Порядок операций](./orderofoperators.md).
 
-A negative shift count shifts in the opposite direction, so `a << -2` gives the same result as `a >> 2`. Shifting by 64 or more places returns 0.
+Отрицательное число позиций сдвигает в обратную сторону, так что `a << -2` даёт тот же результат, что `a >> 2`. Сдвиг на 64 и более позиций возвращает 0.
 
-Shifting works on the bit pattern of the value and does not sign extend. A right shift never carries the sign bit down, so `-8 >> 1` returns a large positive number rather than -4 — use `\` ([integer division](./arithmeticoperators.md)) when you want a halving that keeps the sign. A left shift can move a bit into the sign position and produce a negative result.
+Сдвиг работает с битовым представлением значения и не расширяет знак. Сдвиг вправо никогда не переносит знаковый бит, поэтому `-8 >> 1` возвращает большое положительное число, а не -4 — используйте `\` ([целочисленное деление](./arithmeticoperators.md)), если нужно деление пополам с сохранением знака. Сдвиг влево может переместить бит в позицию знака и дать отрицательный результат.

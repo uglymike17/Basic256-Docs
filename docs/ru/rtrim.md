@@ -3,28 +3,28 @@ title: "Rtrim"
 sidebar_label: "Rtrim"
 ---
 
-## RTrim (Function)
+## RTrim (Функция)
 
-### Format
+### Формат
 
-**rtrim** ( [string_expression](../en/stringexpressions.md) )\
-return [string_expression](../en/stringexpressions.md)
+**rtrim** ( [строковое_выражение](./stringexpressions.md) )\
+возвращает [строковое_выражение](./stringexpressions.md)
 
-### Description
+### Описание
 
-The **RTrim** function removes all whitespace characters from the right end of a string.\
-[LTrim](../en/ltrim.md) trims the left end of the string and [Trim](../en/trim.md) removes all whitespace characters from both the beginning and ending of a string
+Функция **RTrim** удаляет все пробельные символы с правого конца строки.\
+[LTrim](./ltrim.md) обрезает левый конец строки, а [Trim](./trim.md) удаляет все пробельные символы и в начале, и в конце строки.
 
-### Notes
+### Примечания
 
-Whitespace means the ASCII characters chr(9) - Horizontal Tab, chr(10) - Newline, chr(11) - Vertical Tab, chr(12) - Formfeed, chr(13) - Carriage Return, ’ ’ - Space, and many others characetrs from UNICODE like: chr(0xA0) - No-break space, chr(0x2009) - Thin Space, and others.
+Пробельные символы — это символы ASCII chr(9) — горизонтальная табуляция, chr(10) — перевод строки, chr(11) — вертикальная табуляция, chr(12) — перевод страницы, chr(13) — возврат каретки, ’ ’ — пробел, а также многие символы UNICODE, например chr(0xA0) — неразрывный пробел, chr(0x2009) — тонкая шпация и другие.
 
-### See Also
+### См. также
 
-[Asc](../en/asc.md), [Chr](../en/chr.md), [Count](../en/count.md), [Countx](../en/countx.md), [Explode](../en/explode.md), [Explodex](../en/explodex.md), [Implode](../en/implode.md), [Instr](../en/instr.md), [Instrx](../en/instrx.md), [Left](../en/left.md), [Length](../en/length.md), [Ljust](../en/ljust.md), [Lower](../en/lower.md), [LTrim](../en/ltrim.md), [MD5](../en/md5.md), [Mid](../en/mid.md), [Midx](../en/midx.md), [Replace](../en/replace.md), [Replacex](../en/replacex.md), [Right](../en/right.md), [Rjust](../en/rjust.md), [RTrim](../en/rtrim.md), [Serialize](../en/serialize.md), [String](../en/string.md), [Trim](../en/trim.md), [Unserialize](../en/unserialize.md), [Upper](../en/upper.md), [Zfill](../en/zfill.md)
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
-### History
+### История
 
 |            |                |
 |------------|----------------|
-| 1.99.99.20 | New To Version |
+| 1.99.99.20 | Новое в этой версии |

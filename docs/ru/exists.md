@@ -3,20 +3,25 @@ title: "Exists"
 sidebar_label: "Exists"
 ---
 
-### Exists
+## Exists (Функция)
 
-#### Формат:
+### Формат
 
-**exists**( выражение )
+exists ( [имя_файла](./stringexpressions.md) )
 
-#### Описание:
+возвращает [логическое_выражение](./booleanexpressions.md)
 
-Возвращает двоичный флаг (истина/ложь) в качестве признака существования файла, путь к которому определяет *выражение*.
+### Описание
 
-#### Смотри также:
+Возвращает логический признак (истина/ложь), сообщающий, существует ли файл или каталог, указанный выражением.
 
-[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Eof](./eof.md), [Kill](./kill.md), [Open](./open.md), [Read](./read.md), [Readline](./readline.md), [Reset](./reset.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writeline](./writeline.md)
+### См. также
 
-#### Впервые в версии:
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-0.9.4
+### История
+
+|          |                                 |
+|----------|---------------------------------|
+| 0.9.4    | Новое в этой версии |
+| 2.0.0.12 | Добавлена проверка каталога (папки) |

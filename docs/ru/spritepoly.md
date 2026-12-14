@@ -3,28 +3,28 @@ title: "Spritepoly"
 sidebar_label: "Spritepoly"
 ---
 
-## Spritepoly (Statement)
+## Spritepoly (Оператор)
 
-### Format
+### Формат
 
-**spritepoly** *sprite_number*, [variable\[](../en/arrays.md)\]\
-**spritepoly** ( *sprite_number*, [variable\[](../en/arrays.md)\] )\
-**spritepoly** *sprite_number*, [{ x1, y1, x2, y2, x3, y3 ... }](../en/lists.md)\
-**spritepoly** ( *sprite_number*, [{ x1, y1, x2, y2, x3, y3 ... }](../en/lists.md) )\
-**spritepoly** *sprite_number*, [{ {x1, y1}, {x2, y2}, {x3, y3} ... }](../en/lists.md)\
-**spritepoly** ( *sprite_number*, [{ {x1, y1}, {x2, y2}, {x3, y3} ... }](../en/lists.md) )
+**spritepoly** *номер_спрайта*, [переменная\[](./arrays.md)\]\
+**spritepoly** ( *номер_спрайта*, [переменная\[](./arrays.md)\] )\
+**spritepoly** *номер_спрайта*, [{ x1, y1, x2, y2, x3, y3 ... }](./lists.md)\
+**spritepoly** ( *номер_спрайта*, [{ x1, y1, x2, y2, x3, y3 ... }](./lists.md) )\
+**spritepoly** *номер_спрайта*, [{ {x1, y1}, {x2, y2}, {x3, y3} ... }](./lists.md)\
+**spritepoly** ( *номер_спрайта*, [{ {x1, y1}, {x2, y2}, {x3, y3} ... }](./lists.md) )
 
-### Description
+### Описание
 
-Create a sprite from a list of points that represent a polygon. The sides of the polygon are defined by the values stored in the array, which should be stored as x,y pairs, sequentially. The length of a one dimensional array/2 or the number of rows on a two dimensional array will define the number of points.
+Создаёт спрайт из списка точек, задающих многоугольник. Стороны многоугольника определяются значениями в массиве, которые должны храниться парами x,y подряд. Число точек равно длине одномерного массива, делённой на 2, или числу строк двумерного массива.
 
-The polygon is moved into the top left corner of the sprite for you, so it does not matter whereabouts it is drawn — negative coordinates are fine. The sprite is made just big enough to hold the polygon and the [penwidth](../en/penwidth.md) it is drawn with, since half of a line's thickness falls outside the shape it outlines.
+Многоугольник сам переносится в левый верхний угол спрайта, так что неважно, где именно он нарисован, — отрицательные координаты допустимы. Спрайт делается ровно такого размера, чтобы вместить многоугольник и толщину пера [penwidth](./penwidth.md), которым он рисуется, поскольку половина толщины линии выходит за пределы обводимой фигуры.
 
-One dimensional arrays and lists must have at least six values and an even number of values. A two dimensional array may have 3 or more rows but must have two columns.
+Одномерные массивы и списки должны содержать не меньше шести значений и чётное число значений. Двумерный массив может иметь 3 строки или больше, но столбцов в нём должно быть два.
 
-### Example
+### Пример
 
-    # create an arrow that spins and follows the mouse
+    # создать стрелку, которая вращается и следует за мышью
     spritedim 1
     color darkblue, blue
     penwidth 2
@@ -44,15 +44,15 @@ One dimensional arrays and lists must have at least six values and an even numbe
        pause .1
     end while
 
-### See Also
+### См. также
 
-[Poly](../en/poly.md), [Spritecollide](../en/spritecollide.md), [Spritedim](../en/spritedim.md), [Spriteh](../en/spriteh.md), [Spritehide](../en/spritehide.md), [Spriteload](../en/spriteload.md), [Spritemove](../en/spritemove.md), [Spriteo](../en/spriteo.md), [Spritepoly](../en/spritepoly.md), [Spriteplace](../en/spriteplace.md), [Spriter](../en/spriter.md), [Sprites](../en/sprites.md), [Spriteshow](../en/spriteshow.md), [Spriteslice](../en/spriteslice.md), [Spritetext](../en/spritetext.md), [Spritev](../en/spritev.md), [Spritew](../en/spritew.md), [Spritex](../en/spritex.md), [Spritey](../en/spritey.md)
+[Poly](./poly.md), [Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteo](./spriteo.md), [Spritepoly](./spritepoly.md), [Spriteplace](./spriteplace.md), [Spriter](./spriter.md), [Sprites](./sprites.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritetext](./spritetext.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
 
-### History
+### История
 
 |            |                                               |
 |------------|-----------------------------------------------|
-| 0.9.9.70   | New To Version                                |
-| 1.99.99.55 | two dimensional list support was added        |
-| 1.99.99.72 | added required \[\] to passing variable array |
-| 2.1.2      | the polygon is now placed correctly wherever it is drawn, and the sprite allows for the pen width |
+| 0.9.9.70   | Новое в этой версии |
+| 1.99.99.55 | добавлена поддержка двумерных списков |
+| 1.99.99.72 | при передаче переменной-массива обязательны \[\] |
+| 2.1.2      | многоугольник теперь располагается правильно, где бы он ни был нарисован, а спрайт учитывает толщину пера |

@@ -3,30 +3,32 @@ title: "Tan"
 sidebar_label: "Tan"
 ---
 
-### Tan
+## Tan (Функция)
 
-#### Формат:
+### Формат
 
-**tan**( выражение )
+**tan** ( [числовое_выражение](./numericexpressions.md) )
 
-#### Описание:
+возвращает [дробное_выражение](./floatexpressions.md)
 
-Вычисляет тангенс выражения. *Выражение* должно быть задано в радианах. Заметка: эта функция не дает точного результата.
+### Описание
 
-#### Смотри также:
+Вычисляет тангенс угла, заданного в радианах.
 
-[Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Sin](./sin.md), [Cos](./cos.md), [Degrees](./degrees.md), [Radians](./radians.md)
+### Примечание
 
-#### Пример:
+Функция tan не даёт точного результата.
+
+### Пример
 
     clg
     color black
-    # draw a line across the graphic output
+    # провести линию через окно вывода графики
     line 0,150,300,150
-    # where do we start
+    # откуда начинаем
     lastx = 0
     lasty = tan(0) * 50 + 150
-    # now step across the line and draw
+    # теперь идём вдоль линии и рисуем
     for x = 0 to 300 step 5
        angle = x / 300 * 2 * pi
        y = tan(angle) * 50 + 150
@@ -35,5 +37,9 @@ sidebar_label: "Tan"
        lasty = y
     next x
 
-\|Будет изображено\
-![Tan](@site/static/img/wiki/ru/tan.png)
+рисует
+![](@site/static/img/wiki/en/tan.jpg)
+
+### См. также
+
+[Abs](./abs.md), [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Ceil](./ceil.md), [Cos](./cos.md), [Degrees](./degrees.md), [Exp](./exp.md), [Float](./float.md), [Floor](./floor.md), [Int](./int.md), [IsNumeric](./isnumeric.md), [Log](./log.md), [Log10](./log10.md), [Radians](./radians.md), [Rand](./rand.md), [Round](./round.md), [Seed](./seed.md), [Sin](./sin.md), [Sqr](./sqr.md), [Tan](./tan.md)

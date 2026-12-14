@@ -1,8 +1,8 @@
 ---
-title: "Regular Expressions"
-sidebar_label: "Regular Expressions"
+title: "Регулярные выражения"
+sidebar_label: "Регулярные выражения"
 ---
 
-### Regular Expressions
+### Регулярные выражения
 
-Regular Expressions are just normal strings but have a specific format used in searching and replacing text.
+Регулярные выражения — это обычные строки, но в особом формате, который используется для поиска и замены текста.

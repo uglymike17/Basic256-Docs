@@ -3,26 +3,34 @@ title: "Md5"
 sidebar_label: "Md5"
 ---
 
-### MD5
+## MD5 (Функция)
 
-#### Формат:
+### Формат
 
-**md5**( строка )
+**md5** ( [строковое_выражение](./stringexpressions.md) )
 
-#### Описание:
+возвращает [строковое_выражение](./stringexpressions.md)
 
-Возвращает MD5 хэш строки, заданной аргументом *строка*. Эта функция была получена из RSA Data Security, Inc MD5 Message-Digest Algorithm.
+### Описание
 
-#### Пример:
+Возвращает шестнадцатеричную строку с дайджестом MD5 аргумента [строковое_выражение](./stringexpressions.md). Функция основана на алгоритме MD5 Message-Digest компании RSA Data Security, Inc.
+
+### Пример
 
     print MD5("Something")
     print MD5("something")
 
-Будет напечатано
+выведет
 
     73f9977556584a369800e775b48f3dbe
     437b930db84b8079c2dd804a71936b5f
 
-#### Впервые в версии:
+### См. также
 
-0.9.6.37
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
+
+### История
+
+|          |                |
+|----------|----------------|
+| 0.9.6.37 | Новое в этой версии |

@@ -3,24 +3,38 @@ title: "Dbint"
 sidebar_label: "Dbint"
 ---
 
-### DBInt
+## DBInt (Функция)
 
-#### Формат:
+### Формат
 
-**dbint** ( номер\_колонки )
+**dbint** ( [числовое_выражение](./numericexpressions.md) )\
+**dbint** ( [номер_базы_данных](./integerexpressions.md) , [числовое_выражение](./numericexpressions.md) )\
+**dbint** ( [номер_базы_данных](./integerexpressions.md) , [номер_набора_записей](./integerexpressions.md) , [числовое_выражение](./numericexpressions.md) )\
+**dbint** ( [строковое_выражение](./stringexpressions.md) )\
+**dbint** ( [номер_базы_данных](./integerexpressions.md) , [строковое_выражение](./stringexpressions.md) )\
+**dbint** ( [номер_базы_данных](./integerexpressions.md) , [номер_набора_записей](./integerexpressions.md) , [строковое_выражение](./stringexpressions.md) )\
+возвращает [целое_выражение](./integerexpressions.md)
 
-#### Описание:
+### Описание
 
-Возвращает целое число из указанной колонки результата SQL запроса к базе. Больше информации о базах данных и, в частности, об SQLite можно найти на домашней странице SQLite <http://sqlite.org> и странице SQL на Wikipedia <http://ru.wikipedia.org/wiki/SQL>.
+Возвращает целое значение из столбца с указанным номером или именем в текущей строке открытого набора записей. Если поле содержит NULL, возвращается целое число 0. Проверить на NULL можно функцией [DBNull](./dbnull.md).
 
-#### Смотри также:
+### Пример
 
-[DBClose](./dbclose.md), [DBCloseSet](./dbcloseset.md), [DBExecute](./dbexecute.md), [DBFloat](./dbfloat.md), [DBOpen](./dbopen.md), [DBOpenSet](./dbopenset.md), [DBRow](./dbrow.md), [DBString](./dbstring.md)
+См. пример использования на странице [DBOpen](./dbopen.md).
 
-#### Пример:
+### См. также
 
-Смотри пример использования на странице [DBOpen](./dbopen.md).
+*(См. [содержание](./start.md).)*
 
-#### Впервые в версии:
+### Внешние ссылки
 
-0.9.6y
+Больше сведений о базах данных вообще и об SQLite в частности можно найти на [домашней странице SQLite](http://sqlite.org) и в статье [SQL в Википедии](http://en.wikipedia.org/wiki/SQL).
+
+### История
+
+|          |                                              |
+|----------|----------------------------------------------|
+| 0.9.6y   | Новое в этой версии |
+| 0.9.9.19 | Добавлена возможность иметь 8 подключений к базам данных |
+| 0.9.9.22 | Добавлено имя столбца или псевдоним |

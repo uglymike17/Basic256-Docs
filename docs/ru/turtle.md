@@ -1,90 +1,90 @@
 ---
-title: "Turtle Graphics"
-sidebar_label: "Turtle Graphics"
+title: "Черепашья графика"
+sidebar_label: "Черепашья графика"
 ---
 
-## Turtle Graphics
+## Черепашья графика
 
-`turtle.kbs` is a [module](../en/modules.md) shipped with BASIC-256. It adds a **turtle**: an imaginary pen that you steer with instructions like *go forward* and *turn right*, rather than by working out coordinates. Drawing a square becomes four repetitions of one instruction instead of four sets of endpoints.
+`turtle.kbs` — это [модуль](./modules.md), поставляемый вместе с BASIC-256. Он добавляет **черепаху**: воображаемое перо, которым управляют командами вроде *вперёд* и *повернуть направо*, а не вычислением координат. Рисование квадрата превращается в четыре повторения одной команды вместо четырёх наборов конечных точек.
 
-Pull it into a program with a single line:
+Подключите его к программе одной строкой:
 
     include "turtle.kbs"
 
-Every command it adds begins with `tu_`, so the turtle's vocabulary never collides with the language's own, with your program's, or with another module's (see [why every name has a prefix](../en/modules.md#why-every-name-has-a-prefix)). Because it is a module and not part of the language, these names only exist in programs that include the file.
+Каждая добавляемая им команда начинается с `tu_`, так что словарь черепахи никогда не пересекается ни со словами самого языка, ни с именами вашей программы, ни с именами другого модуля (см. [почему у каждого имени есть префикс](./modules.md#why-every-name-has-a-prefix)). Поскольку это модуль, а не часть языка, эти имена существуют только в программах, которые подключают этот файл.
 
-### Conventions
+### Соглашения
 
-Angles are in **degrees**, measured **clockwise from north**, which is what turtle graphics has always used:
+Углы задаются в **градусах** и отсчитываются **по часовой стрелке от севера**, как всегда было принято в черепашьей графике:
 
 |     |     |
 |-----|-----|
-| 0 | north / up |
-| 90 | east / right |
-| 180 | south / down |
-| 270 | west / left |
+| 0 | север / вверх |
+| 90 | восток / вправо |
+| 180 | юг / вниз |
+| 270 | запад / влево |
 
-The language's own [Sin](../en/sin.md) and [Cos](../en/cos.md) take radians, but the turtle does not — if you are already holding an angle in radians, convert it with [Degrees](../en/degrees.md):
+Собственные функции языка [Sin](./sin.md) и [Cos](./cos.md) принимают радианы, а черепаха — нет; если у вас уже есть угол в радианах, переведите его с помощью [Degrees](./degrees.md):
 
     call tu_right(degrees(a))
 
-The turtle starts **in the middle of the graphics window, facing north, with its pen down**. Nothing draws the turtle itself: it leaves a trail, it is not a cursor on screen.
+Черепаха начинает **в середине окна графики, лицом на север, с опущенным пером**. Саму черепаху ничто не рисует: она оставляет след, но не является курсором на экране.
 
-### Moving the turtle
+### Перемещение черепахи
 
-| Command | Effect |
+| Команда | Действие |
 |-------------------------|--------------------------------------------------|
-| `call tu_forward(d)` | move *d* pixels along the current heading |
-| `call tu_backward(d)` | move *d* pixels opposite the current heading |
-| `call tu_goto(x, y)` | move to the point (*x*, *y*) |
-| `call tu_home()` | move back to the middle of the graphics window |
-| `call tu_reset()` | back to the start: centred, facing north, pen down |
+| `call tu_forward(d)` | переместиться на *d* пикселей по текущему направлению |
+| `call tu_backward(d)` | переместиться на *d* пикселей против текущего направления |
+| `call tu_goto(x, y)` | переместиться в точку (*x*, *y*) |
+| `call tu_home()` | вернуться в середину окна графики |
+| `call tu_reset()` | вернуться к началу: в центр, лицом на север, перо опущено |
 
-Each of these draws a line if the pen is down, and moves silently if it is up — except `tu_reset`, which never draws.
+Каждая из этих команд рисует линию, если перо опущено, и перемещается молча, если оно поднято, — кроме `tu_reset`, которая никогда не рисует.
 
-`tu_backward` reverses the turtle; it does not turn it round, so the heading is unchanged. `tu_goto` likewise carries the turtle to the new point without turning it to face that way. `tu_home` restores the position only, leaving the heading and the pen as they are; `tu_reset` is the one that puts everything back.
+`tu_backward` ведёт черепаху задним ходом, а не разворачивает её, так что направление не меняется. `tu_goto` так же переносит черепаху в новую точку, не поворачивая её в ту сторону. `tu_home` восстанавливает только положение, оставляя направление и перо как есть; всё возвращает на место именно `tu_reset`.
 
-### Turning
+### Повороты
 
-| Command | Effect |
+| Команда | Действие |
 |-------------------------|--------------------------------------------------|
-| `call tu_right(a)` | turn *a* degrees clockwise, without moving |
-| `call tu_left(a)` | turn *a* degrees anticlockwise, without moving |
-| `call tu_setheading(a)` | face *a* degrees clockwise from north |
+| `call tu_right(a)` | повернуть на *a* градусов по часовой стрелке, не двигаясь |
+| `call tu_left(a)` | повернуть на *a* градусов против часовой стрелки, не двигаясь |
+| `call tu_setheading(a)` | повернуться на *a* градусов по часовой стрелке от севера |
 
-`tu_right` and `tu_left` are relative — they turn the turtle from wherever it is already pointing. `tu_setheading` is absolute, and ignores the previous heading entirely.
+`tu_right` и `tu_left` относительны — они поворачивают черепаху от того направления, куда она уже смотрит. `tu_setheading` абсолютна и полностью игнорирует прежнее направление.
 
-### The pen
+### Перо
 
-| Command | Effect |
+| Команда | Действие |
 |-------------------------|--------------------------------------------------|
-| `call tu_pendown()` | the turtle leaves a trail from here on |
-| `call tu_penup()` | the turtle moves without drawing from here on |
+| `call tu_pendown()` | отсюда черепаха оставляет след |
+| `call tu_penup()` | отсюда черепаха перемещается, не рисуя |
 
-Only *whether* the pen draws lives in the module. What it draws *with* stays with the language's own statements, and they apply to the turtle's lines exactly as they do to anything else: [Color](../en/color.md) sets the pen colour, [PenWidth](../en/penwidth.md) its width, and [Clg](../en/clg.md) clears the canvas.
+В модуле хранится только то, рисует ли перо. *Чем* оно рисует, определяют собственные операторы языка, и они действуют на линии черепахи точно так же, как на всё остальное: [Color](./color.md) задаёт цвет пера, [PenWidth](./penwidth.md) — его толщину, а [Clg](./clg.md) очищает холст.
 
-### Reading the turtle back
+### Чтение состояния черепахи
 
-| Function | Returns |
+| Функция | Возвращает |
 |-------------------------|--------------------------------------------------|
-| `tu_x()` | the turtle's x position |
-| `tu_y()` | the turtle's y position |
-| `tu_getheading()` | the heading in degrees, 0 to just under 360 |
-| `tu_getpen()` | 1 if the pen is down, 0 if it is up |
+| `tu_x()` | положение черепахи по x |
+| `tu_y()` | положение черепахи по y |
+| `tu_getheading()` | направление в градусах, от 0 до чуть меньше 360 |
+| `tu_getpen()` | 1, если перо опущено, 0, если поднято |
 
-These let a program do arithmetic against the turtle, mix turtle drawing with ordinary coordinate drawing, or put the turtle back where it found it. To drop a circle where the turtle is standing:
+Они позволяют программе вычислять относительно черепахи, сочетать рисование черепахой с обычным рисованием по координатам или возвращать черепаху туда, где она была. Чтобы нарисовать круг там, где стоит черепаха:
 
     circle tu_x(), tu_y(), 5
 
-They are also what makes branching figures possible: a routine that draws a branch can note the position and heading it started from, and restore them before the next branch begins.
+Они же делают возможными ветвящиеся фигуры: процедура, рисующая ветку, может запомнить положение и направление, с которых начала, и восстановить их перед следующей веткой.
 
-### Help
+### Справка
 
-`call tu_help()` prints a summary of every command in the Text Output window.
+`call tu_help()` выводит в окно вывода текста краткое описание всех команд.
 
-### Short aliases
+### Короткие псевдонимы
 
-| Alias | Same as |
+| Псевдоним | То же, что |
 |-------------------------|--------------------------------------------------|
 | `tu_fw(d)` | `tu_forward(d)` |
 | `tu_bw(d)` | `tu_backward(d)` |
@@ -93,11 +93,11 @@ They are also what makes branching figures possible: a routine that draws a bran
 | `tu_pd()` | `tu_pendown()` |
 | `tu_pu()` | `tu_penup()` |
 
-These are plain forwarders, so anything true of the long name is true of the short one. Note that they take those names away from your own program: a program that includes `turtle.kbs` cannot also use `tu_r` or `tu_l` as a variable.
+Это просто переадресация, так что всё, что верно для длинного имени, верно и для короткого. Учтите, что эти имена становятся недоступны вашей программе: программа, подключающая `turtle.kbs`, не может использовать `tu_r` или `tu_l` как переменную.
 
-### Example
+### Пример
 
-Twelve squares, each turned a little further round than the last:
+Двенадцать квадратов, каждый повёрнут чуть дальше предыдущего:
 
     include "turtle.kbs"
 
@@ -112,29 +112,29 @@ Twelve squares, each turned a little further round than the last:
        call tu_right(30)
     next n
 
-draws\
-![Turtle Graphics](@site/static/img/wiki/turtle.png)
+рисует\
+![Черепашья графика](@site/static/img/wiki/turtle.png)
 
-The inner loop draws a square — forward and turn, four times, the turn being 360 / 4. The outer loop turns 30 degrees between squares, which is 360 / 12. No coordinate is worked out anywhere in the program.
+Внутренний цикл рисует квадрат — вперёд и поворот, четыре раза, поворот на 360 / 4. Внешний цикл поворачивает на 30 градусов между квадратами, то есть на 360 / 12. Нигде в программе не вычисляется ни одна координата.
 
-A longer tour of the module, including a recursive tree, ships as `Examples/Turtle/turtle_demo.kbs`.
+Более подробный обзор модуля, включая рекурсивное дерево, поставляется как `Examples/Turtle/turtle_demo.kbs`.
 
-### When the turtle is placed
+### Когда черепаха ставится на место
 
-The turtle is placed on the **first `tu_` command the program issues**, not when the file is included. This matters because the starting point is the middle of the graphics window, and [GraphSize](../en/graphsize.md) is usually called after the include. Placing the turtle on first use means the two can come in either order and the turtle still starts in the middle of the canvas you actually draw on.
+Черепаха ставится на место при **первой команде `tu_`, которую выполняет программа**, а не при подключении файла. Это важно, потому что начальная точка — середина окна графики, а [GraphSize](./graphsize.md) обычно вызывается после include. Благодаря тому, что черепаха ставится при первом использовании, эти две строки могут идти в любом порядке, и черепаха всё равно начинает в середине холста, на котором вы на самом деле рисуете.
 
-If you resize the graphics window *after* the turtle has already moved, call `tu_reset()` to re-centre it on the new size.
+Если вы меняете размер окна графики *после* того, как черепаха уже двигалась, вызовите `tu_reset()`, чтобы снова поставить её в центр нового размера.
 
-### Notes
+### Примечания
 
-Screen y grows **downward** in BASIC-256, as it does for [Line](../en/line.md) and every other graphics statement, so north is the direction in which y decreases. The module accounts for this; programs using the turtle do not have to.
+В BASIC-256 экранная координата y растёт **вниз**, как в [Line](./line.md) и во всех других графических операторах, так что север — это направление, в котором y уменьшается. Модуль это учитывает; программам, использующим черепаху, об этом думать не нужно.
 
-The turtle's state is held in variables named `tu_state_x`, `tu_state_y`, `tu_state_h`, `tu_state_pen` and `tu_state_ready`. They are [Global](../en/global.md), so avoid those five names in a program that includes the module, and change them only through the commands above.
+Состояние черепахи хранится в переменных `tu_state_x`, `tu_state_y`, `tu_state_h`, `tu_state_pen` и `tu_state_ready`. Они [глобальные](./global.md), так что не используйте эти пять имён в программе, подключающей модуль, и меняйте их только командами выше.
 
-### See Also
+### См. также
 
-[Modules](../en/modules.md), [Include](../en/include.md), [Call](../en/call.md), [Subroutine](../en/subroutine.md), [Color](../en/color.md), [PenWidth](../en/penwidth.md), [Clg](../en/clg.md), [GraphSize](../en/graphsize.md), [Line](../en/line.md), [Degrees](../en/degrees.md)
+[Modules](./modules.md), [Include](./include.md), [Call](./call.md), [Subroutine](./subroutine.md), [Color](./color.md), [PenWidth](./penwidth.md), [Clg](./clg.md), [GraphSize](./graphsize.md), [Line](./line.md), [Degrees](./degrees.md)
 
-### Availability
+### Доступность
 
-The bundled module library is part of the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256). `turtle.kbs` was added in BASIC-256 2.2. In 2.3.1 its commands were renamed from `t_` to `tu_` and `tu_help` was added; programs written for an earlier version need the new names.
+Библиотека поставляемых модулей входит в [проект продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256). `turtle.kbs` был добавлен в BASIC-256 2.2. В 2.3.1 его команды были переименованы с `t_` на `tu_` и добавлена `tu_help`; программам, написанным для более ранней версии, нужны новые имена.

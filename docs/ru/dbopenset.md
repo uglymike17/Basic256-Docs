@@ -3,32 +3,40 @@ title: "Dbopenset"
 sidebar_label: "Dbopenset"
 ---
 
-### DBOpenSet
+## DBOpenset (Оператор)
 
-#### Формат:
+### Формат
 
-**dbopen**set SQL_запрос\
-**dbopen**set( SQL_запрос )
+**dbopenset** [оператор_sql](./stringexpressions.md)\
+**dbopenset** ( [оператор_sql](./stringexpressions.md) )\
+**dbopenset** [номер_базы_данных](./integerexpressions.md) , [оператор_sql](./stringexpressions.md)\
+**dbopenset** ( [номер_базы_данных](./integerexpressions.md) , [оператор_sql](./stringexpressions.md) )\
+**dbopenset** [номер_базы_данных](./integerexpressions.md) , [номер_набора_записей](./integerexpressions.md) , [оператор_sql](./stringexpressions.md)\
+**dbopenset** ( [номер_базы_данных](./integerexpressions.md) , [номер_набора_записей](./integerexpressions.md) , [оператор_sql](./stringexpressions.md) )\
 
-#### Описание:
+### Описание
 
-Выполняет SQL запрос и создает массив записей так, что результат SQL-запроса доступен из программы. Больше информации о базах данных и, в частности, об SQLite можно найти на домашней странице SQLite <http://sqlite.org> и странице SQL на Wikipedia <http://ru.wikipedia.org/wiki/SQL>.
+Выполняет оператор SQL и создаёт набор записей, по которому программа может пройти в цикле и использовать результаты.
 
-#### Разрешения
+### Пример
 
-Программа может свободно работать с файлами в своей собственной папке. Для
-всего, что находится за её пределами, запрашивается разрешение пользователя;
-если в нём отказано, оператор завершается ошибкой `ERROR_PERMISSION`.
-См. [File and Folder Permissions](../en/filepermissions.md).
+См. пример использования на странице [DBOpen](./dbopen.md).
 
-#### Смотри также:
+### Разрешения
 
-[DBClose](./dbclose.md), [DBCloseSet](./dbcloseset.md), [DBExecute](./dbexecute.md), [DBFloat](./dbfloat.md), [DBInt](./dbint.md), [DBOpen](./dbopen.md), [DBRow](./dbrow.md), [DBString](./dbstring.md)
+Оператор проверяется точно так же, как в [DbExecute](./dbexecute.md): `ATTACH DATABASE` и `VACUUM INTO` называют файл, и на этот файл распространяются те же разрешения, что и на любой другой. См. [Разрешения для файлов и папок](./filepermissions.md).
 
-#### Пример:
+### См. также
 
-Смотри пример использования на странице [DBOpen](./dbopen.md).
+*(См. [содержание](./start.md).)*
 
-#### Впервые в версии:
+### Внешние ссылки
 
-0.9.6y
+Больше сведений о базах данных вообще и об SQLite в частности можно найти на [домашней странице SQLite](http://sqlite.org) и в статье [SQL в Википедии](http://en.wikipedia.org/wiki/SQL).
+
+### История
+
+|          |                                              |
+|----------|----------------------------------------------|
+| 0.9.6y   | Новое в этой версии |
+| 0.9.9.19 | Добавлена возможность иметь 8 подключений к базам данных |

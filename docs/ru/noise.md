@@ -3,30 +3,33 @@ title: "Noise"
 sidebar_label: "Noise"
 ---
 
-## Noise (Function)
+## Noise (Функция)
 
-### Format
+### Формат
 
-**noise** ( [x](../en/numericexpressions.md) )\
-**noise** ( [x](../en/numericexpressions.md) , [y](../en/numericexpressions.md) )
+**noise** ( [x](./numericexpressions.md) )\
+**noise** ( [x](./numericexpressions.md) , [y](./numericexpressions.md) )\
+**noise** ( [x](./numericexpressions.md) , [y](./numericexpressions.md) , [z](./numericexpressions.md) )
 
-### Description
+### Описание
 
-Returns a smooth, repeatable value between -1 and 1 taken from an OpenSimplex noise field. Give it one number for a value taken along a line, or two for a value taken from a plane.
+Возвращает плавное, повторяемое значение от -1 до 1, взятое из поля шума OpenSimplex. Передайте одно число — и значение будет взято вдоль линии, два — с плоскости, три — из пространства.
 
-Noise is not [rand](../en/rand.md). Rand hands you an unrelated value every time you call it, and never the same one twice in a row by design. Noise is a landscape that is already there: the same coordinate always gives the same value, and nearby coordinates give nearby values. That is what makes it useful for terrain, clouds, textures, wandering paths and anything else that should look natural rather than jumbled.
+Noise — это не [rand](./rand.md). Rand при каждом вызове выдаёт значение, никак не связанное с предыдущим, и намеренно никогда не повторяет одно и то же дважды подряд. Noise — это уже существующий ландшафт: одна и та же координата всегда даёт одно и то же значение, а близкие координаты — близкие значения. Поэтому шум удобен для рельефа, облаков, текстур, извилистых путей и всего, что должно выглядеть естественно, а не хаотично.
 
-The step you take between coordinates decides how quickly the value changes. Small steps such as 0.01 wander slowly and give broad, rolling shapes; large steps such as 5 land far apart in the field and give values with no visible relation to each other.
+Шаг между координатами определяет, как быстро меняется значение. Маленькие шаги, например 0.01, меняются медленно и дают широкие, плавные формы; большие шаги, например 5, попадают в далёкие друг от друга места поля и дают значения без видимой связи между собой.
 
-The field is fixed by [seed](../en/seed.md). Seeding with the same number gives you the same landscape every run, which is what you want while you are still working on a program. Without a seed you get a different landscape each run, exactly as [rand](../en/rand.md) does.
+Поле задаётся оператором [seed](./seed.md). Одно и то же начальное значение даёт один и тот же ландшафт при каждом запуске — это то, что нужно, пока вы ещё работаете над программой. Без seed при каждом запуске получается другой ландшафт, так же как у [rand](./rand.md).
 
-The value approaches -1 and 1 without ever quite reaching them, so a short sample will not span the whole range. If you need a value from 0 to 1 use `(noise(x)+1)/2`.
+Значение приближается к -1 и 1, никогда их полностью не достигая, так что короткая выборка не покроет весь диапазон. Если нужно значение от 0 до 1, используйте `(noise(x)+1)/2`.
 
-The one dimensional form is not the two dimensional field read along y=0. OpenSimplex has no one dimensional form of its own, so **noise(x)** walks a line through the plane that is deliberately turned off the grid — reading straight along an axis would cross the field at a repeating angle and the regularity would show.
+Одномерная форма — это не двумерное поле, прочитанное вдоль y=0. У OpenSimplex нет собственной одномерной формы, поэтому **noise(x)** идёт по прямой на плоскости, намеренно повёрнутой относительно сетки: чтение строго вдоль оси пересекало бы поле под повторяющимся углом, и регулярность была бы заметна.
 
-### Example
+Трёхмерная форма нужна для меняющихся изображений. Рисуйте как обычно с x и y, а z используйте как время: немного сдвигайте z каждый кадр — и каждая точка изображения будет плавно меняться, так что облака плывут, вода рябит, а огонь мерцает, а не стоят на месте. Поле повёрнуто так, чтобы лучше всего выглядели x и y, поэтому двигать нужно именно z. Срез при z = 0 — отдельное поле, так что **noise(x, y, 0)** — не то же значение, что **noise(x, y)**.
 
-    # a rolling landscape drawn across the graphics window
+### Пример
+
+    # холмистый ландшафт, нарисованный поперёк окна графики
     seed 42
     graphsize 300, 300
     clg
@@ -37,26 +40,26 @@ The one dimensional form is not the two dimensional field read along y=0. OpenSi
     next x
     refresh
 
-### Example Two
+### Второй пример
 
-    # the same coordinate always gives the same value
+    # одна и та же координата всегда даёт одно и то же значение
     seed 42
     print noise(3.75)
     print noise(3.75)
     print noise(3.75, 0)
 
-will print
+выведет
 
     0.06553833932
     0.06553833932
     -0.84611207247
 
-### Example Three - More Detail With Octaves
+### Третий пример — больше деталей с октавами
 
-**noise** gives you one octave: one smooth layer with a single level of detail. Real landscapes have detail at several scales at once — broad hills, smaller mounds on them, and roughness on those. You get that by adding several layers of noise together, each one twice as fine and half as strong as the one before. This is called fractal Brownian motion, and it is a short loop rather than anything built into the language:
+**noise** даёт одну октаву: один плавный слой с одним уровнем детализации. У настоящих ландшафтов детали есть сразу на нескольких масштабах — широкие холмы, на них холмики поменьше, а на тех — неровности. Это получается сложением нескольких слоёв шума, каждый вдвое мельче и вдвое слабее предыдущего. Это называется фрактальным броуновским движением, и это короткий цикл, а не что-то встроенное в язык:
 
     function fbm(x, octaves)
-       # add layers of noise, each half as strong and twice as detailed
+       # сложить слои шума, каждый вдвое слабее и вдвое детальнее
        total = 0
        amplitude = 1
        frequency = 1
@@ -67,7 +70,7 @@ will print
           amplitude = amplitude * 0.5
           frequency = frequency * 2
        next octave
-       # dividing by the total strength keeps the result between -1 and 1
+       # деление на общую силу удерживает результат между -1 и 1
        return total / maxvalue
     end function
 
@@ -81,16 +84,38 @@ will print
     next x
     refresh
 
-Two numbers control what you get. **octaves** is how many layers to add — four or five is usually plenty, and each further layer adds less than the one before. The 0.5 is the *persistence*, how much strength each layer keeps of the one before it: lower than 0.5 gives smooth, rounded shapes, higher gives rough, jagged ones.
+Результат определяют два числа. **octaves** — сколько слоёв складывать; обычно хватает четырёх-пяти, и каждый следующий слой добавляет меньше предыдущего. 0.5 — это *устойчивость* (persistence), то есть какую долю силы предыдущего слоя сохраняет каждый следующий: меньше 0.5 даёт гладкие, округлые формы, больше — грубые, зазубренные.
 
-The same loop works for the two dimensional form — use `noise(x * frequency, y * frequency)` and pass both coordinates through.
+Тот же цикл работает для двумерной и трёхмерной форм — используйте `noise(x * frequency, y * frequency)` и передавайте каждую координату.
 
-### See Also
+### Четвёртый пример — движущиеся облака
 
-[Rand](../en/rand.md), [Seed](../en/seed.md)
+    # облака, которые меняются по мере движения z, как течёт время
+    seed 7
+    graphsize 200, 200
+    fastgraphics
+    z = 0
+    while true
+       for y = 0 to graphheight-1 step 4
+          for x = 0 to graphwidth-1 step 4
+             v = (noise(x * 0.02, y * 0.02, z) + 1) / 2
+             color rgb(v * 255, v * 255, 255)
+             rect x, y, 4, 4
+          next x
+       next y
+       refresh
+       z = z + 0.05
+    end while
 
-### History
+Больший шаг z заставляет облака меняться быстрее, меньший — медленно плыть.
+
+### См. также
+
+[Rand](./rand.md), [Seed](./seed.md)
+
+### История
 
 |         |                |
 |---------|----------------|
-| 2.1.2   | New To Version |
+| 2.1.2   | Новое в этой версии |
+| 2.3     | Третья координата читает трёхмерное поле |

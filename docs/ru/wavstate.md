@@ -3,34 +3,34 @@ title: "Wavstate"
 sidebar_label: "Wavstate"
 ---
 
-## WAVstate (Function)
+## WAVstate (Функция)
 
-**Obsolete.** The WAV statements are obsolete. Running one prints a warning — `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Use [SoundState](../en/soundstate.md) instead.
+**Устарело.** Операторы WAV устарели. При выполнении любого из них выводится предупреждение — `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Используйте вместо него [SoundState](./soundstate.md).
 
-### Format
+### Формат
 
 **wavstate**\
 **wavstate** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+возвращает [целое_выражение](./integerexpressions.md)
 
-### Description
+### Описание
 
-Returns the playback status if the current autio file loaded by [WAVplay](../en/wavplay.md).
+Возвращает состояние воспроизведения текущего звукового файла, загруженного через [WAVplay](./wavplay.md).
 
 |       |             |
 |-------|-------------|
-| State | Description |
-| 0     | Stopped     |
-| 1     | Playing     |
-| 2     | Paused      |
+| Состояние | Описание |
+| 0     | Остановлен  |
+| 1     | Играет      |
+| 2     | Приостановлен |
 
-### See Also
+### См. также
 
-[Say](../en/say.md), [Sound](../en/sound.md), [Volume](../en/volume.md), [SoundLength](../en/soundlength.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md), [SoundWait](../en/soundwait.md)
+[Say](./say.md), [Sound](./sound.md), [Volume](./volume.md), [SoundLength](./soundlength.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundWait](./soundwait.md)
 
-### History
+### История
 
 |         |                 |
 |---------|-----------------|
-| 1.1.1.3 | New to version. |
+| 1.1.1.3 | Новое в этой версии |

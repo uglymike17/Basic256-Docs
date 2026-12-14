@@ -3,22 +3,37 @@ title: "Circle"
 sidebar_label: "Circle"
 ---
 
-### Circle
+## Circle (Оператор)
 
-#### Формат:
+### Формат
 
-**circle** x, y, r
+**circle** [позиция_x](./numericexpressions.md), [позиция_y](./numericexpressions.md), [радиус](./numericexpressions.md)\
+**circle** ( [позиция_x](./numericexpressions.md), [позиция_y](./numericexpressions.md), [радиус](./numericexpressions.md) )
 
-#### Описание:
+### Описание
 
-Рисует круг с центром в x,y и радиусом r, используя текущий цвет.
+Рисует круг с центром в точке x,y и радиусом r текущими цветами пера и кисти.
 
-#### Пример:
+Координаты могут быть целыми или дробными. Они измеряются в пикселях, если не задано окно [Window](./window.md); в этом случае они измеряются в единицах этого окна.
 
-    color blue
-    rect 0,0,500,500
+### Пример
+
+    clg
+
     color red
-    circle 250,250,150
+    circle 125,125,80
 
-Будет изображено\
-![Circle](@site/static/img/wiki/ru/cir.png)
+    penwidth 5
+    color orange, yellow
+    circle 250,250,125
+
+    penwidth 10
+    color blue, clear
+    circle 375,375,80
+
+рисует\
+![Circle](@site/static/img/wiki/circle.png)
+
+### См. также
+
+[Arc](./arc.md), [Chord](./chord.md), [Circle](./circle.md), [GetPenWidth](./getpenwidth.md), [Line](./line.md), [PenWidth](./penwidth.md), [Pie](./pie.md), [Plot](./plot.md), [Poly](./poly.md), [Rect](./rect.md), [Stamp](./stamp.md), [Window](./window.md)

@@ -3,28 +3,28 @@ title: "TextRow"
 sidebar_label: "TextRow"
 ---
 
-## TextRow (Function)
+## TextRow (Функция)
 
-### Format
+### Формат
 
 **textrow**\
 **textrow** ( )
 
-### Description
+### Описание
 
-Returns the row the next [Print](../en/print.md) will write in, counting from zero.
+Возвращает строку, в которой будет писать следующий [Print](./print.md), считая от нуля.
 
-Like [TextCol](../en/textcol.md) it reports where the *program* is about to print, not wherever you may have clicked in the window, so
+Как и [TextCol](./textcol.md), она сообщает, где собирается выводить *программа*, а не где вы, возможно, щёлкнули в окне, так что
 
     locate textcol, textrow
 
-leaves the cursor exactly where it already was.
+оставляет курсор ровно там, где он уже был.
 
-In the ordinary text window the row number grows as the window fills, and a row is a printed line -- what you get from a [Print](../en/print.md) that ends without a semicolon -- and not a line that has been wrapped to fit the width. The number therefore means the same thing whether or not word wrap is switched on.
+В обычном текстовом окне номер строки растёт по мере заполнения окна, и строка — это выведенная строка (то, что получается от [Print](./print.md), который заканчивается без точки с запятой), а не строка, перенесённая по ширине окна. Поэтому номер означает одно и то же, включён перенос слов или нет.
 
-In a window fixed by [TextScreen](../en/textscreen.md) the row can never be more than one less than the height of the screen. Once the screen is full it stays on the last row and the screen scrolls up underneath it.
+В окне, зафиксированном с помощью [TextScreen](./textscreen.md), номер строки никогда не превышает высоту экрана минус один. Когда экран заполнен, он остаётся на последней строке, а экран прокручивается вверх под ним.
 
-### Example
+### Пример
 
     textfont "Courier New", 12
     cls
@@ -36,7 +36,7 @@ In a window fixed by [TextScreen](../en/textscreen.md) the row can never be more
     locate 0, 10
     print "after locate 0,10 textrow is " + textrow
 
-    # note a spot, go away, and come back to it
+    # запомнить место, уйти и вернуться к нему
     c = textcol
     r = textrow
     locate 0, 15
@@ -44,12 +44,12 @@ In a window fixed by [TextScreen](../en/textscreen.md) the row can never be more
     locate c, r
     print "...back where we were"
 
-### See Also
+### См. также
 
-[Locate](../en/locate.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextFont](../en/textfont.md), [TextScreen](../en/textscreen.md)
+[Locate](./locate.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextFont](./textfont.md), [TextScreen](./textscreen.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Новое в этой версии |

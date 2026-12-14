@@ -3,24 +3,24 @@ title: "Penwidth"
 sidebar_label: "Penwidth"
 ---
 
-## PenWidth (Statement)
+## PenWidth (Оператор)
 
-### Format
+### Формат
 
-penwidth [width](../en/numericexpressions.md)\
-penwidth( [width](../en/numericexpressions.md) )
+penwidth [толщина](./numericexpressions.md)\
+penwidth( [толщина](./numericexpressions.md) )
 
-### Description
+### Описание
 
-Set the width of the current drawing pen. The pen width is used in the drawing statements to define how wide the line, point, or border of a shape should be. The default width is 1 pixel wide. If no border is desired the width may be set to 0.
+Задаёт толщину текущего пера. Толщина пера используется операторами рисования и определяет ширину линии, точки или контура фигуры. По умолчанию толщина — 1 пиксель. Если контур не нужен, толщину можно задать равной 0.
 
-### See Also
+### См. также
 
-[Arc](../en/arc.md), [Chord](../en/chord.md), [Circle](../en/circle.md), [GetPenWidth](../en/getpenwidth.md), [Line](../en/line.md), [PenWidth](../en/penwidth.md), [Pie](../en/pie.md), [Plot](../en/plot.md), [Poly](../en/poly.md), [Rect](../en/rect.md), [Stamp](../en/stamp.md)
+[Arc](./arc.md), [Chord](./chord.md), [Circle](./circle.md), [GetPenWidth](./getpenwidth.md), [Line](./line.md), [PenWidth](./penwidth.md), [Pie](./pie.md), [Plot](./plot.md), [Poly](./poly.md), [Rect](./rect.md), [Stamp](./stamp.md)
 
-### History
+### История
 
 |            |                     |
 |------------|---------------------|
-| 0.9.9.28   | New to version      |
-| 1.99.99.25 | added penwidth zero |
+| 0.9.9.28   | Новое в этой версии |
+| 1.99.99.25 | добавлена нулевая толщина пера |

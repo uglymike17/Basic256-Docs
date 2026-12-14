@@ -3,34 +3,34 @@ title: "Version"
 sidebar_label: "Version"
 ---
 
-## Version (Function)
+## Version (Функция)
 
-### Format
+### Формат
 
 **version**\
 **version** ( )\
-returns [integer_expression](../en/integerexpressions.md)
+возвращает [целое_выражение](./integerexpressions.md)
 
-### Description
+### Описание
 
-Returns an integer number representing the version number of the BASIC-256 environment currently running.
+Возвращает целое число, обозначающее номер версии запущенной среды BASIC-256.
 
-The number encodes the four-part version as `major * 1000000 + minor * 10000 + patch * 100 + sub`, so BASIC-256 2.1.0.0 returns 2010000.
+Число кодирует версию из четырёх частей как `major * 1000000 + minor * 10000 + patch * 100 + sub`, так что BASIC-256 2.1.0.0 возвращает 2010000.
 
-### Example
+### Пример
 
     print "You are using version " + version()
 
-Will display something like
+выведет что-то вроде
 
     You are using version 2010000
 
-### See Also
+### См. также
 
-[EditVisible](../en/editvisible.md), [GraphToolBarVisible](../en/graphtoolbarvisible.md), [GraphVisible](../en/graphvisible.md), [Include](../en/include.md),[MainToolbarVisible](../en/maintoolbarvisible.md), [Maximize](../en/maximize.md), [OutputToolBarVisible](../en/outputtoolbarvisible.md), [OutputVisible](../en/outputvisible.md), [RegexMinimal](../en/regexminimal.md), [Ostype](../en/ostype.md), [System](../en/system.md), [Version](../en/version.md)
+[EditVisible](./editvisible.md), [GraphToolBarVisible](./graphtoolbarvisible.md), [GraphVisible](./graphvisible.md), [Include](./include.md),[MainToolbarVisible](./maintoolbarvisible.md), [Maximize](./maximize.md), [OutputToolBarVisible](./outputtoolbarvisible.md), [OutputVisible](./outputvisible.md), [RegexMinimal](./regexminimal.md), [Ostype](./ostype.md), [System](./system.md), [Version](./version.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.9.32 | New To Version |
+| 0.9.9.32 | Новое в этой версии |

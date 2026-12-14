@@ -3,21 +3,21 @@ title: "Gosub"
 sidebar_label: "Gosub"
 ---
 
-## Gosub (Statement)
+## Gosub (Оператор)
 
-### Format
+### Формат
 
-**gosub** [label](../en/labelprogramsyntax.md)\
+**gosub** [метка](./labelprogramsyntax.md)\
 \
-label:\
-[statement(s)](../en/programsyntax.md)\
+метка:\
+[оператор(ы)](./programsyntax.md)\
 **return**
 
-### Description
+### Описание
 
-Jumps to the specified label. Upon encountering a [Return](../en/return.md) statement the program will continue at the line following the Gosub. Gosubs may call other gosubs but all variables are shared.
+Переходит к указанной метке. Встретив оператор [Return](./return.md), программа продолжает работу со строки, следующей за Gosub. Из gosub можно вызывать другие gosub, но все переменные общие.
 
-### Example
+### Пример
 
     a$ = "Hello"
     gosub double
@@ -35,15 +35,15 @@ Jumps to the specified label. Upon encountering a [Return](../en/return.md) stat
     b = b * 3
     return
 
-will display\
+выведет\
 
     HelloHello
     9
 
-### See Also
+### См. также
 
-[Begin Case / Case / End Case](../en/case.md), [Call](../en/call.md), [Continue Do](../en/continuedo.md), [Continue For](../en/continuefor.md), [Continue While](../en/continuewhile.md), [Do / Until](../en/do.md), [End](../en/end.md), [Exit Do](../en/exitdo.md), [Exit For](../en/exitfor.md), [Exit While](../en/exitwhile.md), [For / Next](../en/for.md), [For Each / Next](../en/foreach.md), [Function](../en/function.md), [Global](../en/global.md), [Goto](../en/goto.md), [Gosub](../en/gosub.md), [If Then](../en/if.md), [Pause](../en/pause.md), [Ref](../en/ref.md), [Rem](../en/rem.md), [Return](../en/return.md), [Subroutine](../en/subroutine.md), [While / End While](../en/while.md)
+[Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
-### Notes
+### Примечания
 
-As of version 0.9.9.2 [Goto](../en/goto.md), [Gosub](../en/gosub.md), and labels can not be used in [Function](../en/function.md) and [Subroutine](../en/subroutine.md) definitions.
+Начиная с версии 0.9.9.2 [Goto](./goto.md), [Gosub](./gosub.md) и метки нельзя использовать в определениях [функций](./function.md) и [подпрограмм](./subroutine.md).

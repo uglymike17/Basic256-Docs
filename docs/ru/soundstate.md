@@ -3,25 +3,25 @@ title: "SoundState"
 sidebar_label: "SoundState"
 ---
 
-## SoundState (Function)
+## SoundState (Функция)
 
-### Format
+### Формат
 
-**soundstate** ( *player#* )
+**soundstate** ( *номер_плеера* )
 
-returns [integer_expression](../en/integerexpressions.md)
+возвращает [целое_выражение](./integerexpressions.md)
 
-### Description
+### Описание
 
-Returns the playback state of a sound instance. *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md).
+Возвращает состояние воспроизведения экземпляра звука. *номер_плеера* — целый идентификатор, который возвращает [SoundPlayer](./soundplayer.md).
 
-| Value | Meaning |
+| Значение | Смысл |
 |-------|-------------------------------|
-| 0 | stopped (or finished playing) |
-| 1 | playing |
-| 2 | paused |
+| 0 | остановлен (или закончил играть) |
+| 1 | играет |
+| 2 | приостановлен |
 
-### Example
+### Пример
 
     music = soundplayer("song.mp3")
     soundplay music
@@ -30,10 +30,10 @@ Returns the playback state of a sound instance. *player#* is the integer id retu
     endwhile
     print "playback ended"
 
-### See Also
+### См. также
 
-[Sound](../en/sound.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundPosition](../en/soundposition.md), [SoundStop](../en/soundstop.md), [SoundWait](../en/soundwait.md)
+[Sound](./sound.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundPosition](./soundposition.md), [SoundStop](./soundstop.md), [SoundWait](./soundwait.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

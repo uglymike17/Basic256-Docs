@@ -3,34 +3,34 @@ title: "Hsv"
 sidebar_label: "Hsv"
 ---
 
-## Hsv (Function)
+## Hsv (Функция)
 
-### Format
+### Формат
 
-**hsv** ( [hue](../en/numericexpressions.md), [saturation](../en/numericexpressions.md), [value](../en/numericexpressions.md) )\
-**hsv** ( [hue](../en/numericexpressions.md), [saturation](../en/numericexpressions.md), [value](../en/numericexpressions.md), [alpha](../en/numericexpressions.md) )
+**hsv** ( [оттенок](./numericexpressions.md), [насыщенность](./numericexpressions.md), [яркость](./numericexpressions.md) )\
+**hsv** ( [оттенок](./numericexpressions.md), [насыщенность](./numericexpressions.md), [яркость](./numericexpressions.md), [альфа](./numericexpressions.md) )
 
-returns [integer_expression](../en/integerexpressions.md)
+возвращает [целое_выражение](./integerexpressions.md)
 
-### Description
+### Описание
 
-Returns the ARGB value of a colour described by its hue, saturation and value rather than by how much red, green and blue it holds. The number it gives back is the same kind of colour [Rgb](../en/rgb.md) gives, so it can be used anywhere a colour can: in [Color](../en/color.md), [Clg](../en/clg.md), [ImageNew](../en/imagenew.md) and the rest.
+Возвращает значение ARGB цвета, описанного оттенком, насыщенностью и яркостью, а не количеством красного, зелёного и синего. Возвращаемое число — такой же цвет, как у [Rgb](./rgb.md), так что его можно использовать везде, где допустим цвет: в [Color](./color.md), [Clg](./clg.md), [ImageNew](./imagenew.md) и прочих.
 
-- **hue** is the position on the colour wheel, in degrees from 0 to 360: 0 is red, 60 yellow, 120 green, 180 cyan, 240 blue, 300 magenta, and 360 is red again.
-- **saturation** is how strong the colour is, from 0 to 100: 0 is a grey and 100 is the pure colour.
-- **value** is how bright it is, from 0 to 100: 0 is black whatever the hue and saturation, and 100 is as bright as the colour goes.
-- **alpha** is how opaque it is, from 0 (fully transparent) to 100 (fully opaque). If it is left out, 100 is used.
+- **оттенок** — положение на цветовом круге, в градусах от 0 до 360: 0 — красный, 60 — жёлтый, 120 — зелёный, 180 — голубой, 240 — синий, 300 — пурпурный, а 360 — снова красный.
+- **насыщенность** — сила цвета, от 0 до 100: 0 — серый, 100 — чистый цвет.
+- **яркость** — от 0 до 100: 0 — чёрный при любых оттенке и насыщенности, 100 — максимально яркий цвет.
+- **альфа** — непрозрачность, от 0 (полностью прозрачный) до 100 (полностью непрозрачный). Если не указана, используется 100.
 
-All four may be fractions, so a hue can move round the wheel in small steps without jumping. A value outside its range raises error 141.
+Все четыре значения могут быть дробными, так что оттенок может двигаться по кругу маленькими шагами без скачков. Значение вне допустимого диапазона вызывает ошибку 141.
 
-HSV is the easier of the two when a program wants to move through colours rather than name one: counting the hue from 0 to 360 walks through the whole rainbow with a single number, and lowering the value darkens a colour without changing what colour it is.
+HSV удобнее, когда программе нужно пройти по цветам, а не назвать один: счёт оттенка от 0 до 360 проводит через всю радугу одним числом, а уменьшение яркости затемняет цвет, не меняя сам цвет.
 
-Note that alpha is a percentage here, like the other three, and not 0 to 255 as it is for [Rgb](../en/rgb.md): **hsv**(0, 100, 100, 50) is the same half-transparent red as **rgb**(255, 0, 0, 128).
+Обратите внимание: альфа здесь задаётся в процентах, как и остальные три значения, а не от 0 до 255, как у [Rgb](./rgb.md): **hsv**(0, 100, 100, 50) — тот же полупрозрачный красный, что и **rgb**(255, 0, 0, 128).
 
-### Example
+### Пример
 
-    # a colour wheel: the hue goes round the circle and the
-    # saturation grows from grey in the middle to full at the edge
+    # цветовой круг: оттенок идёт по кругу, а
+    # насыщенность растёт от серого в центре до полной на краю
     fastgraphics
     clg black
     for r = 0 to 240 step 3
@@ -41,15 +41,15 @@ Note that alpha is a percentage here, like the other three, and not 0 to 255 as 
     next r
     refresh
 
-draws\
+рисует\
 ![Hsv](@site/static/img/wiki/hsv.png)
 
-### See Also
+### См. также
 
-[Color](../en/color.md), [GetBrushColor](../en/getbrushcolor.md), [GetColor](../en/getcolor.md), [Rgb](../en/rgb.md)
+[Color](./color.md), [GetBrushColor](./getbrushcolor.md), [GetColor](./getcolor.md), [Rgb](./rgb.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 2.3.0   | New To Version |
+| 2.3.0   | Новое в этой версии |

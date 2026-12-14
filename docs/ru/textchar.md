@@ -3,27 +3,27 @@ title: "TextChar"
 sidebar_label: "TextChar"
 ---
 
-## TextChar (Function)
+## TextChar (Функция)
 
-### Format
+### Формат
 
-**textchar** ( [column](../en/integerexpressions.md), [row](../en/integerexpressions.md) )
+**textchar** ( [столбец](./integerexpressions.md), [строка](./integerexpressions.md) )
 
-### Description
+### Описание
 
-Returns the single character standing at a square of the character screen, as a string. Columns and rows are counted from zero, the same way round as [Locate](../en/locate.md).
+Возвращает в виде строки один символ, стоящий в клетке символьного экрана. Столбцы и строки отсчитываются от нуля, в том же порядке, что и в [Locate](./locate.md).
 
-This is how a program reads back what is already drawn -- useful for a game that needs to know what is in the square it is about to move into, and the same idea as `SCREEN$` on the ZX Spectrum or reading the screen memory on a Commodore 64. A square nothing has been printed to holds a space.
+Так программа читает то, что уже нарисовано, — это полезно для игры, которой нужно знать, что находится в клетке, куда она собирается переместиться; та же идея, что `SCREEN$` на ZX Spectrum или чтение экранной памяти на Commodore 64. В клетке, куда ничего не выводилось, находится пробел.
 
-An **empty string** is returned when there is nothing to read:
+**Пустая строка** возвращается, когда читать нечего:
 
-- when the column or row is off the edge of the screen;
-- when the window is not a fixed screen, that is when [TextScreen](../en/textscreen.md) has not been used, because the ordinary scrolling window has no squares to read;
-- when the program is being run with `--silent`, which has no window at all.
+- когда столбец или строка выходят за край экрана;
+- когда окно не является фиксированным экраном, то есть когда не использовался [TextScreen](./textscreen.md), потому что у обычного прокручиваемого окна нет клеток для чтения;
+- когда программа запущена с `--silent`, при котором окна нет вовсе.
 
-**textchar** reads the screen as it is *now*. After the screen has scrolled it reports what has moved into the square, not what was printed there to begin with.
+**textchar** читает экран таким, какой он *сейчас*. После прокрутки экрана функция сообщает то, что переместилось в клетку, а не то, что было выведено туда изначально.
 
-### Example
+### Пример
 
     textscreen 20, 8
     textcolor rgb(255,220,0)
@@ -39,14 +39,14 @@ An **empty string** is returned when there is nothing to read:
     print "a square that was never printed to holds [" + textchar(0,7) + "]"
     print "off the screen gives [" + textchar(99,99) + "]"
 
-will print
+выведет
 
     the square at 4,2 holds [H]
     the square at 8,2 holds [O]
     a square that was never printed to holds [ ]
     off the screen gives []
 
-Reading a whole row back is a loop over the columns:
+Прочитать целую строку можно циклом по столбцам:
 
     row$ = ""
     for c = 0 to 19
@@ -54,12 +54,12 @@ Reading a whole row back is a loop over the columns:
     next c
     print "row 2 reads: " + row$
 
-### See Also
+### См. также
 
-[Chr](../en/chr.md), [Locate](../en/locate.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextFont](../en/textfont.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Chr](./chr.md), [Locate](./locate.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextFont](./textfont.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Новое в этой версии |

@@ -3,37 +3,37 @@ title: "SoundFade"
 sidebar_label: "SoundFade"
 ---
 
-## SoundFade (Statement)
+## SoundFade (Оператор)
 
-### Format
+### Формат
 
-**soundfade** *player#*, *volume*, *seconds*\
-**soundfade** *player#*, *volume*, *seconds*, *delay*\
-**soundfade** *resource*, *volume*, *seconds*, *delay*
+**soundfade** *номер_плеера*, *громкость*, *секунды*\
+**soundfade** *номер_плеера*, *громкость*, *секунды*, *задержка*\
+**soundfade** *ресурс*, *громкость*, *секунды*, *задержка*
 
-### Description
+### Описание
 
-Gradually changes the volume of a sound to a new target *volume* over *seconds*, optionally waiting *delay* seconds before the fade begins. Both *seconds* and *delay* are in seconds and may be fractional.
+Плавно изменяет громкость звука до новой *громкости* за *секунды* секунд, при необходимости подождав *задержка* секунд перед началом. И *секунды*, и *задержка* задаются в секундах и могут быть дробными.
 
-- *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md).
-- *resource* is a handle from [SoundLoad](../en/soundload.md); the fade is scheduled and applied the next time that resource is played.
-- *volume* is the target level, 0 (silent) to 10 (full); values outside that range are clamped.
+- *номер_плеера* — целый идентификатор, который возвращает [SoundPlayer](./soundplayer.md).
+- *ресурс* — дескриптор от [SoundLoad](./soundload.md); изменение громкости запланируется и применится при следующем воспроизведении этого ресурса.
+- *громкость* — целевой уровень, от 0 (тишина) до 10 (полная громкость); значения вне этого диапазона ограничиваются.
 
-If both *seconds* and *delay* are shorter than about 25 ms the change is applied immediately, exactly like [SoundVolume](../en/soundvolume.md). When the three-argument form is used, the fade starts with no delay.
+Если и *секунды*, и *задержка* меньше примерно 25 мс, изменение применяется сразу, точно как [SoundVolume](./soundvolume.md). В форме с тремя аргументами изменение начинается без задержки.
 
-### Example
+### Пример
 
     music = soundplayer("song.mp3")
     soundvolume music, 0
     soundplay music
-    soundfade music, 10, 3.0        # fade up to full over 3 seconds
-    # ... later ...
-    soundfade music, 0, 2.0, 5.0    # after 5s, fade out over 2s
+    soundfade music, 10, 3.0        # плавно до полной громкости за 3 секунды
+    # ... позже ...
+    soundfade music, 0, 2.0, 5.0    # через 5 с плавно затихнуть за 2 с
 
-### See Also
+### См. также
 
-[Sound](../en/sound.md), [SoundLoad](../en/soundload.md), [SoundLoop](../en/soundloop.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundVolume](../en/soundvolume.md), [Volume](../en/volume.md)
+[Sound](./sound.md), [SoundLoad](./soundload.md), [SoundLoop](./soundloop.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundVolume](./soundvolume.md), [Volume](./volume.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

@@ -3,28 +3,32 @@ title: "Lower"
 sidebar_label: "Lower"
 ---
 
-### Lower
+## Lower (Функция)
 
-#### Формат:
+### Формат
 
-**lower**( строка )
+**lower** ( [строковое_выражение](./stringexpressions.md) )
 
-#### Описание:
+возвращает [строковое_выражение](./stringexpressions.md)
 
-Возвращает строку, в которой все прописные буквы, из переменной (или константы) *строка* заменены на строчные.
+### Описание
 
-#### Смотри также:
+Возвращает [строковое_выражение](./stringexpressions.md), в котором все буквы преобразованы в строчные.
 
-[Upper](./upper.md)
+### Пример
 
-#### Пример:
+    print lower("BlUe!")
 
-    print lower("ПРИвет!")
+выведет
 
-Будет напечатано
+    blue!
 
-    привет!
+### См. также
 
-#### Впервые в версии:
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
-0.9.5e
+### История
+
+|        |                |
+|--------|----------------|
+| 0.9.5e | Новое в этой версии |

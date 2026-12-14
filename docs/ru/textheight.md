@@ -3,22 +3,22 @@ title: "Textheight"
 sidebar_label: "Textheight"
 ---
 
-## TextHeight (Function)
+## TextHeight (Функция)
 
-### Format
+### Формат
 
 textheight ( )
 
-### Description
+### Описание
 
-Returns the height of the font in pixels as it would be drawn by the [Text](../en/text.md) statement. A string is not needed because this returns the height of the current font.
+Возвращает высоту шрифта в пикселях — такую, с какой его нарисовал бы оператор [Text](./text.md). Строка не нужна, поскольку функция возвращает высоту текущего шрифта.
 
-### See Also
+### См. также
 
-[Font](../en/font.md), [Text](../en/text.md), [TextHeight](../en/textheight.md), [TextWidth](../en/textwidth.md)
+[Font](./font.md), [Text](./text.md), [TextHeight](./textheight.md), [TextWidth](./textwidth.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.9.72 | New To Version |
+| 0.9.9.72 | Новое в этой версии |

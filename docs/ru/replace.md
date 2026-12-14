@@ -3,32 +3,36 @@ title: "Replace"
 sidebar_label: "Replace"
 ---
 
-### Replace
+## Replace (Функция)
 
-#### Формат:
+### Формат
 
-**replace**( строка, что_меняем, на\_что_меняем )\
-**replace**( строка, что_меняем, на\_что_меняем, регистр\_не_важен )
+**replace** ( [строковое_выражение_где_искать](./stringexpressions.md) , *что_заменить* , *на_что_заменить* )\
+**replace** ( [строковое_выражение_где_искать](./stringexpressions.md) , *что_заменить* , *на_что_заменить* , *без_учёта_регистра*)
 
-#### Описание:
+возвращает *строковое_значение*
 
-Возвращает новую строку, где все подстроки *что_меняем* заменены на подстроки *на\_что_меняем*. Вы можете дополнительно указать булево значение *регистра\_не_важен* = true, если не хотите учитывать регистр символов.
+### Описание
 
-#### Смотри также:
+Возвращает новую строку, в которой все вхождения *что_заменить* в строке *где_искать* заменены на *на_что_заменить*. Можно указать необязательное логическое значение *без_учёта_регистра*, означающее, что при поиске заглавные и строчные буквы не различаются.
 
-[Replacex](./replacex.md)
+### Пример
 
-#### Пример:
+    a$ = "We all live in a yellow submarine, yellow submarine, yellow submarine."
+    print Replace(a$,"yellow","blue")
+    print Replace(a$, "we", "Beatles", true)
 
-    a$ = "В лесу родилась елочка, в лесу она росла."
-    print Replace(a$,"лесу","горах")
-    print Replace(a$, "ЕлОчКа", "белочка", true)
+выведет
 
-Будет напечатано
+    We all live in a blue submarine, blue submarine, blue submarine.
+    Beatles all live in a yellow submarine, yellow submarine, yellow submarine.
 
-    В горах родилась елочка, в горах она росла.
-    В лесу родилась белочка, в лесу она росла.
+### См. также
 
-#### Впервые в версии:
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
-0.9.6.55
+### История
+
+|          |                |
+|----------|----------------|
+| 0.9.6.55 | Новое в этой версии |

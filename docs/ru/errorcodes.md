@@ -1,20 +1,20 @@
 ---
-title: "Error Codes"
-sidebar_label: "Error Codes"
+title: "Коды ошибок"
+sidebar_label: "Коды ошибок"
 ---
 
-## Error Codes
+## Коды ошибок
 
-When something goes wrong while a program runs, BASIC-256 raises a runtime **error** or a **warning**, each with its own number. [LastError](../en/lasterror.md) returns the number of the last one that was trapped, and [LastErrorMessage](../en/lasterrormessage.md) its message. Errors and warnings can both be trapped with [Try / Catch / EndTry](../en/try.md) or [OnError](../en/onerror.md).
+Когда во время работы программы что-то идёт не так, BASIC-256 вызывает **ошибку** выполнения или **предупреждение**, у каждого из которых свой номер. [LastError](./lasterror.md) возвращает номер последней перехваченной ошибки, а [LastErrorMessage](./lasterrormessage.md) — её сообщение. И ошибки, и предупреждения можно перехватывать с помощью [Try / Catch / EndTry](./try.md) или [OnError](./onerror.md).
 
-- **Errors from 1 to 65535** stop the program, unless they are trapped.
-- **Warnings, from 65536 up,** show a WARNING message and let the program carry on. A warning's number is 65536 plus the number of the matching error: WARNING_VARNOTASSIGNED is 65536 + 13 = 65549. On the User tab of Preferences you choose whether bad type conversions and unassigned variables are ignored, give a warning, or give an error.
-- **Errors below 0** are mistakes in the program itself, such as a missing label or subroutine, or recursion that goes too deep. They can be trapped too, but they are best fixed in the program.
-- [ThrowError](../en/throwerror.md) raises an error with a number of your own. A number that is not in these tables, for example 1000 or more, has the message "User thrown error number".
+- **Ошибки с номерами от 1 до 65535** останавливают программу, если их не перехватить.
+- **Предупреждения, с номерами от 65536,** выводят сообщение WARNING и позволяют программе продолжить работу. Номер предупреждения — это 65536 плюс номер соответствующей ошибки: WARNING_VARNOTASSIGNED = 65536 + 13 = 65549. На вкладке «Пользователь» в настройках можно выбрать, будут ли ошибочные преобразования типов и неприсвоенные переменные игнорироваться, давать предупреждение или ошибку.
+- **Ошибки с номерами меньше 0** — это ошибки в самой программе, например отсутствующая метка или подпрограмма либо слишком глубокая рекурсия. Их тоже можно перехватить, но лучше исправить программу.
+- [ThrowError](./throwerror.md) вызывает ошибку с вашим собственным номером. У номера, которого нет в этих таблицах, например 1000 или больше, сообщение "User thrown error number".
 
-In a message, %VARNAME% is replaced by the name of the variable. Each name in the tables is also a constant that a program can use, for example `if lasterror = error_divzero then`, except the names marked †, which have only a number.
+В сообщении %VARNAME% заменяется именем переменной. Каждое имя в таблицах — это ещё и константа, которую может использовать программа, например `if lasterror = error_divzero then`; исключение — имена, отмеченные †: у них есть только номер. Сообщения показаны так, как их выводит BASIC-256, — на английском.
 
-### Example
+### Пример
 
     onerror nicetrap
     print 10 / 0
@@ -27,7 +27,7 @@ In a message, %VARNAME% is replaced by the name of the variable. Each name in th
     if lasterror = error_divzero then print "(that was a division by zero)"
     return
 
-will display
+выведет
 
     error 50 on line 2: Division by zero
     (that was a division by zero)
@@ -35,9 +35,9 @@ will display
     error 5 on line 3: Invalid File Number
     Runs Anyway
 
-### Errors in the program itself
+### Ошибки в самой программе
 
-| Number | Name | Message |
+| Номер | Имя | Сообщение |
 |----|----|----|
 | -1 | ERROR_NOSUCHLABEL | No such label %VARNAME% |
 | -3 | ERROR_NOTARRAY | Variable %VARNAME% is not an array |
@@ -49,9 +49,9 @@ will display
 | -13 | ERROR_NOSUCHFUNCTION | No such FUNCTION %VARNAME% |
 | -14 | ERROR_ONERRORSUB | SUBROUTINE %VARNAME% expects arguments and therefore can not be used by ONERROR statement |
 
-### Errors
+### Ошибки
 
-| Number | Name | Message |
+| Номер | Имя | Сообщение |
 |----|----|----|
 | 5 | ERROR_FILENUMBER | Invalid File Number |
 | 6 | ERROR_FILEOPEN | Unable to open file |
@@ -122,8 +122,8 @@ will display
 | 88 | ERROR_SOUNDRESOURCE | Specified sound resource not found |
 | 89 | ERROR_INVALIDRESOURCE | Specified resource not found |
 | 90 | ERROR_SOUNDFILE | Unable to load sound file |
-| 91 | ERROR_SOUNDNOTSEEKABLE | *(only used as a warning)* |
-| 92 | ERROR_SOUNDLENGTH | *(only used as a warning)* |
+| 91 | ERROR_SOUNDNOTSEEKABLE | *(используется только как предупреждение)* |
+| 92 | ERROR_SOUNDLENGTH | *(используется только как предупреждение)* |
 | 93 | ERROR_DOWNLOAD | Error downloading file |
 | 94 | ERROR_EXPECTEDSOUND | Expected sound |
 | 95 | ERROR_TOOMANYSOUNDS | Too many sound instances |
@@ -131,9 +131,9 @@ will display
 | 97 | ERROR_ENVELOPEMAX | It was exceeded the maximum length of an envelope, which is 20 seconds |
 | 98 | ERROR_HARMONICNUMBER | Harmonic number must be an integer greater than zero |
 | 99 | ERROR_HARMONICLIST | Harmonics list must be one dimensional array with an even number of elements or two dimemsional array with two elements in each row |
-| 100 | ERROR_WAVOBSOLETE | *(only used as a warning)* |
-| 101 | ERROR_SOUNDFILEFORMAT | *(only used as a warning)* |
-| 102 | ERROR_SOUNDERROR | *(only used as a warning)* |
+| 100 | ERROR_WAVOBSOLETE | *(используется только как предупреждение)* |
+| 101 | ERROR_SOUNDFILEFORMAT | *(используется только как предупреждение)* |
+| 102 | ERROR_SOUNDERROR | *(используется только как предупреждение)* |
 | 103 | ERROR_ONEDIMENSIONAL | Expects one dimensional array or one dimensional list of elements |
 | 104 | ERROR_WAVEFORMLOGICAL | Creating custom waveform using logical coordinates it request at least 3 elements |
 | 105 | ERROR_STRING2NOTE | Unable to convert string to musical note |
@@ -174,9 +174,9 @@ will display
 | 141 | ERROR_HSV † | HSV needs a hue from 0 to 360, and saturation, value and alpha from 0 to 100 |
 | 65535 | ERROR_NOTIMPLEMENTED | Feature not implemented in this environment |
 
-### Warnings
+### Предупреждения
 
-| Number | Name | Message |
+| Номер | Имя | Сообщение |
 |----|----|----|
 | 65549 | WARNING_VARNOTASSIGNED | Variable %VARNAME% has not been assigned a value |
 | 65571 | WARNING_NUMBERCONV | Unable to convert string to number, zero used |
@@ -187,19 +187,19 @@ will display
 | 65636 | WARNING_WAVOBSOLETE | WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead |
 | 65637 | WARNING_SOUNDFILEFORMAT | Unable to play the selected file |
 | 65638 | WARNING_SOUNDERROR | Unable to play the sound |
-| 65641 | WARNING_STRING2NOTE | *(no message of its own)* |
+| 65641 | WARNING_STRING2NOTE | *(собственного сообщения нет)* |
 | 65642 | WARNING_ARRAYELEMENT | Element of array %VARNAME% has not been assigned a value |
 | 65649 | WARNING_REFNOTASSIGNED | Variable %VARNAME% refers to an unassigned variable |
 | 65654 | WARNING_STRINGCONV | Unable to convert to a string, '' used |
 | 65655 | WARNING_BOOLEANCONV | Unable to convert to a Boolean, false used |
 | 65662 | WARNING_MAPKEY † | Map key has not been assigned a value |
 
-### See Also
+### См. также
 
-[Error Codes](../en/errorcodes.md), [Lasterror](../en/lasterror.md), [Lasterrorextra](../en/lasterrorextra.md), [Lasterrorline](../en/lasterrorline.md), [Lasterrormessage](../en/lasterrormessage.md), [Offerror](../en/offerror.md), [Onerror](../en/onerror.md), [ThrowError](../en/throwerror.md), [Try / Catch / EndTry](../en/try.md)
+[Коды ошибок](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-### History
+### История
 
 |         |                        |
 |---------|------------------------|
-| 2.0.0.0 | Added to Documentation |
+| 2.0.0.0 | Добавлено в документацию |

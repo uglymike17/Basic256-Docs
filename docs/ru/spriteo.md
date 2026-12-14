@@ -3,24 +3,24 @@ title: "Spriteo"
 sidebar_label: "Spriteo"
 ---
 
-## Spriteo (Function)
+## Spriteo (Функция)
 
-### Format
+### Формат
 
-**spriteo** ( *sprite_number* )
+**spriteo** ( *номер_спрайта* )
 
-returns [float_expression](../en/floatexpressions.md)
+возвращает [дробное_выражение](./floatexpressions.md)
 
-### Description
+### Описание
 
-Returns the current opacity of the sprite, from 0.0 (fully transparent) to 1.0 (fully opaque). A sprite's opacity is set with the optional sixth argument of [Spriteplace](../en/spriteplace.md) and adjusted relatively by [Spritemove](../en/spritemove.md); a newly created sprite is fully opaque (1.0).
+Возвращает текущую непрозрачность спрайта, от 0.0 (полностью прозрачный) до 1.0 (полностью непрозрачный). Непрозрачность спрайта задаётся необязательным шестым аргументом [Spriteplace](./spriteplace.md) и изменяется относительно текущей через [Spritemove](./spritemove.md); новый спрайт полностью непрозрачен (1.0).
 
-This is the opacity companion to the other sprite-property functions: [Spritex](../en/spritex.md), [Spritey](../en/spritey.md), [Spritew](../en/spritew.md), [Spriteh](../en/spriteh.md), [Spriter](../en/spriter.md) (rotation), [Sprites](../en/sprites.md) (scale), and [Spritev](../en/spritev.md) (visibility).
+Это функция непрозрачности в ряду других функций свойств спрайта: [Spritex](./spritex.md), [Spritey](./spritey.md), [Spritew](./spritew.md), [Spriteh](./spriteh.md), [Spriter](./spriter.md) (поворот), [Sprites](./sprites.md) (масштаб) и [Spritev](./spritev.md) (видимость).
 
-### See Also
+### См. также
 
-[Spritecollide](../en/spritecollide.md), [Spritedim](../en/spritedim.md), [Spriteh](../en/spriteh.md), [Spritehide](../en/spritehide.md), [Spriteload](../en/spriteload.md), [Spritemove](../en/spritemove.md), [Spriteo](../en/spriteo.md), [Spritepoly](../en/spritepoly.md), [Spriteplace](../en/spriteplace.md), [Spriter](../en/spriter.md), [Sprites](../en/sprites.md), [Spriteshow](../en/spriteshow.md), [Spriteslice](../en/spriteslice.md), [Spritetext](../en/spritetext.md), [Spritev](../en/spritev.md), [Spritew](../en/spritew.md), [Spritex](../en/spritex.md), [Spritey](../en/spritey.md)
+[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteo](./spriteo.md), [Spritepoly](./spritepoly.md), [Spriteplace](./spriteplace.md), [Spriter](./spriter.md), [Sprites](./sprites.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritetext](./spritetext.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
 
-### Availability
+### Доступность
 
-Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

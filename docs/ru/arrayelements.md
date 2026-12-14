@@ -1,25 +1,25 @@
 ---
-title: "Array Elements"
-sidebar_label: "Array Elements"
+title: "Элементы массива"
+sidebar_label: "Элементы массива"
 ---
 
-## Array Elements
+## Элементы массива
 
-### Format
+### Формат
 
-One Dimensional
+Одномерный
 
-**array** \[ [index](../en/integerexpressions.md) \]\
-Two Dimensional
+**массив** \[ [индекс](./integerexpressions.md) \]\
+Двумерный
 
-**array** \[ [row](../en/integerexpressions.md) , [column](../en/integerexpressions.md) \]\
+**массив** \[ [строка](./integerexpressions.md) , [столбец](./integerexpressions.md) \]\
 
-### Description
+### Описание
 
-After you create an array, you can set and retrieve the values of the array using square braces containing integer index numbers.
+После создания массива можно записывать и читать его значения с помощью квадратных скобок, в которых указываются целые номера (индексы).
 
-By default the index is an integer from 0 to one less than the length of an array is used to index values within an array. This behavior can be modified with the arraybase statement.
+По умолчанию индекс — целое число от 0 до длины массива минус один. Это поведение можно изменить оператором arraybase.
 
-### See Also
+### См. также
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)

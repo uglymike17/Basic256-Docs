@@ -3,38 +3,48 @@ title: "Ostype"
 sidebar_label: "Ostype"
 ---
 
-### OsType
+## Ostype (Функция)
 
-#### Формат:
+### Формат
 
-**ostype**()
+**ostype**\
+**ostype** ( )\
+возвращает [целое_выражение](./integerexpressions.md)
 
-#### Описание:
+### Описание
 
-Возвращает число, представляющую операционную систему, в которой запущен BASIC-256.\
+Возвращает число, обозначающее операционную систему (программную среду), для которой скомпилирован этот исполняемый файл BASIC256.
 
-|                    |           |
-|--------------------|-----------|
-| Результат |           |
-| Число          | ОС      |
-| 0                  | Windows   |
-| 1                  | Linux     |
-| 2                  | Macintosh |
+| Возвращаемые значения |       |
+|------------------|-------|
+| Константа        | Значение |
+| OSTYPE_WINDOWS   | 0     |
+| OSTYPE_LINUX     | 1     |
+| OSTYPE_MACINTOSH | 2     |
+| OSTYPE_ANDROID   | 3     |
 
-#### Пример:
+### Пример
 
-    print "Вы используете ";
+    print "You are using a ";
     if ostype() = 0 then
        print "windows";
     else
-       print "unix/linux";
+       print "non-windows";
     end if
-    print " операционную систему."
+    print " machine."
 
-Will display something like
+выведет что-то вроде
 
-    Вы используете unix/linux операционную систему.
+    You are using a non-windows machine.
 
-#### Впервые в версии:
+### См. также
 
-0.9.6.58
+[EditVisible](./editvisible.md), [GraphToolBarVisible](./graphtoolbarvisible.md), [GraphVisible](./graphvisible.md), [Include](./include.md),[MainToolbarVisible](./maintoolbarvisible.md), [Maximize](./maximize.md), [OutputToolBarVisible](./outputtoolbarvisible.md), [OutputVisible](./outputvisible.md), [RegexMinimal](./regexminimal.md), [Ostype](./ostype.md), [System](./system.md), [Version](./version.md)
+
+### История
+
+|            |                       |
+|------------|-----------------------|
+| 0.9.6.58   | Новое в этой версии |
+| 1.0.1.0    | Добавлен Android |
+| 1.99.99.58 | Добавлены именованные константы |

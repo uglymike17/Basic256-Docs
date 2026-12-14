@@ -1,25 +1,25 @@
 ---
-title: "Float Expressions"
-sidebar_label: "Float Expressions"
+title: "Дробные выражения"
+sidebar_label: "Дробные выражения"
 ---
 
-#### Floating Point Expressions
+#### Дробные выражения
 
-Expressions that return a decimal number, even if it ends in .0, are known as floating point expressions.
+Выражения, которые возвращают дробное число, даже если оно оканчивается на .0, называются дробными выражениями (выражениями с плавающей точкой).
 
-Examples include:
+Примеры:
 
-| Floating Point Expressions |
+| Дробные выражения |
 |----------------------------|
 | 3/7                        |
 | float(56)                  |
 | sin(2\*pi)                 |
 
-Very large and small floating point numbers may also be represented in scientific E notation (added in version 0.9.9.46). <http://en.wikipedia.org/wiki/Scientific_notation>
+Очень большие и очень малые дробные числа можно записывать и в экспоненциальной форме (добавлено в версии 0.9.9.46). <http://en.wikipedia.org/wiki/Scientific_notation>
 
-| Scientific E Notation |                |
+| Экспоненциальная запись |                |
 |-----------------------|----------------|
-| E Notation            | Decimal Number |
+| Запись с E            | Дробное число |
 | 2e0                   | 2              |
 | 3e2                   | 300            |
 | 1.234e10              | 12340000000    |

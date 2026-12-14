@@ -3,6 +3,6 @@ title: "Next"
 sidebar_label: "Next"
 ---
 
-## Next (Statement)
+## Next (Оператор)
 
-See [For](../en/for.md)
+См. [For](./for.md)

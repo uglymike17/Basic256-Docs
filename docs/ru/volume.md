@@ -3,21 +3,23 @@ title: "Volume"
 sidebar_label: "Volume"
 ---
 
-### Volume
+## Volume (Оператор)
 
-#### Формат:
+### Формат
 
-**volume** уровень\
-**volume**( уровень )
+**volume** *положит_целое*\
+**volume** ( *положит_целое* )
 
-#### Описание:
+### Описание
 
-Устанавливает уровень громкости воспроизведения звуков воспроизводимых командой [Sound](./sound.md). Значением параметра *уровень* должно быть число в диапазоне от 0 до 10. По умолчанию уровень равен 5.
+Регулирует амплитуду нот, воспроизводимых командой [Sound](./sound.md). Уровень должен быть числом от 0 до 10. По умолчанию 5.
 
-#### Смотри также:
+### См. также
 
-[Sound](./sound.md)
+[Say](./say.md), [Sound](./sound.md), [Volume](./volume.md), [SoundLength](./soundlength.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundWait](./soundwait.md)
 
-#### Впервые в версии:
+### История
 
-0.9.5i
+|        |                |
+|--------|----------------|
+| 0.9.5i | Новое в этой версии |

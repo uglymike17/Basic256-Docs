@@ -3,27 +3,29 @@ title: "Netwrite"
 sidebar_label: "Netwrite"
 ---
 
-### NetWrite
+## NetWrite (Оператор)
 
-#### Формат:
+### Формат
 
-**netwrite** string\
-**netwrite**( строка )\
-**netwrite** номер\_сокета, строка\
-**netwrite**( номер\_сокета, строка )
+**netwrite** [строковое_выражение](./stringexpressions.md)\
+**netwrite** ( [строковое_выражение](./stringexpressions.md) )\
+**netwrite** [номер_сетевого_сокета](./integerexpressions.md), [строковое_выражение](./stringexpressions.md)\
+**netwrite** ( [номер_сетевого_сокета](./integerexpressions.md), [строковое_выражение](./stringexpressions.md) )
 
-#### Описание:
+### Описание
 
-Посылает строку, заданную параметром *строка* в открытое сетевое соединение. Если *номер\_сокета*, используется нулевой (0) номер.
+Отправляет строку в указанное открытое сетевое подключение. Если [номер_сетевого_сокета](./integerexpressions.md) не указан, используется сокет номер ноль (0).
 
-#### Смотри также:
+### Пример
 
-[NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetConnect](./netconnect.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md)
+См. пример использования на странице [NetConnect](./netconnect.md).
 
-#### Пример:
+### См. также
 
-Пример использования смотри на странице [NetConnect](./netconnect.md).
+[Freenet](./freenet.md), [NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetConnect](./netconnect.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
 
-#### Впервые в версии:
+### История
 
-0.9.6.31
+|          |                |
+|----------|----------------|
+| 0.9.6.31 | Новое в этой версии |

@@ -1,11 +1,11 @@
 ---
-title: "Image Type Constants"
-sidebar_label: "Image Type Constants"
+title: "Константы типов изображений"
+sidebar_label: "Константы типов изображений"
 ---
 
-| Return Values |       |
+| Возвращаемые значения |       |
 |---------------|-------|
-| Constant      | Value |
+| Константа     | Значение |
 | IMAGETYPE_BMP | “BMP” |
 | IMAGETYPE_JPG | “JPG” |
 | IMAGETYPE_PNG | “PNG” |

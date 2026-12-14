@@ -3,24 +3,39 @@ title: "Dbfloat"
 sidebar_label: "Dbfloat"
 ---
 
-### DBFloat
+## DBFloat (Функция)
 
-#### Формат:
+### Формат
 
-**dbfloat** ( номер\_колонки )
+**dbfloat** ( [числовое_выражение](./numericexpressions.md) )\
+**dbfloat** ( [номер_базы_данных](./integerexpressions.md) , [числовое_выражение](./numericexpressions.md) )\
+**dbfloat** ( [номер_базы_данных](./integerexpressions.md) , [номер_набора_записей](./integerexpressions.md) , [числовое_выражение](./numericexpressions.md) )\
+**dbfloat** ( [строковое_выражение](./stringexpressions.md) )\
+**dbfloat** ( [номер_базы_данных](./integerexpressions.md) , [строковое_выражение](./stringexpressions.md) )\
+**dbfloat** ( [номер_базы_данных](./integerexpressions.md) , [номер_набора_записей](./integerexpressions.md) , [строковое_выражение](./stringexpressions.md) )
 
-#### Описание:
+возвращает [дробное_выражение](./floatexpressions.md)
 
-Возвращает число с плавающей точкой (десятичную дробь) из указанной колонки результата SQL-запроса к базе. Больше информации о базах данных и, в частности, об SQLite можно найти на домашней странице SQLite <http://sqlite.org> и странице SQL на Wikipedia <http://ru.wikipedia.org/wiki/SQL>.
+### Описание
 
-#### Смотри также:
+Возвращает дробное значение (с плавающей точкой) из столбца с указанным номером или именем в текущей строке открытого набора записей. Если поле содержит NULL, возвращается дробное число 0.0. Проверить на NULL можно функцией [DBNull](./dbnull.md).
 
-[DBClose](./dbclose.md), [DBCloseSet](./dbcloseset.md), [DBExecute](./dbexecute.md), [DBInt](./dbint.md), [DBOpen](./dbopen.md), [DBOpenSet](./dbopenset.md), [DBRow](./dbrow.md), [DBString](./dbstring.md)
+### Пример
 
-#### Пример:
+См. пример использования на странице [DBOpen](./dbopen.md).
 
-Смотри пример использования на странице [DBOpen](./dbopen.md).
+### См. также
 
-#### Впервые в версии:
+*(См. [содержание](./start.md).)*
 
-0.9.6y
+### Внешние ссылки
+
+Больше сведений о базах данных вообще и об SQLite в частности можно найти на [домашней странице SQLite](http://sqlite.org) и в статье [SQL в Википедии](http://en.wikipedia.org/wiki/SQL).
+
+### История
+
+|          |                                              |
+|----------|----------------------------------------------|
+| 0.9.6y   | Новое в этой версии |
+| 0.9.9.19 | Добавлена возможность иметь 8 подключений к базам данных |
+| 0.9.9.22 | Добавлено имя столбца или псевдоним |

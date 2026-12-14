@@ -3,23 +3,31 @@ title: "Wavplay"
 sidebar_label: "Wavplay"
 ---
 
-### WAVplay
+## WAVplay (Оператор)
 
-**Устарело.** Команды WAV устарели. При запуске выводится предупреждение — `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Используйте вместо них [Sound](./sound.md), SoundPlay или SoundPlayer.
+**Устарело.** Операторы WAV устарели. При выполнении любого из них выводится предупреждение — `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Используйте вместо него [SoundPlay](./soundplay.md) — см. также [Sound](./sound.md) и [SoundPlayer](./soundplayer.md).
 
-#### Формат:
+### Формат
 
-**wavplay** имя\_файла\
-**wavplay** ( имя\_файла )
+**wavplay** [имя_файла](./stringexpressions.md)\
+**wavplay** ( [имя_файла](./stringexpressions.md) )
+**wavplay**
 
-#### Описание:
+### Описание
 
-Воспроизводит звуковые файлы типа WAV асинхронно (в фоновом режиме).
+Воспроизводит звуковой файл асинхронно (в фоне) или заново запускает ранее остановленный или приостановленный звуковой файл.
 
-#### Смотри также:
+### Примечание
 
-[Sound](./sound.md)
+Начиная с версии 1.1.1.3 добавлена поддержка нескольких дополнительных типов звуковых файлов (в том числе mp3).
 
-#### Впервые в версии:
+### См. также
 
-0.9.4
+[Say](./say.md), [Sound](./sound.md), [Volume](./volume.md), [SoundLength](./soundlength.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundWait](./soundwait.md)
+
+### История
+
+|         |                                        |
+|---------|----------------------------------------|
+| 0.9.4   | Новое в этой версии |
+| 1.1.1.3 | Переписано для поддержки большего числа форматов. |

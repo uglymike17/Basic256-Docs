@@ -3,30 +3,32 @@ title: "Cos"
 sidebar_label: "Cos"
 ---
 
-### Cos
+## Cos (Функция)
 
-#### Формат:
+### Формат
 
-**cos**( выражение )
+**cos** ( [числовое_выражение](./numericexpressions.md) )
 
-#### Описание:
+возвращает [дробное_выражение](./floatexpressions.md)
 
-Вычисляет косинус выражения. Выражение (угол) должно быть в радианах. Замечание: Функция косинус не дает точного результата.
+### Описание
 
-#### Смотри также:
+Вычисляет косинус угла, заданного в радианах.
 
-[Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Degrees](./degrees.md), [Radians](./radians.md), [Sin](./sin.md), [Tan](./tan.md)
+### Примечание
 
-#### Пример:
+Функция cos не даёт точного результата.
+
+### Пример
 
     clg
     color black
-    # рисует горизонтальную линию поперек окна графического вывода
+    # провести линию поперёк окна графики
     line 0,150,300,150
-    # начало графика
+    # откуда начинаем
     lastx = 0
     lasty = cos(0) * 50 + 150
-    # шаг вдоль осевой линии и рисуем
+    # теперь шагаем вдоль линии и рисуем
     for x = 0 to 300 step 5
        angle = x / 300 * 2 * pi
        y = cos(angle) * 50 + 150
@@ -35,5 +37,9 @@ sidebar_label: "Cos"
        lasty = y
     next x
 
-Будет изображено\
-![Cos](@site/static/img/wiki/ru/cos.png)
+рисует\
+![Косинусоида](@site/static/img/wiki/en/cos.jpg)
+
+### См. также
+
+[Abs](./abs.md), [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Ceil](./ceil.md), [Cos](./cos.md), [Degrees](./degrees.md), [Exp](./exp.md), [Float](./float.md), [Floor](./floor.md), [Int](./int.md), [IsNumeric](./isnumeric.md), [Log](./log.md), [Log10](./log10.md), [Radians](./radians.md), [Rand](./rand.md), [Round](./round.md), [Seed](./seed.md), [Sin](./sin.md), [Sqr](./sqr.md), [Tan](./tan.md)

@@ -1,47 +1,47 @@
 ---
-title: "Constants"
-sidebar_label: "Constants"
+title: "Константы"
+sidebar_label: "Константы"
 ---
 
-## Constants
+## Константы
 
-## Numeric Constants
+## Числовые константы
 
-Numeric constants are any numeric characters, preceded by an optional minus sign to indicate negative numbers, and an optional decimal followed by more numeric characters to indicate floating point values. Numbers come in two types: 1) integers and 2) decimal numbers.
+Числовые константы — это цифры, перед которыми может стоять знак минус для отрицательных чисел, а после них — необязательная десятичная точка и ещё цифры для дробных значений. Числа бывают двух типов: 1) целые и 2) дробные.
 
-Examples include:
+Примеры:
 
-| Integer Numbers |
+| Целые числа |
 |-----------------|
 | 10              |
 | -2345           |
 | 0               |
 
-Positive integer values may also be expressed in binary (base 2), octal (base 8), and hexadecimal (base 16). Precede binary values with 0b (0b1110 = 14), octal with 0o (0o177 = 127), and hexadecimal with 0x (0xff = 255).
+Положительные целые значения можно записывать также в двоичной (основание 2), восьмеричной (основание 8) и шестнадцатеричной (основание 16) системе. Перед двоичным значением ставится 0b (0b1110 = 14), перед восьмеричным — 0o (0o177 = 127), перед шестнадцатеричным — 0x (0xff = 255).
 
-| Decimal Numbers |
+| Дробные числа |
 |-----------------|
 | -234.567        |
 | 56.87           |
 | 0.0123          |
 | PI              |
 
-Very large and small numbers may also be represented in scientific E notation (added in version 0.9.9.46). <http://en.wikipedia.org/wiki/Scientific_notation>
+Очень большие и очень малые числа можно записывать и в экспоненциальной форме (добавлено в версии 0.9.9.46). <http://en.wikipedia.org/wiki/Scientific_notation>
 
-| Scientific E Notation |                |
+| Экспоненциальная запись |                |
 |-----------------------|----------------|
-| E Notation            | Decimal Number |
+| Запись с E            | Дробное число |
 | 2e0                   | 2              |
 | 3e2                   | 300            |
 | 1.234e10              | 12340000000    |
 | -5.3e4                | -53000         |
 | 2e-1                  | 0.2            |
 | 5.12e-9               | 0.00000000512  |
-## String Constants
+## Строковые константы
 
-String constants are zero or more characters enclosed by either double quotation marks(“) or single quotation marks (’).
+Строковые константы — это ноль или более символов, заключённых в двойные кавычки (“) или одинарные кавычки (’).
 
-### Examples
+### Примеры
 
 |                   |
 |-------------------|
@@ -49,25 +49,25 @@ String constants are zero or more characters enclosed by either double quotation
 | “Tuesday Rocks”   |
 | ‘123’             |
 | “it is Smith’s”   |
-## Boolean Constants
+## Логические константы
 
-Boolean values represent the two values of True and false. There are defined constants *true* and *false* that represent the value 1 and 0 respectively. In a test any non-zero number is true, and a string is true unless it is empty.
+Логические значения — это два значения: истина (true) и ложь (false). Определены константы *true* и *false*, которые означают значения 1 и 0 соответственно. В проверке любое ненулевое число считается истиной, а строка — истиной, если она не пустая.
 
-### Examples
+### Примеры
 
-| True Values | False Values |
+| Истинные значения | Ложные значения |
 |-------------|--------------|
 | TRUE        | FALSE        |
 | 1           | 0            |
 | -56         | 0.0          |
-| 9.9         | “” (empty string) |
+| 9.9         | “” (пустая строка) |
 | “something” |              |
 
-#### Color Constants and RGB values
+#### Константы цветов и значения RGB
 
-These values are used by the [Color](./color.md) statement, can be created with the [RGB](./rgb.md), and are returned by the [GetBrushColor](./getbrushcolor.md), [GetColor](./getcolor.md), and [pixel](./pixel.md) functions.
+Эти значения используются оператором [Color](./color.md), могут создаваться функцией [RGB](./rgb.md) и возвращаются функциями [GetBrushColor](./getbrushcolor.md), [GetColor](./getcolor.md) и [pixel](./pixel.md).
 
-| Color Constant (Name) | ARGB Values | Integer |  |
+| Константа цвета (имя) | Значения ARGB | Целое число |  |
 |----|----|----|----|
 | BLACK | 255, 0, 0, 0 | 4278190080 | ![Black](@site/static/img/wiki/color_black.png) |
 | WHITE | 255, 255, 255, 255 | 4294967295 | ![White](@site/static/img/wiki/color_white.png) |
@@ -89,30 +89,30 @@ These values are used by the [Color](./color.md) statement, can be created with 
 | DARKGREY / DARKGRAY | 255, 128, 128 ,128 | 4286611584 | ![darkgrey](@site/static/img/wiki/color_darkgrey.png) |
 | CLEAR | 0, 0, 0, 0 | 0 |  |
 
-#### Variable and Expression Types
+#### Типы переменных и выражений
 
-These constants can be used to represent the numeric values returned by the [TypeOf](./typeof.md) function.
+Эти константы обозначают числовые значения, которые возвращает функция [TypeOf](./typeof.md).
 
-| Return Values   |       |                     |
+| Возвращаемые значения |       |                     |
 |-----------------|-------|---------------------|
-| Constant        | Value | Type                |
-| TYPE_UNASSIGNED | 0     | Unassigned Variable |
-| TYPE_INT        | 1     | Integer             |
-| TYPE_FLOAT      | 2     | Decimal Number      |
-| TYPE_STRING     | 3     | String              |
-| TYPE_ARRAY      | 4     | Array Variable      |
-| TYPE_REF        | 5     | Variable Reference  |
+| Константа       | Значение | Тип              |
+| TYPE_UNASSIGNED | 0     | Неприсвоенная переменная |
+| TYPE_INT        | 1     | Целое число         |
+| TYPE_FLOAT      | 2     | Дробное число       |
+| TYPE_STRING     | 3     | Строка              |
+| TYPE_ARRAY      | 4     | Переменная-массив   |
+| TYPE_REF        | 5     | Ссылка на переменную |
 | TYPE_MAP        | 6     | Map                 |
 
-#### Error Codes and Constants
+#### Коды ошибок и константы
 
-This is a list of runtime error code numbers returned by the [LastError](./lasterror.md) function and text error messages returned by the [LastErrorMessage](./lasterrormessage.md) function.
+Это список номеров ошибок выполнения, которые возвращает функция [LastError](./lasterror.md), и текстов сообщений, которые возвращает функция [LastErrorMessage](./lasterrormessage.md). Сообщения показаны так, как их выводит BASIC-256, — на английском.
 
-##### Non Trappable Errors
+##### Неперехватываемые ошибки
 
 |  |  |  |
 |----|----|----|
-| Error \# |  | Error Description |
+| Ошибка \# |  | Описание ошибки |
 | -1 | ERROR_NOSUCHLABEL | No such label %VARNAME% |
 | -2 | ERROR_NEXTNOFOR | Next without FOR |
 | -3 | ERROR_NOTARRAY | Variable %VARNAME% is not an array |
@@ -122,11 +122,11 @@ This is a list of runtime error code numbers returned by the [LastError](./laste
 | -8 | ERROR_BADCALLFUNCTION | Function was not called correctly |
 | -9 | ERROR_BADCALLSUBROUTINE | Subroutine was not called correctly |
 
-##### Trappable Errors
+##### Перехватываемые ошибки
 
 |  |  |  |
 |----|----|----|
-| Error \# |  | Error Description |
+| Ошибка \# |  | Описание ошибки |
 | 5 | ERROR_FILENUMBER | Invalid File Number |
 | 6 | ERROR_FILEOPEN | Unable to open file |
 | 7 | ERROR_FILENOTOPEN | File not open |
@@ -196,11 +196,11 @@ This is a list of runtime error code numbers returned by the [LastError](./laste
 | 81 | ERROR_INTEGERRANGE | Number exceeds integer range () |
 | 65535 | ERROR_NOTIMPLEMENTED | “Feature not implemented in this environment.” |
 
-##### Warnings
+##### Предупреждения
 
 |  |  |  |
 |----|----|----|
-| Error \# |  | Error Description |
+| Ошибка \# |  | Описание ошибки |
 | 65536+ERROR_TYPECONV | WARNING_TYPECONV | Unable to convert string to number, zero used |
 | 65536+ERROR_WAVNOTSEEKABLE | WARNING_WAVNOTSEEKABLE | Media file is not seekable |
 | 65536+ERROR_WAVNODURATION | WARNING_WAVNODURATION | Duration is not available for media file |
@@ -208,62 +208,62 @@ This is a list of runtime error code numbers returned by the [LastError](./laste
 | 65536+ERROR_LONGRANGE | WARNING_LONGRANGE | Number exceeds long integer range () |
 | 65536+ERROR_INTEGERRANGE | WARNING_INTEGERRANGE | Number exceeds integer range () |
 
-#### Mouse Button Constants
+#### Константы кнопок мыши
 
-These constants can be used to represent the numeric values returned by the [Clickb](./clickb.md) and [Mouseb](./mouseb.md) functions. If a user has pressed more than one button the values will be added together when returned.
+Эти константы обозначают числовые значения, которые возвращают функции [Clickb](./clickb.md) и [Mouseb](./mouseb.md). Если пользователь нажал несколько кнопок, их значения складываются.
 
-| Return Values           |       |
+| Возвращаемые значения   |       |
 |-------------------------|-------|
-| Constant                | Value |
+| Константа               | Значение |
 | MOUSEBUTTON_NONE        | 0     |
 | MOUSEBUTTON_LEFT        | 1     |
 | MOUSEBUTTON_RIGHT       | 2     |
 | MOUSEBUTTON_CENTER      | 4     |
 | MOUSEBUTTON_DOUBLECLICK | 32    |
 
-#### Image Save Type Constants
+#### Константы типов сохраняемых изображений
 
-These constants can be used to tell the [ImgSave](./imgsave.md) statement which format to save the graphics window into.
+Эти константы сообщают оператору [ImgSave](./imgsave.md), в каком формате сохранить окно графики.
 
-| Return Values |       |
+| Возвращаемые значения |       |
 |---------------|-------|
-| Constant      | Value |
+| Константа     | Значение |
 | IMAGETYPE_BMP | “BMP” |
 | IMAGETYPE_JPG | “JPG” |
 | IMAGETYPE_PNG | “PNG” |
 
-#### Operating System Type Constants
+#### Константы типов операционных систем
 
-These constants can be used to represent the numeric values returned by the [OsType](./ostype.md) function.
+Эти константы обозначают числовые значения, которые возвращает функция [OsType](./ostype.md).
 
-| Return Values    |       |
+| Возвращаемые значения |       |
 |------------------|-------|
-| Constant         | Value |
+| Константа        | Значение |
 | OSTYPE_WINDOWS   | 0     |
 | OSTYPE_LINUX     | 1     |
 | OSTYPE_MACINTOSH | 2     |
 | OSTYPE_ANDROID   | 3     |
 
-#### GetSlice Constants
+#### Константы GetSlice
 
-These constants can be used to specify the action of the [GetSlice](./getslice.md) statement.
+Эти константы задают действие оператора [GetSlice](./getslice.md).
 
-| Graphics Layers Values |       |
+| Слои графики           |       |
 |------------------------|-------|
-| Constant               | Value |
+| Константа              | Значение |
 | SLICE_ALL              | 0     |
 | SLICE_PAINT            | 1     |
 | SLICE_SPRITE           | 2     |
 
-#### Links to Separate Pages
+#### Ссылки на отдельные страницы
 
-- [Numeric Constants](./numericconstants.md)
-- [String Constants](./stringconstants.md)
-- [Boolean Constants](./booleanconstants.md)
-- [Color Constants](./colorconstants.md)
-- [Error Codes and Constants](./errorcodesconstants.md)
-- [Variable and Expression Types](./typeofconstants.md)
-- [Mouse Button Constants](./mousebuttonconstants.md)
-- [Image Save Type Constants](./imagetypeconstants.md)
-- [Operating System Type Constants](./ostypeconstants.md)
-- [GetSlice Constants](./sliceconstants.md)
+- [Числовые константы](./numericconstants.md)
+- [Строковые константы](./stringconstants.md)
+- [Логические константы](./booleanconstants.md)
+- [Константы цветов](./colorconstants.md)
+- [Коды ошибок и константы](./errorcodesconstants.md)
+- [Типы переменных и выражений](./typeofconstants.md)
+- [Константы кнопок мыши](./mousebuttonconstants.md)
+- [Константы типов сохраняемых изображений](./imagetypeconstants.md)
+- [Константы типов операционных систем](./ostypeconstants.md)
+- [Константы GetSlice](./sliceconstants.md)

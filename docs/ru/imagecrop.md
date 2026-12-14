@@ -3,28 +3,28 @@ title: "ImageCrop"
 sidebar_label: "ImageCrop"
 ---
 
-## ImageCrop (Statement)
+## ImageCrop (Оператор)
 
-### Format
+### Формат
 
-**imagecrop** [image](../en/stringexpressions.md), [x](../en/integerexpressions.md), [y](../en/integerexpressions.md), [width](../en/integerexpressions.md), [height](../en/integerexpressions.md)
+**imagecrop** [изображение](./stringexpressions.md), [x](./integerexpressions.md), [y](./integerexpressions.md), [ширина](./integerexpressions.md), [высота](./integerexpressions.md)
 
-### Description
+### Описание
 
-Crops an image held in memory down to the rectangle starting at (*x*, *y*) with the given *width* and *height*, in pixels. The change is made to the image in place — *image* is the identifier returned by [ImageNew](../en/imagenew.md), [ImageLoad](../en/imageload.md), or [ImageCopy](../en/imagecopy.md).
+Обрезает изображение в памяти до прямоугольника, начинающегося в точке (*x*, *y*), с заданными *шириной* и *высотой* в пикселях. Изменяется само изображение — *изображение* — это идентификатор, возвращённый [ImageNew](./imagenew.md), [ImageLoad](./imageload.md) или [ImageCopy](./imagecopy.md).
 
-To trim a uniform border automatically instead of specifying exact bounds, see [ImageAutoCrop](../en/imageautocrop.md).
+Чтобы автоматически обрезать однородную рамку, не указывая точные границы, см. [ImageAutoCrop](./imageautocrop.md).
 
-### Example
+### Пример
 
     a = imageload("photo.png")
-    imagecrop a, 10, 10, 100, 100   # keep a 100x100 region
+    imagecrop a, 10, 10, 100, 100   # оставить область 100x100
     imagedraw a, 0, 0
 
-### See Also
+### См. также
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

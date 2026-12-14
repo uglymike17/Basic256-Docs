@@ -1,11 +1,11 @@
 ---
-title: "Slice Constants"
-sidebar_label: "Slice Constants"
+title: "Константы срезов"
+sidebar_label: "Константы срезов"
 ---
 
-| Graphics Layers Values |       |
+| Значения графических слоёв |       |
 |------------------------|-------|
-| Constant               | Value |
+| Константа              | Значение |
 | SLICE_ALL              | 0     |
 | SLICE_PAINT            | 1     |
 | SLICE_SPRITE           | 2     |

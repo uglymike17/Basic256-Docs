@@ -1,11 +1,11 @@
 ---
-title: "Mouse Button Constants"
-sidebar_label: "Mouse Button Constants"
+title: "Константы кнопок мыши"
+sidebar_label: "Константы кнопок мыши"
 ---
 
-| Return Values           |       |
+| Возвращаемые значения   |       |
 |-------------------------|-------|
-| Constant                | Value |
+| Константа               | Значение |
 | MOUSEBUTTON_NONE        | 0     |
 | MOUSEBUTTON_LEFT        | 1     |
 | MOUSEBUTTON_RIGHT       | 2     |

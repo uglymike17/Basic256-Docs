@@ -3,30 +3,30 @@ title: "ImagePixel"
 sidebar_label: "ImagePixel"
 ---
 
-## ImagePixel (Function)
+## ImagePixel (Функция)
 
-### Format
+### Формат
 
-**imagepixel** ( [image](../en/stringexpressions.md), [x](../en/integerexpressions.md), [y](../en/integerexpressions.md) )
+**imagepixel** ( [изображение](./stringexpressions.md), [x](./integerexpressions.md), [y](./integerexpressions.md) )
 
-returns [integer_expression](../en/integerexpressions.md)
+возвращает [целое_выражение](./integerexpressions.md)
 
-### Description
+### Описание
 
-Returns the color of the pixel at (*x*, *y*) in an image held in memory, as an integer that includes the alpha (transparency) channel. *image* is the identifier returned by [ImageNew](../en/imagenew.md), [ImageLoad](../en/imageload.md), or [ImageCopy](../en/imagecopy.md).
+Возвращает цвет пикселя в точке (*x*, *y*) изображения в памяти — целое число, включающее альфа-канал (прозрачность). *изображение* — это идентификатор, возвращённый [ImageNew](./imagenew.md), [ImageLoad](./imageload.md) или [ImageCopy](./imagecopy.md).
 
-Set a pixel with [ImageSetPixel](../en/imagesetpixel.md).
+Задать пиксель можно оператором [ImageSetPixel](./imagesetpixel.md).
 
-### Example
+### Пример
 
     a = imageload("photo.png")
     c = imagepixel(a, 0, 0)
     print "top-left pixel color value: " + c
 
-### See Also
+### См. также
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

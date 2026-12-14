@@ -3,33 +3,33 @@ title: "SoundWait"
 sidebar_label: "SoundWait"
 ---
 
-## SoundWait (Statement)
+## SoundWait (Оператор)
 
-### Format
+### Формат
 
 **soundwait**\
-**soundwait** *player#*
+**soundwait** *номер_плеера*
 
-### Description
+### Описание
 
-Blocks the program until the sound has finished playing, while keeping the application (and the sound system's event loop) alive — so you will hear the sound through to the end.
+Приостанавливает программу до окончания звука, при этом приложение (и цикл событий звуковой системы) продолжает работать — так что звук будет слышен до конца.
 
-- **soundwait** with no argument waits for the most recently played sound.
-- **soundwait** *player#* waits for a specific sound instance, where *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md).
+- **soundwait** без аргумента ждёт последний воспроизведённый звук.
+- **soundwait** *номер_плеера* ждёт конкретный экземпляр звука; *номер_плеера* — целый идентификатор, который возвращает [SoundPlayer](./soundplayer.md).
 
-A backend-independent fallback is `pause soundlength`, which parks the program for the clip's length while the background player renders.
+Запасной вариант, не зависящий от звуковой подсистемы, — `pause soundlength`: программа ждёт столько, сколько длится запись, пока плеер играет в фоне.
 
-### Example
+### Пример
 
     soundplay "song.mp3"
     print "waiting for the song to finish..."
     soundwait
     print "done."
 
-### See Also
+### См. также
 
-[Pause](../en/pause.md), [Sound](../en/sound.md), [SoundLength](../en/soundlength.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md)
+[Pause](./pause.md), [Sound](./sound.md), [SoundLength](./soundlength.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

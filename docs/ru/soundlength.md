@@ -3,33 +3,33 @@ title: "SoundLength"
 sidebar_label: "SoundLength"
 ---
 
-## SoundLength (Function)
+## SoundLength (Функция)
 
-### Format
+### Формат
 
 **soundlength**\
-**soundlength** ( *player#* )
+**soundlength** ( *номер_плеера* )
 
-returns [float_expression](../en/floatexpressions.md)
+возвращает [дробное_выражение](./floatexpressions.md)
 
-### Description
+### Описание
 
-Returns the length (duration) in seconds of a sound.
+Возвращает длину (продолжительность) звука в секундах.
 
-- **soundlength** with no argument returns the length of the most recently played sound.
-- **soundlength(** *player#* **)** returns the length of a specific sound instance, where *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md).
+- **soundlength** без аргумента возвращает длину последнего воспроизведённого звука.
+- **soundlength(** *номер_плеера* **)** возвращает длину конкретного экземпляра звука; *номер_плеера* — целый идентификатор, который возвращает [SoundPlayer](./soundplayer.md).
 
-For some media the duration may not be available the instant playback begins; in that case the interpreter waits briefly (up to two seconds) for the media to report it.
+Для некоторых медиафайлов продолжительность может быть неизвестна в самый момент начала воспроизведения; тогда интерпретатор немного ждёт (до двух секунд), пока медиафайл её не сообщит.
 
-### Example
+### Пример
 
     soundplay "song.mp3"
     print "this song is " + soundlength + " seconds long"
 
-### See Also
+### См. также
 
-[Sound](../en/sound.md), [SoundLoad](../en/soundload.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundWait](../en/soundwait.md)
+[Sound](./sound.md), [SoundLoad](./soundload.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundWait](./soundwait.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

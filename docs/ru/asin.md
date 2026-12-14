@@ -3,16 +3,18 @@ title: "Asin"
 sidebar_label: "Asin"
 ---
 
-### Asin
+## Asin (Функция)
 
-#### Формат:
+### Формат
 
-**asin**( выражение )
+**asin** ( [числовое_выражение](./numericexpressions.md) )
 
-#### Описание:
+возвращает [дробное_выражение](./floatexpressions.md)
 
-Вычисляет арксинус заданного выражения. Углы выражены в радианах (0 to 2pi).
+### Описание
 
-#### Смотри также:
+Вычисляет арксинус; угол выражается в радианах (от 0 до 2pi).
 
-[Acos](./acos.md), [Atan](./atan.md), [Cos](./cos.md), [Degrees](./degrees.md), [Radians](./radians.md), [Sin](./sin.md), [Tan](./tan.md)
+### См. также
+
+[Abs](./abs.md), [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Ceil](./ceil.md), [Cos](./cos.md), [Degrees](./degrees.md), [Exp](./exp.md), [Float](./float.md), [Floor](./floor.md), [Int](./int.md), [IsNumeric](./isnumeric.md), [Log](./log.md), [Log10](./log10.md), [Radians](./radians.md), [Rand](./rand.md), [Round](./round.md), [Seed](./seed.md), [Sin](./sin.md), [Sqr](./sqr.md), [Tan](./tan.md)

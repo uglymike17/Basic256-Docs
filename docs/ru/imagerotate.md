@@ -3,30 +3,30 @@ title: "ImageRotate"
 sidebar_label: "ImageRotate"
 ---
 
-## ImageRotate (Statement)
+## ImageRotate (Оператор)
 
-### Format
+### Формат
 
-**imagerotate** [image](../en/stringexpressions.md), [radians](../en/floatexpressions.md)
+**imagerotate** [изображение](./stringexpressions.md), [радианы](./floatexpressions.md)
 
-### Description
+### Описание
 
-Rotates an image held in memory by *radians* (see [Radians](../en/radians.md) to convert from degrees), in place. *image* is the identifier returned by [ImageNew](../en/imagenew.md), [ImageLoad](../en/imageload.md), or [ImageCopy](../en/imagecopy.md).
+Поворачивает изображение в памяти на *радианы* (для перевода из градусов см. [Radians](./radians.md)); изменяется само изображение. *изображение* — это идентификатор, возвращённый [ImageNew](./imagenew.md), [ImageLoad](./imageload.md) или [ImageCopy](./imagecopy.md).
 
-The image is enlarged as needed so the rotated picture fits; the newly exposed corners are transparent. Whether the rotation is smoothed or hard-edged is controlled by [ImageSmooth](../en/imagesmooth.md).
+Изображение по мере необходимости увеличивается, чтобы повёрнутая картинка поместилась; открывшиеся углы прозрачны. Будет ли поворот сглаженным или с резкими краями, определяет [ImageSmooth](./imagesmooth.md).
 
-To draw a rotated copy without altering the stored image, use [ImageCentered](../en/imagecentered.md) or [ImageTransformed](../en/imagetransformed.md).
+Чтобы нарисовать повёрнутую копию, не меняя сохранённое изображение, используйте [ImageCentered](./imagecentered.md) или [ImageTransformed](./imagetransformed.md).
 
-### Example
+### Пример
 
     a = imageload("sprite.png")
     imagerotate a, radians(45)
     imagedraw a, 100, 100
 
-### See Also
+### См. также
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

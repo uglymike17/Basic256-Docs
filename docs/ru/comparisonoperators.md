@@ -1,18 +1,18 @@
 ---
-title: "Comparison Operators"
-sidebar_label: "Comparison Operators"
+title: "Операции сравнения"
+sidebar_label: "Операции сравнения"
 ---
 
-#### Comparison Operators
+#### Операции сравнения
 
-Comparison operators compare two values and return a [Boolean](./booleanconstants.md) (true/false) value. These Operators are most commonly used in statements like [If](./if.md), [Case](./case.md) and [While](./while.md).
+Операции сравнения сравнивают два значения и возвращают [логическое](./booleanconstants.md) значение (истина/ложь). Чаще всего они используются в операторах [If](./if.md), [Case](./case.md) и [While](./while.md).
 
-| Comparison Operators |  |  |  |
+| Операции сравнения |  |  |  |
 |----|----|----|----|
-| Operator | Name | Example | Comments |
-| = | Equal | a = b | Returns true if two values are equal |
-| \< | Less Than | a \< b |  |
-| \> | Greater Than | a \> b |  |
-| \<= | Less Than or Equal | a \<= b |  |
-| \>= | Greater Than or Equal | a \>= b |  |
-| \<\> | Not Equal | a \<\> b |  |
+| Операция | Название | Пример | Комментарий |
+| = | Равно | a = b | Возвращает истину, если два значения равны |
+| \< | Меньше | a \< b |  |
+| \> | Больше | a \> b |  |
+| \<= | Меньше или равно | a \<= b |  |
+| \>= | Больше или равно | a \>= b |  |
+| \<\> | Не равно | a \<\> b |  |

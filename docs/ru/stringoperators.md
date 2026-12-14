@@ -1,22 +1,22 @@
 ---
-title: "String Operators"
-sidebar_label: "String Operators"
+title: "Строковые операции"
+sidebar_label: "Строковые операции"
 ---
 
-#### String Operators
+#### Строковые операции
 
-String operators perform an operation called concatenation. Concatenation is joining two or more strings together to make a longer string.
+Строковые операции выполняют действие, которое называется конкатенацией. Конкатенация — это соединение двух или более строк в одну, более длинную строку.
 
-| String Operators |  |  |  |
+| Строковые операции |  |  |  |
 |----|----|----|----|
-| Operator | Name | Example | Comments |
-| ; | Concatenation | a ; b | Always concatenates (converts numbers to strings) |
-| \+ | Concatenation | a + b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](./isnumeric.md)). |
-| & | Concatenation | a & b | Appends b to the end of a (If either (or both) a and b are not numbers, see [IsNumeric](./isnumeric.md)). |
-| \* | Repeat | a \* i | Repeats string a, integer i times. If i \<= 0 an empty string will be returned. |
+| Операция | Название | Пример | Пояснения |
+| ; | Конкатенация | a ; b | Всегда соединяет (превращает числа в строки) |
+| \+ | Конкатенация | a + b | Добавляет b в конец a (если a или b (или оба) не числа, см. [IsNumeric](./isnumeric.md)). |
+| & | Конкатенация | a & b | Добавляет b в конец a (если a или b (или оба) не числа, см. [IsNumeric](./isnumeric.md)). |
+| \* | Повторение | a \* i | Повторяет строку a целое число i раз. Если i \<= 0, возвращается пустая строка. |
 
-### History
+### История
 
 |         |                                              |
 |---------|----------------------------------------------|
-| 2.0.0.0 | Added string repeat using the ‘\*’ operator. |
+| 2.0.0.0 | Добавлено повторение строки оператором ‘\*’. |

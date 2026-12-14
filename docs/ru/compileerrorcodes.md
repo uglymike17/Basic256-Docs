@@ -1,18 +1,18 @@
 ---
-title: "Compiler Error Codes"
-sidebar_label: "Compiler Error Codes"
+title: "Коды ошибок компилятора"
+sidebar_label: "Коды ошибок компилятора"
 ---
 
-## Compiler Error Codes
+## Коды ошибок компилятора
 
-### Description
+### Описание
 
-This is a list of errors that will be reported when a program is run. Once an error is encountered compiling is stopped and the program will not be executed.
+Это список ошибок, о которых сообщается при запуске программы. Как только встречается ошибка, компиляция прекращается, и программа не выполняется. Сообщения показаны так, как их выводит BASIC-256, — на английском.
 
-| Error \# |  | Error Message | Description |
+| Ошибка \# |  | Сообщение об ошибке | Описание |
 |----|----|----|----|
 | 0 | COMPERR_NONE |  |  |
-| 1 | COMPERR_SYNTAX | Syntax Error | General compiler message when a statement is not formatted correctly. |
+| 1 | COMPERR_SYNTAX | Syntax Error | Общее сообщение компилятора, когда оператор записан неправильно. |
 | 2 | COMPERR_ENDIF | END IF without matching IF |  |
 | 3 | COMPERR_ELSE | ELSE without matching IF |  |
 | 4 | COMPERR_ENDWHILE | END WHILE without matching WHILE |  |
@@ -49,8 +49,8 @@ This is a list of errors that will be reported when a program is run. Once an er
 | 38 | COMPERR_BEGINCASENOEND |  |  |
 | 39 | COMPERR_CASENOEND |  |  |
 
-### History
+### История
 
 |           |                                                    |
 |-----------|----------------------------------------------------|
-| 1.99.99.9 | Corrected and updated list of compiler error codes |
+| 1.99.99.9 | Список кодов ошибок компилятора исправлен и дополнен |

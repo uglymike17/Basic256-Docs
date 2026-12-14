@@ -3,25 +3,25 @@ title: "Freedb"
 sidebar_label: "Freedb"
 ---
 
-## FreeDB (Function)
+## FreeDB (Функция)
 
-### Format
+### Формат
 
 **freedb**\
 **freedb** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+возвращает [целое_выражение](./integerexpressions.md)
 
-### Description
+### Описание
 
-BASIC256 allows for multiple databases to be opened at a single time. The **freedb** function returns a free [database_number](../en/integerexpressions.md) that you can use in your next [DBOpen](../en/dbopen.md) statement. Once a database is closed, **freedb** will return that database number to the list of available database numbers and may reissue that number.
+BASIC256 позволяет одновременно открыть несколько баз данных. Функция **freedb** возвращает свободный [номер_базы_данных](./integerexpressions.md), который можно использовать в следующем операторе [DBOpen](./dbopen.md). Когда база данных закрыта, **freedb** возвращает её номер в список свободных номеров и может выдать его снова.
 
-### See Also
+### См. также
 
-*(See [en:start](../en/start.md).)*&noheader)
+*(См. [содержание](./start.md).)*
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.9.17 | New to Version |
+| 0.9.9.17 | Новое в этой версии |

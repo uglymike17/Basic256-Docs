@@ -3,56 +3,56 @@ title: "TextScreen"
 sidebar_label: "TextScreen"
 ---
 
-## TextScreen (Statement)
+## TextScreen (Оператор)
 
-### Format
+### Формат
 
-**textscreen** [columns](../en/integerexpressions.md), [rows](../en/integerexpressions.md)\
-**textscreen** ( [columns](../en/integerexpressions.md), [rows](../en/integerexpressions.md) )\
-**textscreen** [columns](../en/integerexpressions.md), [rows](../en/integerexpressions.md), [square](../en/integerexpressions.md)\
-**textscreen** ( [columns](../en/integerexpressions.md), [rows](../en/integerexpressions.md), [square](../en/integerexpressions.md) )\
+**textscreen** [столбцы](./integerexpressions.md), [строки](./integerexpressions.md)\
+**textscreen** ( [столбцы](./integerexpressions.md), [строки](./integerexpressions.md) )\
+**textscreen** [столбцы](./integerexpressions.md), [строки](./integerexpressions.md), [квадрат](./integerexpressions.md)\
+**textscreen** ( [столбцы](./integerexpressions.md), [строки](./integerexpressions.md), [квадрат](./integerexpressions.md) )\
 **textscreen**
 
-### Description
+### Описание
 
-Turns the text output window into a fixed character screen of the size you ask for -- the kind of screen the home computers of the eighties printed on.
+Превращает окно вывода текста в фиксированный символьный экран запрошенного размера — экран того рода, на котором печатали домашние компьютеры восьмидесятых.
 
-The columns come first and the rows second, the same way round as [Locate](../en/locate.md) and the graphics window: across, then down.
+Сначала идут столбцы, затем строки, в том же порядке, что и в [Locate](./locate.md) и в окне графики: поперёк, затем вниз.
 
-On a fixed screen **a column really is a column**. The characters are laid out on a grid rather than by the widths of the letters, so a box drawn with `+`, `-` and `|` closes up, and columns of figures line up underneath each other, whatever font the editor happens to be set to. That is the one thing [Locate](../en/locate.md) cannot promise in the ordinary window, and the reason a fixed-width font has to be asked for there by hand.
+На фиксированном экране **столбец действительно является столбцом**. Символы раскладываются по сетке, а не по ширине букв, так что рамка, нарисованная из `+`, `-` и `|`, замыкается, а столбцы чисел выстраиваются друг под другом, какой бы шрифт ни был задан в редакторе. Это единственное, чего [Locate](./locate.md) не может обещать в обычном окне, и причина, по которой там моноширинный шрифт приходится запрашивать вручную.
 
-The screen is fitted into the window and centred there, so the letters grow and shrink as the window is resized and a program does not have to care how big it has been made. The character cells keep the shape the font gives them however the window is dragged -- so a circle stays a circle and a square a square, rather than being stretched with the frame -- and whatever is left over at the sides, or above and below, is coloured like the rest of the screen. [TextFont](../en/textfont.md) still chooses the family, the weight and the slant, but **the size it is given is ignored** while a screen is set -- there being only one size that fits.
+Экран вписывается в окно и центрируется в нём, так что буквы растут и уменьшаются при изменении размера окна, и программе не нужно заботиться о том, насколько окно велико. Символьные клетки сохраняют форму, которую им даёт шрифт, как бы окно ни растягивали, — так что круг остаётся кругом, а квадрат квадратом, а не растягивается вместе с рамкой, — а то, что остаётся по бокам или сверху и снизу, закрашивается как остальной экран. [TextFont](./textfont.md) по-прежнему выбирает семейство, насыщенность и наклон, но **заданный размер игнорируется**, пока экран установлен, — подходит только один размер.
 
-### Square cells
+### Квадратные клетки
 
-A third argument asks for **square cells**: cells as tall as they are wide. `true`, or any value that is not zero, turns them on; `false` or nothing at all leaves them off, which is how a screen starts.
+Третий аргумент запрашивает **квадратные клетки**: клетки, высота которых равна ширине. `true` или любое ненулевое значение включает их; `false` или отсутствие аргумента оставляет их выключенными — так экран и начинает работу.
 
-Without it a cell is the shape the font makes it -- one character wide and one whole line tall. A line has to hold capitals, ascenders and descenders, so for a typewriter face like Courier New the cell comes out nearly twice as tall as it is wide, exactly as it does in a terminal. That suits writing: the letters of a word sit close together and the lines are comfortably apart.
+Без него клетка имеет форму, которую задаёт шрифт, — шириной в один символ и высотой в целую строку. Строка должна вмещать заглавные буквы, выносные элементы вверх и вниз, так что для машинописного шрифта вроде Courier New клетка получается почти вдвое выше, чем шире, точно как в терминале. Это хорошо для письма: буквы слова стоят близко друг к другу, а строки удобно разнесены.
 
-It does not suit *drawing*. A character used as a dot, a brick or a counter -- `chr(9679)`, a letter standing for a piece, a digit standing for a tile -- is inked at roughly the same size across as it is down, so in a cell twice as tall as it is wide the rows look far more spread out than the columns. With square cells the spacing matches: the character below is as far away as the character beside, which is the arrangement the eighties machines had, their cell being a square of 8 by 8 pixels.
+Для *рисования* это не подходит. Символ, используемый как точка, кирпич или фишка, — `chr(9679)`, буква, обозначающая фигуру, цифра, обозначающая плитку, — рисуется примерно одинакового размера по ширине и по высоте, так что в клетке вдвое выше, чем шире, строки выглядят гораздо более разреженными, чем столбцы. С квадратными клетками промежутки совпадают: символ снизу так же далеко, как символ сбоку, — именно так было устроено на машинах восьмидесятых, где клетка была квадратом 8 на 8 пикселей.
 
-The font is never stretched to fill a square cell -- that would pull the letters out of shape, which is the very thing the grid is careful not to do. The character keeps its own proportions and is centred in the square. It is condensed only if the family is wider than the cell, so that no glyph spills into the square beside it.
+Шрифт никогда не растягивается, чтобы заполнить квадратную клетку, — это исказило бы буквы, а сетка как раз старается этого не делать. Символ сохраняет свои пропорции и центрируется в квадрате. Он сжимается, только если семейство шире клетки, чтобы ни один знак не заходил в соседний квадрат.
 
-Square cells usually mean **smaller characters**, since a square cell is wider than a text cell and fewer of them fit across the window: the width, rather than the height, decides how big the letters can be. Text on a square screen also reads as widely spaced, letters having a square each. Use them for boards, grids and pictures, and leave them off for anything mostly made of words.
+Квадратные клетки обычно означают **более мелкие символы**, поскольку квадратная клетка шире текстовой и их меньше помещается поперёк окна: размер букв определяет ширина, а не высота. Текст на квадратном экране к тому же выглядит разреженным, ведь у каждой буквы свой квадрат. Используйте их для досок, сеток и картинок и не включайте для всего, что состоит в основном из слов.
 
-Printing past the last column carries on at the start of the next row. Printing past the last row scrolls the screen up a line. A character that merely fills the last square of the last row does not scroll it by itself: the screen moves when the *next* character arrives, so a program that paints the whole screen has the whole screen to show for it.
+Вывод за последний столбец продолжается с начала следующей строки. Вывод за последнюю строку прокручивает экран на строку вверх. Символ, который просто заполняет последнюю клетку последней строки, сам по себе экран не прокручивает: экран сдвигается, когда приходит *следующий* символ, так что программа, закрашивающая весь экран, получает весь экран целиком.
 
 :::warning
-**What scrolls off the top is gone.** A screen is a screen and not a scroll -- exactly as it was on the machines this recreates -- so there is nothing to scroll back to and no history kept. A program that wants to keep something on view should print it somewhere it will not be scrolled over, or use the ordinary window.
+**То, что ушло за верхний край, пропадает.** Экран — это экран, а не прокручиваемый журнал, — точно так же, как на машинах, которые он воссоздаёт, — так что прокручивать назад некуда, и история не хранится. Программе, которой нужно, чтобы что-то оставалось на виду, следует выводить это туда, где оно не будет прокручено, или пользоваться обычным окном.
 :::
 
-**textscreen** on its own, with no arguments, hands the window back to the ordinary scrolling one, with everything printed before the switch still in it. A screen is also given up when a program starts, so one program can never hand the next one a window the wrong shape.
+**textscreen** сам по себе, без аргументов, возвращает обычное прокручиваемое окно, в котором по-прежнему находится всё, что было выведено до переключения. Экран также сбрасывается при запуске программы, так что одна программа никогда не передаст следующей окно неправильной формы.
 
-Everything you already know still works and means the same thing: [Locate](../en/locate.md), [TextColor](../en/textcolor.md), [TextBackground](../en/textbackground.md), [Cls](../en/cls.md), [Input](../en/input.md) and [Print](../en/print.md), and Copy, Paste and Print from the toolbar.
+Всё, что вы уже знаете, по-прежнему работает и означает то же самое: [Locate](./locate.md), [TextColor](./textcolor.md), [TextBackground](./textbackground.md), [Cls](./cls.md), [Input](./input.md) и [Print](./print.md), а также «Копировать», «Вставить» и «Печать» на панели инструментов.
 
-Two things are worth knowing about using the screen by hand:
+О работе с экраном вручную стоит знать две вещи:
 
-- Dragging with the mouse selects text to copy, and **holding Alt while dragging selects a rectangle** instead -- which is what is wanted for lifting a box, or one column, out of a picture.
-- **Tab reaches the program** rather than moving to the next window, so a program can read it with [Key](../en/key.md) and use it to step between the fields of a form it has drawn with [Locate](../en/locate.md).
+- Перетаскивание мышью выделяет текст для копирования, а **перетаскивание с нажатой клавишей Alt выделяет прямоугольник** — это то, что нужно, чтобы вынуть из картинки рамку или один столбец.
+- **Tab доходит до программы**, а не переводит фокус в следующее окно, так что программа может прочитать её через [Key](./key.md) и использовать для перехода между полями формы, нарисованной с помощью [Locate](./locate.md).
 
-[TextChar](../en/textchar.md) reads a character back off the screen.
+[TextChar](./textchar.md) читает символ обратно с экрана.
 
-### Example
+### Пример
 
     textscreen 40, 25
     textbackground rgb(0,0,60)
@@ -61,7 +61,7 @@ Two things are worth knowing about using the screen by hand:
     locate 8, 0
     print "BASIC-256 TEXTSCREEN 40x25";
 
-    # the box closes up because a column is a column
+    # рамка замыкается, потому что столбец — это столбец
     textcolor rgb(0,255,128)
     locate 2, 2
     print "+----------------------------+";
@@ -76,7 +76,7 @@ Two things are worth knowing about using the screen by hand:
     locate 5, 5
     print " columns really are columns ";
 
-    # even a proportional family lands on the grid
+    # даже пропорциональное семейство ложится на сетку
     textfont "Segoe UI"
     textcolor rgb(120,200,255)
     locate 4, 7
@@ -91,9 +91,9 @@ Two things are worth knowing about using the screen by hand:
 
     textscreen
 
-### Example -- square cells for a board
+### Пример — квадратные клетки для доски
 
-    # a checkerboard of dots: with square cells the gaps match in both directions
+    # шахматная доска из точек: с квадратными клетками промежутки одинаковы в обоих направлениях
     textscreen 8, 8, true
     textbackground rgb(30,30,60)
     ball$ = chr(9679)
@@ -110,15 +110,15 @@ Two things are worth knowing about using the screen by hand:
        next c
     next r
 
-    # the same board without the flag shows the difference: the rows fall far
-    # further apart than the columns, because a text cell is a line tall
+    # та же доска без флага показывает разницу: строки отстоят друг от друга
+    # гораздо дальше, чем столбцы, потому что текстовая клетка высотой в строку
 
-### See Also
+### См. также
 
-[Cls](../en/cls.md), [Input](../en/input.md), [Key](../en/key.md), [KeyPressed](../en/keypressed.md), [Locate](../en/locate.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextFont](../en/textfont.md), [TextRow](../en/textrow.md)
+[Cls](./cls.md), [Input](./input.md), [Key](./key.md), [KeyPressed](./keypressed.md), [Locate](./locate.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextFont](./textfont.md), [TextRow](./textrow.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Новое в этой версии |

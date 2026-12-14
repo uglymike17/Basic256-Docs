@@ -3,23 +3,23 @@ title: "Variablewatch"
 sidebar_label: "Variablewatch"
 ---
 
-## VariableWatch (Statement)
+## VariableWatch (Оператор)
 
-### Format
+### Формат
 
-**variablewatch** variable\
-**variablewatch** ( variable )
+**variablewatch** переменная\
+**variablewatch** ( переменная )
 
-### Description
+### Описание
 
-Displays the current contents of a variable in the “Variable Watch” window when a program is running.
+Показывает текущее содержимое переменной в окне «Наблюдение за переменными» во время работы программы.
 
-### See Also
+### См. также
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)
 
-### History
+### История
 
 |            |                 |
 |------------|-----------------|
-| 1.99.99.39 | New to version. |
+| 1.99.99.39 | Новое в этой версии |

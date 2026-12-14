@@ -3,36 +3,36 @@ title: "TextFont"
 sidebar_label: "TextFont"
 ---
 
-## TextFont (Statement)
+## TextFont (Оператор)
 
-### Format
+### Формат
 
-**textfont** [font_name](../en/stringexpressions.md)\
-**textfont** [font_name](../en/stringexpressions.md), [font_size_in_point](../en/floatexpressions.md)\
-**textfont** [font_name](../en/stringexpressions.md), [font_size_in_point](../en/floatexpressions.md), [font_weight](../en/floatexpressions.md)\
-**textfont** [font_name](../en/stringexpressions.md), [font_size_in_point](../en/floatexpressions.md), [font_weight](../en/floatexpressions.md), [italic](../en/booleanexpressions.md)
+**textfont** [имя_шрифта](./stringexpressions.md)\
+**textfont** [имя_шрифта](./stringexpressions.md), [размер_шрифта_в_пунктах](./floatexpressions.md)\
+**textfont** [имя_шрифта](./stringexpressions.md), [размер_шрифта_в_пунктах](./floatexpressions.md), [насыщенность_шрифта](./floatexpressions.md)\
+**textfont** [имя_шрифта](./stringexpressions.md), [размер_шрифта_в_пунктах](./floatexpressions.md), [насыщенность_шрифта](./floatexpressions.md), [курсив](./booleanexpressions.md)
 
-Any of the forms above may also be written with the arguments in brackets.
+Любую из форм выше можно также записать с аргументами в скобках.
 
-### Description
+### Описание
 
-Sets the font that [Print](../en/print.md) writes with in the text output window. The arguments are the same ones the graphics [Font](../en/font.md) statement takes.
+Задаёт шрифт, которым [Print](./print.md) пишет в окне вывода текста. Аргументы те же, что у графического оператора [Font](./font.md).
 
-The size is in points (1/72"). The weight runs from 1 to 100 -- Light is about 25, Normal 50 and Bold 75. The fourth argument is true for italic. Arguments left off keep their ordinary values.
+Размер задаётся в пунктах (1/72"). Насыщенность — от 1 до 100: светлый около 25, обычный 50 и полужирный 75. Четвёртый аргумент равен true для курсива. Опущенные аргументы сохраняют обычные значения.
 
-**textfont ""** -- an empty name -- goes back to the font chosen in Preferences, which is what the window starts with.
+**textfont ""** — пустое имя — возвращает шрифт, выбранный в настройках, с которым окно и начинает работу.
 
-[Cls](../en/cls.md) keeps the font, and the font goes back to the Preferences one when a program starts.
+[Cls](./cls.md) сохраняет шрифт, а при запуске программы шрифт возвращается к шрифту из настроек.
 
 :::warning
-**textfont "monospace" does not work on Windows.** The generic family names are not resolved there and a *proportional* face is handed back instead, so `iiii` and `MMMM` come out different widths and nothing lines up. Ask for a real family by name: **"Courier New"** is present on Windows and macOS and is mapped to a fixed-width face on Linux.
+**textfont "monospace" не работает в Windows.** Обобщённые имена семейств там не распознаются, и вместо них выдаётся *пропорциональный* шрифт, так что `iiii` и `MMMM` получаются разной ширины и ничего не выравнивается. Запрашивайте настоящее семейство по имени: **"Courier New"** есть в Windows и macOS, а в Linux сопоставляется моноширинному шрифту.
 :::
 
 :::note
-In the ordinary text window a column is one *character*, so lining columns up or drawing a box with [Locate](../en/locate.md) needs a fixed-width font. [TextScreen](../en/textscreen.md) removes the problem altogether -- on a fixed screen the characters are laid out on a grid whatever font is chosen, and **textfont** then sets only the family, the weight and the slant, its size being ignored because only one size fits.
+В обычном текстовом окне столбец — это один *символ*, так что для выравнивания столбцов или рисования рамки с помощью [Locate](./locate.md) нужен моноширинный шрифт. [TextScreen](./textscreen.md) снимает эту проблему полностью — на фиксированном экране символы раскладываются по сетке, какой бы шрифт ни был выбран, и **textfont** тогда задаёт только семейство, насыщенность и наклон, а размер игнорируется, потому что подходит только один размер.
 :::
 
-### Example
+### Пример
 
     textfont "Courier New", 12
     print "fixed width, so these line up:"
@@ -49,12 +49,12 @@ In the ordinary text window a column is one *character*, so lining columns up or
     textfont ""
     print "and back to the font set in Preferences"
 
-### See Also
+### См. также
 
-[Cls](../en/cls.md), [Font](../en/font.md), [Locate](../en/locate.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Cls](./cls.md), [Font](./font.md), [Locate](./locate.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Новое в этой версии |

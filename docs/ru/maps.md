@@ -1,15 +1,15 @@
 ---
-title: "Maps"
-sidebar_label: "Maps"
+title: "Map (словари)"
+sidebar_label: "Map (словари)"
 ---
 
-## Maps
+## Map (словари)
 
-Maps, also known ad dictionaries in Python, are created using the [Map](../en/map.md) statement. They may hold numeric or string data. Access to specific elements in a map is accomplished by using square brackets along with the string key associated with the element.
+Map, известные в Python как словари, создаются оператором [Map](./map.md). В них можно хранить числа или строки. К отдельному элементу map обращаются с помощью квадратных скобок со строковым ключом, связанным с этим элементом.
 
-You may use the [Array length](../en/arraylength.md) \[?\] operator or the [Length](../en/length.md) function.
+Можно использовать операцию [длины массива](./arraylength.md) \[?\] или функцию [Length](./length.md).
 
-Internally maps are stores in alphabetic order. You may easily loop through a map using the [For Next](../en/fornext.md) statement.
+Внутри map хранятся в алфавитном порядке. По map легко пройти в цикле оператором [For Next](./fornext.md).
 
     map grades
 
@@ -25,15 +25,15 @@ Internally maps are stores in alphabetic order. You may easily loop through a ma
 
     ? "the class average is", total/length(grades)
 
-displays
+выводит
 
     bob           90
     jimmy         76
     mary          96
     the class average is        87.3333333333
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 2.0.0.0 | New to version |
+| 2.0.0.0 | Новое в этой версии |

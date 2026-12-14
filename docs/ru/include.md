@@ -3,19 +3,19 @@ title: "Include"
 sidebar_label: "Include"
 ---
 
-## Include (Statement)
+## Include (Оператор)
 
-### Format
+### Формат
 
-**include** ["file_name"](../en/stringconstants.md)
+**include** ["имя_файла"](./stringconstants.md)
 
-### Description
+### Описание
 
-Loads an external source file at compile (when the run button is pressed) time into the program. The argument to the Include statement must be a string constant.
+Подключает к программе внешний файл с исходным кодом во время компиляции (когда нажата кнопка запуска). Аргументом оператора Include должна быть строковая константа.
 
-### Example
+### Пример
 
-##### saved as smilerandom.kbs
+##### сохранено как smilerandom.kbs
 
     include "smilesubroutine.kbs"
     clg
@@ -24,11 +24,11 @@ Loads an external source file at compile (when the run button is pressed) time i
     end while
     end
 
-##### saved as smilesubroutine.kbs
+##### сохранено как smilesubroutine.kbs
 
     subroutine drawsmile(x,y,r)
-       # draw a smile with the center at x,y and with a radius of r
-       # position and size everything based on fractional multiples of the radius
+       # нарисовать улыбку с центром в x,y и радиусом r
+       # положение и размеры всего задаются долями радиуса
        color black, yellow
        penwidth 1
        circle x, y, r
@@ -43,12 +43,12 @@ Loads an external source file at compile (when the run button is pressed) time i
        circle x+.35*r, y-.3*r, eye
     end subroutine
 
-### See Also
+### См. также
 
-[EditVisible](../en/editvisible.md), [GraphToolBarVisible](../en/graphtoolbarvisible.md), [GraphVisible](../en/graphvisible.md), [Include](../en/include.md),[MainToolbarVisible](../en/maintoolbarvisible.md), [Maximize](../en/maximize.md), [OutputToolBarVisible](../en/outputtoolbarvisible.md), [OutputVisible](../en/outputvisible.md), [RegexMinimal](../en/regexminimal.md), [Ostype](../en/ostype.md), [System](../en/system.md), [Version](../en/version.md)
+[EditVisible](./editvisible.md), [GraphToolBarVisible](./graphtoolbarvisible.md), [GraphVisible](./graphvisible.md), [Include](./include.md),[MainToolbarVisible](./maintoolbarvisible.md), [Maximize](./maximize.md), [OutputToolBarVisible](./outputtoolbarvisible.md), [OutputVisible](./outputvisible.md), [RegexMinimal](./regexminimal.md), [Ostype](./ostype.md), [System](./system.md), [Version](./version.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.9.69 | New to Version |
+| 0.9.9.69 | Новое в этой версии |

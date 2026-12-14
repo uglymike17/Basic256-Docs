@@ -1,48 +1,48 @@
 ---
-title: "Expressions"
-sidebar_label: "Expressions"
+title: "Выражения"
+sidebar_label: "Выражения"
 ---
 
-## Expressions
+## Выражения
 
-An expression can be thought of as as a combination of constants (integer, floating point, and string), functions (built in and user defined), and operators that create a single value when the expression is evaluated.
+Выражение можно представить как сочетание констант (целых, дробных и строковых), функций (встроенных и написанных пользователем) и операций, которое при вычислении даёт одно значение.
 
-### Numeric Expressions
+### Числовые выражения
 
-Numeric expressions in BASIC-256 come in two varieties; 1) integer, and 2) floating point numbers. They are created by using [Arithmetic Operators](../en/arithmeticoperators.md) and functions with [Numeric Constants](../en/numericconstants.md) and [Variables](../en/variables.md).
+Числовые выражения в BASIC-256 бывают двух видов: 1) целые и 2) дробные (с плавающей точкой). Они строятся из [арифметических операций](./arithmeticoperators.md) и функций над [числовыми константами](./numericconstants.md) и [переменными](./variables.md).
 
-#### Integer Expressions
+#### Целые выражения
 
-Integer Expressions are expressions that return a whole number.
+Целые выражения — это выражения, которые возвращают целое число.
 
-Examples include:
+Примеры:
 
-| Integer Expressions |
+| Целые выражения |
 |---------------------|
 | 10                  |
 | ABS(-2345)          |
 | int(9.987)          |
 | 5\*8                |
 
-Positive integer values may also be expressed in binary (base 2), octal (base 8), and hexadecimal (base 16). Precede binary values with 0b (0b1110 = 14), octal with 0o (0o177 = 127), and hexadecimal with 0x (0xff = 255).
+Положительные целые значения можно записывать также в двоичной (основание 2), восьмеричной (основание 8) и шестнадцатеричной (основание 16) системе. Перед двоичным значением ставится 0b (0b1110 = 14), перед восьмеричным — 0o (0o177 = 127), перед шестнадцатеричным — 0x (0xff = 255).
 
-#### Floating Point Expressions
+#### Дробные выражения
 
-Expressions that return a decimal number, even if it ends in .0, are known as floating point expressions.
+Выражения, которые возвращают дробное число, даже если оно оканчивается на .0, называются дробными выражениями (выражениями с плавающей точкой).
 
-Examples include:
+Примеры:
 
-| Floating Point Expressions |
+| Дробные выражения |
 |----------------------------|
 | 3/7                        |
 | float(56)                  |
 | sin(2\*pi)                 |
 
-Very large and small floating point numbers may also be represented in scientific E notation (added in version 0.9.9.46). <http://en.wikipedia.org/wiki/Scientific_notation>
+Очень большие и очень малые дробные числа можно записывать и в экспоненциальной форме (добавлено в версии 0.9.9.46). <http://en.wikipedia.org/wiki/Scientific_notation>
 
-| Scientific E Notation |                |
+| Экспоненциальная запись |                |
 |-----------------------|----------------|
-| E Notation            | Decimal Number |
+| Запись с E            | Дробное число |
 | 2e0                   | 2              |
 | 3e2                   | 300            |
 | 1.234e10              | 12340000000    |
@@ -50,14 +50,14 @@ Very large and small floating point numbers may also be represented in scientifi
 | 2e-1                  | 0.2            |
 | 5.12e-9               | 0.00000000512  |
 
-### String Expressions
+### Строковые выражения
 
-String expressions return text. They are created with the [String Operators](../en/stringoperators.md) and the functions that return text, working on [String Constants](../en/stringconstants.md) and [Variables](../en/variables.md). See [String Expressions](../en/stringexpressions.md).
+Строковые выражения возвращают текст. Они строятся из [строковых операций](./stringoperators.md) и функций, возвращающих текст, над [строковыми константами](./stringconstants.md) и [переменными](./variables.md). См. [Строковые выражения](./stringexpressions.md).
 
-### Boolean Expressions
+### Логические выражения
 
-Boolean expressions answer a true or false question. They are created with the [Comparison Operators](../en/comparisonoperators.md) and the [Logical Operators](../en/logicaloperators.md). There is no separate Boolean type: true is the number 1 and false is the number 0. See [Boolean Expressions](../en/booleanexpressions.md).
+Логические выражения отвечают на вопрос «да или нет». Они строятся из [операций сравнения](./comparisonoperators.md) и [логических операций](./logicaloperators.md). Отдельного логического типа нет: истина — это число 1, а ложь — число 0. См. [Логические выражения](./booleanexpressions.md).
 
-### Regular Expressions
+### Регулярные выражения
 
-Regular Expressions are just normal strings but have a specific format used in searching and replacing text.
+Регулярные выражения — это обычные строки, но в особом формате, который используется для поиска и замены текста.

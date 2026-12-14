@@ -3,28 +3,27 @@ title: "Changedir"
 sidebar_label: "Changedir"
 ---
 
-### Changedir
+## Changedir (Оператор)
 
-#### Формат:
+### Формат
 
-**changedir** выражение\
-**changedir**( выражение )
+**changedir** [строковое_выражение](./stringexpressions.md)\
+**changedir** ( [строковое_выражение](./stringexpressions.md) )
 
-#### Описание:
+### Описание
 
-Меняет текущий рабочий каталог на путь, указанный в заданном выражении. Для всех систем, (включая Windows) только прямой слеш (/) должен использоваться как разделитель каталогов внутри полного пути.
+Делает текущим рабочим каталогом путь, указанный в [выражении](./expressions.md). Во всех системах (включая Windows) папки в полном пути разделяются прямой косой чертой (/).
 
-#### Разрешения
+### Разрешения
 
-Программа может свободно работать с файлами в своей собственной папке. Для
-всего, что находится за её пределами, запрашивается разрешение пользователя;
-если в нём отказано, оператор завершается ошибкой `ERROR_PERMISSION`.
-См. [File and Folder Permissions](../en/filepermissions.md).
+Сам changedir не проверяется, и он **не** расширяет то, чем программе разрешено пользоваться. Папка, в которой программе разрешено читать и писать, задаётся при запуске программы и не следует за рабочим каталогом. После `changedir` за пределы собственной папки программы простое имя файла будет искаться в новом рабочем каталоге, и при обращении к нему у пользователя будет запрошено разрешение, как для любого другого файла вне папки программы. См. [Разрешения для файлов и папок](./filepermissions.md).
 
-#### Смотри также:
+### См. также
 
-[Close](./close.md), [Currentdir](./currentdir.md), [Eof](./eof.md), [Exists](./exists.md), [Kill](./kill.md), [Open](./open.md), [Read](./read.md), [Readline](./readline.md), [Reset](./reset.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writeline](./writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-#### Впервые в версии:
+### История
 
-0.9.6r
+|        |                |
+|--------|----------------|
+| 0.9.6r | Новое в этой версии |

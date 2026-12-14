@@ -1,27 +1,31 @@
 ---
-title: "Lasterrormessage"
-sidebar_label: "Lasterrormessage"
+title: "LastErrorMessage"
+sidebar_label: "LastErrorMessage"
 ---
 
-### Lasterrormessage
+## LastErrorMessage (Функция)
 
-#### Формат:
+### Формат
 
-**lasterror**message\
-**lasterror**message( )
+**lasterrormessage**\
+**lasterrormessage** ( )
 
-#### Описание:
+возвращает [строковое_выражение](./stringexpressions.md)
 
-Возвращает строку сообщения последней ошибки.
+### Описание
 
-#### Смотри также:
+Возвращает сообщение последней перехваченной ошибки выполнения или предупреждения — тот же текст, который BASIC-256 показывает, когда ошибка не перехвачена, но без части "ERROR on line". Сообщения перечислены на странице [Коды ошибок](./errorcodes.md).
 
-[Error Codes](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Offerror](./offerror.md), [Onerror](./onerror.md)
+### Пример
 
-#### Пример:
+См. примеры использования на страницах [OnError](./onerror.md) и [LastError](./lasterror.md).
 
-Пример смотри на странице [Коды ошибок](./errorcodes.md).
+### См. также
 
-#### Впервые в версии:
+[Коды ошибок](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-0.9.6z
+### История
+
+|        |                |
+|--------|----------------|
+| 0.9.6z | Новое в этой версии |

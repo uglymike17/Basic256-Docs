@@ -3,41 +3,41 @@ title: "SoundPlay"
 sidebar_label: "SoundPlay"
 ---
 
-## SoundPlay (Statement)
+## SoundPlay (Оператор)
 
-### Format
+### Формат
 
-**soundplay** *filename*\
+**soundplay** *имя_файла*\
 **soundplay** *url*\
-**soundplay** *resource*\
-**soundplay** *player#*\
-**soundplay** [array\[](../en/arrays.md)\]\
-**soundplay** [{ frequency1, duration1, frequency2, duration2, ... }](../en/lists.md)
+**soundplay** *ресурс*\
+**soundplay** *номер_плеера*\
+**soundplay** [массив\[](./arrays.md)\]\
+**soundplay** [{ частота1, длительность1, частота2, длительность2, ... }](./lists.md)
 
-### Description
+### Описание
 
-Creates a sound instance, starts it, and returns immediately without waiting for playback to finish. It accepts four different argument types:
+Создаёт экземпляр звука, запускает его и сразу возвращает управление, не дожидаясь окончания воспроизведения. Принимает аргументы четырёх видов:
 
-1. a *resource* string from [SoundLoad](../en/soundload.md) — plays from the in-memory bytes
-2. a plain *filename* or *url* — the media is read directly from disk or the network
-3. a *player#* from [SoundPlayer](../en/soundplayer.md) — starts (or resumes, if paused) that existing instance
-4. an array or list of frequency/duration pairs — plays generated tones (see [Sound](../en/sound.md))
+1. строку *ресурс* от [SoundLoad](./soundload.md) — играет из байтов в памяти
+2. обычное *имя_файла* или *url* — медиафайл читается прямо с диска или из сети
+3. *номер_плеера* от [SoundPlayer](./soundplayer.md) — запускает (или продолжает, если он приостановлен) этот существующий экземпляр
+4. массив или список пар частота/длительность — играет генерируемые тоны (см. [Sound](./sound.md))
 
-[Sound](../en/sound.md) is the blocking twin of **soundplay** — same arguments, but it waits for playback to finish before the next line runs.
+[Sound](./sound.md) — блокирующий двойник **soundplay**: аргументы те же, но он ждёт окончания воспроизведения, прежде чем выполнится следующая строка.
 
-**Note:** each **soundplay** with a string argument creates a *new* sound instance with a new id. Fire it in a loop and instances will stack up — up to 100, after which ERROR_TOOMANYSOUNDS is thrown. Playing via a [SoundPlayer](../en/soundplayer.md) *player#* reuses the one instance instead.
+**Примечание:** каждый вызов **soundplay** со строковым аргументом создаёт *новый* экземпляр звука с новым идентификатором. Если вызывать его в цикле, экземпляры будут накапливаться — до 100, после чего возникает ошибка ERROR_TOOMANYSOUNDS. Воспроизведение через *номер_плеера* от [SoundPlayer](./soundplayer.md) вместо этого повторно использует один и тот же экземпляр.
 
-### Example
+### Пример
 
     res$ = soundload("bounce.mp3")
-    soundplay res$          # returns immediately
+    soundplay res$          # сразу возвращает управление
     print "playing..."
-    soundwait               # block until it finishes
+    soundwait               # ждать, пока звук не закончится
 
-### See Also
+### См. также
 
-[Sound](../en/sound.md), [SoundLength](../en/soundlength.md), [SoundLoad](../en/soundload.md), [SoundPause](../en/soundpause.md), [SoundPlayer](../en/soundplayer.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md), [SoundVolume](../en/soundvolume.md), [SoundWait](../en/soundwait.md)
+[Sound](./sound.md), [SoundLength](./soundlength.md), [SoundLoad](./soundload.md), [SoundPause](./soundpause.md), [SoundPlayer](./soundplayer.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundVolume](./soundvolume.md), [SoundWait](./soundwait.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

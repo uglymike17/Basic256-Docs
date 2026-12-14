@@ -3,32 +3,32 @@ title: "Fromoctal"
 sidebar_label: "Fromoctal"
 ---
 
-## FromOctal (Function)
+## FromOctal (Функция)
 
-### Format
+### Формат
 
-FromOctal ( [string_expression](../en/stringexpressions.md) )
+FromOctal ( [строковое_выражение](./stringexpressions.md) )
 
-returns [integer_expression](../en/integerexpressions.md)
+возвращает [целое_выражение](./integerexpressions.md)
 
-### Description
+### Описание
 
-This function returns an integer number represented by the Octal (base 8) string.
+Эта функция возвращает целое число, записанное восьмеричной (основание 8) строкой.
 
-### Example
+### Пример
 
     print FromOctal("33")
 
-Results in
+даёт
 
     27
 
-### See Also
+### См. также
 
-[FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md),[ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md)
+[FromBinary](./frombinary.md), [FromHex](./fromhex.md), [FromOctal](./fromoctal.md), [FromRadix](./fromradix.md),[ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToOctal](./tooctal.md), [ToRadix](./toradix.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.9.45 | New To Version |
+| 0.9.9.45 | Новое в этой версии |

@@ -1,27 +1,31 @@
 ---
-title: "Lasterrorline"
-sidebar_label: "Lasterrorline"
+title: "LastErrorLine"
+sidebar_label: "LastErrorLine"
 ---
 
-### Lasterrorline
+## LastErrorLine (Функция)
 
-#### Формат:
+### Формат
 
 **lasterrorline**\
-**lasterrorline**( )
+**lasterrorline** ( )
 
-#### Описание:
+возвращает [целое_выражение](./integerexpressions.md)
 
-Возвращает номер строки программы, где произошла ошибка.
+### Описание
 
-#### Смотри также:
+Возвращает номер строки программы, в которой произошла последняя перехваченная ошибка выполнения. Для ошибки внутри [подпрограммы](./subroutine.md) или [функции](./function.md) это строка внутри неё.
 
-[Error Codes](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md)
+### Пример
 
-#### Пример:
+См. примеры использования на страницах [OnError](./onerror.md) и [LastError](./lasterror.md).
 
-Пример смотри на странице [Коды ошибок](./errorcodes.md).
+### См. также
 
-#### Впервые в версии:
+[Коды ошибок](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-0.9.6z
+### История
+
+|        |                |
+|--------|----------------|
+| 0.9.6z | Новое в этой версии |

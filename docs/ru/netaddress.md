@@ -3,25 +3,29 @@ title: "Netaddress"
 sidebar_label: "Netaddress"
 ---
 
-### NetAddress
+## NetAddress (Функция)
 
-#### Формат:
+### Формат
 
 **netaddress**\
-**netaddress**( )
+**netaddress** ( )
 
-#### Описание:
+возвращает [строковое_выражение](./stringexpressions.md)
 
-Возвращает строку с IPv4 адресом этого компьютера в сети.
+### Описание
 
-#### Смотри также:
+Возвращает строку с адресом IPv4 этого компьютера в локальной сети.
 
-[NetClose](./netclose.md), [NetConnect](./netconnect.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
+### Пример
 
-#### Пример:
+См. пример использования на странице [NetConnect](./netconnect.md).
 
-Пример использования смотри на странице [NetConnect](./netconnect.md).
+### См. также
 
-#### Впервые в версии:
+[Freenet](./freenet.md), [NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetConnect](./netconnect.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
 
-0.9.6.35
+### История
+
+|          |                |
+|----------|----------------|
+| 0.9.6.35 | Новое в этой версии |

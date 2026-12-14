@@ -1,138 +1,138 @@
 ---
-title: "GUI Toolkit"
-sidebar_label: "GUI Toolkit"
+title: "Набор элементов интерфейса"
+sidebar_label: "Набор элементов интерфейса"
 ---
 
-## GUI Toolkit
+## Набор элементов интерфейса (GUI Toolkit)
 
-`toolkit.kbs` is a [module](../en/modules.md) shipped with BASIC-256. It draws classic-style user-interface elements — push buttons, checkboxes, radio buttons, sliders, spin boxes, tabs, group boxes, drawing fields and single-line text fields — on the graphics output, so a program can offer a familiar control panel instead of asking the user to type numbers into [Input](../en/input.md).
+`toolkit.kbs` — это [модуль](./modules.md), поставляемый вместе с BASIC-256. Он рисует в окне вывода графики элементы интерфейса в классическом стиле — кнопки, флажки, переключатели, ползунки, счётчики, вкладки, рамки групп, поля для рисования и однострочные текстовые поля, — так что программа может предложить привычную панель управления, а не просить пользователя вводить числа через [Input](./input.md).
 
-Pull it into a program with a single line:
+Подключите его к программе одной строкой:
 
     include "toolkit.kbs"
 
-Every routine it adds begins with `tk_`, so the toolkit's vocabulary never collides with the language's own, with your program's, or with another module's (see [why every name has a prefix](../en/modules.md#why-every-name-has-a-prefix)). Because it is a module and not part of the language, these names only exist in programs that include the file. `call tk_help()` prints a summary of every routine in the Text Output window.
+Каждая добавляемая им процедура начинается с `tk_`, так что словарь набора никогда не пересекается ни со словами самого языка, ни с именами вашей программы, ни с именами другого модуля (см. [почему у каждого имени есть префикс](./modules.md#why-every-name-has-a-prefix)). Поскольку это модуль, а не часть языка, эти имена существуют только в программах, которые подключают этот файл. `call tk_help()` выводит в окно вывода текста краткое описание всех процедур.
 
-### How it works: draw, then hit-test
+### Как это работает: нарисовать, затем проверить попадание
 
-The toolkit **remembers nothing**. It has no global variables and no list of the elements on screen: each routine draws one element at the place you give it, in the state you give it, and returns. Your program keeps the values — whether a box is ticked, where a slider stands, what a text field holds — in its own variables, and redraws an element whenever its value changes.
+Набор **ничего не запоминает**. У него нет глобальных переменных и нет списка элементов на экране: каждая процедура рисует один элемент в указанном месте и в указанном состоянии и возвращает управление. Значения — отмечен ли флажок, где стоит ползунок, что содержит текстовое поле — ваша программа хранит в своих переменных и перерисовывает элемент всякий раз, когда его значение меняется.
 
-Almost every element therefore comes as a pair:
+Поэтому почти каждый элемент идёт парой:
 
-- a **drawing subroutine**, called with `call`, that paints the element: `tk_button`, `tk_checkbox`, `tk_slider`, …
-- a **hit-test function**, given the same position and a mouse point, that says whether that point is on the element: `tk_buttonhit`, `tk_checkhit`, `tk_sliderhit`, …
+- **подпрограмма рисования**, вызываемая через `call`, которая рисует элемент: `tk_button`, `tk_checkbox`, `tk_slider`, …
+- **функция проверки попадания**, получающая то же положение и точку мыши и сообщающая, лежит ли эта точка на элементе: `tk_buttonhit`, `tk_checkhit`, `tk_sliderhit`, …
 
-A toolkit program is then a loop that waits for a click with [ClickB](../en/clickb.md), asks each element in turn whether the click ([ClickX](../en/clickx.md), [ClickY](../en/clicky.md)) landed on it, updates the matching variable and redraws that one element. Because the hit-test takes the same arguments as the drawing routine, it is worth keeping each element's position in variables rather than repeating the numbers.
+Программа с набором элементов — это цикл, который ждёт щелчка через [ClickB](./clickb.md), по очереди спрашивает каждый элемент, попал ли щелчок ([ClickX](./clickx.md), [ClickY](./clicky.md)) на него, обновляет соответствующую переменную и перерисовывает этот один элемент. Поскольку проверка попадания принимает те же аргументы, что и процедура рисования, положение каждого элемента стоит хранить в переменных, а не повторять числа.
 
-### Elements at a glance
+### Элементы вкратце
 
-| Draw | Hit-test | Element |
+| Рисование | Проверка попадания | Элемент |
 |------|----------|---------|
-| `tk_button(x, y, w, h, caption$, state)` | `tk_buttonhit(x, y, w, h, px, py)` | push button |
-| `tk_checkbox(x, y, caption$, state)` | `tk_checkhit(x, y, caption$, px, py)` | checkbox with label |
-| `tk_radio(x, y, caption$, state)` | `tk_radiohit(x, y, caption$, px, py)` | radio button with label |
-| `tk_slider(x, y, len, orient, value, maxval, bg)` | `tk_sliderhit(x, y, len, orient, px, py)` | slider (trackbar) |
-| `tk_spinner(x, y, w, h, caption$, state)` | `tk_spinhit(x, y, w, h, px, py)` | spin box with up/down arrows |
-| `tk_drawtabs(x, y, w, h, captions$, active, pageh)` | `tk_tabhit(x, y, w, h, captions$, px, py)` | tab strip and page |
-| `tk_textfield(x, y, w, h, text$, caret, state)` | `tk_texthit(x, y, w, h, px, py)` | single-line edit field |
-| `tk_drawing(x, y, w, h, nx, ny, gapx, gapy, fillcol)` | `tk_drawhit(x, y, w, h, nx, ny, gapx, gapy, px, py)` | recessed field (or grid of fields) to draw in |
-| `tk_grouper(x, y, w, h, caption$)` | — | group box or separator line |
+| `tk_button(x, y, w, h, caption$, state)` | `tk_buttonhit(x, y, w, h, px, py)` | кнопка |
+| `tk_checkbox(x, y, caption$, state)` | `tk_checkhit(x, y, caption$, px, py)` | флажок с подписью |
+| `tk_radio(x, y, caption$, state)` | `tk_radiohit(x, y, caption$, px, py)` | переключатель с подписью |
+| `tk_slider(x, y, len, orient, value, maxval, bg)` | `tk_sliderhit(x, y, len, orient, px, py)` | ползунок |
+| `tk_spinner(x, y, w, h, caption$, state)` | `tk_spinhit(x, y, w, h, px, py)` | счётчик со стрелками вверх/вниз |
+| `tk_drawtabs(x, y, w, h, captions$, active, pageh)` | `tk_tabhit(x, y, w, h, captions$, px, py)` | полоса вкладок и страница |
+| `tk_textfield(x, y, w, h, text$, caret, state)` | `tk_texthit(x, y, w, h, px, py)` | однострочное поле ввода |
+| `tk_drawing(x, y, w, h, nx, ny, gapx, gapy, fillcol)` | `tk_drawhit(x, y, w, h, nx, ny, gapx, gapy, px, py)` | утопленное поле (или сетка полей) для рисования |
+| `tk_grouper(x, y, w, h, caption$)` | — | рамка группы или разделительная линия |
 
-All the drawing routines are subroutines, called with `call`; the hit-tests are functions. Every routine calls [Refresh](../en/refresh.md) itself, so the toolkit works with [FastGraphics](../en/fastgraphics.md) switched on — the usual choice, since it stops the screen flickering while elements are redrawn.
+Все процедуры рисования — подпрограммы, вызываемые через `call`; проверки попадания — функции. Каждая процедура сама вызывает [Refresh](./refresh.md), так что набор работает с включённым [FastGraphics](./fastgraphics.md) — обычный выбор, поскольку он избавляет экран от мерцания при перерисовке элементов.
 
-### Buttons
+### Кнопки
 
-`call tk_button(x, y, w, h, caption$, state)` draws a push button with its top-left corner at (*x*, *y*). The caption is centred, in the largest font up to 12 point that fits.
+`call tk_button(x, y, w, h, caption$, state)` рисует кнопку с левым верхним углом в точке (*x*, *y*). Надпись центрируется и набирается самым крупным шрифтом до 12 пунктов, который помещается.
 
-| state | Button |
+| state | Кнопка |
 |-------|--------|
-| 0 | raised (normal) |
-| 1 | sunken (held down) |
-| 2 | click animation: sunken, a short pause, raised again |
-| 3 | disabled: raised, with an embossed grey caption |
+| 0 | выпуклая (обычная) |
+| 1 | вдавленная (нажата и удерживается) |
+| 2 | анимация щелчка: вдавленная, короткая пауза, снова выпуклая |
+| 3 | недоступная: выпуклая, с рельефной серой надписью |
 
-State 2 is the one to use when a button has been clicked — it gives the user the press-and-release feedback in one call. `tk_buttonhit(x, y, w, h, px, py)` is true when (*px*, *py*) is on the button.
+Состояние 2 используйте, когда по кнопке щёлкнули, — одним вызовом оно даёт пользователю отклик «нажал и отпустил». `tk_buttonhit(x, y, w, h, px, py)` равно true, когда (*px*, *py*) лежит на кнопке.
 
-### Checkboxes and radio buttons
+### Флажки и переключатели
 
-`call tk_checkbox(x, y, caption$, state)` draws a 13 × 13 box at (*x*, *y*) with its label to the right; `call tk_radio(x, y, caption$, state)` draws a 12 × 12 circle the same way. Both take the same states:
+`call tk_checkbox(x, y, caption$, state)` рисует квадрат 13 × 13 в точке (*x*, *y*) с подписью справа; `call tk_radio(x, y, caption$, state)` так же рисует круг 12 × 12. Оба принимают одинаковые состояния:
 
-| state | Checkbox | Radio button |
+| state | Флажок | Переключатель |
 |-------|----------|--------------|
-| 0 | unchecked | not selected |
-| 1 | checked | selected |
-| 2 | disabled, unchecked | disabled, not selected |
-| 3 | disabled, checked | disabled, selected |
+| 0 | не отмечен | не выбран |
+| 1 | отмечен | выбран |
+| 2 | недоступен, не отмечен | недоступен, не выбран |
+| 3 | недоступен, отмечен | недоступен, выбран |
 
-`tk_checkhit` and `tk_radiohit` are true when the point is on the box **or on its label**, as in most desktop programs, so the user does not have to aim for the little square.
+`tk_checkhit` и `tk_radiohit` равны true, когда точка лежит на квадрате **или на его подписи**, как в большинстве настольных программ, так что пользователю не нужно целиться в маленький квадратик.
 
-The toolkit does not group radio buttons for you: a radio group is a loop in your program. Keep the captions in an array and the index of the selected one in a variable; when a click lands on another button, redraw the old one with state 0 and the new one with state 1. The [example](#example) below does exactly that.
+Набор не объединяет переключатели в группы за вас: группа переключателей — это цикл в вашей программе. Храните подписи в массиве, а индекс выбранного — в переменной; когда щелчок попадает на другой переключатель, перерисуйте старый с состоянием 0, а новый — с состоянием 1. Именно так и делает [пример](#example) ниже.
 
-### Sliders
+### Ползунки
 
-`call tk_slider(x, y, len, orient, value, maxval, bg)` draws a sunken track with a raised thumb at the position of *value*.
+`call tk_slider(x, y, len, orient, value, maxval, bg)` рисует утопленную дорожку с выпуклым бегунком в положении *value*.
 
-| Argument | Meaning |
+| Аргумент | Значение |
 |----------|---------|
-| *x*, *y* | start of the track, on its centre line — the left end of a horizontal slider, the top of a vertical one |
-| *len* | track length in pixels |
-| *orient* | 1 = horizontal (0 at the left), 0 = vertical (0 at the top) |
-| *value* | current value, 0 to *maxval* (values outside are clamped) |
-| *maxval* | largest value; *len* = *maxval* + 1 gives one pixel per step |
-| *bg* | background colour, used to erase the old thumb |
+| *x*, *y* | начало дорожки на её средней линии — левый конец горизонтального ползунка, верх вертикального |
+| *len* | длина дорожки в пикселях |
+| *orient* | 1 = горизонтальный (0 слева), 0 = вертикальный (0 сверху) |
+| *value* | текущее значение, от 0 до *maxval* (значения вне диапазона ограничиваются) |
+| *maxval* | наибольшее значение; *len* = *maxval* + 1 даёт один пиксель на шаг |
+| *bg* | цвет фона, которым стирается старый бегунок |
 
-The slider occupies 21 pixels across the track and *len* + 10 along it. `tk_sliderhit(x, y, len, orient, px, py)` is true anywhere in that area, and `tk_sliderval(x, y, len, orient, maxval, px, py)` turns a mouse position into a value. For a slider that follows the mouse while it is dragged, test [MouseB](../en/mouseb.md), [MouseX](../en/mousex.md) and [MouseY](../en/mousey.md) rather than the click functions.
+Ползунок занимает 21 пиксель поперёк дорожки и *len* + 10 вдоль неё. `tk_sliderhit(x, y, len, orient, px, py)` равно true в любом месте этой области, а `tk_sliderval(x, y, len, orient, maxval, px, py)` превращает положение мыши в значение. Чтобы ползунок следовал за мышью, пока его тянут, проверяйте [MouseB](./mouseb.md), [MouseX](./mousex.md) и [MouseY](./mousey.md), а не функции щелчка.
 
-### Spin boxes
+### Счётчики
 
-`call tk_spinner(x, y, w, h, caption$, state)` draws a sunken field with up and down arrow buttons inside its right edge. The field shows *caption$*, which you format yourself, so the same routine serves numbers, months, names or anything else you step through.
+`call tk_spinner(x, y, w, h, caption$, state)` рисует утопленное поле с кнопками-стрелками вверх и вниз у его правого края. Поле показывает *caption$*, которую вы форматируете сами, так что одна и та же процедура подходит для чисел, месяцев, имён или чего угодно, что перебирается по шагам.
 
-| state | Spin box |
+| state | Счётчик |
 |-------|----------|
-| 0 | normal |
-| 1 | up button pressed |
-| 2 | down button pressed |
-| 3 | disabled |
+| 0 | обычный |
+| 1 | нажата кнопка вверх |
+| 2 | нажата кнопка вниз |
+| 3 | недоступен |
 
-`tk_spinhit(x, y, w, h, px, py)` returns 1 on the up button, -1 on the down button and 0 anywhere else — the step direction itself, so `value = value + tk_spinhit(x, y, w, h, clickx, clicky)` is all the arithmetic needed.
+`tk_spinhit(x, y, w, h, px, py)` возвращает 1 на кнопке вверх, -1 на кнопке вниз и 0 в любом другом месте — само направление шага, так что `value = value + tk_spinhit(x, y, w, h, clickx, clicky)` — вся нужная арифметика.
 
-### Tabs
+### Вкладки
 
-`call tk_drawtabs(x, y, w, h, captions$, active, pageh)` draws a row of tabs *w* wide and *h* high at (*x*, *y*). The captions are given in one string separated by `|`, such as `"General|Colours|Advanced"`, and the tabs share the width equally. *active* is the index of the selected tab, counting from 0. When *pageh* is greater than 0 a raised page *pageh* high is drawn below the tabs, which also clears whatever the previous page showed; with 0 only the tab strip is drawn.
+`call tk_drawtabs(x, y, w, h, captions$, active, pageh)` рисует ряд вкладок шириной *w* и высотой *h* в точке (*x*, *y*). Подписи передаются одной строкой через `|`, например `"General|Colours|Advanced"`, и вкладки делят ширину поровну. *active* — индекс выбранной вкладки, считая от 0. Когда *pageh* больше 0, под вкладками рисуется выпуклая страница высотой *pageh*, которая заодно стирает всё, что показывала предыдущая страница; при 0 рисуется только полоса вкладок.
 
-`tk_tabhit(x, y, w, h, captions$, px, py)` returns the index of the tab under the point, or -1. On a new tab, redraw with the new *active* and then draw that page's contents.
+`tk_tabhit(x, y, w, h, captions$, px, py)` возвращает индекс вкладки под точкой или -1. При переходе на новую вкладку перерисуйте полосу с новым *active*, а затем нарисуйте содержимое этой страницы.
 
-### Text fields
+### Текстовые поля
 
-`call tk_textfield(x, y, w, h, text$, caret, state)` draws a single-line edit field showing *text$*. *caret* is the caret position as a character index, from 0 (before the first character) to the length of the text.
+`call tk_textfield(x, y, w, h, text$, caret, state)` рисует однострочное поле ввода, показывающее *text$*. *caret* — положение текстового курсора как индекс символа, от 0 (перед первым символом) до длины текста.
 
-| state | Text field |
+| state | Текстовое поле |
 |-------|------------|
-| 0 | no focus, no caret |
-| 1 | focused, caret visible |
-| 2 | focused, caret hidden — alternate 1 and 2 to make the caret blink |
-| 3 | disabled |
+| 0 | без фокуса, без курсора |
+| 1 | в фокусе, курсор виден |
+| 2 | в фокусе, курсор скрыт — чередуйте 1 и 2, чтобы курсор мигал |
+| 3 | недоступно |
 
-Text wider than the field scrolls so the caret stays in view. Editing is done by four functions, which your program feeds with the mouse and the key codes from [Key](../en/key.md):
+Текст шире поля прокручивается так, чтобы курсор оставался на виду. Редактирование выполняют четыре функции, которым ваша программа передаёт мышь и коды клавиш из [Key](./key.md):
 
-| Function | Returns |
+| Функция | Возвращает |
 |----------|---------|
-| `tk_texthit(x, y, w, h, px, py)` | true when the point is inside the field — give it the focus |
-| `tk_textcaretat(x, y, w, h, text$, caret, px)` | the caret index nearest mouse x position *px*, to place the caret with a click |
-| `tk_textedit$(text$, caret, k)` | the text after key code *k* has been applied |
-| `tk_textcaret(text$, caret, k)` | the caret position after key code *k* has been applied |
+| `tk_texthit(x, y, w, h, px, py)` | true, когда точка внутри поля, — передайте ему фокус |
+| `tk_textcaretat(x, y, w, h, text$, caret, px)` | индекс курсора, ближайший к положению мыши *px* по x, — чтобы ставить курсор щелчком |
+| `tk_textedit$(text$, caret, k)` | текст после применения кода клавиши *k* |
+| `tk_textcaret(text$, caret, k)` | положение курсора после применения кода клавиши *k* |
 
-They handle printable characters (Shift gives upper case), Backspace, Delete, Left, Right, Home and End. Call `tk_textcaret` **before** storing the result of `tk_textedit$`: both must see the text as it was before the key.
+Они обрабатывают печатные символы (Shift даёт заглавные), Backspace, Delete, Left, Right, Home и End. Вызывайте `tk_textcaret` **до** того, как сохранить результат `tk_textedit$`: обе функции должны видеть текст таким, каким он был до нажатия.
 
-### Drawing fields and group boxes
+### Поля для рисования и рамки групп
 
-`call tk_drawing(x, y, w, h, nx, ny, gapx, gapy, fillcol)` draws a recessed area filled with *fillcol* for your program to draw in — a canvas, a preview, a game board. (*x*, *y*) and *w* × *h* are the **interior**, the part you draw in; the 2-pixel sunken border is added outside it. With *nx* and *ny* greater than 1 it draws a grid of such fields, *gapx* and *gapy* pixels apart, and `tk_drawhit` returns the index (row × *nx* + column, counting from 0) of the field under a point, or -1. Calling it again clears the field.
+`call tk_drawing(x, y, w, h, nx, ny, gapx, gapy, fillcol)` рисует утопленную область, залитую цветом *fillcol*, в которой ваша программа может рисовать, — холст, предпросмотр, игровое поле. (*x*, *y*) и *w* × *h* — это **внутренняя часть**, в которой вы рисуете; утопленная рамка в 2 пикселя добавляется снаружи. Если *nx* и *ny* больше 1, рисуется сетка таких полей на расстоянии *gapx* и *gapy* пикселей, а `tk_drawhit` возвращает индекс (строка × *nx* + столбец, считая от 0) поля под точкой или -1. Повторный вызов очищает поле.
 
-`call tk_grouper(x, y, w, h, caption$)` draws an etched frame with a caption on its top edge, to group related elements. With *h* = 0 it draws a horizontal separator line *w* long instead, and with *w* = 0 a vertical one. Pass `""` for no caption. A group box is only decoration and has no hit-test.
+`call tk_grouper(x, y, w, h, caption$)` рисует гравированную рамку с подписью на верхнем краю, чтобы объединить связанные элементы. При *h* = 0 вместо неё рисуется горизонтальная разделительная линия длиной *w*, а при *w* = 0 — вертикальная. Передайте `""`, если подпись не нужна. Рамка группы — только украшение, проверки попадания у неё нет.
 
-### Example
+### Пример {#example}
 
-A small control panel: a checkbox, a slider, a group of three radio buttons and a button, all steering one circle in a drawing field.
+Маленькая панель управления: флажок, ползунок, группа из трёх переключателей и кнопка, которые управляют одним кругом в поле для рисования.
 
     include "toolkit.kbs"
 
@@ -141,7 +141,7 @@ A small control panel: a checkbox, a slider, a group of three radio buttons and 
     face = rgb(192,192,192)
     clg face
 
-    # the program keeps every value -- the toolkit only draws and hit-tests
+    # все значения хранит программа -- набор только рисует и проверяет попадания
     csize = 80
     filled = 1
     colours$ = {"Red", "Green", "Blue"}
@@ -204,25 +204,25 @@ A small control panel: a checkbox, a slider, a group of three radio buttons and 
        refresh
     return
 
-draws\
-![GUI Toolkit](@site/static/img/wiki/toolkit.png)
+рисует\
+![Набор элементов интерфейса](@site/static/img/wiki/toolkit.png)
 
-Everything the panel shows lives in four variables — `csize`, `filled`, `picked` and the constant captions — and the loop's only job is to change one of them when a click lands on its element, then redraw that element and the picture. `i = picked` passes 1 for the selected radio button and 0 for the others, since a comparison is itself a number. Clicks are read with [ClickB](../en/clickb.md) and cleared with [ClickClear](../en/clickclear.md), while the slider uses [MouseB](../en/mouseb.md) so that it follows the mouse for as long as the button is held.
+Всё, что показывает панель, хранится в четырёх переменных — `csize`, `filled`, `picked` и постоянных подписях, — и единственная задача цикла — изменить одну из них, когда щелчок попадает на её элемент, а затем перерисовать этот элемент и картинку. `i = picked` передаёт 1 для выбранного переключателя и 0 для остальных, поскольку сравнение само является числом. Щелчки читаются через [ClickB](./clickb.md) и сбрасываются через [ClickClear](./clickclear.md), а ползунок использует [MouseB](./mouseb.md), чтобы следовать за мышью, пока кнопка удерживается.
 
-The `Examples/GUI-Demo` folder has a small program for each element, including a text field with a blinking caret and a tabbed page, and `Examples/Demo/tk_gui_demo.kbs` puts them all together in one tabbed window. Both are in the browser version's File/Open Example list too.
+В папке `Examples/GUI-Demo` есть небольшая программа для каждого элемента, включая текстовое поле с мигающим курсором и страницу с вкладками, а `Examples/Demo/tk_gui_demo.kbs` собирает их все в одном окне с вкладками. Обе есть и в списке «Файл/Открыть пример» браузерной версии.
 
-### Notes
+### Примечания
 
-The toolkit sets the current [Color](../en/color.md) and [Font](../en/font.md) as it draws — and `tk_checkhit`, `tk_radiohit` and `tk_textcaretat` set the font too, since they measure text. Set your own colour and font again before drawing anything of your own after a toolkit call, as the example does before its "Size" label and its circle.
+Рисуя, набор устанавливает текущие [Color](./color.md) и [Font](./font.md) — а `tk_checkhit`, `tk_radiohit` и `tk_textcaretat` тоже устанавливают шрифт, поскольку измеряют текст. Прежде чем рисовать что-то своё после вызова процедуры набора, заново задайте свой цвет и шрифт, как это делает пример перед подписью "Size" и своим кругом.
 
-The elements are drawn in the light grey of classic desktop programs, `rgb(192,192,192)`; clear the window to that colour with [Clg](../en/clg.md) for them to sit on a matching background. Captions use the Tahoma font.
+Элементы рисуются в светло-сером цвете классических настольных программ, `rgb(192,192,192)`; очистите окно этим цветом с помощью [Clg](./clg.md), чтобы они стояли на подходящем фоне. Подписи набираются шрифтом Tahoma.
 
-`tk_outline(x1, y1, x2, y2)` is a helper used by `tk_grouper` that draws an unfilled one-pixel rectangle between two corners; a program may use it too.
+`tk_outline(x1, y1, x2, y2)` — вспомогательная процедура, которую использует `tk_grouper`; она рисует незалитый прямоугольник толщиной в один пиксель между двумя углами. Программа тоже может ею пользоваться.
 
-### See Also
+### См. также
 
-[Modules](../en/modules.md), [Include](../en/include.md), [Call](../en/call.md), [ClickB](../en/clickb.md), [ClickClear](../en/clickclear.md), [ClickX](../en/clickx.md), [ClickY](../en/clicky.md), [MouseB](../en/mouseb.md), [MouseX](../en/mousex.md), [MouseY](../en/mousey.md), [Key](../en/key.md), [FastGraphics](../en/fastgraphics.md), [Refresh](../en/refresh.md), [Color](../en/color.md), [Font](../en/font.md)
+[Modules](./modules.md), [Include](./include.md), [Call](./call.md), [ClickB](./clickb.md), [ClickClear](./clickclear.md), [ClickX](./clickx.md), [ClickY](./clicky.md), [MouseB](./mouseb.md), [MouseX](./mousex.md), [MouseY](./mousey.md), [Key](./key.md), [FastGraphics](./fastgraphics.md), [Refresh](./refresh.md), [Color](./color.md), [Font](./font.md)
 
-### Availability
+### Доступность
 
-The bundled module library is part of the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256). `toolkit.kbs` was added in BASIC-256 2.3.1.
+Библиотека поставляемых модулей входит в [проект продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256). `toolkit.kbs` был добавлен в BASIC-256 2.3.1.

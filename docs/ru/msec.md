@@ -3,25 +3,25 @@ title: "Msec"
 sidebar_label: "Msec"
 ---
 
-## Msec (Function)
+## Msec (Функция)
 
-### Format
+### Формат
 
 **msec**\
 **msec** ( )
 
-returns [integer_expression](../en/integerexpressions.md)
+возвращает [целое_выражение](./integerexpressions.md)
 
-### Description
+### Описание
 
-Returns the number of milliseconds the current BASIC256 program has been running.
+Возвращает число миллисекунд, в течение которых работает текущая программа BASIC256.
 
-### See Also
+### См. также
 
-[Day](../en/day.md), [FrameRate](../en/framerate.md), [Hour](../en/hour.md), [Minute](../en/minute.md), [Month](../en/month.md), [Msec](../en/msec.md), [Pause](../en/pause.md), [Second](../en/second.md), [Year](../en/year.md)
+[Day](./day.md), [FrameRate](./framerate.md), [Hour](./hour.md), [Minute](./minute.md), [Month](./month.md), [Msec](./msec.md), [Pause](./pause.md), [Second](./second.md), [Year](./year.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.6.60 | New To Version |
+| 0.9.6.60 | Новое в этой версии |

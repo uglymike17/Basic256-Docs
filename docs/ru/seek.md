@@ -3,22 +3,28 @@ title: "Seek"
 sidebar_label: "Seek"
 ---
 
-### Seek
+## Seek (Оператор)
 
-#### Формат:
+### Формат
 
-**seek** место\
-**seek**( место )\
-**seek**( номер\_файла, место )
+**seek** *позиция*\
+**seek** ( *позиция* )\
+**seek** [номер_открытого_файла](./integerexpressions.md), *позиция*\
+**seek** ( [номер_открытого_файла](./integerexpressions.md), *позиция* )
 
-#### Описание:
+### Описание
 
-Перемещает указатель чтения/записи файла в указанное *место* - сдвиг в байтах от начала файла - внутри открытого файла. Если *номер\_файла* не указан, используется номер нуль (0).
+Перемещает позицию чтения/записи в открытом файле в заданное место (смещение в байтах от начала файла). Если номер файла не указан, используется файл номер ноль (0).
 
-#### Смотри также:
+Для последовательных портов оператор seek не реализован.
 
-[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Eof](./eof.md), [Exists](./exists.md), [Kill](./kill.md), [Open](./open.md), [Read](./read.md), [Readline](./readline.md), [Reset](./reset.md), [Size](./size.md), [Write](./write.md), [Writeline](./writeline.md)
+### См. также
 
-#### Впервые в версии:
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-0.9.4
+### История
+
+|         |                   |
+|---------|-------------------|
+| 0.9.4   | Новое в этой версии |
+| 1.1.4.0 | Добавлен последовательный порт |

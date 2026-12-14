@@ -3,29 +3,29 @@ title: "ImageSmooth"
 sidebar_label: "ImageSmooth"
 ---
 
-## ImageSmooth (Statement)
+## ImageSmooth (Оператор)
 
-### Format
+### Формат
 
-**imagesmooth** [on](../en/booleanexpressions.md)
+**imagesmooth** [вкл](./booleanexpressions.md)
 
-### Description
+### Описание
 
-Turns smoothing on or off for image transformations performed afterwards. When *on* is true, operations that scale or rotate an image use smooth (anti-aliased, bilinear) sampling; when false, they use fast nearest-neighbor sampling, which is quicker and keeps hard pixel edges.
+Включает или выключает сглаживание для последующих преобразований изображений. Если *вкл* истинно, операции масштабирования и поворота используют сглаженную (билинейную, со сглаживанием краёв) выборку; если ложно — быструю выборку по ближайшему соседу, которая работает быстрее и сохраняет резкие края пикселей.
 
-This one setting affects [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageCentered](../en/imagecentered.md), [ImageTransformed](../en/imagetransformed.md), and the scaled form of [ImageDraw](../en/imagedraw.md). It stays in effect until changed again.
+Эта одна настройка влияет на [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageCentered](./imagecentered.md), [ImageTransformed](./imagetransformed.md) и масштабированную форму [ImageDraw](./imagedraw.md). Она действует, пока её снова не изменят.
 
-### Example
+### Пример
 
-    imagesmooth false        # keep pixel art crisp when scaling
+    imagesmooth false        # сохранить пиксельную графику чёткой при масштабировании
     a = imageload("pixels.png")
     imageresize a, 4.0
     imagedraw a, 0, 0
 
-### See Also
+### См. также
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

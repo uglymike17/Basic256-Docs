@@ -1,28 +1,28 @@
 ---
-title: "Order of Operations"
-sidebar_label: "Order of Operations"
+title: "Порядок операций"
+sidebar_label: "Порядок операций"
 ---
 
-#### Order of Operations
+#### Порядок операций
 
-Operators are evaluated according to a strict set of rules. These rules are called the “Order of Operations”.
+Операции вычисляются по строгому набору правил. Эти правила называются «порядком операций».
 
-| Order of Operations |  |  |
+| Порядок операций |  |  |
 |----|----|----|
-| Level | Operators | Category/Description |
-| 1 | ( ) | Grouping |
-| 2 | ^ | Exponent |
-| 3 | \- ~ | Unary Minus and Bitwise Negation (NOT) |
-| 4 | \* / \\ % mod | Multiplication, Division, Integer Division, and Remainder (Mod) |
-| 5 | \+ - | Addition/Concatenation, and Subtraction |
-| 6 | \<\< \>\> | Bitwise Shift Left and Right |
-| 7 | & \| | Bitwise And and Bitwise Or |
-| 8 | cross | Vector Cross Product |
-| 9 | dot | Vector Dot Product |
-| 10 | \< \<= \> \>= = \<\> | Comparison (Numeric and String) |
-| 11 | NOT | Not |
-| 12 | AND | Logical And |
-| 13 | OR XOR | Logical Or and Logical Exclusive Or |
-| 14 | ; | Concatenation |
+| Уровень | Операции | Категория/описание |
+| 1 | ( ) | Группировка |
+| 2 | ^ | Возведение в степень |
+| 3 | \- ~ | Унарный минус и побитовое отрицание (NOT) |
+| 4 | \* / \\ % mod | Умножение, деление, целочисленное деление и остаток (mod) |
+| 5 | \+ - | Сложение/конкатенация и вычитание |
+| 6 | \<\< \>\> | Побитовый сдвиг влево и вправо |
+| 7 | & \| | Побитовое И и побитовое ИЛИ |
+| 8 | cross | Векторное произведение |
+| 9 | dot | Скалярное произведение |
+| 10 | \< \<= \> \>= = \<\> | Сравнение (числовое и строковое) |
+| 11 | NOT | Не |
+| 12 | AND | Логическое И |
+| 13 | OR XOR | Логическое ИЛИ и исключающее ИЛИ |
+| 14 | ; | Конкатенация |
 
-The concatenation operator `;` binds more loosely than every other operator, so `a ; b or c` is evaluated as `a ; (b or c)`. Use parentheses when you mean `(a ; b) or c`.
+Операция конкатенации `;` связывает слабее всех остальных операций, так что `a ; b or c` вычисляется как `a ; (b or c)`. Используйте скобки, если имеете в виду `(a ; b) or c`.

@@ -3,19 +3,19 @@ title: "Global"
 sidebar_label: "Global"
 ---
 
-## Global (Statement)
+## Global (Оператор)
 
-### Format
+### Формат
 
-**global** [global_variable_list](../en/variables.md)\
+**global** [список_глобальных_переменных](./variables.md)\
 
-### Description
+### Описание
 
-Global will define a list of one or more (comma separated) variables that will be accessible and changeable within [Subroutine](../en/subroutine.md)s and [Function](../en/function.md)s. These variables can be simple variables, or array variables.
+Global определяет список из одной или нескольких (через запятую) переменных, которые будут доступны и изменяемы внутри [подпрограмм](./subroutine.md) и [функций](./function.md). Это могут быть простые переменные или переменные-массивы.
 
-Global variables can only be defined outside of any block statement and should be defined BEFORE you call a [Function](../en/function.md) or [Subroutine](../en/subroutine.md).
+Глобальные переменные можно определять только вне любых блочных операторов, и определять их следует ДО вызова [функции](./function.md) или [подпрограммы](./subroutine.md).
 
-### Example
+### Пример
 
     global a, name$
     dim a(10)
@@ -33,7 +33,7 @@ Global variables can only be defined outside of any block statement and should b
       next t
     end subroutine
 
-displays\
+выводит\
 
     1 Bob
     4 Sue
@@ -47,10 +47,10 @@ displays\
     12 Paul
     99 was unchanged - not global
 
-### See Also
+### См. также
 
-[Begin Case / Case / End Case](../en/case.md), [Call](../en/call.md), [Continue Do](../en/continuedo.md), [Continue For](../en/continuefor.md), [Continue While](../en/continuewhile.md), [Do / Until](../en/do.md), [End](../en/end.md), [Exit Do](../en/exitdo.md), [Exit For](../en/exitfor.md), [Exit While](../en/exitwhile.md), [For / Next](../en/for.md), [For Each / Next](../en/foreach.md), [Function](../en/function.md), [Global](../en/global.md), [Goto](../en/goto.md), [Gosub](../en/gosub.md), [If Then](../en/if.md), [Pause](../en/pause.md), [Ref](../en/ref.md), [Rem](../en/rem.md), [Return](../en/return.md), [Subroutine](../en/subroutine.md), [While / End While](../en/while.md)
+[Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
-### New To Version
+### Новое в версии
 
 0.9.9.1

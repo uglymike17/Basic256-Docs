@@ -1,11 +1,11 @@
 ---
-title: "OS Type Constants"
-sidebar_label: "OS Type Constants"
+title: "Константы типов ОС"
+sidebar_label: "Константы типов ОС"
 ---
 
-| Return Values    |       |
+| Возвращаемые значения |       |
 |------------------|-------|
-| Constant         | Value |
+| Константа        | Значение |
 | OSTYPE_WINDOWS   | 0     |
 | OSTYPE_LINUX     | 1     |
 | OSTYPE_MACINTOSH | 2     |

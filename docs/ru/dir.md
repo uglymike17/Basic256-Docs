@@ -3,20 +3,20 @@ title: "Dir"
 sidebar_label: "Dir"
 ---
 
-## Dir (Function)
+## Dir (Функция)
 
-### Format
+### Формат
 
 **dir** ( )\
-**dir** ( *folder_name* )
+**dir** ( *имя_папки* )
 
-returns [string_expression](../en/stringexpressions.md)
+возвращает [строковое_выражение](./stringexpressions.md)
 
-### Description
+### Описание
 
-Open a *folder* to retrieve the names the files or folders that are contained in it.
+Открывает *папку*, чтобы получить имена содержащихся в ней файлов и папок.
 
-### Example
+### Пример
 
     f$ = dir("c:\")
     while f$ <> ""
@@ -24,7 +24,7 @@ Open a *folder* to retrieve the names the files or folders that are contained in
        f$ = dir()
     end while
 
-will display something like
+выведет что-то вроде
 
     $Recycle.Bin
     autoexec.bat
@@ -43,12 +43,12 @@ will display something like
     Users
     Windows
 
-### See Also
+### См. также
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.6.55 | New to Version |
+| 0.9.6.55 | Новое в этой версии |

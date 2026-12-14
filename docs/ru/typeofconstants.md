@@ -1,15 +1,15 @@
 ---
-title: "TypeOf Constants"
-sidebar_label: "TypeOf Constants"
+title: "Константы TypeOf"
+sidebar_label: "Константы TypeOf"
 ---
 
-| Return Values   |       |                     |
+| Возвращаемые значения |       |                     |
 |-----------------|-------|---------------------|
-| Constant        | Value | Type                |
-| TYPE_UNASSIGNED | 0     | Unassigned Variable |
-| TYPE_INT        | 1     | Integer             |
-| TYPE_FLOAT      | 2     | Decimal Number      |
-| TYPE_STRING     | 3     | String              |
-| TYPE_ARRAY      | 4     | Array Variable      |
-| TYPE_REF        | 5     | Variable Reference  |
+| Константа       | Значение | Тип              |
+| TYPE_UNASSIGNED | 0     | Неприсвоенная переменная |
+| TYPE_INT        | 1     | Целое число         |
+| TYPE_FLOAT      | 2     | Дробное число       |
+| TYPE_STRING     | 3     | Строка              |
+| TYPE_ARRAY      | 4     | Переменная-массив   |
+| TYPE_REF        | 5     | Ссылка на переменную |
 | TYPE_MAP        | 6     | Map                 |

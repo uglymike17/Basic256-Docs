@@ -3,20 +3,27 @@ title: "Spriteshow"
 sidebar_label: "Spriteshow"
 ---
 
-### Spriteshow
+## Spriteshow (Оператор)
 
-#### Формат:
+### Формат
 
-**spriteshow** номер\_спрайта
+**spriteshow** *номер_спрайта*\
+**spriteshow** ( *номер_спрайта* )
 
-#### Описание:
+### Описание
 
-Показывает скрытый (функцией [Spritehide](./spritehide.md)) спрайт.
+Показывает скрытый спрайт.
 
-#### Смотри также:
+### Пример
 
-[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteplace](./spriteplace.md), [Spriteslice](./spriteslice.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
+См. [Spritedim](./spritedim.md)
 
-#### Впервые в версии:
+### См. также
 
-0.9.6n
+[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteo](./spriteo.md), [Spritepoly](./spritepoly.md), [Spriteplace](./spriteplace.md), [Spriter](./spriter.md), [Sprites](./sprites.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritetext](./spritetext.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
+
+### История
+
+|        |                |
+|--------|----------------|
+| 0.9.6n | Новое в этой версии |

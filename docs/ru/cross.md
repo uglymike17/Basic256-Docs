@@ -3,27 +3,27 @@ title: "Cross"
 sidebar_label: "Cross"
 ---
 
-## Cross (Operator)
+## Cross (Операция)
 
-### Format
+### Формат
 
-[vectorA](../en/arrays.md) **cross** [vectorB](../en/arrays.md)
+[векторA](./arrays.md) **cross** [векторB](./arrays.md)
 
-returns an [array](../en/arrays.md) where both vectors have three elements, and a [float_expression](../en/floatexpressions.md) or [integer_expression](../en/integerexpressions.md) where both have two.
+возвращает [массив](./arrays.md), если в обоих векторах по три элемента, и [дробное_выражение](./floatexpressions.md) или [целое_выражение](./integerexpressions.md), если по два.
 
-### Description
+### Описание
 
-Returns the cross product of two vectors held in [arrays](../en/arrays.md).
+Возвращает векторное произведение двух векторов, хранящихся в [массивах](./arrays.md).
 
-Where both vectors have **three** elements the answer is the vector at right angles to both of them, and it takes the shape of the left hand vector — a row in gives a row out, a column gives a column.
+Если в обоих векторах по **три** элемента, ответ — вектор, перпендикулярный им обоим, и он принимает форму левого вектора: из строки получается строка, из столбца — столбец.
 
-Where both vectors have **two** elements the answer is a single number: the one that would be the third element of the three dimensional answer. The sign of it says which way round the two vectors turn, which is how a two dimensional program finds a torque, a winding order, or which side of a line a point falls on. It is zero when the two vectors are parallel.
+Если в обоих векторах по **два** элемента, ответ — одно число: то, которое было бы третьим элементом трёхмерного ответа. Его знак показывает, в какую сторону поворачивают два вектора; так двумерная программа находит момент силы, порядок обхода или то, по какую сторону от прямой лежит точка. Оно равно нулю, если векторы параллельны.
 
-Both vectors must hold the same number of elements, and that number must be two or three. If every element of both is a whole number the answer is made of whole numbers.
+В обоих векторах должно быть одинаковое число элементов, и это число должно быть два или три. Если все элементы обоих векторов — целые числа, ответ тоже состоит из целых чисел.
 
-**cross** binds more tightly than **[dot](../en/dot.md)**, so `a cross b dot c` is `(a cross b) dot c` and `a dot b cross c` is `a dot (b cross c)`.
+**cross** связывает сильнее, чем **[dot](./dot.md)**, поэтому `a cross b dot c` означает `(a cross b) dot c`, а `a dot b cross c` — `a dot (b cross c)`.
 
-### Example
+### Пример
 
     c = {1,2,3} cross {4,5,6}
     print c[0,0]; ","; c[0,1]; ","; c[0,2]
@@ -32,30 +32,30 @@ Both vectors must hold the same number of elements, and that number must be two 
     print {3,4} cross {5,6}
     print {2,4} cross {1,2}
 
-will print
+выведет
 
     -3,6,-3
     0
     -2
     0
 
-The zero on the second line is the cross product being at right angles to what made it, and the zero on the last is two parallel vectors.
+Ноль во второй строке показывает, что векторное произведение перпендикулярно исходным векторам, а ноль в последней — что два вектора параллельны.
 
-### Errors
+### Ошибки
 
-| Error | Cause |
+| Ошибка | Причина |
 |----|----|
-| 136 | An operand is not an array. |
-| 137 | The two vectors have different numbers of elements. |
-| 138 | The vectors have anything but two or three elements. |
-| 139 | An element of the vector has never been given a value. |
+| 136 | Операнд не является массивом. |
+| 137 | В двух векторах разное число элементов. |
+| 138 | В векторах не два и не три элемента. |
+| 139 | Элементу вектора ни разу не было присвоено значение. |
 
-### See Also
+### См. также
 
-[Arrays](../en/arrays.md), [Dot](../en/dot.md), [Mat](../en/mat.md), [Norm](../en/norm.md), [Unit](../en/unit.md), [Vector Operators](../en/vectoroperators.md)
+[Arrays](./arrays.md), [Dot](./dot.md), [Mat](./mat.md), [Norm](./norm.md), [Unit](./unit.md), [Векторные операции](./vectoroperators.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 2.2     | New To Version |
+| 2.2     | Новое в этой версии |

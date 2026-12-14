@@ -3,24 +3,24 @@ title: "Map"
 sidebar_label: "Map"
 ---
 
-## Map (Statement)
+## Map (Оператор)
 
-### Format
+### Формат
 
-**map** [global_variable_list](../en/variables.md)\
+**map** [список_глобальных_переменных](./variables.md)\
 
-### Description
+### Описание
 
-Defines one or more variables to be a “map” type. A map is an associated array that uses strings instead of numbers to access data stores in it.
+Объявляет одну или несколько переменных переменными типа «map». Map — это ассоциативный массив, в котором для доступа к хранящимся данным используются строки, а не числа.
 
-### Example
+### Пример
 
-displays\
+выводит\
 
-### See Also
+### См. также
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)
 
-### New To Version
+### Новое в версии
 
 2.0.0.0

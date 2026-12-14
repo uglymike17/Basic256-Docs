@@ -3,25 +3,25 @@ title: "Tohex"
 sidebar_label: "Tohex"
 ---
 
-## ToHex (Function)
+## ToHex (Функция)
 
-**Format**
+**Формат**
 
-ToHex ( [numeric_expression](../en/numericexpressions.md) )
+ToHex ( [числовое_выражение](./numericexpressions.md) )
 
-returns [string_expression](../en/stringexpressions.md)
+возвращает [строковое_выражение](./stringexpressions.md)
 
-**Description**
+**Описание**
 
-This function converts the integer part of the number passed into a Hexadecimal (base 16) string. Hexadecimal represents 16 different values per digit and the symbols 0-9 and a-f are used.
+Эта функция преобразует целую часть переданного числа в шестнадцатеричную строку (по основанию 16). В шестнадцатеричной записи каждая цифра принимает 16 разных значений, и используются символы 0–9 и a–f.
 
-**Example**
+**Пример**
 
     For t = 1 to 10
     print ToHex(t)
     next t
 
-Results in
+даёт
 
     1
     2
@@ -34,12 +34,12 @@ Results in
     9
     a
 
-### See Also
+### См. также
 
-[FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md),[ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md)
+[FromBinary](./frombinary.md), [FromHex](./fromhex.md), [FromOctal](./fromoctal.md), [FromRadix](./fromradix.md),[ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToOctal](./tooctal.md), [ToRadix](./toradix.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.9.45 | New To Version |
+| 0.9.9.45 | Новое в этой версии |

@@ -1,140 +1,91 @@
 ---
-title: "File and Folder Permissions"
-sidebar_label: "File Permissions"
+title: "Разрешения для файлов и папок"
+sidebar_label: "Разрешения для файлов"
 ---
 
-## File and Folder Permissions
+## Разрешения для файлов и папок
 
-### Description
+### Описание
 
-BASIC-256 programs are shared, downloaded and handed around, and are often run
-by somebody who did not write them and has not read them. So that a program
-cannot quietly damage, delete or read files elsewhere on the computer, every
-statement that names a file or a folder is checked before it runs.
+Программами BASIC-256 делятся, их скачивают и передают друг другу, и часто их запускает тот, кто их не писал и не читал. Чтобы программа не могла незаметно повредить, удалить или прочитать файлы в других местах компьютера, каждый оператор, который называет файл или папку, проверяется перед выполнением.
 
-**A program may use its own folder freely.** The folder the program was loaded
-from, and every folder below it, belongs to the program. Creating, reading,
-writing and deleting files there happens with no question asked. Most programs
-never touch anything else and are completely unaffected by this.
+**Своей папкой программа может пользоваться свободно.** Папка, из которой загружена программа, и все папки ниже неё принадлежат программе. Создание, чтение, запись и удаление файлов там происходят без вопросов. Большинство программ ничего другого и не трогают, и всё это их никак не касается.
 
-When run from the IDE, that folder is the one the program file is saved in.
-When run from the command line, it is the folder you were in when you started
-BASIC-256.
+При запуске из среды разработки это папка, в которой сохранён файл программы. При запуске из командной строки — папка, в которой вы находились, когда запускали BASIC-256.
 
-**Anything outside that folder is the user's decision**, not the program's.
+**Всё, что за пределами этой папки, решает пользователь**, а не программа.
 
-### Statements that are checked
+### Проверяемые операторы
 
-| Statement | What is checked |
+| Оператор | Что проверяется |
 |----|----|
-| [Open](../en/open.md), [Openb](../en/open.md) | the file being opened |
-| [Kill](../en/kill.md) | the file being deleted |
-| [MkDir](../en/mkdir.md) | the folder being created |
-| [ImgSave](../en/imgsave.md) | the image file being written |
-| [DbOpen](../en/dbopen.md) | the database file being opened |
-| [DbExecute](../en/dbexecute.md), [DbOpenSet](../en/dbopenset.md) | the file named by an `ATTACH DATABASE` or `VACUUM INTO` statement |
+| [Open](./open.md), [Openb](./open.md) | открываемый файл |
+| [Kill](./kill.md) | удаляемый файл |
+| [MkDir](./mkdir.md) | создаваемая папка |
+| [ImgSave](./imgsave.md) | записываемый файл изображения |
+| [DbOpen](./dbopen.md) | открываемый файл базы данных |
+| [DbExecute](./dbexecute.md), [DbOpenSet](./dbopenset.md) | файл, названный в операторе `ATTACH DATABASE` или `VACUUM INTO` |
 
-### Statements that are not checked
+### Непроверяемые операторы
 
-[Read](../en/read.md), [Readline](../en/readline.md), [Readbyte](../en/readbyte.md),
-[Write](../en/write.md), [Writeline](../en/writeline.md), [Writebyte](../en/writebyte.md),
-[Seek](../en/seek.md), [Reset](../en/reset.md), [Close](../en/close.md), [Eof](../en/eof.md) and
-[Size](../en/size.md) are **not** checked separately. They all work on a file that
-[Open](../en/open.md) has already opened, and the decision was made then. A program
-that writes ten thousand lines is asked at most once, when it opens the file.
+[Read](./read.md), [Readline](./readline.md), [Readbyte](./readbyte.md), [Write](./write.md), [Writeline](./writeline.md), [Writebyte](./writebyte.md), [Seek](./seek.md), [Reset](./reset.md), [Close](./close.md), [Eof](./eof.md) и [Size](./size.md) отдельно **не** проверяются. Все они работают с файлом, который уже открыл [Open](./open.md), и решение было принято тогда. Программу, которая пишет десять тысяч строк, спросят не больше одного раза — когда она открывает файл.
 
-[Exists](../en/exists.md), [Dir](../en/dir.md), [Currentdir](../en/currentdir.md) and
-[Changedir](../en/changedir.md) do not read or change the contents of any file and
-are not checked.
+[Exists](./exists.md), [Dir](./dir.md), [Currentdir](./currentdir.md) и [Changedir](./changedir.md) не читают и не меняют содержимое файлов и не проверяются.
 
-### How permission is asked
+### Как запрашивается разрешение
 
-Running in the IDE, a program that reaches outside its folder brings up a
-window naming the full path it is trying to use, with three answers:
+При работе в среде разработки программа, которая выходит за пределы своей папки, вызывает окно с полным путём, который она пытается использовать, и тремя вариантами ответа:
 
-| Answer | Meaning |
+| Ответ | Значение |
 |----|----|
-| Don't allow | The statement fails with an error. This is the default if the window is dismissed. |
-| Allow once | This one statement goes ahead. The next one asks again. |
-| Allow for this run | Nothing more is asked until the program stops. |
+| Не разрешать (Don't allow) | Оператор завершается ошибкой. Это вариант по умолчанию, если окно закрыть. |
+| Разрешить один раз (Allow once) | Выполняется только этот оператор. Следующий спросит снова. |
+| Разрешить на этот запуск (Allow for this run) | Больше ничего не спрашивается до остановки программы. |
 
-There is deliberately no "do not ask me again" here: the widest answer offered
-ends when the program does.
+Варианта «больше не спрашивать» здесь намеренно нет: самый широкий из предложенных ответов действует только до конца работы программы.
 
-A lasting answer is set in **Preferences**, on the Advanced tab, under *Allow
-files outside the program's folder*:
+Постоянный ответ задаётся в **Настройках**, на вкладке «Дополнительно», в пункте *Разрешить файлы вне папки программы*:
 
-| Setting | Meaning |
+| Настройка | Значение |
 |----|----|
-| Do not allow | Reaching outside the folder always fails. |
-| Ask confirmation from user | The window above appears. This is the default. |
-| Allow | No checking; any file on the computer may be used. |
+| Не разрешать | Выход за пределы папки всегда завершается ошибкой. |
+| Спрашивать подтверждение у пользователя | Появляется окно, описанное выше. Это значение по умолчанию. |
+| Разрешать | Проверки нет; можно использовать любой файл на компьютере. |
 
-Preferences can be given a password, so a school or a parent can set this once
-and fix it.
+Настройки можно защитить паролем, так что школа или родители могут один раз задать эту настройку и закрепить её.
 
-Run from the command line with `-s` or `--silent` there is nobody to ask, so a
-program that reaches outside its folder is refused.
+При запуске из командной строки с `-s` или `--silent` спросить некого, поэтому программе, выходящей за пределы своей папки, отказывается.
 
-In the browser version there is no checking at all. The files a program sees
-there are private to the browser and to that page, and cannot reach the rest of
-the computer in the first place.
+В версии для браузера проверки нет совсем. Файлы, которые там видит программа, принадлежат только браузеру и этой странице и вообще не могут добраться до остального компьютера.
 
-### Things worth knowing
+### Что стоит знать
 
-**[Changedir](../en/changedir.md) does not move the boundary.** The folder a program
-may use is fixed when the program starts. `changedir` changes the working
-directory, so a plain file name will be looked for somewhere else, but the area
-the program is allowed to use does not follow it.
+**[Changedir](./changedir.md) не сдвигает границу.** Папка, которой может пользоваться программа, задаётся при её запуске. `changedir` меняет рабочий каталог, так что простое имя файла будет искаться в другом месте, но разрешённая программе область за ним не следует.
 
-**Paths are worked out before they are checked.** `"../../wages.txt"` is
-resolved to the real file it names, and so are shortcuts and symbolic links. A
-path that goes up out of the folder and comes back into it again -- for example
-`"pictures/../notes.txt"` -- is inside the folder and is allowed.
+**Пути вычисляются до проверки.** `"../../wages.txt"` превращается в настоящий файл, который он называет; то же происходит с ярлыками и символическими ссылками. Путь, который выходит из папки и снова в неё возвращается, например `"pictures/../notes.txt"`, находится внутри папки и разрешён.
 
-**A file the user chose is already allowed.** When a path comes back from
-[OpenFileDialog or SaveFileDialog](../en/opensavefiledialog.md), the user picked
-that file themselves, so nothing further is asked about it even if it is
-somewhere else on the computer. This is the tidy way for a program to work on a
-file outside its own folder.
+**Файл, выбранный пользователем, уже разрешён.** Если путь получен из [OpenFileDialog или SaveFileDialog](./opensavefiledialog.md), пользователь выбрал этот файл сам, поэтому о нём больше ничего не спрашивается, даже если он находится в другом месте компьютера. Это аккуратный способ для программы работать с файлом вне своей папки.
 
-**Being refused is an error a program can catch.** It is
-`ERROR_PERMISSION`, number 46, *You do not have permission to use this
-statement/function*, and the message names the path. A program that may
-reasonably be told no can put the statement in a
-[Try / Catch](../en/try.md) block and carry on.
+**Отказ — это ошибка, которую программа может перехватить.** Это `ERROR_PERMISSION`, номер 46, *You do not have permission to use this statement/function*, и в сообщении указан путь. Программа, которой могут обоснованно отказать, может поместить оператор в блок [Try / Catch](./try.md) и продолжить работу.
 
-### Databases
+### Базы данных
 
-[DbOpen](../en/dbopen.md) is checked, but that only covers the first file. SQLite
-can be told to open further files from a connection that is already open, so
-the file named by `ATTACH DATABASE` or by `VACUUM INTO` is checked in the same
-way. Attaching a second database beside the program works as it always did;
-attaching one somewhere else is refused.
+[DbOpen](./dbopen.md) проверяется, но это касается только первого файла. SQLite можно попросить открыть другие файлы через уже открытое подключение, поэтому файл, названный в `ATTACH DATABASE` или `VACUUM INTO`, проверяется так же. Подключение второй базы данных рядом с программой работает как всегда; подключение базы в другом месте отклоняется.
 
-Two forms are refused outright rather than checked, because what they would do
-cannot be known in advance: a name written as a `file:` URI, which carries its
-own settings, and a name built up by an expression instead of written out as
-text. `ATTACH DATABASE ':memory:'` needs no file and is always allowed.
+Две формы отклоняются сразу, без проверки, потому что заранее нельзя узнать, что они сделают: имя, записанное как URI `file:`, которое несёт собственные настройки, и имя, составленное выражением, а не написанное текстом. `ATTACH DATABASE ':memory:'` не требует файла и разрешён всегда.
 
-### Removing folders
+### Удаление папок
 
-There is no `rmdir` statement. To remove a folder, use the
-[System](../en/system.md) statement to run the command your operating system
-provides for it, which is governed separately by *Allow SYSTEM statement* in
-Preferences and is switched off by default. On Windows `rmdir` is built into
-the command interpreter rather than being a program of its own, so it has to be
-run as `system "cmd /c rmdir myfolder"`.
+Оператора `rmdir` нет. Чтобы удалить папку, используйте оператор [System](./system.md) для запуска соответствующей команды вашей операционной системы; он отдельно управляется настройкой *Разрешить оператор SYSTEM* и по умолчанию выключен. В Windows `rmdir` встроен в командный интерпретатор, а не является отдельной программой, поэтому его нужно запускать как `system "cmd /c rmdir myfolder"`.
 
-### Networking
+### Сеть
 
-[NetListen](../en/netlisten.md) accepts connections only from this computer unless
-that is changed in Preferences. See that page.
+[NetListen](./netlisten.md) принимает подключения только с этого компьютера, если это не изменено в настройках. См. ту страницу.
 
-### See Also
+### См. также
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [System](../en/system.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [System](./system.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### History
+### История
 
-Introduced after version 2.2.0.
+Появилось после версии 2.2.0.

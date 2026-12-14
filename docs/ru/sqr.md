@@ -3,33 +3,35 @@ title: "Sqr"
 sidebar_label: "Sqr"
 ---
 
-### Sqr
+## Sqr или Sqrt (Функция)
 
-#### Формат:
+### Формат
 
-**sqr**( выражение )\
-**sqrt**( выражение )
+**sqr** ( [числовое_выражение](./numericexpressions.md) )\
+**sqrt** ( [числовое_выражение](./numericexpressions.md) )
 
-#### Описание:
+возвращает [дробное_выражение](./floatexpressions.md)
 
-Вычисляет квадратный корень *выражения*. Аналогичный результат можно получить, возведя *выражение* в степень 1/2. Введена для совместимости с другими версиями BASIC.
+### Описание
 
-#### Смотри также:
+Возвращает квадратный корень из [числового_выражения](./numericexpressions.md).
 
-[Exp](./exp.md), [Log](./log.md)
+### Пример
 
-#### Пример:
-
-    print sqr(4)
     print sqr(2)
-    print 2^(1/2)
+    print sqrt(10)
 
-Будет напечатано
+выведет
 
-    2
     1.414214
-    1.414214
+    3.162278
 
-#### Впервые в версии:
+### См. также
 
-0.9.6.51
+[Abs](./abs.md), [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Ceil](./ceil.md), [Cos](./cos.md), [Degrees](./degrees.md), [Exp](./exp.md), [Float](./float.md), [Floor](./floor.md), [Int](./int.md), [IsNumeric](./isnumeric.md), [Log](./log.md), [Log10](./log10.md), [Radians](./radians.md), [Rand](./rand.md), [Round](./round.md), [Seed](./seed.md), [Sin](./sin.md), [Sqr](./sqr.md), [Tan](./tan.md)
+
+### История
+
+|          |                |
+|----------|----------------|
+| 0.9.6.51 | Новое в этой версии |

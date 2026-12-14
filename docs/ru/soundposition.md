@@ -3,29 +3,29 @@ title: "SoundPosition"
 sidebar_label: "SoundPosition"
 ---
 
-## SoundPosition (Function)
+## SoundPosition (Функция)
 
-### Format
+### Формат
 
-**soundposition** ( *player#* )
+**soundposition** ( *номер_плеера* )
 
-returns [float_expression](../en/floatexpressions.md)
+возвращает [дробное_выражение](./floatexpressions.md)
 
-### Description
+### Описание
 
-Returns the current playback position, in seconds, of a sound instance. *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md).
+Возвращает текущую позицию воспроизведения экземпляра звука в секундах. *номер_плеера* — целый идентификатор, который возвращает [SoundPlayer](./soundplayer.md).
 
-### Example
+### Пример
 
     music = soundplayer("song.mp3")
     soundplay music
     pause 2.0
     print "we are " + soundposition(music) + " seconds in"
 
-### See Also
+### См. также
 
-[Sound](../en/sound.md), [SoundLength](../en/soundlength.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md)
+[Sound](./sound.md), [SoundLength](./soundlength.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

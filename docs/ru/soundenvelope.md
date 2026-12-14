@@ -3,40 +3,40 @@ title: "SoundEnvelope"
 sidebar_label: "SoundEnvelope"
 ---
 
-## SoundEnvelope (Statement)
+## SoundEnvelope (Оператор)
 
-### Format
+### Формат
 
-**soundenvelope** *attack*, *decay*, *sustain*, *release*\
-**soundenvelope** [array\[](../en/arrays.md)\]\
+**soundenvelope** *атака*, *спад*, *удержание*, *затухание*\
+**soundenvelope** [массив\[](./arrays.md)\]\
 **soundenvelope**
 
-### Description
+### Описание
 
-Shapes the volume of generated tones over their duration, instead of playing them at a flat level. It affects tones generated *after* it is called.
+Изменяет громкость генерируемых тонов на протяжении их звучания, вместо того чтобы играть их на ровном уровне. Действует на тоны, сгенерированные *после* вызова.
 
-**Four-value (ADSR) form** — the classic amplitude envelope:
+**Форма с четырьмя значениями (ADSR)** — классическая амплитудная огибающая:
 
-- *attack* — time, in milliseconds, to rise from silence to full amplitude.
-- *decay* — time, in milliseconds, to fall from full amplitude to the sustain level.
-- *sustain* — the held amplitude, 0.0 to 1.0.
-- *release* — time, in milliseconds, to fade from the sustain level down to silence at the end.
+- *атака* — время в миллисекундах, за которое звук нарастает от тишины до полной амплитуды.
+- *спад* — время в миллисекундах, за которое амплитуда падает от полной до уровня удержания.
+- *удержание* — удерживаемая амплитуда, от 0.0 до 1.0.
+- *затухание* — время в миллисекундах, за которое звук в конце затухает от уровня удержания до тишины.
 
-**Array form** — a custom envelope given as alternating *level, duration* breakpoints ending with a level and then a release time: `level0, dur0, level1, dur1, ..., levelN, release`. Levels are 0.0 to 1.0 and durations are in milliseconds. The array must have an odd number of values (more than four). The amplitude moves in straight lines between successive levels.
+**Форма с массивом** — собственная огибающая, заданная чередующимися точками *уровень, длительность* и заканчивающаяся уровнем и временем затухания: `level0, dur0, level1, dur1, ..., levelN, release`. Уровни — от 0.0 до 1.0, длительности — в миллисекундах. Поэтому в массиве всегда чётное число значений, не меньше четырёх. Амплитуда меняется по прямым линиям между соседними уровнями.
 
-**No arguments** — removes the envelope, so tones play at a constant amplitude again.
+**Без аргументов** — убирает огибающую, и тоны снова звучат с постоянной амплитудой.
 
-### Example
+### Пример
 
-    soundenvelope 50, 100, 0.6, 200    # attack 50ms, decay 100ms,
-                                       # sustain 0.6, release 200ms
+    soundenvelope 50, 100, 0.6, 200    # атака 50 мс, спад 100 мс,
+                                       # удержание 0.6, затухание 200 мс
     sound 440, 1000
-    soundenvelope                      # back to flat tones
+    soundenvelope                      # снова ровные тоны
 
-### See Also
+### См. также
 
-[Sound](../en/sound.md), [SoundHarmonics](../en/soundharmonics.md), [SoundWaveform](../en/soundwaveform.md), [Volume](../en/volume.md)
+[Sound](./sound.md), [SoundHarmonics](./soundharmonics.md), [SoundWaveform](./soundwaveform.md), [Volume](./volume.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

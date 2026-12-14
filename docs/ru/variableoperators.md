@@ -1,27 +1,27 @@
 ---
-title: "Variable Operators"
-sidebar_label: "Variable Operators"
+title: "Операции с переменными"
+sidebar_label: "Операции с переменными"
 ---
 
-#### Variable Operators
+#### Операции с переменными
 
-Most operators work with one or two expressions (integers, floating point numbers, strings, and Boolean values), but there are a few operators that work specifically with variables, arrays, and array elements. These operators will directly change the value stored in a variable.
+Большинство операций работают с одним или двумя выражениями (целыми и дробными числами, строками и логическими значениями), но есть несколько операций, которые работают именно с переменными, массивами и элементами массивов. Эти операции напрямую изменяют значение, хранящееся в переменной.
 
-| Variable Operators |  |  |  |
+| Операции с переменными |  |  |  |
 |----|----|----|----|
-| Operator | Name | Example | Comments |
-| = | Assign a Number to a Variable | a = 9 |  |
+| Операция | Название | Пример | Пояснения |
+| = | Присвоить значение переменной | a = 9 |  |
 |  |  | z = “Hola.” |  |
 |  |  | q\$ = 9.9 |  |
-| += | Add to a Variable | a += 7 | Same as a = a + 7 |
-|  | Concatenate to a Variable | f += “.” | Same as f = f + “.” |
-| -= | Subtract from a Variable | a -= 9 | Same as a = a - 9 |
-| \*= | Multiply a Variable | a \*= 2 | Same as a = a \* 2 |
-| /= | Divide a Variable | a /= 8 | Same as a = a / 8 |
-| &= | Bitwise And into a Variable | a &= 12 | Same as a = a & 12. If either value is not a number the ampersand concatenates instead, so s\$ &= "x" appends to a string. |
-| ;= | Concatenate to a Variable | f\$ ;= 9 | Same as f\$ = f\$ ; 9. Always concatenates, converting numbers to strings. |
-| ++ | Increment Prefix | ++a | Increment (add one) the the variable and return the value after the increment. (may be applied ONLY to numeric variables or array elements) |
-| ++ | Increment Suffix | a++ | Return the value of the variable and then increment the variable by one for the next time it is accessed. (may be applied ONLY to numeric variables or array elements) |
-| – | Decrement Prefix | –a | Decrement (subtract one) the variable and return the value after the decrement. (may be applied ONLY to numeric variables or array elements) |
-| – | Decrement Suffix | a– | Return the value of the variable and then decrement the variable by one for the next time it is accessed. (may be applied ONLY to numeric variables or array elements) |
-| [fill](../en/fill.md) | Array Fill | a fill 99 | Fills an array (that was previously [dim](../en/dim.md)ensioned) with a single value (may be a string or numeric expression) |
+| += | Прибавить к переменной | a += 7 | То же, что a = a + 7 |
+|  | Дописать к переменной | f += “.” | То же, что f = f + “.” |
+| -= | Вычесть из переменной | a -= 9 | То же, что a = a - 9 |
+| \*= | Умножить переменную | a \*= 2 | То же, что a = a \* 2 |
+| /= | Разделить переменную | a /= 8 | То же, что a = a / 8 |
+| &= | Побитовое И в переменную | a &= 12 | То же, что a = a & 12. Если хотя бы одно значение не число, амперсанд вместо этого соединяет строки, так что s\$ &= "x" дописывает к строке. |
+| ;= | Дописать к переменной | f\$ ;= 9 | То же, что f\$ = f\$ ; 9. Всегда соединяет, превращая числа в строки. |
+| ++ | Префиксный инкремент | ++a | Увеличивает переменную на единицу и возвращает значение после увеличения. (Применяется ТОЛЬКО к числовым переменным или элементам массивов.) |
+| ++ | Постфиксный инкремент | a++ | Возвращает значение переменной, а затем увеличивает переменную на единицу к следующему обращению. (Применяется ТОЛЬКО к числовым переменным или элементам массивов.) |
+| – | Префиксный декремент | –a | Уменьшает переменную на единицу и возвращает значение после уменьшения. (Применяется ТОЛЬКО к числовым переменным или элементам массивов.) |
+| – | Постфиксный декремент | a– | Возвращает значение переменной, а затем уменьшает переменную на единицу к следующему обращению. (Применяется ТОЛЬКО к числовым переменным или элементам массивов.) |
+| [fill](./fill.md) | Заполнение массива | a fill 99 | Заполняет массив (размеры которого были заданы ранее через [dim](./dim.md)) одним значением (строковым или числовым выражением) |

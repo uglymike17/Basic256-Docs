@@ -3,25 +3,25 @@ title: "Tooctal"
 sidebar_label: "Tooctal"
 ---
 
-## ToOctal (Function)
+## ToOctal (Функция)
 
-**Format**
+**Формат**
 
-ToOctal ( [numeric_expression](../en/numericexpressions.md) )
+ToOctal ( [числовое_выражение](./numericexpressions.md) )
 
-returns [string_expression](../en/stringexpressions.md)
+возвращает [строковое_выражение](./stringexpressions.md)
 
-**Description**
+**Описание**
 
-This function returns a string containing the Octal (base 8) representation for the number you entered.
+Эта функция возвращает строку с восьмеричным (по основанию 8) представлением введённого числа.
 
-**Example**
+**Пример**
 
     For t = 1 to 10
     print ToOctal(t)
     next t
 
-Results in
+даёт
 
     1
     2
@@ -34,12 +34,12 @@ Results in
     11
     12
 
-### See Also
+### См. также
 
-[FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md),[ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md)
+[FromBinary](./frombinary.md), [FromHex](./fromhex.md), [FromOctal](./fromoctal.md), [FromRadix](./fromradix.md),[ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToOctal](./tooctal.md), [ToRadix](./toradix.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.9.45 | New To Version |
+| 0.9.9.45 | Новое в этой версии |

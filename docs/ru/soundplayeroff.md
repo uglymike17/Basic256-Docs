@@ -3,30 +3,30 @@ title: "SoundPlayerOff"
 sidebar_label: "SoundPlayerOff"
 ---
 
-## SoundPlayerOff (Statement)
+## SoundPlayerOff (Оператор)
 
-### Format
+### Формат
 
-**soundplayeroff** *player#*\
+**soundplayeroff** *номер_плеера*\
 **soundplayeroff**
 
-### Description
+### Описание
 
-Turns a player created with [SoundPlayer](../en/soundplayer.md) back into an ordinary sound: it is stopped and then released so it is cleaned up automatically like any finished sound, instead of being kept alive for later reuse. *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md); with no argument the most recently played sound is used.
+Превращает плеер, созданный через [SoundPlayer](./soundplayer.md), обратно в обычный звук: он останавливается и освобождается, так что убирается автоматически, как любой закончившийся звук, а не хранится для повторного использования. *номер_плеера* — целый идентификатор, который возвращает [SoundPlayer](./soundplayer.md); без аргумента используется последний воспроизведённый звук.
 
-Use this to free a player you no longer need without shutting down the whole sound system (compare [SoundSystem](../en/soundsystem.md) code 3, which releases everything).
+Используйте его, чтобы освободить ненужный плеер, не выключая всю звуковую систему (сравните с кодом 3 в [SoundSystem](./soundsystem.md), который освобождает всё).
 
-### Example
+### Пример
 
     music = soundplayer("song.mp3")
     soundplay music
     pause 2.0
-    soundplayeroff music     # stop and release this player
+    soundplayeroff music     # остановить и освободить этот плеер
 
-### See Also
+### См. также
 
-[Sound](../en/sound.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundStop](../en/soundstop.md), [SoundSystem](../en/soundsystem.md)
+[Sound](./sound.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundStop](./soundstop.md), [SoundSystem](./soundsystem.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

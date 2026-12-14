@@ -3,36 +3,36 @@ title: "Fromradix"
 sidebar_label: "Fromradix"
 ---
 
-## FromRadix (Function)
+## FromRadix (Функция)
 
-### Format
+### Формат
 
-**fromradix** ( [string_expression](../en/stringexpressions.md), [numeric_base](../en/integerexpressions.md) )
+**fromradix** ( [строковое_выражение](./stringexpressions.md), [основание](./integerexpressions.md) )
 
-returns [integer_expression](../en/integerexpressions.md)
+возвращает [целое_выражение](./integerexpressions.md)
 
-### Description
+### Описание
 
-Converts a string in any base from 2 to 36 into an integer value.
+Преобразует строку, записанную в системе счисления с любым основанием от 2 до 36, в целое значение.
 
-### Example
+### Пример
 
     print fromradix("ffef",16)
     print fromradix("1001101", 2)
     print fromradix("a1z9",36)
 
-displays\
+выводит\
 
     65519
     77
     469125
 
-### See Also
+### См. также
 
-[FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md),[ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md)
+[FromBinary](./frombinary.md), [FromHex](./fromhex.md), [FromOctal](./fromoctal.md), [FromRadix](./fromradix.md),[ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToOctal](./tooctal.md), [ToRadix](./toradix.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.9.45 | New To Version |
+| 0.9.9.45 | Новое в этой версии |

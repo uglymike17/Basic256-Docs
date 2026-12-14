@@ -3,16 +3,16 @@ title: "Refresh"
 sidebar_label: "Refresh"
 ---
 
-### Refresh
+## Refresh (Оператор)
 
-#### Формат:
+### Формат
 
 **refresh**
 
-#### Описание:
+### Описание
 
-Обновляет окно графического вывода показывая все графические объекты, изменившиеся с последнего запуска refresh. Эта команда работает только в режиме [FastGraphics](./fastgraphics.md).
+Обновляет окно вывода графики, показывая всё, что нарисовано после предыдущей команды refresh. Refresh работает только в режиме [Fastgraphics](./fastgraphics.md).
 
-#### Смотри также:
+### См. также
 
-[Fastgraphics](./fastgraphics.md)
+[Clg](./clg.md), [FastGraphics](./fastgraphics.md), [FrameRate](./framerate.md), [Graphheight](./graphheight.md), [Graphsize](./graphsize.md), [Graphwidth](./graphwidth.md), [Refresh](./refresh.md)

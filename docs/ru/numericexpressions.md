@@ -1,44 +1,44 @@
 ---
-title: "Numeric Expressions"
-sidebar_label: "Numeric Expressions"
+title: "Числовые выражения"
+sidebar_label: "Числовые выражения"
 ---
 
-### Numeric Expressions
+### Числовые выражения
 
-Numeric expressions in BASIC-256 come in two varieties; 1) integer, and 2) floating point numbers. They are created by using [Arithmetic Operators](../en/arithmeticoperators.md) and functions with [Numeric Constants](../en/numericconstants.md) and [Variables](../en/variables.md).
+Числовые выражения в BASIC-256 бывают двух видов: 1) целые и 2) дробные (с плавающей точкой). Они строятся из [арифметических операций](./arithmeticoperators.md) и функций над [числовыми константами](./numericconstants.md) и [переменными](./variables.md).
 
-#### Integer Expressions
+#### Целые выражения
 
-Integer Expressions are expressions that return a whole number.
+Целые выражения — это выражения, которые возвращают целое число.
 
-Examples include:
+Примеры:
 
-| Integer Expressions |
+| Целые выражения |
 |---------------------|
 | 10                  |
 | ABS(-2345)          |
 | int(9.987)          |
 | 5\*8                |
 
-Positive integer values may also be expressed in binary (base 2), octal (base 8), and hexadecimal (base 16). Precede binary values with 0b (0b1110 = 14), octal with 0o (0o177 = 127), and hexadecimal with 0x (0xff = 255).
+Положительные целые значения можно записывать также в двоичной (основание 2), восьмеричной (основание 8) и шестнадцатеричной (основание 16) системе. Перед двоичным значением ставится 0b (0b1110 = 14), перед восьмеричным — 0o (0o177 = 127), перед шестнадцатеричным — 0x (0xff = 255).
 
-#### Floating Point Expressions
+#### Дробные выражения
 
-Expressions that return a decimal number, even if it ends in .0, are known as floating point expressions.
+Выражения, которые возвращают дробное число, даже если оно оканчивается на .0, называются дробными выражениями (выражениями с плавающей точкой).
 
-Examples include:
+Примеры:
 
-| Floating Point Expressions |
+| Дробные выражения |
 |----------------------------|
 | 3/7                        |
 | float(56)                  |
 | sin(2\*pi)                 |
 
-Very large and small floating point numbers may also be represented in scientific E notation (added in version 0.9.9.46). <http://en.wikipedia.org/wiki/Scientific_notation>
+Очень большие и очень малые дробные числа можно записывать и в экспоненциальной форме (добавлено в версии 0.9.9.46). <http://en.wikipedia.org/wiki/Scientific_notation>
 
-| Scientific E Notation |                |
+| Экспоненциальная запись |                |
 |-----------------------|----------------|
-| E Notation            | Decimal Number |
+| Запись с E            | Дробное число |
 | 2e0                   | 2              |
 | 3e2                   | 300            |
 | 1.234e10              | 12340000000    |

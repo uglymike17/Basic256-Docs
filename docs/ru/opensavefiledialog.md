@@ -3,36 +3,33 @@ title: "Opensavefiledialog"
 sidebar_label: "Opensavefiledialog"
 ---
 
-## OpenFialDialog (Function) and SaveFileDialog (Function)
+## OpenFileDialog (Функция) и SaveFileDialog (Функция)
 
-### Format
+### Формат
 
-**openfiledialog** ( [prompt](../en/stringexpressions.md), [path](../en/stringexpressions.md), [filter](../en/stringexpressions.md) )\
-**savefiledialog** ( [prompt](../en/stringexpressions.md), [path](../en/stringexpressions.md), [filter](../en/stringexpressions.md) )\
-returns [file_name](../en/stringexpressions.md) or “” if no file was selected.
+**openfiledialog** ( [подсказка](./stringexpressions.md), [путь](./stringexpressions.md), [фильтр](./stringexpressions.md) )\
+**savefiledialog** ( [подсказка](./stringexpressions.md), [путь](./stringexpressions.md), [фильтр](./stringexpressions.md) )\
+возвращает [имя_файла](./stringexpressions.md) или “”, если файл не выбран.
 
-### Description
+### Описание
 
-Displays a system dialog that allows a user to select an existing file (open/save) or a new file name (save). The function has three parameters: 1) a prompt message that will be displayed in the top of the dialog window, 2) the path or filename where the dialog box opens to, and 3) a string containing filters for specific file types.
+Показывает системное диалоговое окно, в котором пользователь может выбрать существующий файл (открытие/сохранение) или новое имя файла (сохранение). У функции три параметра: 1) текст подсказки, показываемый в верхней части окна диалога, 2) путь или имя файла, на котором открывается диалог, и 3) строка с фильтрами для определённых типов файлов.
 
-If the path is the empty string ’’ then the current folder will be opened. Filters may be specified in the format “name (\*.ext \*.ext…)” if multiple filters are desired you must use two semicolons to separate them.
+Если путь — пустая строка ’’, открывается текущая папка. Фильтры задаются в формате “имя (\*.ext \*.ext…)”; если нужно несколько фильтров, их разделяют двумя точками с запятой.
 
-#### - Example
+#### - Пример
 
     f = openfiledialog("",".","Images (*.png *.xpm *.jpg);;Text files (*.txt);;XML files (*.xml)")
     print f
 
-### Permissions
+### Разрешения
 
-A path returned by either of these functions was chosen by the user, and may
-afterwards be opened without a further question even when it lies outside the
-program's own folder. This is the tidy way for a program to work on a file
-somewhere else on the computer. See [File and Folder Permissions](../en/filepermissions.md).
+Путь, возвращённый любой из этих функций, выбран пользователем, и его можно затем открыть без дополнительного вопроса, даже если он находится вне собственной папки программы. Это аккуратный способ для программы работать с файлом в другом месте компьютера. См. [Разрешения для файлов и папок](./filepermissions.md).
 
-### See Also
+### См. также
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### New To Version
+### Новое в версии
 
 2.0.0.6

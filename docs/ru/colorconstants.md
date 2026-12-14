@@ -1,9 +1,9 @@
 ---
-title: "Color Constants"
-sidebar_label: "Color Constants"
+title: "Константы цветов"
+sidebar_label: "Константы цветов"
 ---
 
-| Color Constant (Name) | ARGB Values | HSV Values | Integer |  |
+| Константа цвета (имя) | Значения ARGB | Значения HSV | Целое число |  |
 |----|----|----|----|----|
 | BLACK | 255, 0, 0, 0 | 0, 0, 0 | 4278190080 | ![Black](@site/static/img/wiki/color_black.png) |
 | WHITE | 255, 255, 255, 255 | 0, 0, 100 | 4294967295 | ![White](@site/static/img/wiki/color_white.png) |
@@ -25,6 +25,6 @@ sidebar_label: "Color Constants"
 | DARKGREY / DARKGRAY | 255, 128, 128 ,128 | 0, 0, 50 | 4286611584 | ![darkgrey](@site/static/img/wiki/color_darkgrey.png) |
 | CLEAR | 0, 0, 0, 0 | 0, 0, 0, 0 | 0 |  |
 
-The HSV values are the hue, saturation and value to give [hsv](./hsv.md) to get exactly the same colour back (CLEAR has a fourth, the alpha). The ARGB values are the alpha, red, green and blue, the last three being what [rgb](./rgb.md) takes.
+Значения HSV — это оттенок, насыщенность и яркость, которые нужно передать [hsv](./hsv.md), чтобы получить в точности тот же цвет (у CLEAR есть четвёртое значение — альфа). Значения ARGB — это альфа, красный, зелёный и синий; последние три — то, что принимает [rgb](./rgb.md).
 
-Both spellings of grey are accepted, in any mix of upper and lower case: **GREY** and **GRAY** are the same constant, and so are **DARKGREY** and **DARKGRAY**. Every other constant above has one spelling only.
+Принимаются оба написания слова «серый», в любом сочетании заглавных и строчных букв: **GREY** и **GRAY** — одна и та же константа, так же как **DARKGREY** и **DARKGRAY**. У всех остальных констант выше только одно написание.

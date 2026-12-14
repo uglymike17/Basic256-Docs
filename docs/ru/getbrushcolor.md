@@ -3,34 +3,34 @@ title: "Getbrushcolor"
 sidebar_label: "Getbrushcolor"
 ---
 
-## GetBrushColor (Function)
+## GetBrushColor (Функция)
 
-### Format
+### Формат
 
 getbrushcolor\
 getbrushcolor()
 
-returns [rgb_expression](../en/rgb.md)
+возвращает [rgb_выражение](./rgb.md)
 
-### Description
+### Описание
 
-Returns the ARGB value of the current drawing brush color (last set by color statement). ARGB is calculated by the formula ( (a \* 256 + r) \* 256 + g) \* 256 + b where alpha, red, green, and blue are between 0 and 255. A colour with an alpha of 128 or more, which includes every solid colour, comes out as a negative number, as it does from [Rgb](../en/rgb.md), so the value can be given straight back to [Color](../en/color.md). If the brush has been set to CLEAR, 0 is returned. A program starts with a black brush, -16777216.
+Возвращает значение ARGB текущего цвета кисти (заданного последним оператором color). ARGB вычисляется по формуле ( (a \* 256 + r) \* 256 + g) \* 256 + b, где альфа, красный, зелёный и синий лежат в пределах от 0 до 255. Цвет с альфой 128 или больше, а это все непрозрачные цвета, получается отрицательным числом, так же как у [Rgb](./rgb.md), поэтому значение можно сразу передать обратно в [Color](./color.md). Если кисти задан цвет CLEAR, возвращается 0. В начале программы кисть чёрная: -16777216.
 
-### Example
+### Пример
 
     color red, blue
     print getbrushcolor
 
-will print
+выведет
 
     -16776961
 
-### See Also
+### См. также
 
-[Color](../en/color.md), [GetBrushColor](../en/getbrushcolor.md), [GetColor](../en/getcolor.md), [Rgb](../en/rgb.md)
+[Color](./color.md), [GetBrushColor](./getbrushcolor.md), [GetColor](./getcolor.md), [Rgb](./rgb.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.9.28 | New to version |
+| 0.9.9.28 | Новое в этой версии |

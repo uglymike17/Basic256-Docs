@@ -1,10 +1,10 @@
 ---
-title: "Function Variable List"
-sidebar_label: "Function Variable List"
+title: "Список переменных функции"
+sidebar_label: "Список переменных функции"
 ---
 
-#### Function and Subroutine Variable List
+#### Список переменных функции и подпрограммы
 
-When a function or Subroutine is defined a list of variables to “catch” the values being sent from where it is called from. These variables are local, even if they have the same name as other variables (outside the function/subroutine) the outside values will not change.
+При определении функции или подпрограммы задаётся список переменных, которые «ловят» значения, переданные из места вызова. Эти переменные локальны: даже если у них такие же имена, как у других переменных (вне функции/подпрограммы), внешние значения не изменятся.
 
-Subroutine variables may a list of zero or more, comma separated, variables. Arrays and variables may be passed by reference using the Ref definition.
+Переменные подпрограммы — это список из нуля или более переменных через запятую. Массивы и переменные можно передавать по ссылке с помощью Ref.

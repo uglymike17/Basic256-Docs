@@ -3,76 +3,76 @@ title: "Openserial"
 sidebar_label: "Openserial"
 ---
 
-## OpenSerial (Statement)
+## OpenSerial (Оператор)
 
-### Format
+### Формат
 
-**openserial** [open_file_number](../en/integerexpressions.md), *port_name*\
-**openserial** [open_file_number](../en/integerexpressions.md), *port_name*, *baud_rate*\
-**openserial** [open_file_number](../en/integerexpressions.md), *port_name*, *baud_rate*, *data_bits*\
-**openserial** [open_file_number](../en/integerexpressions.md), *port_name*, *baud_rate*, *data_bits*, *stop_bits*\
-**openserial** [open_file_number](../en/integerexpressions.md), *port_name*, *baud_rate*, *data_bits*, *stop_bits*, *parity*\
-**openserial** [open_file_number](../en/integerexpressions.md), *port_name*, *baud_rate*, *data_bits*, *stop_bits*, *parity*, *flow_control*\
+**openserial** [номер_открытого_файла](./integerexpressions.md), *имя_порта*\
+**openserial** [номер_открытого_файла](./integerexpressions.md), *имя_порта*, *скорость*\
+**openserial** [номер_открытого_файла](./integerexpressions.md), *имя_порта*, *скорость*, *биты_данных*\
+**openserial** [номер_открытого_файла](./integerexpressions.md), *имя_порта*, *скорость*, *биты_данных*, *стоп_биты*\
+**openserial** [номер_открытого_файла](./integerexpressions.md), *имя_порта*, *скорость*, *биты_данных*, *стоп_биты*, *чётность*\
+**openserial** [номер_открытого_файла](./integerexpressions.md), *имя_порта*, *скорость*, *биты_данных*, *стоп_биты*, *чётность*, *управление_потоком*\
 
-### Description
+### Описание
 
-This statement opens a serial port on your computer for inoput and output. It uses the same file numbering as [open](../en/open.md) and [openb](../en/open.md) and most of the file control statements can be used to get and send data to a serial port.
+Этот оператор открывает последовательный порт компьютера для ввода и вывода. Он использует ту же нумерацию файлов, что и [open](./open.md) и [openb](./open.md), и большинство операторов работы с файлами можно использовать для получения и отправки данных через последовательный порт.
 
-#### Baud Rates
+#### Скорость (бод)
 
 |                     |         |
 |---------------------|---------|
 | 300                 |         |
 | 1200                |         |
-| 9600                | DEFAULT |
+| 9600                | ПО УМОЛЧАНИЮ |
 | 19200               |         |
 | 38400               |         |
-| Others are possible |         |
+| Возможны и другие   |         |
 
-#### Data Bits
+#### Биты данных
 
 |     |         |
 |-----|---------|
 | 5   |         |
 | 6   |         |
 | 7   |         |
-| 8   | DEFAULT |
+| 8   | ПО УМОЛЧАНИЮ |
 
-#### Stop Bits
+#### Стоп-биты
 
 |     |         |
 |-----|---------|
-| 1   | DEFAULT |
+| 1   | ПО УМОЛЧАНИЮ |
 | 2   |         |
 
-#### Parity
+#### Чётность
 
 |     |       |         |
 |-----|-------|---------|
-| 0   | None  | DEFAULT |
-| 1   | Odd   |         |
-| 2   | Even  |         |
-| 3   | Space |         |
-| 4   | Mark  |         |
+| 0   | Нет  | ПО УМОЛЧАНИЮ |
+| 1   | Нечётность |         |
+| 2   | Чётность  |         |
+| 3   | Пробел (Space) |         |
+| 4   | Маркер (Mark)  |         |
 
-#### Flow Control
+#### Управление потоком
 
 |     |          |         |
 |-----|----------|---------|
-| 0   | None     | DEFAULT |
-| 1   | Hardware |         |
-| 2   | Software |         |
+| 0   | Нет     | ПО УМОЛЧАНИЮ |
+| 1   | Аппаратное |         |
+| 2   | Программное |         |
 
-### Note
+### Примечание
 
-BASIC256 may have up to 8 files open at a single time. The files are numbered from 0 to 7. Opening a file to a number while another is already open to that number will close the open file.
+В BASIC256 одновременно может быть открыто до 8 файлов. Файлы нумеруются от 0 до 7. Если открыть файл под номером, под которым уже открыт другой файл, открытый файл закроется.
 
-### See Also
+### См. также
 
-[Changedir](../en/changedir.md), [Close](../en/close.md), [Currentdir](../en/currentdir.md), [Dir](../en/dir.md), [Eof](../en/eof.md), [Exists](../en/exists.md), [Freefile](../en/freefile.md), [Kill](../en/kill.md), [mkdir](../en/mkdir.md), [Open](../en/open.md), [Openb](../en/open.md), [OpenFileDialog](../en/opensavefiledialog.md), [OpenSerial](../en/openserial.md), [Read](../en/read.md), [Readbyte](../en/readbyte.md), [Readline](../en/readline.md), [Reset](../en/reset.md), [SaveFileDialog](../en/opensavefiledialog.md), [Seek](../en/seek.md), [Size](../en/size.md), [Write](../en/write.md), [Writebyte](../en/writebyte.md), [Writeline](../en/writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-### History
+### История
 
 |         |     |
 |---------|-----|
-| 1.1.4.0 | New |
+| 1.1.4.0 | Новое |

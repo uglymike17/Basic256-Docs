@@ -3,27 +3,29 @@ title: "Netclose"
 sidebar_label: "Netclose"
 ---
 
-### NetClose
+## NetClose (Оператор)
 
-#### Формат:
+### Формат
 
 **netclose**\
-**netclose**( )\
-**netclose** номер\_сокета\
-**netclose**( номер\_сокета )
+**netclose** ( )\
+**netclose** [номер_сетевого_сокета](./integerexpressions.md)\
+**netclose** ( [номер_сетевого_сокета](./integerexpressions.md) )
 
-#### Описание:
+### Описание
 
-Закрывает текущее сетевое соединие (сокет). Если *номер\_сокета* не указан, используется нулевой (0) номер.
+Закрывает указанное сетевое подключение (сокет). Если [номер_сетевого_сокета](./integerexpressions.md) не указан, используется сокет номер ноль (0).
 
-#### Смотри также:
+### Пример
 
-[NetAddress](./netaddress.md), [NetConnect](./netconnect.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
+См. пример использования на странице [NetConnect](./netconnect.md).
 
-#### Пример:
+### См. также
 
-Пример использования смотри на странице [NetConnect](./netconnect.md).
+[Freenet](./freenet.md), [NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetConnect](./netconnect.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
 
-#### Впервые в версии:
+### История
 
-0.9.6.31
+|          |                |
+|----------|----------------|
+| 0.9.6.31 | Новое в этой версии |

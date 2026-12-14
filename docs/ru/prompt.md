@@ -3,20 +3,20 @@ title: "Prompt"
 sidebar_label: "Prompt"
 ---
 
-## Prompt (Function)
+## Prompt (Функция)
 
-### Format
+### Формат
 
-**prompt** ( [prompt](../en/expressions.md) )\
-**prompt** ( [prompt](../en/expressions.md) , *default_expr*)
+**prompt** ( [подсказка](./expressions.md) )\
+**prompt** ( [подсказка](./expressions.md) , *значение_по_умолчанию*)
 
-returns [string_expression](../en/stringexpressions.md)
+возвращает [строковое_выражение](./stringexpressions.md)
 
-### Description
+### Описание
 
-This function displays a message box with an input box and returns a string value of what the user typed in the box. You may set the default value by setting a second string argument.
+Эта функция показывает окно сообщения с полем ввода и возвращает строку, которую пользователь набрал в этом поле. Значение по умолчанию можно задать вторым строковым аргументом.
 
-### Example
+### Пример
 
     a$ = prompt("What state do you live?","KY")
     if a$ = "KY" then
@@ -25,15 +25,15 @@ This function displays a message box with an input box and returns a string valu
        print "Somewhere Else"
     end if
 
-draws\
+показывает\
 ![Prompt](@site/static/img/wiki/prompt.png)
 
-### See Also
+### См. также
 
-[Alert](../en/alert.md), [Confirm](../en/confirm.md), [Input](../en/input.md), [Input Float](../en/input.md), [Input Integer](../en/input.md), [Input String](../en/input.md), [Key](../en/key.md), [Keypressed](../en/keypressed.md), [Prompt](../en/prompt.md)
+[Alert](./alert.md), [Confirm](./confirm.md), [Input](./input.md), [Input Float](./input.md), [Input Integer](./input.md), [Input String](./input.md), [Key](./key.md), [Keypressed](./keypressed.md), [Prompt](./prompt.md)
 
-### History
+### История
 
 |          |                 |
 |----------|-----------------|
-| 0.9.9.42 | added statement |
+| 0.9.9.42 | добавлен оператор |

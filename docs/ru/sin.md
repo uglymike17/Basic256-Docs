@@ -3,30 +3,32 @@ title: "Sin"
 sidebar_label: "Sin"
 ---
 
-### Sin
+## Sin (Функция)
 
-#### Формат:
+### Формат
 
-**sin**( выражение )
+**sin** ( [числовое_выражение](./numericexpressions.md) )
 
-#### Описание:
+возвращает [дробное_выражение](./floatexpressions.md)
 
-Вычисляет синус выражения. *Выражение* должно быть числом в радианах. Функция синус не дает точного результата.
+### Описание
 
-#### Смотри также:
+Вычисляет синус [выражения](./expressions.md). *Выражение* должно быть задано в радианах.
 
-[Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Cos](./cos.md), [Degrees](./degrees.md), [Radians](./radians.md), [Tan](./tan.md)
+### Примечание
 
-#### Пример:
+Функция sin не даёт точного результата.
+
+### Пример
 
     clg
     color black
-    # Рисует ось поперек окна графического вывода
+    # провести линию через окно вывода графики
     line 0,150,300,150
-    # Начало графика
+    # откуда начинаем
     lastx = 0
     lasty = sin(0) * 50 + 150
-    # Идем вдоль оси заданным шагом и рисуем график
+    # теперь идём вдоль линии и рисуем
     for x = 0 to 300 step 5
        angle = x / 300 * 2 * pi
        y = sin(angle) * 50 + 150
@@ -35,5 +37,9 @@ sidebar_label: "Sin"
        lasty = y
     next x
 
-Будет изображено\
-![Sin](@site/static/img/wiki/ru/sin.png)
+рисует
+![Синусоида](@site/static/img/wiki/en/sin.jpg)
+
+### См. также
+
+[Abs](./abs.md), [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Ceil](./ceil.md), [Cos](./cos.md), [Degrees](./degrees.md), [Exp](./exp.md), [Float](./float.md), [Floor](./floor.md), [Int](./int.md), [IsNumeric](./isnumeric.md), [Log](./log.md), [Log10](./log10.md), [Radians](./radians.md), [Rand](./rand.md), [Round](./round.md), [Seed](./seed.md), [Sin](./sin.md), [Sqr](./sqr.md), [Tan](./tan.md)

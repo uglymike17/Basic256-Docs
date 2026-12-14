@@ -3,20 +3,23 @@ title: "Spriteslice"
 sidebar_label: "Spriteslice"
 ---
 
-### Spriteslice
+## Spriteslice (Оператор)
 
-#### Формат:
+### Формат
 
-**spriteslice** номер\_спрайта, x, y, ширина, высота
+**spriteslice** *номер_спрайта*, [позиция_x](./numericexpressions.md), [позиция_y](./numericexpressions.md), [ширина](./numericexpressions.md), [высота](./numericexpressions.md)\
+**spriteslice** ( *номер_спрайта*, [позиция_x](./numericexpressions.md), [позиция_y](./numericexpressions.md), [ширина](./numericexpressions.md), [высота](./numericexpressions.md) )
 
-#### Описание:
+### Описание
 
-Копирует прямоугольную область с левым верхним углом в точке x, y и заданными шириной и высотой и создает спрайт. Этот спрайт будет активным и перемещаемым, но не будет видимым, пока не будет выполнена команда [Spriteshow](./spriteshow.md). Рекомендуется выполнить команду [Clg](./clg.md) перед рисованием и разрезанием спрайта. Все не закрашенные точки будут прозрачными при отображении спрайта на экране. Прозрачные точки можно также задать с помощью указания цвета CLEAR для рисования.
+Копирует прямоугольную область экрана, левый верхний угол которой задан [позицией_x](./numericexpressions.md) и [позицией_y](./numericexpressions.md), заданной [высоты](./numericexpressions.md) и [ширины](./numericexpressions.md), и создаёт из неё спрайт. Спрайт будет активным и его можно перемещать, но видимым он станет только после выполнения оператора Spriteshow. Рекомендуется выполнить команду [Clg](./clg.md) перед тем, как рисовать и вырезать спрайт. Все незакрашенные пиксели будут прозрачными, когда спрайт рисуется на экране. Прозрачные пиксели можно также задать, рисуя цветом CLEAR.
 
-#### Смотри также:
+### См. также
 
-[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spritemove](./spritemove.md), [Spriteplace](./spriteplace.md), [Spriteshow](./spriteshow.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
+[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteo](./spriteo.md), [Spritepoly](./spritepoly.md), [Spriteplace](./spriteplace.md), [Spriter](./spriter.md), [Sprites](./sprites.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritetext](./spritetext.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
 
-#### Впервые в версии:
+### История
 
-0.9.6o
+|        |                |
+|--------|----------------|
+| 0.9.6o | Новое в этой версии |

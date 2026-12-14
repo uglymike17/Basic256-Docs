@@ -3,20 +3,24 @@ title: "Spritev"
 sidebar_label: "Spritev"
 ---
 
-### Spritev
+## Spritev (Функция)
 
-#### Формат:
+### Формат
 
-**spritev**( номер\_спрайта )
+**spritev** ( *номер_спрайта* )
 
-#### Описание:
+возвращает [логическое_выражение](./booleanexpressions.md)
 
-Возвращает истину, если спрайт виден.
+### Описание
 
-#### Смотри также:
+Возвращает true, если спрайт видим.
 
-[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteplace](./spriteplace.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
+### См. также
 
-#### Впервые в версии:
+[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteo](./spriteo.md), [Spritepoly](./spritepoly.md), [Spriteplace](./spriteplace.md), [Spriter](./spriter.md), [Sprites](./sprites.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritetext](./spritetext.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
 
-0.9.6o
+### История
+
+|        |                |
+|--------|----------------|
+| 0.9.6o | Новое в этой версии |

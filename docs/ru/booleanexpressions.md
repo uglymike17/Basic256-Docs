@@ -1,88 +1,88 @@
 ---
-title: "Boolean Expressions"
-sidebar_label: "Boolean Expressions"
+title: "Логические выражения"
+sidebar_label: "Логические выражения"
 ---
 
-## Boolean Expressions
+## Логические выражения
 
-A Boolean expression is an expression that answers a true or false question.
+Логическое выражение — это выражение, которое отвечает на вопрос «да или нет» (истина или ложь).
 
-BASIC-256 has no separate Boolean type. True is the whole number **1** and false is the whole number **0** (see [Boolean Constants](../en/booleanconstants.md)), so a Boolean expression is an integer expression whose value happens to be one of those two. The answer can therefore be stored in a variable, printed, or even added up.
+Отдельного логического типа в BASIC-256 нет. Истина — это целое число **1**, а ложь — целое число **0** (см. [Логические константы](./booleanconstants.md)), так что логическое выражение — это целое выражение, значение которого оказывается одним из этих двух чисел. Поэтому ответ можно сохранить в переменной, напечатать и даже сложить с другими.
 
     print 3 > 2
     print 3 = 2
     print (3 > 2) + (4 > 3)
 
-displays
+выводит
 
     1
     0
     2
 
-Boolean expressions are built with [Comparison Operators](../en/comparisonoperators.md), [Logical Operators](../en/logicaloperators.md), the constants **true** and **false**, and any function that answers a true or false question, such as [Exists](../en/exists.md) or [IsNumeric](../en/isnumeric.md).
+Логические выражения строятся из [операций сравнения](./comparisonoperators.md), [логических операций](./logicaloperators.md), констант **true** и **false** и любых функций, отвечающих на вопрос «да или нет», например [Exists](./exists.md) или [IsNumeric](./isnumeric.md).
 
-### When a Value Counts as True
+### Когда значение считается истиной
 
-Anywhere a true or false value is expected — in an [If](../en/if.md), a [While](../en/while.md) or an [Until](../en/do.md), or on either side of NOT, AND, OR and XOR — any value may be used. It is judged like this:
-
-|  |  |
-|----|----|
-| Value | Counts as |
-| A whole number | True when it is not zero. |
-| A decimal number | True when it differs from zero by more than 0.00000001. A smaller number, such as 0.000000001, counts as **false**. |
-| A string | True when it is not empty. Every non-empty string is true, including “0” and “false”. |
-| A variable that has never been assigned | False. |
-| An array or a map | Not allowed. The program stops with “Unable to convert to a Boolean”. |
-
-### How Two Values are Compared
-
-What a comparison actually compares depends on the types of the two values:
+Везде, где ожидается значение «истина или ложь» — в [If](./if.md), [While](./while.md) или [Until](./do.md), а также по обе стороны от NOT, AND, OR и XOR, — можно использовать любое значение. Оно оценивается так:
 
 |  |  |
 |----|----|
-| Both values | Are compared |
-| Two whole numbers | Exactly. |
-| Two strings | Character by character, using the character codes. The comparison is case sensitive and “Z” comes before “a”. |
-| Anything else | As decimal numbers, and they count as equal when they differ by no more than 0.00000001. |
+| Значение | Считается |
+| Целое число | Истиной, если оно не равно нулю. |
+| Дробное число | Истиной, если отличается от нуля больше чем на 0.00000001. Меньшее число, например 0.000000001, считается **ложью**. |
+| Строка | Истиной, если она не пустая. Любая непустая строка — истина, включая “0” и “false”. |
+| Переменная, которой ещё ничего не присваивали | Ложью. |
+| Массив или map | Не допускается. Программа останавливается с сообщением “Unable to convert to a Boolean”. |
 
-The last row also covers a string compared against a number: the string is converted to a number first, and a string that is not a number counts as 0 and reports “Unable to convert to a number”.
+### Как сравниваются два значения
+
+Что именно сравнивается, зависит от типов двух значений:
+
+|  |  |
+|----|----|
+| Оба значения | Сравниваются |
+| Два целых числа | Точно. |
+| Две строки | Посимвольно, по кодам символов. Сравнение учитывает регистр, и “Z” идёт раньше “a”. |
+| Всё остальное | Как дробные числа; они считаются равными, если отличаются не больше чем на 0.00000001. |
+
+Последняя строка относится и к сравнению строки с числом: строка сначала преобразуется в число, а строка, которая не является числом, считается равной 0, и выдаётся сообщение “Unable to convert to a number”.
 
     print "10" = 10
     print "abc" < "abd"
     print "Z" < "a"
     print 0.1 + 0.2 = 0.3
 
-displays
+выводит
 
     1
     1
     1
     1
 
-The last line is not what most programming languages give. 0.1 + 0.2 is not exactly 0.3 in binary arithmetic, but the difference is far smaller than 0.00000001, so BASIC-256 calls the two equal.
+Последняя строка — не то, что дают большинство языков программирования. В двоичной арифметике 0.1 + 0.2 не равно точно 0.3, но разница гораздо меньше 0.00000001, поэтому BASIC-256 считает эти числа равными.
 
-### Both Sides are Always Evaluated
+### Обе стороны вычисляются всегда
 
-AND and OR do not stop early. Both sides are worked out before the operator is applied, even when the left-hand side has already settled the answer. A function call on the right of an AND therefore always happens.
+AND и OR не останавливаются досрочно. Обе стороны вычисляются до применения операции, даже если левая часть уже определила ответ. Поэтому вызов функции справа от AND происходит всегда.
 
-### Not the Same as the Bit Operators
+### Это не то же самое, что битовые операции
 
-NOT, AND, OR and XOR work on the truth of a whole value. The [Bitwise Operators](../en/bitwiseoperators.md) work on the individual bits of a number. They are not interchangeable:
+NOT, AND, OR и XOR работают с истинностью значения целиком. [Побитовые операции](./bitwiseoperators.md) работают с отдельными битами числа. Они не взаимозаменяемы:
 
     print 6 and 3
     print 6 & 3
 
-displays
+выводит
 
     1
     2
 
-Six and three are both non-zero, so both are true and “6 and 3” is true. The bits of six (110) and three (011) have only one bit in common, so “6 & 3” is two.
+Шесть и три оба не равны нулю, значит, оба истинны, и “6 and 3” — истина. У битов шести (110) и трёх (011) общий только один бит, поэтому “6 & 3” равно двум.
 
-### See Also
+### См. также
 
-[Bitwise Operators](../en/bitwiseoperators.md), [Boolean Constants](../en/booleanconstants.md), [Case](../en/case.md), [Comparison Operators](../en/comparisonoperators.md), [Do / Until](../en/do.md), [Expressions](../en/expressions.md), [If](../en/if.md), [IsNumeric](../en/isnumeric.md), [Logical Operators](../en/logicaloperators.md), [String Expressions](../en/stringexpressions.md), [Variables](../en/variables.md), [While](../en/while.md)
+[Побитовые операции](./bitwiseoperators.md), [Логические константы](./booleanconstants.md), [Case](./case.md), [Операции сравнения](./comparisonoperators.md), [Do / Until](./do.md), [Expressions](./expressions.md), [If](./if.md), [IsNumeric](./isnumeric.md), [Логические операции](./logicaloperators.md), [Строковые выражения](./stringexpressions.md), [Variables](./variables.md), [While](./while.md)
 
-### Availability
+### Доступность
 
-Present in BASIC-256 but never described — this page was empty. Written from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256) source.
+Было в BASIC-256, но нигде не описывалось — эта страница была пустой. Написано по исходному коду [проекта продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

@@ -3,22 +3,24 @@ title: "Wavwait"
 sidebar_label: "Wavwait"
 ---
 
-### WAVwait
+## WAVwait (Оператор)
 
-**Устарело.** Команды WAV устарели. При запуске выводится предупреждение — `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Используйте вместо них [Sound](./sound.md), SoundPlay или SoundPlayer.
+**Устарело.** Операторы WAV устарели. При выполнении любого из них выводится предупреждение — `WAVPLAY suite is obsolete. Use SOUND/SOUNDPLAY/SOUNDPLAYER instead`. Используйте вместо него [SoundWait](./soundwait.md).
 
-#### Формат:
+### Формат
 
 **wavwait**
 
-#### Описание:
+### Описание
 
-Ждет, пока закончится текущий воспроизводимый WAV файл.
+Ждёт, пока не закончится воспроизводимый файл WAV.
 
-#### Смотри также:
+### См. также
 
-[Sound](./sound.md)
+[Say](./say.md), [Sound](./sound.md), [Volume](./volume.md), [SoundLength](./soundlength.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundWait](./soundwait.md)
 
-#### Впервые в версии:
+### История
 
-0.9.6t
+|        |                |
+|--------|----------------|
+| 0.9.6t | Новое в этой версии |

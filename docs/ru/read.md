@@ -3,18 +3,26 @@ title: "Read"
 sidebar_label: "Read"
 ---
 
-### Read
+## Read (Функция)
 
-#### Формат:
+### Формат
 
 **read**\
-**read**()\
-**read**( номер\_файла )
+**read** ( )\
+**read** ( [номер_открытого_файла](./integerexpressions.md) )
 
-#### Описание:
+возвращает [строковое_выражение](./stringexpressions.md)
 
-Читает и возвращает “токен” из открытого файла. Токен - это cтрока символов, разделенная пробелами или табуляцией или символом новая строка. Если *номер\_файла* не указан, используется номер нуль (0).
+### Описание
 
-#### Смотри также:
+Читает и возвращает лексему из открытого файла. Лексема — это любая последовательность символов, отделённая пробелом, табуляцией или переводом строки. Если номер файла не указан, используется файл номер ноль (0).
 
-[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Eof](./eof.md), [Exists](./exists.md), [Kill](./kill.md), [Open](./open.md), [Readline](./readline.md), [Reset](./reset.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writeline](./writeline.md)
+### См. также
+
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
+
+### История
+
+|     |     |
+|-----|-----|
+|     |     |

@@ -3,30 +3,34 @@ title: "Day"
 sidebar_label: "Day"
 ---
 
-### Day
+## Day (Функция)
 
-#### Формат:
+### Формат
 
 **day**\
-**day**()
+**day** ( )
 
-#### Описание:
+возвращает [целое_выражение](./integerexpressions.md)
 
-Возвращает день месяца (1-31) из текущей системной даты.
+### Описание
 
-#### Смотри также:
+Возвращает текущий день месяца по системным часам (1–31).
 
-[Hour](./hour.md), [Minute](./minute.md), [Month](./month.md), [Second](./second.md), [Year](./year.md)
+### См. также
 
-#### Пример:
+[Day](./day.md), [Hour](./hour.md), [Minute](./minute.md), [Month](./month.md), [Msec](./msec.md), [Second](./second.md), [Year](./year.md)
 
-    print "Сегодня ";
+### Пример
+
+    print "today's date is ";
     print (month + 1) + "/" + day + "/" + year
 
-Будет напечатано
+выведет
 
-    Сегодня 11/30/2010
+    today's date is 11/30/2009
 
-#### Впервые в версии:
+### История
 
-0.9.4
+|       |                |
+|-------|----------------|
+| 0.9.4 | Новое в этой версии |

@@ -3,23 +3,23 @@ title: "Printeroff"
 sidebar_label: "Printeroff"
 ---
 
-## PrinterOff (Statement)
+## PrinterOff (Оператор)
 
-### Format
+### Формат
 
 **printeroff**\
 **printer off**
 
-### Description
+### Описание
 
-Turns printing off. Completes the current print document and sends it to the print device or PDF file.
+Выключает печать. Завершает текущий документ печати и отправляет его на устройство печати или в PDF-файл.
 
-### See Also
+### См. также
 
-[Printercancel](../en/printercancel.md), [Printeroff](../en/printeroff.md), [Printeron](../en/printeron.md), [Printerpage](../en/printerpage.md)
+[Printercancel](./printercancel.md), [Printeroff](./printeroff.md), [Printeron](./printeron.md), [Printerpage](./printerpage.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.9.70 | New To Version |
+| 0.9.9.70 | Новое в этой версии |

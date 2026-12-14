@@ -3,37 +3,37 @@ title: "Fill"
 sidebar_label: "Fill"
 ---
 
-## Fill (Statement)
+## Fill (Оператор)
 
-### Format
+### Формат
 
-#### Create a One Dimensional Array and Fill With a Value
+#### Создать одномерный массив и заполнить его значением
 
-**dim** [variable](../en/variables.md) ( [array_size](../en/integerexpressions.md) ) **fill** [expression](../en/expressions.md)\
-**dim** [variable](../en/variables.md) \[ [array_size](../en/integerexpressions.md) \] **fill** [expression](../en/expressions.md)
+**dim** [переменная](./variables.md) ( [размер_массива](./integerexpressions.md) ) **fill** [выражение](./expressions.md)\
+**dim** [переменная](./variables.md) \[ [размер_массива](./integerexpressions.md) \] **fill** [выражение](./expressions.md)
 
-#### Create a Two Dimensional Array and Fill With a Value
+#### Создать двумерный массив и заполнить его значением
 
-**dim** [variable](../en/variables.md) ( [array_size_rows](../en/integerexpressions.md) , [array_size_columns](../en/integerexpressions.md)) **fill** [expression](../en/expressions.md)\
-**dim** [variable](../en/variables.md) \[ [array_size_rows](../en/integerexpressions.md) , [array_size_columns](../en/integerexpressions.md)\] **fill** [expression](../en/expressions.md)
+**dim** [переменная](./variables.md) ( [число_строк](./integerexpressions.md) , [число_столбцов](./integerexpressions.md)) **fill** [выражение](./expressions.md)\
+**dim** [переменная](./variables.md) \[ [число_строк](./integerexpressions.md) , [число_столбцов](./integerexpressions.md)\] **fill** [выражение](./expressions.md)
 
-#### Fill an Existing Array With a Single Value
+#### Заполнить существующий массив одним значением
 
-**dim** [variable](../en/variables.md) **fill** [expression](../en/expressions.md)\
-**dim** [variable](../en/variables.md)\[\] **fill** [expression](../en/expressions.md)\
-[variable](../en/variables.md) **fill** [expression](../en/expressions.md)\
-[variable](../en/variables.md)\[\] **fill** [expression](../en/expressions.md)
+**dim** [переменная](./variables.md) **fill** [выражение](./expressions.md)\
+**dim** [переменная](./variables.md)\[\] **fill** [выражение](./expressions.md)\
+[переменная](./variables.md) **fill** [выражение](./expressions.md)\
+[переменная](./variables.md)\[\] **fill** [выражение](./expressions.md)
 
-### Description
+### Описание
 
-Fills a newly dimensioned or previously dimensioned array with a single value.
+Заполняет одним значением только что созданный или уже существующий массив.
 
-### See Also
+### См. также
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Mat](../en/mat.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Mat](./mat.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)
 
-### History
+### История
 
 |            |                |
 |------------|----------------|
-| 1.99.99.56 | New to version |
+| 1.99.99.56 | Новое в этой версии |

@@ -3,20 +3,20 @@ title: "Confirm"
 sidebar_label: "Confirm"
 ---
 
-## Confirm (Function)
+## Confirm (Функция)
 
-### Format
+### Формат
 
-**confirm** ( [prompt](../en/expressions.md) )\
-**confirm** ( [prompt](../en/expressions.md), [boolean_expression](../en/booleanexpressions.md))
+**confirm** ( [подсказка](./expressions.md) )\
+**confirm** ( [подсказка](./expressions.md), [логическое_выражение](./booleanexpressions.md))
 
-returns [boolean_expression](../en/booleanexpressions.md)
+возвращает [логическое_выражение](./booleanexpressions.md)
 
-### Description
+### Описание
 
-This function displays a message box with “Yes” and “No” buttons. A true value will be returned when the user selects “Yes” and false will be returned when “No” is selected. You may set the default button by setting a second argument to true or false.
+Эта функция показывает окно сообщения с кнопками “Yes” и “No” («Да» и «Нет»). Если пользователь выберет “Yes”, возвращается истина, если “No” — ложь. Кнопку по умолчанию можно выбрать, передав вторым аргументом true или false.
 
-### Example
+### Пример
 
     ans = confirm("Do you wish to continue")
     if ans then
@@ -26,15 +26,15 @@ This function displays a message box with “Yes” and “No” buttons. A true
        end
     end if
 
-draws\
+показывает\
 ![Confirm](@site/static/img/wiki/confirm.png)
 
-### See Also
+### См. также
 
-[Alert](../en/alert.md), [Confirm](../en/confirm.md), [Input](../en/input.md), [Input Float](../en/input.md), [Input Integer](../en/input.md), [Input String](../en/input.md), [Key](../en/key.md), [Keypressed](../en/keypressed.md), [Prompt](../en/prompt.md)
+[Alert](./alert.md), [Confirm](./confirm.md), [Input](./input.md), [Input Float](./input.md), [Input Integer](./input.md), [Input String](./input.md), [Key](./key.md), [Keypressed](./keypressed.md), [Prompt](./prompt.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.9.42 | New to Version |
+| 0.9.9.42 | Новое в этой версии |

@@ -1,15 +1,15 @@
 ---
-title: "Lists"
-sidebar_label: "Lists"
+title: "Списки"
+sidebar_label: "Списки"
 ---
 
-## Array List - 1 and 2 Dimensional Values
+## Список массива — одномерные и двумерные значения
 
-An Array List is either a one dimensional set of values separated by commas and enclosed in braces { }, or a list of Array Lists containing two dimensions of data. You may use Array Lists in many statements that are expecting arrays and can be used to create arrays without the dim statement.
+Список массива — это либо одномерный набор значений через запятую в фигурных скобках { }, либо список таких списков, содержащий двумерные данные. Списки можно использовать во многих операторах, которые ожидают массив, а также для создания массивов без оператора dim.
 
-The [Explode](../en/explode.md) and [Explodex](../en/explodex.md) functions also return a list that may be used wherever lists are allowed.
+Функции [Explode](./explode.md) и [Explodex](./explodex.md) тоже возвращают список, который можно использовать везде, где допустимы списки.
 
-### Example
+### Пример
 
     words = {"how","now","brown","cow"}
     for n = 0 to words[?]-1
@@ -18,30 +18,30 @@ The [Explode](../en/explode.md) and [Explodex](../en/explodex.md) functions also
 
     sound {{200,200},{400,300},{200,200}}
 
-### Writing a List Over Several Lines
+### Запись списка на нескольких строках
 
-A list may be written over as many lines as it needs to read well. Inside the braces { } the end of a line does not end the statement, so the rows of a two dimensional list may be laid out one to a line. The braces themselves may sit on lines of their own, and blank lines between the rows are ignored.
+Список можно записать на стольких строках, сколько нужно, чтобы его было удобно читать. Внутри фигурных скобок { } конец строки не завершает оператор, так что строки двумерного списка можно располагать по одной на строку текста. Сами скобки могут стоять на отдельных строках, а пустые строки между строками списка игнорируются.
 
     level = {{1,1,1,1,1},
              {1,0,0,0,1},
              {1,0,2,0,1},
              {1,1,1,1,1}}
 
-A [remark](../en/rem.md) may also be written inside the braces, so that the rows can be annotated as they are laid out.
+Внутри скобок можно также писать [комментарий](./rem.md), чтобы снабжать строки пояснениями.
 
-    grid = {              # the first six whole numbers
-       # the top row
+    grid = {              # первые шесть целых чисел
+       # верхняя строка
        {1,2,3},
-       # and the bottom row
+       # и нижняя строка
        {4,5,6}
     }
 
-The same applies to a [Map List](../en/maplist.md).
+То же самое относится к [списку map](./maplist.md).
 
-### History
+### История
 
 |  |  |
 |----|----|
-| 1.99.99.55 | Added two dimensional lists |
-| 2.0.0.0 | Clarified Difference between List of Values (Array) and [Map List - Keys and Values](../en/maplist.md) |
-| 2.1.2 | Lists may be written over several lines, with remarks inside the braces |
+| 1.99.99.55 | Добавлены двумерные списки |
+| 2.0.0.0 | Уточнена разница между списком значений (массив) и [списком map — ключи и значения](./maplist.md) |
+| 2.1.2 | Списки можно писать на нескольких строках, с комментариями внутри фигурных скобок |

@@ -3,37 +3,37 @@ title: "If / Then"
 sidebar_label: "If / Then"
 ---
 
-## If / Then (Statement)
+## If / Then (Оператор)
 
-### Format
+### Формат
 
-**if** [boolean_expression](../en/booleanexpressions.md) **then** [statement](../en/programsyntax.md)\
-**if** [boolean_expression](../en/booleanexpressions.md) **then** [statement](../en/programsyntax.md) **else** [statement](../en/programsyntax.md)\
-**if** [boolean_expression](../en/booleanexpressions.md) **then** [compound_statement](../en/compoundstatementprogramsyntax.md)\
-**if** [boolean_expression](../en/booleanexpressions.md) **then** [compound_statement](../en/compoundstatementprogramsyntax.md) **else** [compound_statement](../en/compoundstatementprogramsyntax.md)\
+**if** [логическое_выражение](./booleanexpressions.md) **then** [оператор](./programsyntax.md)\
+**if** [логическое_выражение](./booleanexpressions.md) **then** [оператор](./programsyntax.md) **else** [оператор](./programsyntax.md)\
+**if** [логическое_выражение](./booleanexpressions.md) **then** [составной_оператор](./compoundstatementprogramsyntax.md)\
+**if** [логическое_выражение](./booleanexpressions.md) **then** [составной_оператор](./compoundstatementprogramsyntax.md) **else** [составной_оператор](./compoundstatementprogramsyntax.md)\
 
 ------------------------------------------------------------------------
 
-**if** [boolean_expression](../en/booleanexpressions.md) **then**\
-[statement(s)](../en/programsyntax.md)\
+**if** [логическое_выражение](./booleanexpressions.md) **then**\
+[оператор(ы)](./programsyntax.md)\
 **end if**
 
 ------------------------------------------------------------------------
 
-**if** [boolean_expression](../en/booleanexpressions.md) **then**\
-[statement(s)](../en/programsyntax.md)\
+**if** [логическое_выражение](./booleanexpressions.md) **then**\
+[оператор(ы)](./programsyntax.md)\
 **else**\
-[statement(s)](../en/programsyntax.md)\
+[оператор(ы)](./programsyntax.md)\
 **end if**
 
-### Description
+### Описание
 
-A single line IF evaluates *booleanexpr*, when true the [statement(s)](../en/programsyntax.md) following the then is executed, otherwise execution continues on the next line. There are also two forms of a multi-line if statement, one with a true block and one with a true and a false block of code to execute.
+Однострочный IF вычисляет *логическое_выражение*; если оно истинно, выполняются [оператор(ы)](./programsyntax.md) после then, иначе выполнение продолжается со следующей строки. Есть также две формы многострочного if: с блоком кода для истинного случая и с блоками для истинного и ложного случаев.
 
-### Example
+### Пример
 
     print "Guess my letter - press a key"
-    # wait for the user to press a key
+    # ждать, пока пользователь нажмёт клавишу
     do
       a = key
       pause .01
@@ -47,13 +47,13 @@ A single line IF evaluates *booleanexpr*, when true the [statement(s)](../en/pro
     #
     end
 
-### See Also
+### См. также
 
-[Begin Case / Case / End Case](../en/case.md), [Call](../en/call.md), [Continue Do](../en/continuedo.md), [Continue For](../en/continuefor.md), [Continue While](../en/continuewhile.md), [Do / Until](../en/do.md), [End](../en/end.md), [Exit Do](../en/exitdo.md), [Exit For](../en/exitfor.md), [Exit While](../en/exitwhile.md), [For / Next](../en/for.md), [For Each / Next](../en/foreach.md), [Function](../en/function.md), [Global](../en/global.md), [Goto](../en/goto.md), [Gosub](../en/gosub.md), [If Then](../en/if.md), [Pause](../en/pause.md), [Ref](../en/ref.md), [Rem](../en/rem.md), [Return](../en/return.md), [Subroutine](../en/subroutine.md), [While / End While](../en/while.md)
+[Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
-### History
+### История
 
 |         |                                  |
 |---------|----------------------------------|
-| 0.9.4g  | Multiple line If/Then/Else/EndIf |
-| 1.1.0.0 | Added single line If/Then/Else   |
+| 0.9.4g  | Многострочный If/Then/Else/EndIf |
+| 1.1.0.0 | Добавлен однострочный If/Then/Else |

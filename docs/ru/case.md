@@ -3,24 +3,24 @@ title: "Case"
 sidebar_label: "Case"
 ---
 
-## Begin Case / Case / End Case (Statement)
+## Begin Case / Case / End Case (Оператор)
 
-### Format
+### Формат
 
 **begin case**\
-(tab)**case** [boolean_expression](../en/booleanexpressions.md)\
-(tab)(tab)[statement(s)](../en/programsyntax.md)\
-(tab)**case** [boolean_expression](../en/booleanexpressions.md)\
-(tab)(tab)[statement(s)](../en/programsyntax.md)\
+(tab)**case** [логическое_выражение](./booleanexpressions.md)\
+(tab)(tab)[оператор(ы)](./programsyntax.md)\
+(tab)**case** [логическое_выражение](./booleanexpressions.md)\
+(tab)(tab)[оператор(ы)](./programsyntax.md)\
 (tab)**else**\
-(tab)(tab)[statement(s)](../en/programsyntax.md)\
+(tab)(tab)[оператор(ы)](./programsyntax.md)\
 **end case**
 
-### Description
+### Описание
 
-The **case** structure allows the programmer to create a structure to test multiple conditions. Only the first true condition is executed and all of the other conditions are skipped. If there is an optional **else** as the last condition this will be executed if no other conditions are met.
+Конструкция **case** позволяет проверить несколько условий. Выполняется только первое истинное условие, все остальные пропускаются. Если последним условием стоит необязательный **else**, он выполняется, когда ни одно другое условие не выполнено.
 
-### Example
+### Пример
 
     for t = 1 to 10
        begin case
@@ -33,7 +33,7 @@ The **case** structure allows the programmer to create a structure to test multi
        end case
     next t
 
-displays:
+выводит:
 
     1 is less than 3
     2 is less than 3
@@ -46,12 +46,12 @@ displays:
     9 is 7 or larger
     10 is 7 or larger
 
-### See Also
+### См. также
 
-[Begin Case / Case / End Case](../en/case.md), [Call](../en/call.md), [Continue Do](../en/continuedo.md), [Continue For](../en/continuefor.md), [Continue While](../en/continuewhile.md), [Do / Until](../en/do.md), [End](../en/end.md), [Exit Do](../en/exitdo.md), [Exit For](../en/exitfor.md), [Exit While](../en/exitwhile.md), [For / Next](../en/for.md), [For Each / Next](../en/foreach.md), [Function](../en/function.md), [Global](../en/global.md), [Goto](../en/goto.md), [Gosub](../en/gosub.md), [If Then](../en/if.md), [Pause](../en/pause.md), [Ref](../en/ref.md), [Rem](../en/rem.md), [Return](../en/return.md), [Subroutine](../en/subroutine.md), [While / End While](../en/while.md)
+[Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 1.0.0.9 | New To Version |
+| 1.0.0.9 | Новое в этой версии |

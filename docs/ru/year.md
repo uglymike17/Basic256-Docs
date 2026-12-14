@@ -3,30 +3,34 @@ title: "Year"
 sidebar_label: "Year"
 ---
 
-### Year
+## Year (Функция)
 
-#### Формат:
+### Формат
 
 **year**\
-**year**()
+**year** ( )
 
-#### Описание:
+возвращает [целое_выражение](./integerexpressions.md)
 
-Возвращает 4 цифры года из текущей системной даты.
+### Описание
 
-#### Смотри также:
+Возвращает текущий год по системным часам (4 цифры).
 
-[Day](./day.md), [Hour](./hour.md), [Minute](./minute.md), [Month](./month.md), [Second](./second.md)
+### Пример
 
-#### Пример:
-
-    print "Сегодня ";
+    print "today's date is ";
     print (month + 1) + "/" + day + "/" + year
 
-Будет напечатано
+выведет
 
-    Сегодня 11/30/2010
+    today's date is 11/30/2009
 
-#### Впервые в версии:
+### См. также
 
-0.9.4
+[Day](./day.md), [Hour](./hour.md), [Minute](./minute.md), [Month](./month.md), [Msec](./msec.md), [Second](./second.md), [Year](./year.md)
+
+### История
+
+|       |                |
+|-------|----------------|
+| 0.9.4 | Новое в этой версии |

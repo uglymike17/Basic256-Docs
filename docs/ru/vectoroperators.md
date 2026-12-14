@@ -1,117 +1,117 @@
 ---
-title: "Vector Operators"
-sidebar_label: "Vector Operators"
+title: "Векторные операции"
+sidebar_label: "Векторные операции"
 ---
 
 ## Dot, Cross, Norm, Unit
 
-### Format
+### Формат
 
-[vectorA](../en/arrays.md) **dot** [vectorB](../en/arrays.md)\
-[vectorA](../en/arrays.md) **cross** [vectorB](../en/arrays.md)\
-**norm** ( [vector](../en/arrays.md) )\
-**unit** ( [vector](../en/arrays.md) )
+[векторA](./arrays.md) **dot** [векторB](./arrays.md)\
+[векторA](./arrays.md) **cross** [векторB](./arrays.md)\
+**norm** ( [вектор](./arrays.md) )\
+**unit** ( [вектор](./arrays.md) )
 
-### Description
+### Описание
 
-The vector operators do the arithmetic of vectors on ordinary BASIC-256 [arrays](../en/arrays.md). They are not a new kind of variable — a vector is just an array holding the numbers of the vector, made with [Dim](../en/dim.md) or written out as an [array literal](../en/arrays.md).
+Векторные операции выполняют векторную арифметику над обычными [массивами](./arrays.md) BASIC-256. Это не новый вид переменных — вектор просто массив, содержащий числа вектора, созданный через [Dim](./dim.md) или записанный как [литерал массива](./arrays.md).
 
-    Velocity = {3, 4}          # a two dimensional vector
-    Facing = {0, 0, 1}         # a three dimensional one
+    Velocity = {3, 4}          # двумерный вектор
+    Facing = {0, 0, 1}         # трёхмерный вектор
 
-An array is read as a plain list of its elements, in the order they are stored, so a row, a column, and whatever [Mat Trn](../en/mat.md) hands back all work as vectors. Only the **number** of elements has to agree between the two sides — not the shape.
+Массив читается как простой список его элементов в порядке хранения, так что строка, столбец и всё, что возвращает [Mat Trn](./mat.md), работают как векторы. Совпадать с обеих сторон должно только **число** элементов, а не форма.
 
-| Operator | Gives | Description |
+| Операция | Даёт | Описание |
 |----|----|----|
-| a **dot** b | a number | The dot product. How much the two vectors point the same way. |
-| a **cross** b | a vector, or a number | The cross product. A vector when both sides have three elements; the single turning number when both have two. |
-| **norm**(v) | a number | The length of the vector. |
-| **unit**(v) | a vector | The same vector scaled to length one. |
+| a **dot** b | число | Скалярное произведение. Насколько два вектора направлены в одну сторону. |
+| a **cross** b | вектор или число | Векторное произведение. Вектор, когда у обеих сторон по три элемента; одно число поворота, когда по два. |
+| **norm**(v) | число | Длина вектора. |
+| **unit**(v) | вектор | Тот же вектор, приведённый к длине один. |
 
-Whole numbers stay whole numbers. The dot product of two vectors of integers is an integer, exactly as **a \* b** is for two single values, and a fraction anywhere makes the answer a fraction. **norm** and **unit** are the exception — a square root is not a whole number except by accident, so their answers are always decimal numbers.
+Целые числа остаются целыми. Скалярное произведение двух векторов из целых чисел — целое число, точно как **a \* b** для двух отдельных значений, а дробь в любом месте делает ответ дробным. Исключение — **norm** и **unit**: квадратный корень бывает целым лишь случайно, поэтому их ответы всегда дробные числа.
 
 #### Dot
 
-**a dot b** multiplies the two vectors element by element and adds up the results.
+**a dot b** перемножает два вектора поэлементно и складывает результаты.
 
     print {1,2,3} dot {4,5,6}
 
-prints
+выводит
 
     32
 
-because 1×4 + 2×5 + 3×6 is 32.
+потому что 1×4 + 2×5 + 3×6 равно 32.
 
-The dot product is the same whichever way round it is written, and it is zero exactly when the two vectors are at right angles to each other. It is also **norm**(a) × **norm**(b) × the cosine of the angle between them, which is the usual way to get that angle:
+Скалярное произведение не зависит от порядка множителей, и оно равно нулю ровно тогда, когда два вектора перпендикулярны. Оно также равно **norm**(a) × **norm**(b) × косинус угла между ними — обычный способ найти этот угол:
 
     cosine = (a dot b) / (norm(a) * norm(b))
     print degrees(acos(cosine))
 
-Both vectors must have the same number of elements. Any number of elements will do — two, three, or a hundred.
+У обоих векторов должно быть одинаковое число элементов. Подходит любое число элементов — два, три или сто.
 
 #### Cross
 
-**a cross b** in three dimensions gives the vector at right angles to both of them:
+**a cross b** в трёх измерениях даёт вектор, перпендикулярный обоим:
 
     c = {1,2,3} cross {4,5,6}
     print c[0,0]; ","; c[0,1]; ","; c[0,2]
 
-prints
+выводит
 
     -3,6,-3
 
-The answer takes the shape of the left hand vector, so a row crossed with anything gives a row and a column gives a column.
+Ответ принимает форму левого вектора, так что строка, умноженная на что угодно, даёт строку, а столбец — столбец.
 
-**a cross b** in two dimensions gives a single number instead of a vector — the number that would be the third element of the three dimensional answer:
+**a cross b** в двух измерениях даёт вместо вектора одно число — то, что было бы третьим элементом трёхмерного ответа:
 
     print {3,4} cross {5,6}
 
-prints
+выводит
 
     -2
 
-The sign of that number says which way round the two vectors turn, which is how a two dimensional program finds a torque, a winding order, or which side of a line a point falls on. It is zero when the two vectors are parallel.
+Знак этого числа говорит, в какую сторону поворачивают два вектора; так двумерная программа находит момент силы, порядок обхода или сторону прямой, по которую лежит точка. Оно равно нулю, когда векторы параллельны.
 
-A cross product of anything but two or three elements is an error.
+Векторное произведение векторов, у которых не два и не три элемента, — ошибка.
 
 #### Norm
 
-**norm**(v) is the length of the vector — the square root of the sum of the squares of its elements, which is the same as the square root of **v dot v**.
+**norm**(v) — длина вектора: квадратный корень из суммы квадратов его элементов, то есть квадратный корень из **v dot v**.
 
     print norm({3,4})
 
-prints
+выводит
 
     5.0
 
-It works for any number of elements, and the answer is always a decimal number.
+Работает для любого числа элементов, и ответ всегда дробное число.
 
 #### Unit
 
-**unit**(v) is the same vector scaled to length one, in the shape it came in. It is a direction with the distance taken out of it, which is what a program wants whenever something should move at a set speed however far away its target is.
+**unit**(v) — тот же вектор, приведённый к длине один, в той же форме, в которой он пришёл. Это направление, из которого убрано расстояние, — то, что нужно программе всякий раз, когда что-то должно двигаться с заданной скоростью, как бы далеко ни была цель.
 
     u = unit({3,4})
     print u[0,0]; ","; u[0,1]
 
-prints
+выводит
 
     0.6,0.8
 
-Every element of the answer is a decimal number. **unit** of a vector with no length — one whose elements are all zero — is an error, because there is no direction to give back.
+Каждый элемент ответа — дробное число. **unit** от вектора без длины — все элементы которого равны нулю — ошибка, потому что направления, которое можно вернуть, нет.
 
-#### Order of Operations
+#### Порядок выполнения операций
 
-**cross** binds more tightly than **dot**, and both bind more tightly than a comparison, so the two triple products read the way they are written on paper and a dot product may be compared without brackets:
+**cross** связывает сильнее, чем **dot**, а обе связывают сильнее, чем сравнение, так что два тройных произведения читаются так, как их пишут на бумаге, а скалярное произведение можно сравнивать без скобок:
 
     a dot b cross c        is    a dot (b cross c)
     a cross b dot c        is    (a cross b) dot c
     if a dot b = 0 then    is    if (a dot b) = 0 then
 
-See [Order of Operations](../en/orderofoperators.md) for where they sit among the rest.
+Где они стоят среди остальных операций, см. [Порядок выполнения операций](./orderofoperators.md).
 
-### Example
+### Пример
 
-    # the angle between two vectors, and the direction at right angles to both
+    # угол между двумя векторами и направление, перпендикулярное обоим
 
     a = {1, 0, 0}
     b = {0, 1, 0}
@@ -130,7 +130,7 @@ See [Order of Operations](../en/orderofoperators.md) for where they sit among th
     print "unit of {3,4} = "; u[0,0]; ","; u[0,1]
     print "and its length = "; norm(u)
 
-will print
+выведет
 
     a dot b       = 0
     angle         = 90 degrees
@@ -141,28 +141,28 @@ will print
     unit of {3,4} = 0.6,0.8
     and its length = 1.0
 
-### Errors
+### Ошибки
 
-All of these may be caught with [Try](../en/try.md) or [OnError](../en/onerror.md).
+Все эти ошибки можно перехватить с помощью [Try](./try.md) или [OnError](./onerror.md).
 
-| Error | Cause |
+| Ошибка | Причина |
 |----|----|
-| 136 | An operand is not an array. |
-| 137 | **dot** or **cross** was given two vectors with different numbers of elements. |
-| 138 | **cross** was given vectors of anything but two or three elements. |
-| 139 | An element of the vector has never been given a value. |
-| 140 | **unit** was given a vector of length zero. |
+| 136 | Операнд не является массивом. |
+| 137 | **dot** или **cross** получили два вектора с разным числом элементов. |
+| 138 | **cross** получила векторы, у которых не два и не три элемента. |
+| 139 | Элементу вектора ни разу не было присвоено значение. |
+| 140 | **unit** получила вектор нулевой длины. |
 
-### A Longer Example
+### Более длинный пример
 
-The program **Examples/Physics/VectorProducts.kbs**, included with BASIC-256, takes each of the four operators in turn: the angle between two arrows with **dot**, which side of a line a point falls on with the two dimensional **cross**, a ball that chases the mouse at a steady speed with **unit**, and a turning triangle lit by the direction it faces — which is **unit** of the **cross** product of two of its edges, shaded by its **dot** product with the light.
+Программа **Examples/Physics/VectorProducts.kbs**, входящая в BASIC-256, по очереди показывает все четыре операции: угол между двумя стрелками с помощью **dot**, по какую сторону прямой лежит точка с помощью двумерного **cross**, мяч, который с постоянной скоростью гонится за мышью, с помощью **unit**, и вращающийся треугольник, освещённый в зависимости от того, куда он обращён, — это **unit** от **cross**-произведения двух его рёбер, затенённый по **dot**-произведению со светом.
 
-### See Also
+### См. также
 
-[Array Lengths](../en/arraylength.md), [Arrays](../en/arrays.md), [Dim](../en/dim.md), [Mat](../en/mat.md), [OnError](../en/onerror.md), [Operators](../en/operators.md), [Order Of Operations](../en/orderofoperators.md), [Sqr](../en/sqr.md), [Try](../en/try.md)
+[Размеры массива](./arraylength.md), [Arrays](./arrays.md), [Dim](./dim.md), [Mat](./mat.md), [OnError](./onerror.md), [Operators](./operators.md), [Порядок операций](./orderofoperators.md), [Sqr](./sqr.md), [Try](./try.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 2.2     | New To Version |
+| 2.2     | Новое в этой версии |

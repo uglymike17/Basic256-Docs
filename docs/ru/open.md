@@ -3,26 +3,38 @@ title: "Open"
 sidebar_label: "Open"
 ---
 
-### Open
+## Open и Openb (Оператор)
 
-#### Формат:
+### Формат
 
-**open** имя\_файла\
-**open**( имя\_файла )\
-**open** номер\_файла, имя\_файла\
-**open**( номер\_файла, имя\_файла )
+**open** [имя_файла](./stringexpressions.md)\
+**open**([имя_файла](./stringexpressions.md))\
+**open** [номер_открытого_файла](./integerexpressions.md), [имя_файла](./stringexpressions.md)\
+**open**([номер_открытого_файла](./integerexpressions.md), [имя_файла](./stringexpressions.md))\
+**openb** [имя_файла](./stringexpressions.md)\
+**openb**([имя_файла](./stringexpressions.md))\
+**openb** [номер_открытого_файла](./integerexpressions.md), [имя_файла](./stringexpressions.md)\
+**openb**([номер_открытого_файла](./integerexpressions.md), [имя_файла](./stringexpressions.md))
 
-#### Описание:
+### Описание
 
-Открывает файл на чтение и запись. Параметр *имя\_файла* представляет собой абсолютный или относительный путь. Если номер файла не указан, используется номер нуль (0). В BASIC-256 может быть открыто не более 8 файлов одновременно. Номера файлов лежат в диапазоне от 0 до 7. Если открыть новый файл с номером уже открытого файла, ранее открытый файл автоматически закрывается.
+Открывает файл для чтения и записи. [имя_файла](./stringexpressions.md) задаётся строкой и может быть абсолютным или относительным путём. Если номер файла не указан, используется файл номер ноль (0).\
+Openb открывает файл в «безопасном для двоичных данных» режиме. Такое открытие рекомендуется для файлов, ввод-вывод которых выполняется операторами [Readbyte](./readbyte.md) и [Writebyte](./writebyte.md).
 
-#### Разрешения
+### Примечание
 
-Программа может свободно работать с файлами в своей собственной папке. Для
-всего, что находится за её пределами, запрашивается разрешение пользователя;
-если в нём отказано, оператор завершается ошибкой `ERROR_PERMISSION`.
-См. [File and Folder Permissions](../en/filepermissions.md).
+В BASIC256 одновременно может быть открыто до 8 файлов. Файлы нумеруются от 0 до 7. Если открыть файл под номером, под которым уже открыт другой файл, открытый файл закроется.
 
-#### Смотри также:
+### Разрешения
 
-[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Eof](./eof.md), [Exists](./exists.md), [Kill](./kill.md), [Read](./read.md), [Readline](./readline.md), [Reset](./reset.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writeline](./writeline.md)
+Открываемый файл проверяется. Файл в собственной папке программы или ниже открывается без вопросов; для файла в другом месте компьютера у пользователя запрашивается разрешение, и при отказе оператор завершается ошибкой `ERROR_PERMISSION`. Решение принимается здесь и только один раз — операторы, которые затем читают из открытого файла или пишут в него, повторно не проверяются. Путь, полученный из [OpenFileDialog или SaveFileDialog](./opensavefiledialog.md), выбран пользователем и открывается без дополнительного вопроса. См. [Разрешения для файлов и папок](./filepermissions.md).
+
+### См. также
+
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
+
+### История
+
+|       |                                      |
+|-------|--------------------------------------|
+| 0.9.? | добавлен openb для открытия двоичных файлов |

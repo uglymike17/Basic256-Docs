@@ -1,26 +1,26 @@
 ---
-title: "Arithmetic Operators"
-sidebar_label: "Arithmetic Operators"
+title: "Арифметические операции"
+sidebar_label: "Арифметические операции"
 ---
 
-#### Arithmetic Operators
+#### Арифметические операции
 
-Arithmetic operators are simply the operations of simple math with integer and floating point numbers.
+Арифметические операции — это действия обычной математики над целыми и дробными (с плавающей точкой) числами.
 
-| Arithmetic Operators |  |  |  |
+| Арифметические операции |  |  |  |
 |----|----|----|----|
-| Operator | Name | Example | Comments |
-| \+ | Addition | a + b | Add two numeric values. If both are an integer, then the result will be an integer. If one or both are floating point numbers then the result will be floating point. If one or both values are strings the plus operator will concatenate the strings. |
-| \- | Subtraction | a - b | Subtract two numeric values. If both were integer and the operation did not overflow then an integer will be returned else a floating point number will be the result. |
-| \* | Multiplication | a \* b | Multiply the two numbers. If both were integer and the operation did not overflow then an integer will be returned else a floating point number will be the result. |
-| / | Division | a / b | Returns a floating point number of times that b goes into a. |
-| \\ | Integer Division | a \\ b | Returns the number of whole times that b goes into a. |
-| % | Modulo | a % b | Returns the remainder of the integer division of a and b. |
-| mod | Modulo | a mod b | Returns the remainder of the integer division of a and b. Word form of `%`. |
+| Операция | Название | Пример | Комментарий |
+| \+ | Сложение | a + b | Складывает два числа. Если оба целые, результат будет целым. Если одно или оба числа дробные, результат будет дробным. Если одно или оба значения — строки, плюс соединяет (конкатенирует) строки. |
+| \- | Вычитание | a - b | Вычитает одно число из другого. Если оба были целыми и не произошло переполнения, возвращается целое число, иначе результат будет дробным. |
+| \* | Умножение | a \* b | Перемножает два числа. Если оба были целыми и не произошло переполнения, возвращается целое число, иначе результат будет дробным. |
+| / | Деление | a / b | Возвращает дробное число — сколько раз b содержится в a. |
+| \\ | Целочисленное деление | a \\ b | Возвращает, сколько целых раз b содержится в a. |
+| % | Остаток от деления | a % b | Возвращает остаток от целочисленного деления a на b. |
+| mod | Остаток от деления | a mod b | Возвращает остаток от целочисленного деления a на b. Словесная форма `%`. |
 
-### History
+### История
 
 |         |                                             |
 |---------|---------------------------------------------|
-| 2.0.0.0 | Added ‘mod’ alias for modulo.               |
-| 2.2     | ‘mod’ may be written in any capitalisation. |
+| 2.0.0.0 | Добавлен синоним ‘mod’ для остатка от деления. |
+| 2.2     | ‘mod’ можно писать в любом регистре. |

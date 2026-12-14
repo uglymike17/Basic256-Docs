@@ -3,29 +3,29 @@ title: "SoundSeek"
 sidebar_label: "SoundSeek"
 ---
 
-## SoundSeek (Statement)
+## SoundSeek (Оператор)
 
-### Format
+### Формат
 
-**soundseek** *player#*, *position*
+**soundseek** *номер_плеера*, *позиция*
 
-### Description
+### Описание
 
-Moves the playback position of a sound instance to *position* seconds from the start. *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md); *position* is a [numeric_expression](../en/numericexpressions.md) in seconds (fractions allowed).
+Перемещает позицию воспроизведения экземпляра звука на *позиция* секунд от начала. *номер_плеера* — целый идентификатор, который возвращает [SoundPlayer](./soundplayer.md); *позиция* — [числовое_выражение](./numericexpressions.md) в секундах (допускаются дробные).
 
-For some media the sound may not be seekable at the very moment playback starts; in that case the interpreter waits briefly (up to two seconds) for it to become seekable.
+Для некоторых медиафайлов перемотка может быть недоступна в самый момент начала воспроизведения; тогда интерпретатор немного ждёт (до двух секунд), пока она не станет доступна.
 
-### Example
+### Пример
 
     music = soundplayer("song.mp3")
     soundplay music
-    soundseek music, 30.0    # jump 30 seconds in
+    soundseek music, 30.0    # перейти на 30 секунд вперёд
     print soundposition(music)
 
-### See Also
+### См. также
 
-[Sound](../en/sound.md), [SoundLength](../en/soundlength.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [SoundPosition](../en/soundposition.md), [SoundStop](../en/soundstop.md)
+[Sound](./sound.md), [SoundLength](./soundlength.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [SoundPosition](./soundposition.md), [SoundStop](./soundstop.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

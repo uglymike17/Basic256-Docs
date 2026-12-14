@@ -3,26 +3,26 @@ title: "ImageCentered"
 sidebar_label: "ImageCentered"
 ---
 
-## ImageCentered (Statement)
+## ImageCentered (Оператор)
 
-### Format
+### Формат
 
-**imagecentered** [image](../en/stringexpressions.md), [x](../en/integerexpressions.md), [y](../en/integerexpressions.md)\
-**imagecentered** [image](../en/stringexpressions.md), [x](../en/integerexpressions.md), [y](../en/integerexpressions.md), [scale](../en/floatexpressions.md)\
-**imagecentered** [image](../en/stringexpressions.md), [x](../en/integerexpressions.md), [y](../en/integerexpressions.md), [scale](../en/floatexpressions.md), [radians](../en/floatexpressions.md)\
-**imagecentered** [image](../en/stringexpressions.md), [x](../en/integerexpressions.md), [y](../en/integerexpressions.md), [scale](../en/floatexpressions.md), [radians](../en/floatexpressions.md), [opacity](../en/floatexpressions.md)
+**imagecentered** [изображение](./stringexpressions.md), [x](./integerexpressions.md), [y](./integerexpressions.md)\
+**imagecentered** [изображение](./stringexpressions.md), [x](./integerexpressions.md), [y](./integerexpressions.md), [масштаб](./floatexpressions.md)\
+**imagecentered** [изображение](./stringexpressions.md), [x](./integerexpressions.md), [y](./integerexpressions.md), [масштаб](./floatexpressions.md), [радианы](./floatexpressions.md)\
+**imagecentered** [изображение](./stringexpressions.md), [x](./integerexpressions.md), [y](./integerexpressions.md), [масштаб](./floatexpressions.md), [радианы](./floatexpressions.md), [непрозрачность](./floatexpressions.md)
 
-### Description
+### Описание
 
-Draws an image held in memory onto the graphics output so that its center is at (*x*, *y*), optionally scaled, rotated, and made partly transparent. Unlike [ImageDraw](../en/imagedraw.md) (which positions by the top-left corner and alters nothing), this centers the picture on the point — convenient for sprites, dials, and anything you rotate about its middle. The stored image is not changed.
+Рисует изображение из памяти в окне графики так, чтобы его центр оказался в точке (*x*, *y*), при необходимости с масштабом, поворотом и частичной прозрачностью. В отличие от [ImageDraw](./imagedraw.md) (который располагает изображение по левому верхнему углу и ничего не меняет), этот оператор центрирует картинку на точке — удобно для спрайтов, циферблатов и всего, что вращается вокруг своей середины. Сохранённое изображение не меняется.
 
-- *scale* — size multiplier (1.0 = original size). Defaults to 1.0.
-- *radians* — rotation about the center, in radians (see [Radians](../en/radians.md)). Defaults to 0.
-- *opacity* — 0.0 (invisible) to 1.0 (opaque). Defaults to 1.0.
+- *масштаб* — множитель размера (1.0 = исходный размер). По умолчанию 1.0.
+- *радианы* — поворот вокруг центра в радианах (см. [Radians](./radians.md)). По умолчанию 0.
+- *непрозрачность* — от 0.0 (невидимо) до 1.0 (непрозрачно). По умолчанию 1.0.
 
-Smoothing of the scaled/rotated result follows [ImageSmooth](../en/imagesmooth.md).
+Сглаживание масштабированного или повёрнутого результата определяется [ImageSmooth](./imagesmooth.md).
 
-### Example
+### Пример
 
     a = imageload("wheel.png")
     for angle = 0 to 350 step 10
@@ -32,10 +32,10 @@ Smoothing of the scaled/rotated result follows [ImageSmooth](../en/imagesmooth.m
         pause 0.05
     next angle
 
-### See Also
+### См. также
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

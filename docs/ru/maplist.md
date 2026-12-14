@@ -3,15 +3,15 @@ title: "Maplist"
 sidebar_label: "Maplist"
 ---
 
-## Map List - Keys and Values
+## Список map — ключи и значения
 
-A Map List is a connection of string keys and associated values. The key and value are separated by **‘-\>’** and key value pairs are separated by commas **‘,’**. Remember, maps are automatically sorted by their keys and a Map List will sort automatically at run-time.
+Список map — это набор строковых ключей и связанных с ними значений. Ключ и значение разделяются **‘-\>’**, а пары «ключ-значение» — запятыми **‘,’**. Помните, что map автоматически сортируется по ключам, и список map при выполнении тоже сортируется автоматически.
 
-You may use Map Lists in many statements that are expecting maps and can be used to create a map without the [map](../en/map.md) statement.
+Списки map можно использовать во многих операторах, которые ожидают map, а также для создания map без оператора [map](./map.md).
 
-A Map List may be written over as many lines as it needs, one pair to a line, with a [remark](../en/rem.md) inside the braces. See [Lists](../en/lists.md).
+Список map можно записать на стольких строках, сколько нужно, по одной паре на строку, с [комментарием](./rem.md) внутри фигурных скобок. См. [Списки](./lists.md).
 
-### Example
+### Пример
 
     inventory = {"apple"->.27,"bananna"->.18,"orange"->.43, "grapefruit"->1.02}
     print "fruit","price"
@@ -19,9 +19,9 @@ A Map List may be written over as many lines as it needs, one pair to a line, wi
         ? f,p
     next
 
-### History
+### История
 
 |         |                 |
 |---------|-----------------|
-| 2.0.0.0 | Added Map Lists |
-| 2.1.2 | Map Lists may be written over several lines, with remarks inside the braces |
+| 2.0.0.0 | Добавлены списки map |
+| 2.1.2 | Списки map можно писать на нескольких строках, с комментариями внутри фигурных скобок |

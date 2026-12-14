@@ -3,31 +3,31 @@ title: "Maximize"
 sidebar_label: "Maximize"
 ---
 
-## Maximize (Statement)
+## Maximize (Оператор)
 
-### Format
+### Формат
 
-**maximize** ( [boolean_expression](../en/booleanexpressions.md) )\
-**maximize** [boolean_expression](../en/booleanexpressions.md)
+**maximize** ( [логическое_выражение](./booleanexpressions.md) )\
+**maximize** [логическое_выражение](./booleanexpressions.md)
 
-### Description
+### Описание
 
-Maximizes or restores the main BASIC-256 window — the one that holds the Edit, Text Output and Graphics Output windows — from inside a program.
+Разворачивает или восстанавливает главное окно BASIC-256 — то, в котором находятся окно редактора, окно ввода-вывода текста и окно вывода графики, — изнутри программы.
 
-**maximize 1** does exactly what the window's own maximize button does, and **maximize 0** does what the restore button does, putting the window back to the size and position it had before it was maximized.
+**maximize 1** делает в точности то же, что кнопка «Развернуть» самого окна, а **maximize 0** — то же, что кнопка «Восстановить»: возвращает окну размер и положение, которые были до разворачивания.
 
-The windows inside share the extra room the same way they do when you maximize by hand: the Edit window keeps at most two thirds of the width and the Graphics and Text Output windows share the rest.
+Окна внутри делят дополнительное место так же, как при разворачивании вручную: окно редактора занимает не больше двух третей ширины, а окна вывода графики и текста делят остальное.
 
-Because this is the ordinary window state and not a setting of its own, it is remembered with the rest of the window geometry when BASIC-256 closes, just as it is when you press those buttons yourself. A program that maximizes the window therefore leaves it maximized the next time BASIC-256 starts. Add a **maximize 0** at the end of the program if that is not what you want.
+Поскольку это обычное состояние окна, а не отдельная настройка, при закрытии BASIC-256 оно запоминается вместе с остальной геометрией окна — так же, как когда вы нажимаете эти кнопки сами. Поэтому программа, развернувшая окно, оставляет его развёрнутым и при следующем запуске BASIC-256. Если это нежелательно, добавьте в конце программы **maximize 0**.
 
-Unlike [EditVisible](../en/editvisible.md), [GraphVisible](../en/graphvisible.md) and [OutputVisible](../en/outputvisible.md), which show and hide the panes inside the main window, **maximize** changes the main window itself. The two can be combined — hide the panes you do not need, then maximize what is left.
+В отличие от [EditVisible](./editvisible.md), [GraphVisible](./graphvisible.md) и [OutputVisible](./outputvisible.md), которые показывают и скрывают панели внутри главного окна, **maximize** меняет само главное окно. Их можно сочетать: скрыть ненужные панели, а затем развернуть то, что осталось.
 
-Two cases where the statement does nothing:
+Два случая, когда оператор ничего не делает:
 
-- A program started with the **-f** (**--full**) [command line option](../en/commandline.md) is resized to fill the available screen without ever being maximized, so **maximize 0** finds nothing to restore there. **maximize 1** still works.
-- A program started with **-s** (**--silent**) has no window on the screen at all, so neither value has anything to act on.
+- Программа, запущенная с [параметром командной строки](./commandline.md) **-f** (**--full**), растягивается на весь доступный экран, ни разу не будучи развёрнутой, поэтому **maximize 0** там нечего восстанавливать. **maximize 1** по-прежнему работает.
+- У программы, запущенной с **-s** (**--silent**), вообще нет окна на экране, так что ни одному из значений не на что действовать.
 
-### Example
+### Пример
 
     print "filling the screen"
     editvisible 0
@@ -38,10 +38,10 @@ Two cases where the statement does nothing:
     maximize 0
     editvisible 1
 
-### See Also
+### См. также
 
-[Command Line Options](../en/commandline.md), [EditVisible](../en/editvisible.md), [Graphsize](../en/graphsize.md), [GraphToolBarVisible](../en/graphtoolbarvisible.md), [GraphVisible](../en/graphvisible.md), [Include](../en/include.md), [MainToolbarVisible](../en/maintoolbarvisible.md), [Ostype](../en/ostype.md), [OutputToolBarVisible](../en/outputtoolbarvisible.md), [OutputVisible](../en/outputvisible.md), [RegexMinimal](../en/regexminimal.md), [System](../en/system.md), [Version](../en/version.md)
+[Параметры командной строки](./commandline.md), [EditVisible](./editvisible.md), [Graphsize](./graphsize.md), [GraphToolBarVisible](./graphtoolbarvisible.md), [GraphVisible](./graphvisible.md), [Include](./include.md), [MainToolbarVisible](./maintoolbarvisible.md), [Ostype](./ostype.md), [OutputToolBarVisible](./outputtoolbarvisible.md), [OutputVisible](./outputvisible.md), [RegexMinimal](./regexminimal.md), [System](./system.md), [Version](./version.md)
 
-### New To Version
+### Новое в версии
 
 2.1.0.0

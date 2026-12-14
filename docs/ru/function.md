@@ -3,23 +3,23 @@ title: "Function"
 sidebar_label: "Function"
 ---
 
-## Function (Statement)
+## Function (Оператор)
 
-### Format
+### Формат
 
-**function** function_name ( [function_variable_list](../en/functionvariablelist.md) )\
-(tab)[statement(s)](../en/programsyntax.md)\
+**function** имя_функции ( [список_переменных_функции](./functionvariablelist.md) )\
+(tab)[оператор(ы)](./programsyntax.md)\
 **end function**
 
-### Description
+### Описание
 
-Create a function that will receive zero or more values, process those values and return either a value. Strings, integers, and floating point numbers may be returned by a function and are returned by executing a [Return](../en/return.md) statement with a value ovby assigning the name of the function a value and allowing the *End Function* statement to be executed. All variables used within the function will be local to the function and will not change the values in the calling code.
+Создаёт функцию, которая получает ноль или более значений, обрабатывает их и возвращает значение. Функция может вернуть строку, целое или дробное число; значение возвращается выполнением оператора [Return](./return.md) со значением или присваиванием значения имени функции с последующим выполнением оператора *End Function*. Все переменные, используемые внутри функции, локальны для неё и не меняют значений в вызывающем коде.
 
-Function variables may a list of zero or more, comma separated, variables. Arrays and variables may be passed by reference using the [Ref](../en/ref.md) definition.
+Переменные функции — это список из нуля или более переменных через запятую. Массивы и переменные можно передавать по ссылке с помощью [Ref](./ref.md).
 
-Functions can be defined anywhere in your program, and can not be defined within another function, [Subroutine](../en/subroutine.md) or control block ([If/Then](../en/if.md), [Do/Until](../en/do.md), …)
+Функции можно определять в любом месте программы, но нельзя определять внутри другой функции, [подпрограммы](./subroutine.md) или управляющего блока ([If/Then](./if.md), [Do/Until](./do.md), …)
 
-### Example
+### Пример
 
     print double("Hello")
     print double(9)
@@ -34,19 +34,19 @@ Functions can be defined anywhere in your program, and can not be defined within
        return b * 3
     end function
 
-will display\
+выведет\
 
     HelloHello
     18
     9
 
-### See Also
+### См. также
 
-[Begin Case / Case / End Case](../en/case.md), [Call](../en/call.md), [Continue Do](../en/continuedo.md), [Continue For](../en/continuefor.md), [Continue While](../en/continuewhile.md), [Do / Until](../en/do.md), [End](../en/end.md), [Exit Do](../en/exitdo.md), [Exit For](../en/exitfor.md), [Exit While](../en/exitwhile.md), [For / Next](../en/for.md), [For Each / Next](../en/foreach.md), [Function](../en/function.md), [Global](../en/global.md), [Goto](../en/goto.md), [Gosub](../en/gosub.md), [If Then](../en/if.md), [Pause](../en/pause.md), [Ref](../en/ref.md), [Rem](../en/rem.md), [Return](../en/return.md), [Subroutine](../en/subroutine.md), [While / End While](../en/while.md)
+[Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
-### History
+### История
 
 |          |                                |
 |----------|--------------------------------|
-| 0.9.9.1  | New To Version                 |
-| 1.99.99. | Removed variable/function type |
+| 0.9.9.1  | Новое в этой версии |
+| 1.99.99. | Убран тип переменной/функции |

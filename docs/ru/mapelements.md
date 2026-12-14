@@ -1,23 +1,23 @@
 ---
-title: "Map Elements"
-sidebar_label: "Map Elements"
+title: "Элементы map"
+sidebar_label: "Элементы map"
 ---
 
-## Map Elements
+## Элементы map
 
-### Format
+### Формат
 
-**map** \[ [key](../en/stringexpressions.md) \]
+**map** \[ [ключ](./stringexpressions.md) \]
 
-### Description
+### Описание
 
-After you specify that a variable is a map, by using the [Map](../en/map.md) statement, you can set and retrieve values from the map using square braces containing the key.
+После того как переменная объявлена как map оператором [Map](./map.md), можно записывать в map и читать из него значения с помощью квадратных скобок с ключом внутри.
 
-Keys should be string values/expressions. If you use an integer or a float as the key, it will be converted to a string. Keys are case-sensitive: "Ann" and "ann" are two different keys.
+Ключи должны быть строковыми значениями или выражениями. Если в качестве ключа используется целое или дробное число, оно преобразуется в строку. Ключи различают регистр: "Ann" и "ann" — два разных ключа.
 
-Reading a key that is not in the map is error 126, "Map key has not been assigned a value", the same as reading a variable that was never assigned (how it is reported follows the "Runtime handling of unassigned variables" preference). To ask whether a key is there, use **in**: *key* **in** *map* is true when the map has that key and false when it has not, and never stops the program. [Assigned](../en/assigned.md) gives the same answer.
+Чтение ключа, которого нет в map, — это ошибка 126 "Map key has not been assigned a value", так же как чтение переменной, которой ничего не присваивали (как о ней сообщается, зависит от настройки «Обработка неприсвоенных переменных при выполнении»). Чтобы спросить, есть ли ключ, используйте **in**: *ключ* **in** *map* — истина, если в map есть такой ключ, и ложь, если нет, и программа при этом никогда не останавливается. [Assigned](./assigned.md) даёт тот же ответ.
 
-### Example
+### Пример
 
     map ages
     ages["Ann"] = 12
@@ -29,13 +29,13 @@ Reading a key that is not in the map is error 126, "Map key has not been assigne
     end if
     print "Ann" in ages
 
-displays
+выводит
 
     Bob is not in the map
     1
 
-Before BASIC256 2.3.2, **in** and **assigned** also raised error 126 for a missing key.
+До BASIC256 2.3.2 **in** и **assigned** тоже вызывали ошибку 126 для отсутствующего ключа.
 
-### See Also
+### См. также
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)

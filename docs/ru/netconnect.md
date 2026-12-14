@@ -3,43 +3,41 @@ title: "NetConnect"
 sidebar_label: "NetConnect"
 ---
 
-### NetConnect
+## NetConnect (Оператор)
 
-#### Формат:
+### Формат
 
-**netconnect** имя\_сервера, номер\_порта\
-**netconnect**( имя\_сервера, номер\_порта )\
-**netconnect** номер\_сокета, имя\_сервера, номер\_порта\
-**netconnect**( номер\_сокета, имя\_сервера, номер\_порта )
+**netconnect** *имя_сервера*, *номер_порта*\
+**netconnect** ( *имя_сервера*, *номер_порта* )\
+**netconnect** [номер_сетевого_сокета](./integerexpressions.md), *имя_сервера*, *номер_порта*\
+**netconnect** ( [номер_сетевого_сокета](./integerexpressions.md), *имя_сервера*, *номер_порта* )
 
-#### Описание:
+### Описание
 
-Открывает клиентское сетевое соединение с сервером. IP адрес или имя хоста указывается в параметре *имя\_сервера*, а порт в параметре *номер\_порта*. Если *номер\_сокета*, используется нулевой (0) номер.
+Открывает сетевое подключение (клиент) к серверу. IP-адрес или имя сервера задаётся аргументом *имя_сервера*, а номер сетевого порта — аргументом *номер_порта*. Если [номер_сетевого_сокета](./integerexpressions.md) не указан, используется сокет номер ноль (0).
 
-#### Смотри также:
+### Пример
 
-[NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
+Откройте на одном компьютере два экземпляра BASIC-256. Вставьте код «сервера» в один, а код «клиента» в другой. Сначала запустите сервер, затем клиент. Вы увидите, как сообщения пересылаются туда и обратно между двумя разными процессами.
 
-#### Пример:
+#### Код сервера
 
-Откройте два экземпляра BASIC-256 на одном компьютере. Скопируйте код “сервера” в один экземпляр и код “клиента” в другой. Запустите сначала сервер, затем клиент. Вы сможете увидеть, как два различных процесса обмениваются сообщениями.\<h4\>Код для сервера\</h4\>
-
-    # Получаем сообщение и посылаем ответ об успешном соединении
+    # получить сообщение и отправить подтверждение
     print "wait for connection on " + netaddress()
     netlisten 9997
     print "got connection"
     do
-      while not netdata
-       pause .1
-       print ".";
-      end while
-      n$ = netread
-      print n$
-      netwrite "I got '" + n$ + "'."
+       while not netdata
+          pause .1
+          print ".";
+       end while
+       n$ = netread
+       print n$
+       netwrite "I got '" + n$ + "'."
     until n$ = "end"
     netclose
 
-Будет напечатано (где xxx.xxx.xxx.xxx IPv4 адрес вашего компьютера)
+выведет (где xxx.xxx.xxx.xxx — адрес IPv4 вашего компьютера)
 
     wait for connection on xxx.xxx.xxx.xxx
     got connection
@@ -55,35 +53,41 @@ sidebar_label: "NetConnect"
     .....10 Hi There
     .end
 
-\<h4\>Код для клиента\</h4\>
+#### Код клиента
 
-    # Ожидаем ввода сообщения от пользователя и посылаем его на сервер
+    # пользователь вводит сообщение, и оно отправляется серверу
     input "enter message?", m$
     netconnect "127.0.0.1", 9997
     for t = 1 to 10
-      pause rand
-      netwrite t + " " + m$
-      print netread
+       pause rand
+       netwrite t + " " + m$
+       print netread
     next t
     netwrite "end"
     print netread
     netclose
 
-Будет напечатано
+выведет
 
     enter message?Hi There
-    I got &#039;1 Hi There&#039;.
-    I got &#039;2 Hi There&#039;.
-    I got &#039;3 Hi There&#039;.
-    I got &#039;4 Hi There&#039;.
-    I got &#039;5 Hi There&#039;.
-    I got &#039;6 Hi There&#039;.
-    I got &#039;7 Hi There&#039;.
-    I got &#039;8 Hi There&#039;.
-    I got &#039;9 Hi There&#039;.
-    I got &#039;10 Hi There&#039;.
-    I got &#039;end&#039;.
+    I got '1 Hi There'.
+    I got '2 Hi There'.
+    I got '3 Hi There'.
+    I got '4 Hi There'.
+    I got '5 Hi There'.
+    I got '6 Hi There'.
+    I got '7 Hi There'.
+    I got '8 Hi There'.
+    I got '9 Hi There'.
+    I got '10 Hi There'.
+    I got 'end'.
 
-#### Впервые в версии:
+### См. также
 
-0.9.6.31
+[Freenet](./freenet.md), [NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetConnect](./netconnect.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
+
+### История
+
+|          |                |
+|----------|----------------|
+| 0.9.6.31 | Новое в этой версии |

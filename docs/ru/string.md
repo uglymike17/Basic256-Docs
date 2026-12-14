@@ -3,22 +3,27 @@ title: "String"
 sidebar_label: "String"
 ---
 
-### String
+## String (Функция)
 
-#### Формат:
+### Формат
 
-**string**( выражение )
+**string** ( [выражение](./expressions.md) )
 
-#### Описание:
+возвращает [строковое_выражение](./stringexpressions.md)
 
-Возвращает в виде строки число, определяемое параметром //выражение\</\>.
+### Описание
 
-#### Пример:
+Возвращает строковое представление числа.
 
-    print 12+2
-    print string(12)+2
+### Пример
 
-Будет напечатано
+    number = 30+2
+    print string(number)
 
-    14
-    122
+даёт
+
+    32
+
+### См. также
+
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)

@@ -1,81 +1,81 @@
 ---
-title: "String Expressions"
-sidebar_label: "String Expressions"
+title: "Строковые выражения"
+sidebar_label: "Строковые выражения"
 ---
 
-## String Expressions
+## Строковые выражения
 
-A string expression is an expression whose value is text. It is built from [String Constants](../en/stringconstants.md), [Variables](../en/variables.md), the [String Operators](../en/stringoperators.md), and the many functions that return text.
+Строковое выражение — это выражение, значением которого является текст. Оно строится из [строковых констант](./stringconstants.md), [переменных](./variables.md), [строковых операций](./stringoperators.md) и множества функций, возвращающих текст.
 
-### Writing the Text Itself
+### Как записать сам текст
 
-A string constant may be written between double quotes or between single quotes. A constant cannot contain the quote character that opened it and cannot run past the end of the line, so the second pair of quotes is what lets a quote character appear inside the text:
+Строковую константу можно записать в двойных или в одинарных кавычках. Константа не может содержать кавычку того вида, которым она открыта, и не может продолжаться за концом строки, поэтому второй вид кавычек позволяет включить кавычку в текст:
 
     print "it's a nice day"
     print 'she said "hello"'
 
-displays
+выводит
 
     it's a nice day
     she said "hello"
 
-### Joining Text Together
+### Соединение текста
 
-Four operators build longer strings. The full table is on the [String Operators](../en/stringoperators.md) page; what matters when reading an expression is that three of them do two different jobs:
+Более длинные строки строятся четырьмя операциями. Полная таблица находится на странице [Строковые операции](./stringoperators.md); при чтении выражения важно, что три из них выполняют две разные работы:
 
 |  |  |
 |----|----|
-| Operator | What it does |
-| ; | Always joins. Numbers are turned into text first. |
-| \+ | Joins when either side is a string, adds when both sides are numbers. |
-| & | Joins when either side is a string, ANDs the bits when both sides are numbers. |
-| \* | Repeats a string a given number of times. |
+| Операция | Что делает |
+| ; | Всегда соединяет. Числа сначала превращаются в текст. |
+| \+ | Соединяет, если хотя бы одна сторона — строка; складывает, если обе стороны — числа. |
+| & | Соединяет, если хотя бы одна сторона — строка; выполняет побитовое И, если обе стороны — числа. |
+| \* | Повторяет строку заданное число раз. |
 
-The decision is made on the **type** of each value, not on what it looks like. A string of digits is still a string:
+Решение принимается по **типу** каждого значения, а не по тому, как оно выглядит. Строка из цифр всё равно остаётся строкой:
 
     print 12 + 3
     print "12" + 3
     a = "12" ; 3
     print a
 
-displays
+выводит
 
     15
     123
     123
 
-Repeating works with the string on the left and the count on the right. Written the other way round it is a multiplication, and the text counts as zero:
+Повторение работает, когда строка стоит слева, а число повторов — справа. Если записать наоборот, это будет умножение, и текст будет считаться нулём:
 
     print "ab" * 3
 
-displays
+выводит
 
     ababab
 
-A repeat count of zero or less produces an empty string.
+Число повторов, равное нулю или меньше, даёт пустую строку.
 
-### Numbers Turned into Text
+### Числа, превращённые в текст
 
-When a number is joined to a string it is converted exactly as [String](../en/string.md) would convert it, honouring the number of decimal digits set in Options (twelve by default), so a calculated value may not appear with all of the digits it holds.
+Когда число соединяется со строкой, оно преобразуется точно так же, как это сделала бы функция [String](./string.md), с учётом числа знаков после запятой, заданного в настройках (по умолчанию двенадцать), так что вычисленное значение может отображаться не со всеми своими цифрами.
 
-### How Long a String May Be
+### Какой длины может быть строка
 
-A string may hold up to 16777216 characters. An operation that would produce a longer one reports an error and the result is cut to that length.
+Строка может содержать до 16777216 символов. Операция, которая дала бы более длинную строку, сообщает об ошибке, и результат обрезается до этой длины.
 
-### Comparing Text
+### Сравнение текста
 
-Comparing two strings with =, \<\>, \<, \>, \<= or \>= produces a true or false answer rather than text; the rules, including what happens when a string is compared against a number, are on the [Boolean Expressions](../en/booleanexpressions.md) page.
+Сравнение двух строк с помощью =, \<\>, \<, \>, \<= или \>= даёт не текст, а ответ «истина» или «ложь»; правила, в том числе что происходит при сравнении строки с числом, описаны на странице [Логические выражения](./booleanexpressions.md).
 
-### Functions That Return Text
+### Функции, возвращающие текст
 
-[Chr](../en/chr.md), [Implode](../en/implode.md), [Left](../en/left.md), [Lower](../en/lower.md), [Ltrim](../en/ltrim.md), [Mid](../en/mid.md), [Replace](../en/replace.md), [Right](../en/right.md), [Rtrim](../en/rtrim.md), [String](../en/string.md), [ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToRadix](../en/toradix.md), [Trim](../en/trim.md) and [Upper](../en/upper.md) all return a string. [Instr](../en/instr.md), [Length](../en/length.md) and [Asc](../en/asc.md) take strings but return a number.
+[Chr](./chr.md), [Implode](./implode.md), [Left](./left.md), [Lower](./lower.md), [Ltrim](./ltrim.md), [Mid](./mid.md), [Replace](./replace.md), [Right](./right.md), [Rtrim](./rtrim.md), [String](./string.md), [ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToRadix](./toradix.md), [Trim](./trim.md) и [Upper](./upper.md) возвращают строку. [Instr](./instr.md), [Length](./length.md) и [Asc](./asc.md) принимают строки, но возвращают число.
 
-Some string functions accept a [Regular Expression](../en/regularexpressions.md) instead of plain text to search for.
+Некоторые строковые функции вместо обычного текста для поиска принимают [регулярное выражение](./regularexpressions.md).
 
-### See Also
+### См. также
 
-[Asc](../en/asc.md), [Boolean Expressions](../en/booleanexpressions.md), [Chr](../en/chr.md), [Expressions](../en/expressions.md), [Explode](../en/explode.md), [Instr](../en/instr.md), [IsNumeric](../en/isnumeric.md), [Left](../en/left.md), [Length](../en/length.md), [Mid](../en/mid.md), [Print](../en/print.md), [Regular Expressions](../en/regularexpressions.md), [Right](../en/right.md), [String](../en/string.md), [String Constants](../en/stringconstants.md), [String Operators](../en/stringoperators.md), [Variables](../en/variables.md)
+[Asc](./asc.md), [Логические выражения](./booleanexpressions.md), [Chr](./chr.md), [Expressions](./expressions.md), [Explode](./explode.md), [Instr](./instr.md), [IsNumeric](./isnumeric.md), [Left](./left.md), [Length](./length.md), [Mid](./mid.md), [Print](./print.md), [Регулярные выражения](./regularexpressions.md), [Right](./right.md), [String](./string.md), [Строковые константы](./stringconstants.md), [Строковые операции](./stringoperators.md), [Variables](./variables.md)
 
-### Availability
+### Доступность
 
-Present in BASIC-256 but never described — this page was empty. Written from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256) source.
+Было в BASIC-256, но нигде не описывалось — эта страница была пустой. Написано по исходному коду [проекта продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

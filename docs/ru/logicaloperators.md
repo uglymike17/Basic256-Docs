@@ -1,23 +1,23 @@
 ---
-title: "Logical Operators"
-sidebar_label: "Logical Operators"
+title: "Логические операции"
+sidebar_label: "Логические операции"
 ---
 
-#### Logical Operators
+#### Логические операции
 
-Logical operators work on Boolean (true/false) values. These values often come as [Boolean Constants](../en/booleanconstants.md) and [Comparison Operators](../en/comparisonoperators.md).
+Логические операции работают с логическими значениями (истина/ложь). Эти значения часто получаются из [логических констант](./booleanconstants.md) и [операций сравнения](./comparisonoperators.md).
 
-| Logical Operators |                               |         |          |
+| Логические операции |                               |         |          |
 |-------------------|-------------------------------|---------|----------|
-| Operator          | Name                          | Example | Comments |
-| NOT               | Logical Negation              | NOT a   |          |
-| AND               | Logical Conjunction           | a AND b |          |
-| OR                | Logical Disjunction           | a OR b  |          |
-| XOR               | Logical Exclusive Disjunction | a XOR b |          |
+| Операция          | Название                      | Пример  | Комментарий |
+| NOT               | Логическое отрицание (НЕ)     | NOT a   |          |
+| AND               | Логическое И (конъюнкция)     | a AND b |          |
+| OR                | Логическое ИЛИ (дизъюнкция)   | a OR b  |          |
+| XOR               | Исключающее ИЛИ               | a XOR b |          |
 
 ##### Not
 
-Also known as Boolean negation.
+Также называется логическим отрицанием.
 
 |           |       |
 |-----------|-------|
@@ -26,7 +26,7 @@ Also known as Boolean negation.
 
 ##### And
 
-Also known as a Boolean product.
+Также называется логическим умножением.
 
 |                 |       |
 |-----------------|-------|
@@ -37,7 +37,7 @@ Also known as a Boolean product.
 
 ##### Or
 
-Also known as Boolean addition.
+Также называется логическим сложением.
 
 |                |       |
 |----------------|-------|
@@ -48,7 +48,7 @@ Also known as Boolean addition.
 
 ##### Xor
 
-The exclusive or. “You can have you cake XOR you can eat it.”
+Исключающее или. «Либо пирог останется целым, XOR ты его съешь».
 
 |                 |       |
 |-----------------|-------|

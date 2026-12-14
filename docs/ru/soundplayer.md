@@ -3,37 +3,37 @@ title: "SoundPlayer"
 sidebar_label: "SoundPlayer"
 ---
 
-## SoundPlayer (Function)
+## SoundPlayer (Функция)
 
-### Format
+### Формат
 
-**soundplayer** ( *filename* )\
+**soundplayer** ( *имя_файла* )\
 **soundplayer** ( *url* )\
-**soundplayer** ( *resource* )\
-**soundplayer** ( [array\[](../en/arrays.md)\] )
+**soundplayer** ( *ресурс* )\
+**soundplayer** ( [массив\[](./arrays.md)\] )
 
-returns [integer_expression](../en/integerexpressions.md)
+возвращает [целое_выражение](./integerexpressions.md)
 
-### Description
+### Описание
 
-Builds a sound instance **without starting it** and returns its *player#*. This is the id you need whenever you want to address a specific sound later — [SoundPlay](../en/soundplay.md), [SoundLength](../en/soundlength.md), [SoundSeek](../en/soundseek.md), [SoundPause](../en/soundpause.md) and friends all take this integer id.
+Создаёт экземпляр звука, **не запуская его**, и возвращает его *номер_плеера*. Этот идентификатор нужен всякий раз, когда потом надо обратиться к конкретному звуку: [SoundPlay](./soundplay.md), [SoundLength](./soundlength.md), [SoundSeek](./soundseek.md), [SoundPause](./soundpause.md) и их собратья принимают этот целый идентификатор.
 
-Unlike [SoundPlay](../en/soundplay.md) with a string argument (which creates a fresh instance on every call), a player is a single reusable instance: starting, pausing, and stopping it always addresses the same sound.
+В отличие от [SoundPlay](./soundplay.md) со строковым аргументом (который при каждом вызове создаёт новый экземпляр), плеер — это один экземпляр для многократного использования: запуск, пауза и остановка всегда относятся к одному и тому же звуку.
 
-### Example
+### Пример
 
     music = soundplayer("song.mp3")
-    soundplay music         # start it
+    soundplay music         # запустить
     pause 2.0
-    soundpause music        # pause it
+    soundpause music        # приостановить
     pause 1.0
-    soundplay music         # resume from where it paused
-    soundwait music         # wait for the end
+    soundplay music         # продолжить с места паузы
+    soundwait music         # дождаться конца
 
-### See Also
+### См. также
 
-[Sound](../en/sound.md), [SoundLength](../en/soundlength.md), [SoundLoad](../en/soundload.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPosition](../en/soundposition.md), [SoundSeek](../en/soundseek.md), [SoundState](../en/soundstate.md), [SoundStop](../en/soundstop.md), [SoundVolume](../en/soundvolume.md), [SoundWait](../en/soundwait.md)
+[Sound](./sound.md), [SoundLength](./soundlength.md), [SoundLoad](./soundload.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPosition](./soundposition.md), [SoundSeek](./soundseek.md), [SoundState](./soundstate.md), [SoundStop](./soundstop.md), [SoundVolume](./soundvolume.md), [SoundWait](./soundwait.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

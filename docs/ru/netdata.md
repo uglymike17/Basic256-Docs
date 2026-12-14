@@ -3,27 +3,30 @@ title: "Netdata"
 sidebar_label: "Netdata"
 ---
 
-### NetData
+## NetData (Функция)
 
-#### Формат:
+### Формат
 
 **netdata**\
-**netdata**( )\
-**netdata** номер\_сокета\
-**netdata**( номер\_сокета )
+**netdata** ( )\
+**netdata** ( [номер_сетевого_сокета](./integerexpressions.md) )
 
-#### Описание:
+возвращает [логическое_выражение](./booleanexpressions.md)
 
-Возвращает значение true (истина, числовое значение 1), если имеются данные, которые можно прочитать функцией [NetRead](./netread.md), в противном случае возвращает false (ложь, значение 0). Если *номер\_сокета*, используется нулевой (0) номер.
+### Описание
 
-#### Смотри также:
+Возвращает истину, если есть данные, ожидающие чтения функцией [NetRead](./netread.md), иначе возвращает ложь. Если [номер_сетевого_сокета](./integerexpressions.md) не указан, используется сокет номер ноль (0).
 
-[NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetConnect](./netconnect.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
+### Пример
 
-#### Пример:
+См. пример использования на странице [NetConnect](./netconnect.md).
 
-Пример использования смотри на странице [NetConnect](./netconnect.md).
+### См. также
 
-#### Впервые в версии:
+[Freenet](./freenet.md), [NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetConnect](./netconnect.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
 
-0.9.6.31
+### История
+
+|          |                |
+|----------|----------------|
+| 0.9.6.31 | Новое в этой версии |

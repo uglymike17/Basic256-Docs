@@ -1,11 +1,11 @@
 ---
-title: "Label Program Syntax"
-sidebar_label: "Label Program Syntax"
+title: "Метки"
+sidebar_label: "Метки"
 ---
 
-#### Label
+#### Метка
 
-A line may optional begin with a label followed without a space with a colon to be used as a destination of a [goto](../en/goto.md), [gosub](../en/gosub.md), or [onerror](../en/onerror.md).
+Строка может начинаться с метки, за которой без пробела следует двоеточие; метка служит местом перехода для [goto](./goto.md), [gosub](./gosub.md) или [onerror](./onerror.md).
 
     print "before"
     gosub display

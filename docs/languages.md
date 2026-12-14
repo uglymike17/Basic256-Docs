@@ -23,9 +23,9 @@ New to BASIC-256? Read the [Introduction to BASIC256](/introduction) first, or [
 | ![de](@site/static/img/wiki/de.png) | [Deutsch](./de/start.md) | Complete for BASIC-256 2.3 |
 | ![pt](@site/static/img/wiki/pt.png) | [Português](./pt/start.md) | Complete for BASIC-256 2.3 |
 | ![it](@site/static/img/wiki/it.png) | [Italiano](./it/start.md) | Complete for BASIC-256 2.3 |
-| ![ru](@site/static/img/wiki/ru.png) | [Русский](./ru/start.md) | Just under half |
+| ![ru](@site/static/img/wiki/ru.png) | [Русский](./ru/start.md) | Complete for BASIC-256 2.3 |
 
-Every language has every page: a page that has not been translated yet is shown in English, so nothing is missing whichever language you pick.
+Every language has every page, so nothing is missing whichever language you pick.
 
 ### Note
 
@@ -37,7 +37,7 @@ Every language has every page: a page that has not been translated yet is shown 
 - The **German** translation is complete as well: every page, including everything added up to BASIC-256 2.3, has been translated. It was begun on the old wiki and rewritten from the English documentation in December 2026, replacing the old partial pages.
 - The **Portuguese** translation is complete as well: every page, including everything added up to BASIC-256 2.3, has been translated into European Portuguese, matching the Portuguese menus of the IDE. It was written in December 2026.
 - The **Italian** translation is complete as well: every page, including everything added up to BASIC-256 2.3, has been translated, using the same menu names as the Italian IDE. It was written in December 2026.
-- The **Russian** translation was made on the old wiki and covers part of the language. Statements and functions added since version 2.1 are documented in English only there for now.
+- The **Russian** translation is complete as well: every page, including everything added up to BASIC-256 2.3, has been translated, using the same menu names as the Russian IDE. It was begun on the old wiki and rewritten from the English documentation in December 2026, replacing the old partial pages.
 - Romanian and Greek were listed on the old wiki but were never written. A translation into any language is welcome: see [Contributing](#contributing) below.
 
 ### Remarque
@@ -58,7 +58,7 @@ La documentación en inglés es la referencia. La traducción al español es com
 
 ### Заметка
 
-Документация на английском языке является основной и наиболее полной: в ней описаны все команды и функции BASIC-256 2.3. Переводы охватывают только часть языка; страница, которая ещё не переведена, показывается на английском. Команды, добавленные после версии 2.1, пока описаны только на английском. Помощь с переводом приветствуется.
+Документация на английском языке является основной. Русский перевод полный: переведены все страницы, включая всё, что было добавлено вплоть до BASIC-256 2.3. Он был заново написан по английской документации в декабре 2026 года, с теми же названиями меню и параметров, что и в русской версии среды разработки, и заменяет старые неполные страницы из вики. Примеры кода и сообщения об ошибках приведены так, как они выглядят в BASIC-256, а ключевые слова остаются английскими. Если вы нашли ошибку или фразу, которую можно сказать лучше, сообщите нам (см. Contributing ниже).
 
 ### Hinweis
 

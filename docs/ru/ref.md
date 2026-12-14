@@ -3,23 +3,23 @@ title: "Ref"
 sidebar_label: "Ref"
 ---
 
-## Ref (Function)
+## Ref (Функция)
 
-### Format
+### Формат
 
-subroutine subroutinename ( ***ref(**variable**)**,variable* )\
-call subroutinename ( // ref(variable),variable// )\
+subroutine имя_подпрограммы ( ***ref(**переменная**)**,переменная* )\
+call имя_подпрограммы ( // ref(переменная),переменная// )\
 \
-function functionname ( ***ref(**variable**)**,variable* )\
-functionname ( *ref(variable),variable* )\
-returns [integer_expression](../en/integerexpressions.md)
+function имя_функции ( ***ref(**переменная**)**,переменная* )\
+имя_функции ( *ref(переменная),переменная* )\
+возвращает [целое_выражение](./integerexpressions.md)
 
-### Description
+### Описание
 
-By default values are passed to [Subroutines](../en/subroutine.md) and [Functions](../en/function.md) by value. This means that the value that you specify when calling the routine is copied into a variable that belongs to and is totally local to the routine.\
-The **ref()** declaration allows you to pass a reference to a variable or an array to the routine. When a routine changes the value of a referenced variable, the change is actually made to the original variable used in the routine call.
+По умолчанию значения передаются [подпрограммам](./subroutine.md) и [функциям](./function.md) по значению. Это значит, что значение, указанное при вызове, копируется в переменную, которая принадлежит процедуре и полностью локальна для неё.\
+Объявление **ref()** позволяет передать процедуре ссылку на переменную или массив. Когда процедура меняет значение переменной, переданной по ссылке, изменение на самом деле происходит в исходной переменной, указанной при вызове.
 
-### Example
+### Пример
 
     dim a(10)
     call assignarray(ref(a),10)
@@ -27,7 +27,7 @@ The **ref()** declaration allows you to pass a reference to a variable or an arr
     end
 
     subroutine assignarray(ref(array), arraylen)
-       # set array elements
+       # задать элементы массива
        for t = 0 to arraylen-1
           array[t]= t*t
         print array[t]
@@ -41,7 +41,7 @@ The **ref()** declaration allows you to pass a reference to a variable or an arr
        next t
     end function
 
-displays\
+выводит\
 
     0
     1
@@ -55,12 +55,12 @@ displays\
     81
     total=285
 
-### See Also
+### См. также
 
-[Begin Case / Case / End Case](../en/case.md), [Call](../en/call.md), [Continue Do](../en/continuedo.md), [Continue For](../en/continuefor.md), [Continue While](../en/continuewhile.md), [Do / Until](../en/do.md), [End](../en/end.md), [Exit Do](../en/exitdo.md), [Exit For](../en/exitfor.md), [Exit While](../en/exitwhile.md), [For / Next](../en/for.md), [For Each / Next](../en/foreach.md), [Function](../en/function.md), [Global](../en/global.md), [Goto](../en/goto.md), [Gosub](../en/gosub.md), [If Then](../en/if.md), [Pause](../en/pause.md), [Ref](../en/ref.md), [Rem](../en/rem.md), [Return](../en/return.md), [Subroutine](../en/subroutine.md), [While / End While](../en/while.md)
+[Begin Case / Case / End Case](./case.md), [Call](./call.md), [Continue Do](./continuedo.md), [Continue For](./continuefor.md), [Continue While](./continuewhile.md), [Do / Until](./do.md), [End](./end.md), [Exit Do](./exitdo.md), [Exit For](./exitfor.md), [Exit While](./exitwhile.md), [For / Next](./for.md), [For Each / Next](./foreach.md), [Function](./function.md), [Global](./global.md), [Goto](./goto.md), [Gosub](./gosub.md), [If Then](./if.md), [Pause](./pause.md), [Ref](./ref.md), [Rem](./rem.md), [Return](./return.md), [Subroutine](./subroutine.md), [While / End While](./while.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.9.13 | New To Version |
+| 0.9.9.13 | Новое в этой версии |

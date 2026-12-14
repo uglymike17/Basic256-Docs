@@ -3,22 +3,29 @@ title: "Eof"
 sidebar_label: "Eof"
 ---
 
-### Eof
+## Eof (Функция)
 
-#### Формат:
+### Формат
 
-**eof**\
-**eof**()\
-**eof**( номер\_файла )
+eof\
+eof()\
+eof([номер_открытого_файла](./integerexpressions.md))
 
-#### Описание:
+возвращает [логическое_выражение](./booleanexpressions.md)
 
-Возвращает двоичный флаг (истина/ложь) в качестве признака конца чтения файла EOF (на англ. End Of File - конец файла). Если *номер\_файла* не указан, используется значение нуль (0).
+### Описание
 
-#### Смотри также:
+Возвращает логический признак (истина/ложь), сообщающий, дочитан ли файл до конца (EOF, End Of File). Если номер файла не указан, используется файл номер ноль (0).
 
-[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Exists](./exists.md), [Kill](./kill.md), [Open](./open.md), [Read](./read.md), [Readline](./readline.md), [Reset](./reset.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writeline](./writeline.md)
+Если номер открытого файла относится к последовательному порту (открытому через [OpenSerial](./openserial.md)), EOF возвращает истину, когда есть ожидающие приёма данные. EOF означает, что данные закончились, но у такого источника новые данные могут прийти в любой момент. В этом отличие от файла.
 
-#### Впервые в версии:
+### См. также
 
-0.9.4
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
+
+### История
+
+|         |                         |
+|---------|-------------------------|
+| 0.9.4   | Новое в этой версии |
+| 1.1.4.0 | Добавлена работа с последовательным портом |

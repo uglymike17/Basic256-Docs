@@ -3,24 +3,24 @@ title: "TextCol"
 sidebar_label: "TextCol"
 ---
 
-## TextCol (Function)
+## TextCol (Функция)
 
-### Format
+### Формат
 
 **textcol**\
 **textcol** ( )
 
-### Description
+### Описание
 
-Returns the column the next [Print](../en/print.md) will write in, counting from zero.
+Возвращает столбец, в котором будет писать следующий [Print](./print.md), считая от нуля.
 
-It reports where the *program* is about to print, not wherever you may have clicked in the window with the mouse. That is what makes
+Она сообщает, где собирается выводить *программа*, а не где вы, возможно, щёлкнули мышью в окне. Именно поэтому
 
     locate textcol, textrow
 
-a statement that does nothing at all: it puts the cursor back exactly where it already was.
+— оператор, который вообще ничего не делает: он ставит курсор ровно туда, где тот уже был.
 
-Read together with [TextRow](../en/textrow.md) it lets a program note a spot, print somewhere else, and come back to it:
+Вместе с [TextRow](./textrow.md) она позволяет программе запомнить место, вывести что-то в другом месте и вернуться обратно:
 
     c = textcol
     r = textrow
@@ -29,10 +29,10 @@ Read together with [TextRow](../en/textrow.md) it lets a program note a spot, pr
     locate c, r
 
 :::note
-All the arguments of a [Print](../en/print.md) are worked out before any of them reach the window, so **textcol** inside a [Print](../en/print.md) reports the position as it was *before* that [Print](../en/print.md) began, not as it moves along the line. If you want to report where a line ended, read **textcol** on the line after it.
+Все аргументы [Print](./print.md) вычисляются до того, как хоть один из них попадёт в окно, поэтому **textcol** внутри [Print](./print.md) сообщает позицию такой, какой она была *до* начала этого [Print](./print.md), а не по мере продвижения по строке. Чтобы узнать, где закончилась строка, читайте **textcol** на следующей строке.
 :::
 
-### Example
+### Пример
 
     textfont "Courier New", 12
     cls
@@ -45,12 +45,12 @@ All the arguments of a [Print](../en/print.md) are worked out before any of them
     locate 12, 3
     print "and textcol now reads " + textcol + " after locate"
 
-### See Also
+### См. также
 
-[Locate](../en/locate.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextColor](../en/textcolor.md), [TextFont](../en/textfont.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Locate](./locate.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextColor](./textcolor.md), [TextFont](./textfont.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Новое в этой версии |

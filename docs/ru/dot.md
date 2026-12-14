@@ -3,54 +3,54 @@ title: "Dot"
 sidebar_label: "Dot"
 ---
 
-## Dot (Operator)
+## Dot (Операция)
 
-### Format
+### Формат
 
-[vectorA](../en/arrays.md) **dot** [vectorB](../en/arrays.md)
+[векторA](./arrays.md) **dot** [векторB](./arrays.md)
 
-returns [float_expression](../en/floatexpressions.md) or [integer_expression](../en/integerexpressions.md) depending on the type of the elements.
+возвращает [дробное_выражение](./floatexpressions.md) или [целое_выражение](./integerexpressions.md) в зависимости от типа элементов.
 
-### Description
+### Описание
 
-Returns the dot product of two vectors — the two [arrays](../en/arrays.md) multiplied element by element and added up. It is zero exactly when the two vectors are at right angles to each other.
+Возвращает скалярное произведение двух векторов — два [массива](./arrays.md), перемноженные поэлементно, с суммированием результатов. Оно равно нулю ровно тогда, когда векторы перпендикулярны.
 
-Both vectors must hold the same number of elements, but they need not be the same shape: a row, a column, or whatever [Mat Trn](../en/mat.md) hands back all count as vectors, because the elements are read in the order they are stored.
+В обоих векторах должно быть одинаковое число элементов, но форма может различаться: строка, столбец или то, что возвращает [Mat Trn](./mat.md), — всё считается векторами, потому что элементы читаются в том порядке, в каком хранятся.
 
-If every element of both vectors is a whole number the answer is a whole number, and a fraction anywhere makes the answer a fraction.
+Если все элементы обоих векторов — целые числа, ответ целый; дробь где угодно делает ответ дробным.
 
-**dot** binds more tightly than a comparison and less tightly than **[cross](../en/cross.md)**, so `a dot b cross c` is `a dot (b cross c)` and `a dot b = 0` is `(a dot b) = 0`.
+**dot** связывает сильнее, чем сравнение, и слабее, чем **[cross](./cross.md)**, поэтому `a dot b cross c` означает `a dot (b cross c)`, а `a dot b = 0` — `(a dot b) = 0`.
 
-### Example
+### Пример
 
     print {1,2,3} dot {4,5,6}
     print {3,4} dot {3,4}
 
-    # the cosine of the angle between two vectors
+    # косинус угла между двумя векторами
     a = {1,0}
     b = {0,1}
     print (a dot b) / (norm(a) * norm(b))
 
-will print
+выведет
 
     32
     25
     0
 
-### Errors
+### Ошибки
 
-| Error | Cause |
+| Ошибка | Причина |
 |----|----|
-| 136 | An operand is not an array. |
-| 137 | The two vectors have different numbers of elements. |
-| 139 | An element of the vector has never been given a value. |
+| 136 | Операнд не является массивом. |
+| 137 | В двух векторах разное число элементов. |
+| 139 | Элементу вектора ни разу не было присвоено значение. |
 
-### See Also
+### См. также
 
-[Arrays](../en/arrays.md), [Cross](../en/cross.md), [Mat](../en/mat.md), [Norm](../en/norm.md), [Unit](../en/unit.md), [Vector Operators](../en/vectoroperators.md)
+[Arrays](./arrays.md), [Cross](./cross.md), [Mat](./mat.md), [Norm](./norm.md), [Unit](./unit.md), [Векторные операции](./vectoroperators.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 2.2     | New To Version |
+| 2.2     | Новое в этой версии |

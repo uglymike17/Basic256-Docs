@@ -3,21 +3,21 @@ title: "KeyPressed"
 sidebar_label: "KeyPressed"
 ---
 
-## KeyPressed (Function)
+## KeyPressed (Функция)
 
-### Format
+### Формат
 
-**keypressed** ( [expression](../en/expressions.md) )
+**keypressed** ( [выражение](./expressions.md) )
 
-return [boolean_expression](../en/booleanexpressions.md) or [integer_expression](../en/integerexpressions.md)
+возвращает [логическое_выражение](./booleanexpressions.md) или [целое_выражение](./integerexpressions.md)
 
-### Description
+### Описание
 
-The KeyPressed function returns a true or false value if a key is currently pressed, or returns the number of keys that are currently being pressed. Unlike the [key](../en/key.md) function that clears the keyboard buffer, the KeyPressed function does not. This allows for the creation of much more responsive games and other uses of the keyboard.
+Функция KeyPressed возвращает истину или ложь в зависимости от того, нажата ли сейчас клавиша, или возвращает число нажатых сейчас клавиш. В отличие от функции [key](./key.md), которая очищает буфер клавиатуры, KeyPressed его не очищает. Это позволяет создавать гораздо более отзывчивые игры и иначе использовать клавиатуру.
 
-See the [key](../en/key.md) function for a list of common key codes or see [here](https://doc.qt.io/qt-6/qt.html#Key-enum) for a complete list codes.
+Список распространённых кодов клавиш приведён на странице функции [key](./key.md), а полный список кодов — [здесь](https://doc.qt.io/qt-6/qt.html#Key-enum).
 
-### Example
+### Пример
 
     ar_down=16777237
     ar_up=16777235
@@ -36,21 +36,21 @@ See the [key](../en/key.md) function for a list of common key codes or see [here
        if keypressed(ar_up) then y = y - 1
        if keypressed(ar_right) then x = x + 1
        if keypressed(ar_left) then x = x - 1
-       # keep x and y in bounds 0-300
+       # удерживать x и y в пределах 0-300
        x = (x + 300) % 300
        y = (y + 300) % 300
-       # draw ball
+       # нарисовать мяч
        clg
        circle x,y,10
        refresh
     end while
 
-### See Also
+### См. также
 
-[Alert](../en/alert.md), [Confirm](../en/confirm.md), [Input](../en/input.md), [Input Float](../en/input.md), [Input Integer](../en/input.md), [Input String](../en/input.md), [Key](../en/key.md), [Keypressed](../en/keypressed.md), [Prompt](../en/prompt.md)
+[Alert](./alert.md), [Confirm](./confirm.md), [Input](./input.md), [Input Float](./input.md), [Input Integer](./input.md), [Input String](./input.md), [Key](./key.md), [Keypressed](./keypressed.md), [Prompt](./prompt.md)
 
-### History
+### История
 
 |            |                |
 |------------|----------------|
-| 1.99.99.26 | New To Version |
+| 1.99.99.26 | Новое в этой версии |

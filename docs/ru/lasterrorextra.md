@@ -1,27 +1,31 @@
 ---
-title: "Lasterrorextra"
-sidebar_label: "Lasterrorextra"
+title: "LastErrorExtra"
+sidebar_label: "LastErrorExtra"
 ---
 
-### Lasterrorextra
+## LastErrorExtra (Функция)
 
-#### Формат:
+### Формат
 
-**lasterror**extra\
-**lasterror**extra( )
+**lasterrorextra**\
+**lasterrorextra** ( )
 
-#### Описание:
+возвращает [строковое_выражение](./stringexpressions.md)
 
-Возвращает дополнительную информацию об ошибке.
+### Описание
 
-#### Смотри также:
+Возвращает зависящие от оператора «дополнительные» сведения о последней перехваченной ошибке. Для большинства ошибок это пустая строка.
 
-[Error Codes](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md)
+### Пример
 
-#### Пример:
+См. примеры использования на страницах [OnError](./onerror.md) и [LastError](./lasterror.md).
 
-Пример смотри на странице [Коды ошибок](./errorcodes.md).
+### См. также
 
-#### Впервые в версии:
+[Коды ошибок](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-0.9.6z
+### История
+
+|        |                |
+|--------|----------------|
+| 0.9.6z | Новое в этой версии |

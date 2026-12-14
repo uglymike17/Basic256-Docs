@@ -3,22 +3,22 @@ title: "Textwidth"
 sidebar_label: "Textwidth"
 ---
 
-## TextWidth (Function)
+## TextWidth (Функция)
 
-### Format
+### Формат
 
-textwidth ( [string_expression](../en/stringexpressions.md) )
+textwidth ( [строковое_выражение](./stringexpressions.md) )
 
-### Description
+### Описание
 
-Returns the length in pixels of the string as it would be drawn by the [Text](../en/text.md) statement.
+Возвращает длину строки в пикселях — такую, с какой её нарисовал бы оператор [Text](./text.md).
 
-### See Also
+### См. также
 
-[Font](../en/font.md), [Text](../en/text.md), [TextHeight](../en/textheight.md), [TextWidth](../en/textwidth.md)
+[Font](./font.md), [Text](./text.md), [TextHeight](./textheight.md), [TextWidth](./textwidth.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.6.68 | New To Version |
+| 0.9.6.68 | Новое в этой версии |

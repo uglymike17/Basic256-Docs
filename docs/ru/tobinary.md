@@ -3,25 +3,25 @@ title: "Tobinary"
 sidebar_label: "Tobinary"
 ---
 
-## ToBinary (Function)
+## ToBinary (Функция)
 
-### Format
+### Формат
 
-ToBinary ( [numeric_expression](../en/numericexpressions.md) )
+ToBinary ( [числовое_выражение](./numericexpressions.md) )
 
-returns [string_expression](../en/stringexpressions.md)
+возвращает [строковое_выражение](./stringexpressions.md)
 
-### Description
+### Описание
 
-Converts a number to its a string containing a binary value of ones and zeros.
+Преобразует число в строку, содержащую его двоичное значение из единиц и нулей.
 
-### Example
+### Пример
 
     For t = 0 to 10
     print ToBinary(t)
     next t
 
-Results in
+даёт
 
     0
     1
@@ -35,12 +35,12 @@ Results in
     1001
     1010
 
-### See Also
+### См. также
 
-[FromBinary](../en/frombinary.md), [FromHex](../en/fromhex.md), [FromOctal](../en/fromoctal.md), [FromRadix](../en/fromradix.md),[ToBinary](../en/tobinary.md), [ToHex](../en/tohex.md), [ToOctal](../en/tooctal.md), [ToRadix](../en/toradix.md)
+[FromBinary](./frombinary.md), [FromHex](./fromhex.md), [FromOctal](./fromoctal.md), [FromRadix](./fromradix.md),[ToBinary](./tobinary.md), [ToHex](./tohex.md), [ToOctal](./tooctal.md), [ToRadix](./toradix.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.9.45 | New To Version |
+| 0.9.9.45 | Новое в этой версии |

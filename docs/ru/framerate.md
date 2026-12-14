@@ -3,20 +3,20 @@ title: "Framerate"
 sidebar_label: "Framerate"
 ---
 
-## FrameRate (Statement)
+## FrameRate (Оператор)
 
-### Format
+### Формат
 
-**framerate** [numeric_expression](../en/numericexpressions.md)\
-**framerate** ( [numeric_expression](../en/numericexpressions.md) )
+**framerate** [числовое_выражение](./numericexpressions.md)\
+**framerate** ( [числовое_выражение](./numericexpressions.md) )
 
-### Description
+### Описание
 
-Holds the loop it is written in to a steady number of frames a second.
+Удерживает цикл, в котором он записан, на постоянном числе кадров в секунду.
 
-**framerate** waits until the next frame is *due*, not for a fixed length of time. Whatever the loop has already spent drawing comes out of the wait instead of being added to it, so the rate you ask for is the rate you get however heavy the scene is and however fast the computer is. A program written on a fast machine keeps its speed on a slow one, and runs slower only when a single frame genuinely takes longer than its share of a second.
+**framerate** ждёт, пока не *наступит* время следующего кадра, а не фиксированный промежуток времени. Всё, что цикл уже потратил на рисование, вычитается из ожидания, а не прибавляется к нему, так что вы получаете ту частоту, которую запросили, какой бы тяжёлой ни была сцена и каким бы быстрым ни был компьютер. Программа, написанная на быстрой машине, сохраняет свою скорость на медленной и работает медленнее, только если один кадр действительно занимает больше своей доли секунды.
 
-Write it once in the loop, usually next to [Refresh](../en/refresh.md):
+Пишите его в цикле один раз, обычно рядом с [Refresh](./refresh.md):
 
     fastgraphics
     while true
@@ -26,35 +26,35 @@ Write it once in the loop, usually next to [Refresh](../en/refresh.md):
        framerate 60
     end while
 
-The first **framerate** of a run does not wait -- it starts the clock. Every one after it waits for its turn.
+Первый **framerate** за запуск не ждёт — он запускает часы. Каждый следующий ждёт своей очереди.
 
-If a frame overruns, which is to say it took longer than one over the rate, **framerate** does not try to win the time back by running a burst of short frames afterwards. It starts counting afresh from the moment the slow frame ended, so one heavy frame costs one heavy frame and nothing more.
+Если кадр затянулся, то есть занял больше единицы, делённой на частоту, **framerate** не пытается наверстать время серией коротких кадров. Он начинает отсчёт заново с момента, когда медленный кадр закончился, так что один тяжёлый кадр стоит одного тяжёлого кадра, и не более.
 
-**framerate 0** takes the cap off and forgets the timing, so a later **framerate** *n* begins again from that point. A rate of zero or less always means no cap.
+**framerate 0** снимает ограничение и забывает отсчёт, так что следующий **framerate** *n* начинает заново с этого момента. Частота ноль или меньше всегда означает отсутствие ограничения.
 
-The rate need not be a whole number and may be changed while the program runs. A rate higher than the loop can manage simply has no effect: **framerate** sets a maximum, it cannot make a slow loop fast.
+Частота не обязана быть целой и может меняться во время работы программы. Частота выше той, с которой может справиться цикл, просто ничего не делает: **framerate** задаёт максимум, но не может сделать медленный цикл быстрым.
 
-Like [Pause](../en/pause.md), the wait ends at once if you press the Stop button.
+Как и в [Pause](./pause.md), ожидание сразу прекращается, если нажать кнопку «Стоп».
 
-**framerate** is not limited to drawing. Any loop that should run at a steady rate -- reading a port, stepping a simulation, printing a display -- can use it.
+**framerate** нужен не только для рисования. Его может использовать любой цикл, который должен работать с постоянной частотой, — чтение порта, шаг моделирования, вывод на экран.
 
-### FrameRate or Pause?
+### FrameRate или Pause?
 
-[Pause](../en/pause.md) waits **for** a length of time. **framerate** waits **until** a moment. In a loop that is the whole difference:
+[Pause](./pause.md) ждёт **в течение** промежутка времени. **framerate** ждёт **до** момента. В цикле в этом вся разница:
 
-    pause 1/60          # one frame's drawing PLUS a sixtieth of a second
-    framerate 60        # a sixtieth of a second COUNTING the drawing
+    pause 1/60          # рисование одного кадра ПЛЮС шестидесятая доля секунды
+    framerate 60        # шестидесятая доля секунды, ВКЛЮЧАЯ рисование
 
-So a loop ended with **pause** 1/60 always runs slower than sixty a second, and slower still as the drawing grows. Use [Pause](../en/pause.md) when you want to wait a set time, and **framerate** when you want a loop to run at a set rate.
+Поэтому цикл, который заканчивается на **pause** 1/60, всегда работает медленнее шестидесяти раз в секунду, и тем медленнее, чем больше рисования. Используйте [Pause](./pause.md), когда нужно подождать заданное время, и **framerate**, когда цикл должен работать с заданной частотой.
 
-### Example
+### Пример
 
-    # sixty frames at thirty a second should take two seconds,
-    # even though every frame has work in it
+    # шестьдесят кадров при тридцати в секунду должны занять две секунды,
+    # хотя в каждом кадре есть работа
     framerate 30
     start = msec
     for frame = 1 to 60
-       pause 0.005                  # stand in for the drawing
+       pause 0.005                  # вместо рисования
        framerate 30
     next frame
     print "60 frames took " + ((msec - start) / 1000) + " seconds"
@@ -62,23 +62,23 @@ So a loop ended with **pause** 1/60 always runs slower than sixty a second, and 
     start = msec
     for frame = 1 to 60
        pause 0.005
-       pause 1 / 30                 # the same loop paced with pause
+       pause 1 / 30                 # тот же цикл, но с pause
     next frame
     print "with pause 1/30 instead: " + ((msec - start) / 1000) + " seconds"
 
-will print something close to
+выведет примерно
 
     60 frames took 2.0 seconds
     with pause 1/30 instead: 2.384 seconds
 
-The five milliseconds of work in each frame come out of the wait in the first loop and are added to it in the second.
+Пять миллисекунд работы в каждом кадре вычитаются из ожидания в первом цикле и прибавляются к нему во втором.
 
-### See Also
+### См. также
 
-[Clg](../en/clg.md), [FastGraphics](../en/fastgraphics.md), [Graphsize](../en/graphsize.md), [Msec](../en/msec.md), [Pause](../en/pause.md), [Refresh](../en/refresh.md)
+[Clg](./clg.md), [FastGraphics](./fastgraphics.md), [Graphsize](./graphsize.md), [Msec](./msec.md), [Pause](./pause.md), [Refresh](./refresh.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 2.2     | New To Version |
+| 2.2     | Новое в этой версии |

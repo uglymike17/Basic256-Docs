@@ -3,38 +3,38 @@ title: "SoundSystem"
 sidebar_label: "SoundSystem"
 ---
 
-## SoundSystem (Statement)
+## SoundSystem (Оператор)
 
-### Format
+### Формат
 
-**soundsystem** *code*
+**soundsystem** *код*
 
-### Description
+### Описание
 
-Sends a command that affects **all** sounds and players at once. *code* is an integer:
+Отправляет команду, которая действует сразу на **все** звуки и плееры. *код* — целое число:
 
-| Code | Action |
+| Код | Действие |
 |------|-------------------------------------------------------------|
-| 0 | Stop all playing sounds |
-| 1 | Play / resume all sounds paused with code 2 |
-| 2 | Pause all playing sounds |
-| 3 | Stop and delete all sounds and players |
-| 4 | Play / resume all paused sounds |
+| 0 | Остановить все играющие звуки |
+| 1 | Воспроизвести / продолжить все звуки, приостановленные кодом 2 |
+| 2 | Приостановить все играющие звуки |
+| 3 | Остановить и удалить все звуки и плееры |
+| 4 | Воспроизвести / продолжить все приостановленные звуки |
 
-Code 3 is the most thorough — it releases every sound instance and player, freeing their memory.
+Код 3 самый основательный — он освобождает все экземпляры звуков и плееры вместе с их памятью.
 
-### Example
+### Пример
 
-    soundsystem 2      # pause everything
+    soundsystem 2      # приостановить всё
     pause 1.0
-    soundsystem 1      # resume everything
-    # ... on shutdown ...
-    soundsystem 3      # stop and free all sounds
+    soundsystem 1      # продолжить всё
+    # ... при завершении ...
+    soundsystem 3      # остановить и освободить все звуки
 
-### See Also
+### См. также
 
-[Sound](../en/sound.md), [SoundPause](../en/soundpause.md), [SoundPlay](../en/soundplay.md), [SoundPlayerOff](../en/soundplayeroff.md), [SoundStop](../en/soundstop.md)
+[Sound](./sound.md), [SoundPause](./soundpause.md), [SoundPlay](./soundplay.md), [SoundPlayerOff](./soundplayeroff.md), [SoundStop](./soundstop.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

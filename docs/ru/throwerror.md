@@ -3,20 +3,20 @@ title: "ThrowError"
 sidebar_label: "ThrowError"
 ---
 
-## ThrowError (Statement)
+## ThrowError (Оператор)
 
-### Format
+### Формат
 
-**throwerror** *int_expr*\
-**throwerror** ( *int_expr* )
+**throwerror** *целое_выражение*\
+**throwerror** ( *целое_выражение* )
 
-### Description
+### Описание
 
-Cause a runtime error to occur, with the number given. It is handled like any other error: it can be caught with [Try / Catch / EndTry](../en/try.md) or an [OnError](../en/onerror.md) trap, and without one the program stops. Thrown from inside a [Subroutine](../en/subroutine.md) or [Function](../en/function.md), it jumps right out of it to the catch.
+Вызывает ошибку выполнения с заданным номером. Она обрабатывается как любая другая ошибка: её можно перехватить с помощью [Try / Catch / EndTry](./try.md) или ловушки [OnError](./onerror.md), а без них программа останавливается. Если ошибка выброшена внутри [подпрограммы](./subroutine.md) или [функции](./function.md), управление сразу выходит из неё к перехватчику.
 
-Use a number that BASIC-256 does not use itself (see [Error Codes](../en/errorcodes.md)), for example 1000 or more: [LastErrorMessage](../en/lasterrormessage.md) then returns "User thrown error number". A number that BASIC-256 already uses gets that error's message.
+Используйте номер, который сам BASIC-256 не использует (см. [Коды ошибок](./errorcodes.md)), например 1000 или больше: тогда [LastErrorMessage](./lasterrormessage.md) возвращает "User thrown error number". Номер, который BASIC-256 уже использует, получает сообщение этой ошибки.
 
-### Example
+### Пример
 
     for speed = 50 to 150 step 50
        try
@@ -32,13 +32,13 @@ Use a number that BASIC-256 does not use itself (see [Error Codes](../en/errorco
        print "speed set to " + s
     end subroutine
 
-will display
+выведет
 
     speed set to 50
     speed set to 100
     error 1001: User thrown error number
 
-With an [OnError](../en/onerror.md) trap:
+С ловушкой [OnError](./onerror.md):
 
     onerror errortrap
     print "before error"
@@ -50,18 +50,18 @@ With an [OnError](../en/onerror.md) trap:
     print "error " + lasterror + " happened"
     return
 
-will display
+выведет
 
     before error
     error 99 happened
     after error
 
-### See Also
+### См. также
 
-[Error Codes](../en/errorcodes.md), [Lasterror](../en/lasterror.md), [Lasterrorextra](../en/lasterrorextra.md), [Lasterrorline](../en/lasterrorline.md), [Lasterrormessage](../en/lasterrormessage.md), [Offerror](../en/offerror.md), [Onerror](../en/onerror.md), [ThrowError](../en/throwerror.md), [Try / Catch / EndTry](../en/try.md)
+[Коды ошибок](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.6.75 | New To Version |
+| 0.9.6.75 | Новое в этой версии |

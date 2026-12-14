@@ -3,21 +3,27 @@ title: "Mousex"
 sidebar_label: "Mousex"
 ---
 
-### Mousex
+## Mousex (Функция)
 
-#### Формат:
+### Формат
 
 **mousex**\
-**mousex**()
+**mousex** ( )
 
-#### Описание:
+возвращает [целое_выражение](./integerexpressions.md)
 
-Возвращает текущее или последнее значение координаты x указателя мыши над окном для вывода графики.
+### Описание
 
-#### Смотри также:
+Возвращает текущую или последнюю координату x указателя мыши над окном вывода графики.
 
-[Clickb](./clickb.md), [Clickclear](./clickclear.md), [Clickx](./clickx.md), [Clicky](./clicky.md), [Mouseb](./mouseb.md), [Mousey](./mousey.md)
+Положение измеряется в пикселях, если не задано окно [Window](./window.md); в этом случае — в единицах этого окна. Если указатель не над окном вывода графики, возвращается -1, какое бы окно ни действовало.
 
-#### Впервые в версии:
+### См. также
 
-0.9.4d
+[Clickb](./clickb.md), [Clickclear](./clickclear.md), [Clickx](./clickx.md), [Clicky](./clicky.md), [Mouseb](./mouseb.md), [Mousex](./mousex.md), [Mousey](./mousey.md), [Window](./window.md)
+
+### История
+
+|        |                |
+|--------|----------------|
+| 0.9.4d | Новое в этой версии |

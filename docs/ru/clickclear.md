@@ -3,25 +3,27 @@ title: "Clickclear"
 sidebar_label: "Clickclear"
 ---
 
-### Clickclear
+## Clickclear (Оператор)
 
-#### Формат:
+### Формат
 
 **clickclear**\
-**clickclear**()
+**clickclear** ( )
 
-#### Описание:
+### Описание
 
-Устанавливает значения ClickB, Clickx, и Clicky равным нулю, чтобы было удобно отследить следующее нажатие кнопки мыши.
+Обнуляет ClickB, Clickx и Clicky, чтобы было легко узнать, когда зарегистрирован следующий щелчок мыши.
 
-#### Смотри также:
+### Пример
 
-[Clickb](./clickb.md), [Clickx](./clickx.md), [Clicky](./clicky.md), [Mouseb](./mouseb.md), [Mousex](./mousex.md), [Mousey](./mousey.md)
+См. пример программы на странице [Clickb](./clickb.md).
 
-#### Пример:
+### См. также
 
-Смотри пример программы с использованием [Clickb](./clickb.md).
+[Clickb](./clickb.md), [Clickclear](./clickclear.md), [Clickx](./clickx.md), [Clicky](./clicky.md), [Mouseb](./mouseb.md), [Mousex](./mousex.md), [Mousey](./mousey.md),
 
-#### Впервые в версии:
+### История
 
-0.9.4d
+|        |                |
+|--------|----------------|
+| 0.9.4d | Новое в этой версии |

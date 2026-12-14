@@ -3,45 +3,45 @@ title: "Mat"
 sidebar_label: "Mat"
 ---
 
-## Mat Add, Mat Sub, Mat Mul, Mat Trn, Mat Inv (Statements)
+## Mat Add, Mat Sub, Mat Mul, Mat Trn, Mat Inv (Операторы)
 
-### Format
+### Формат
 
-**mat add** [destination](../en/variables.md) = [matrixA](../en/arrays.md) + [matrixB](../en/arrays.md)\
-**mat add** [destination](../en/variables.md) = [matrixA](../en/arrays.md) + [number](../en/numericexpressions.md)\
-**mat sub** [destination](../en/variables.md) = [matrixA](../en/arrays.md) - [matrixB](../en/arrays.md)\
-**mat sub** [destination](../en/variables.md) = [matrixA](../en/arrays.md) - [number](../en/numericexpressions.md)\
-**mat mul** [destination](../en/variables.md) = [matrixA](../en/arrays.md) \* [matrixB](../en/arrays.md)\
-**mat mul** [destination](../en/variables.md) = [matrixA](../en/arrays.md) \* [number](../en/numericexpressions.md)\
-**mat trn** [destination](../en/variables.md) = [matrixA](../en/arrays.md)\
-**mat inv** [destination](../en/variables.md) = [matrixA](../en/arrays.md)
+**mat add** [результат](./variables.md) = [матрицаA](./arrays.md) + [матрицаB](./arrays.md)\
+**mat add** [результат](./variables.md) = [матрицаA](./arrays.md) + [число](./numericexpressions.md)\
+**mat sub** [результат](./variables.md) = [матрицаA](./arrays.md) - [матрицаB](./arrays.md)\
+**mat sub** [результат](./variables.md) = [матрицаA](./arrays.md) - [число](./numericexpressions.md)\
+**mat mul** [результат](./variables.md) = [матрицаA](./arrays.md) \* [матрицаB](./arrays.md)\
+**mat mul** [результат](./variables.md) = [матрицаA](./arrays.md) \* [число](./numericexpressions.md)\
+**mat trn** [результат](./variables.md) = [матрицаA](./arrays.md)\
+**mat inv** [результат](./variables.md) = [матрицаA](./arrays.md)
 
-The space in the statement name is optional, so **matadd** and **mat add** are the same statement.
+Пробел в имени оператора необязателен, так что **matadd** и **mat add** — один и тот же оператор.
 
-### Description
+### Описание
 
-The **mat** statements do arithmetic on whole [arrays](../en/arrays.md) at once. They are not a new kind of variable — the matrices are ordinary BASIC-256 arrays, made with [Dim](../en/dim.md) and read back with square brackets like any other array.
+Операторы **mat** выполняют арифметику сразу над целыми [массивами](./arrays.md). Это не новый вид переменных — матрицы являются обычными массивами BASIC-256, созданными через [Dim](./dim.md) и читаемыми с помощью квадратных скобок, как любой другой массив.
 
-An array is read as **rows by columns**, the way [Dim](../en/dim.md) writes it. So
+Массив читается как **строки на столбцы**, так, как его записывает [Dim](./dim.md). Поэтому
 
     dim Position(200,2)
 
-is a matrix of 200 rows and 2 columns:
+— это матрица из 200 строк и 2 столбцов:
 
     x1    y1
     x2    y2
     ...
     x200  y200
 
-[a\[?,\]](../en/arraylength.md) gives the number of rows and [a\[,?\]](../en/arraylength.md) the number of columns. A one dimensional array, **dim** a(10), counts as one row of ten columns.
+[a\[?,\]](./arraylength.md) даёт число строк, а [a\[,?\]](./arraylength.md) — число столбцов. Одномерный массив **dim** a(10) считается одной строкой из десяти столбцов.
 
-The destination does not have to exist beforehand, and it does not have to be the right shape — it is given the shape of the answer. The destination may also be one of the sources, so **mat add** Position = Position + Velocity is allowed and does what it says.
+Массив-результат не обязан существовать заранее и не обязан иметь нужную форму — он получает форму ответа. Результатом может быть и один из исходных массивов, так что **mat add** Position = Position + Velocity допустимо и делает то, что написано.
 
-Whole numbers stay whole numbers. Adding two matrices of integers gives a matrix of integers, exactly as **a + b** does for two single values, and a fraction anywhere in either matrix makes the answer a fraction. The one exception is **mat inv**, whose answer is always a decimal number.
+Целые числа остаются целыми. Сложение двух матриц из целых чисел даёт матрицу из целых, в точности как **a + b** для двух отдельных значений, а дробь где угодно в любой из матриц делает ответ дробным. Единственное исключение — **mat inv**, ответ которого всегда дробный.
 
-#### Mat Add and Mat Sub
+#### Mat Add и Mat Sub
 
-Add or subtract element by element. Both matrices must have the same number of rows and the same number of columns.
+Складывают или вычитают поэлементно. У обеих матриц должно быть одинаковое число строк и одинаковое число столбцов.
 
     mat add C = A + B
 
@@ -51,14 +51,14 @@ Add or subtract element by element. Both matrices must have the same number of r
 | 1&nbsp;&nbsp;2  |  +  | 10&nbsp;&nbsp;20  |  =  | 11&nbsp;&nbsp;22  |
 | 3&nbsp;&nbsp;4  |     | 30&nbsp;&nbsp;40  |     | 33&nbsp;&nbsp;44  |
 
-Where the second operand is a single number instead of a matrix, that number is added to (or subtracted from) every element.
+Если второй операнд — одно число, а не матрица, это число прибавляется к каждому элементу (или вычитается из него).
 
     mat add C = A + 100
     mat sub C = A - offset
 
 #### Mat Mul
 
-**mat mul** is the mathematician's matrix product, not an element by element multiply. The first matrix must have as many columns as the second has rows, and the answer has the rows of the first and the columns of the second.
+**mat mul** — это матричное произведение в математическом смысле, а не поэлементное умножение. В первой матрице должно быть столько столбцов, сколько строк во второй, а у ответа строки первой матрицы и столбцы второй.
 
     mat mul C = A * B
 
@@ -68,15 +68,15 @@ Where the second operand is a single number instead of a matrix, that number is 
 | 1&nbsp;&nbsp;2  |     | 5&nbsp;&nbsp;6  |     | 19&nbsp;&nbsp;22  |
 | 3&nbsp;&nbsp;4  |     | 7&nbsp;&nbsp;8  |     | 43&nbsp;&nbsp;50  |
 
-A vector is simply a matrix with one column, so a 3 by 3 matrix multiplied by a 3 by 1 vector gives a 3 by 1 vector.
+Вектор — это просто матрица из одного столбца, поэтому матрица 3 на 3, умноженная на вектор 3 на 1, даёт вектор 3 на 1.
 
-Where the second operand is a single number, every element is multiplied by it.
+Если второй операнд — одно число, каждый элемент умножается на него.
 
     mat mul C = A * 2
 
 #### Mat Trn
 
-Transpose. Row r column c of the answer is row c column r of the source, so an n by m matrix becomes an m by n matrix.
+Транспонирование. Строка r, столбец c ответа — это строка c, столбец r исходной матрицы, так что матрица n на m становится матрицей m на n.
 
     mat trn T = Position
 
@@ -89,26 +89,26 @@ Transpose. Row r column c of the answer is row c column r of the source, so an n
 
 #### Mat Inv
 
-The inverse of a square matrix — the matrix that, multiplied by the original, gives the identity matrix. It is worked out by Gaussian elimination with partial pivoting, so it is as accurate as decimal arithmetic allows.
+Обратная матрица для квадратной матрицы — матрица, которая при умножении на исходную даёт единичную матрицу. Она вычисляется методом Гаусса с частичным выбором ведущего элемента, так что её точность — настолько высокая, насколько позволяет дробная арифметика.
 
     mat inv Inverse = Transformation
 
-The matrix must be square, and it must not be singular. A singular matrix (one with no inverse) is reported as an error rather than filled with meaningless numbers.
+Матрица должна быть квадратной и не должна быть вырожденной. Вырожденная матрица (у которой нет обратной) приводит к ошибке, а не к заполнению бессмысленными числами.
 
-### Errors
+### Ошибки
 
 |                                                             |                                                    |
 |-------------------------------------------------------------|----------------------------------------------------|
-| The two matrices do not have the same rows and columns       | **mat add**, **mat sub**                            |
-| The first matrix has a different number of columns than the second has rows | **mat mul**                         |
-| The matrix is not square                                     | **mat inv**                                        |
-| The matrix is singular and has no inverse                    | **mat inv**                                        |
-| A source is a single value rather than an array              | all                                                |
-| An element of a source has never been given a value          | all                                                |
+| У двух матриц разное число строк и столбцов                 | **mat add**, **mat sub**                            |
+| Число столбцов первой матрицы не равно числу строк второй   | **mat mul**                                        |
+| Матрица не квадратная                                       | **mat inv**                                        |
+| Матрица вырожденная, и обратной у неё нет                   | **mat inv**                                        |
+| Исходное значение — одно значение, а не массив              | все                                                |
+| Элементу исходной матрицы ни разу не было присвоено значение | все                                               |
 
-All of these can be caught with [Try/Catch](../en/try.md) or [OnError](../en/onerror.md).
+Все эти ошибки можно перехватить с помощью [Try/Catch](./try.md) или [OnError](./onerror.md).
 
-### Example
+### Пример
 
     dim A(2,2)
     A[0,0] = 1 : A[0,1] = 2
@@ -139,7 +139,7 @@ All of these can be caught with [Try/Catch](../en/try.md) or [OnError](../en/one
     mat mul C = A * C
     print "A * A-1   " + C[0,0] + " " + C[0,1] + " " + C[1,0] + " " + C[1,1]
 
-outputs
+выводит
 
     A + B     6 8 10 12
     B - A     4 4 4 4
@@ -149,9 +149,9 @@ outputs
     inverse   -2.0 1.0 1.5 -0.5
     A * A-1   1.0 0.0 0.0 1.0
 
-### Example - A Particle System
+### Пример — система частиц
 
-This is what **mat** is for. Two hundred particles are held in two matrices, one row each: Position holds an x and a y, Velocity holds a dx and a dy, and Acceleration holds the force on each one. The entire physics step for all two hundred particles is two statements, and there is no [For](../en/for.md) loop in it at all. The only loop left in the frame is the one that draws.
+Именно для этого и нужен **mat**. Двести частиц хранятся в двух матрицах, по строке на частицу: Position хранит x и y, Velocity — dx и dy, а Acceleration — силу, действующую на каждую частицу. Весь шаг физики для всех двухсот частиц — это два оператора, и цикла [For](./for.md) в нём нет вовсе. Единственный цикл, оставшийся в кадре, — тот, что рисует.
 
     N = 200
     W = 500
@@ -170,15 +170,15 @@ This is what **mat** is for. Two hundred particles are held in two matrices, one
        Velocity[i,1] = rand * 10 - 5
     next i
 
-    # gravity, as a force on every particle
+    # тяготение как сила, действующая на каждую частицу
     dim Acceleration(N,2)
     for i = 0 to N-1
        Acceleration[i,0] = 0
        Acceleration[i,1] = 0.06
     next i
 
-    # a transformation matrix that turns a direction by 3 degrees, and the
-    # matrix that undoes it
+    # матрица преобразования, поворачивающая направление на 3 градуса,
+    # и матрица, отменяющая этот поворот
     ANGLE = radians(3)
     dim Spin(2,2)
     Spin[0,0] = cos(ANGLE)  : Spin[0,1] = sin(ANGLE)
@@ -189,18 +189,18 @@ This is what **mat** is for. Two hundred particles are held in two matrices, one
     frame = 0
     while true
 
-       # the physics: 200 particles, two statements, no loop
+       # физика: 200 частиц, два оператора, без цикла
        mat add Velocity = Velocity + Acceleration
        mat add Position = Position + Velocity
 
-       # and one matrix multiply turns all 200 directions at once
+       # и одно умножение матриц поворачивает все 200 направлений сразу
        swirl = frame % 300
        if swirl < 40 then mat mul Velocity = Velocity * Spin
        if swirl >= 150 and swirl < 190 then mat mul Velocity = Velocity * Unspin
 
-       # bouncing needs a different answer for each particle, which is the one
-       # thing a matrix operation can not give -- but all that is left of it is
-       # a test and a change of sign
+       # для отскока нужен свой ответ для каждой частицы, а это единственное,
+       # чего матричная операция дать не может, -- но от него остались
+       # только проверка и смена знака
        for i = 0 to N-1
           if Position[i,0] < R then Position[i,0] = R : Velocity[i,0] = abs(Velocity[i,0])
           if Position[i,0] > W-R then Position[i,0] = W-R : Velocity[i,0] = -abs(Velocity[i,0])
@@ -219,19 +219,19 @@ This is what **mat** is for. Two hundred particles are held in two matrices, one
        pause 0.01
     end while
 
-draws\
+рисует\
 ![Mat](@site/static/img/wiki/mat.png)
 
-The point is not that the program is shorter. It is that the arithmetic happens inside BASIC-256 instead of one interpreted statement at a time, so the same two lines cost about the same whether there are two hundred particles or two thousand. Give each row of Acceleration a different value and every particle has its own force, with no change to the loop.
+Дело не в том, что программа короче. Дело в том, что арифметика выполняется внутри BASIC-256, а не по одному интерпретируемому оператору за раз, поэтому эти две строки стоят примерно одинаково — что для двухсот частиц, что для двух тысяч. Задайте каждой строке Acceleration своё значение — и у каждой частицы будет своя сила, без всяких изменений в цикле.
 
-The program is included with BASIC-256 as **Examples/Simulations/MatrixParticles.kbs**.
+Эта программа входит в BASIC-256 как **Examples/Simulations/MatrixParticles.kbs**.
 
-### See Also
+### См. также
 
-[ArrayBase](../en/arraybase.md), [Array Lengths](../en/arraylength.md), [Arrays](../en/arrays.md), [Cross](../en/cross.md), [Dim](../en/dim.md), [Dot](../en/dot.md), [Norm](../en/norm.md), [OnError](../en/onerror.md), [Redim](../en/redim.md), [Try](../en/try.md), [Unit](../en/unit.md), [Vector Operators](../en/vectoroperators.md)
+[ArrayBase](./arraybase.md), [Размеры массива](./arraylength.md), [Arrays](./arrays.md), [Cross](./cross.md), [Dim](./dim.md), [Dot](./dot.md), [Norm](./norm.md), [OnError](./onerror.md), [Redim](./redim.md), [Try](./try.md), [Unit](./unit.md), [Векторные операции](./vectoroperators.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 2.1.2   | New To Version |
+| 2.1.2   | Новое в этой версии |

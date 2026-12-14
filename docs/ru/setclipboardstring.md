@@ -3,17 +3,17 @@ title: "Setclipboardstring"
 sidebar_label: "Setclipboardstring"
 ---
 
-## SetClipboardString (Statement)
+## SetClipboardString (Оператор)
 
-### Format
+### Формат
 
-**SetClipboardString** ( [string](../en/stringexpressions.md) )
+**SetClipboardString** ( [строка](./stringexpressions.md) )
 
-### Description
+### Описание
 
-Copies the string to the system clipboard.
+Копирует строку в системный буфер обмена.
 
-### Example
+### Пример
 
     password = "kjjhJHK678."
     setclipboardstring password
@@ -22,12 +22,12 @@ Copies the string to the system clipboard.
     setclipboardstring ""
     print "clipboard cleared"
 
-### See Also
+### См. также
 
-[GetClipboardImage](../en/getclipboardimage.md), [GetClipboardString](../en/getclipboardstring.md), [SetClipboardImage](../en/setclipboardimage.md), [SetClipboardString](../en/setclipboardstring.md)
+[GetClipboardImage](./getclipboardimage.md), [GetClipboardString](./getclipboardstring.md), [SetClipboardImage](./setclipboardimage.md), [SetClipboardString](./setclipboardstring.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 2.0.0.8 | New to Version |
+| 2.0.0.8 | Новое в этой версии |

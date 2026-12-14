@@ -1,24 +1,24 @@
 ---
-title: "System Requirements"
-sidebar_label: "System Requirements"
+title: "Системные требования"
+sidebar_label: "Системные требования"
 ---
 
-## System Requirements
+## Системные требования
 
-BASIC-256 2.1 runs on:
+BASIC-256 2.1 работает на:
 
-- **Windows** 7 or later (64-bit)
-- **Linux** — 64-bit x86-64 and ARM64
+- **Windows** 7 или новее (64-разрядная)
+- **Linux** — 64-разрядные x86-64 и ARM64
 - **macOS** — Apple Silicon
-- **Web browser** — a WebAssembly (WASM) build runs in any modern browser with nothing to install: [Run BASIC-256 online](https://uglymike17.github.io/basic256/)
+- **Веб-браузер** — сборка WebAssembly (WASM) работает в любом современном браузере, ничего не нужно устанавливать: [Запустить BASIC-256 онлайн](https://uglymike17.github.io/basic256/)
 
-Requirements are modest: any computer able to run a current version of one of these operating systems will run BASIC-256 comfortably.
+Требования скромные: любой компьютер, на котором работает актуальная версия одной из этих операционных систем, без труда запустит BASIC-256.
 
-### Building from source
+### Сборка из исходного кода
 
-- **Qt 6** (the 2.1 releases build against Qt 6.11)
+- **Qt 6** (выпуски 2.1 собираются с Qt 6.11)
 - **Windows:** MSVC 2022
-- **GNU Flex and Bison** — to regenerate the language parser
-- The browser build additionally uses **Emscripten**
+- **GNU Flex и Bison** — чтобы заново сгенерировать синтаксический анализатор языка
+- Сборка для браузера дополнительно использует **Emscripten**
 
-Historical note: BASIC-256 releases before 2.1 were built with Qt 4, and on Windows with MinGW.
+Историческая справка: выпуски BASIC-256 до 2.1 собирались с Qt 4, а в Windows — с MinGW.

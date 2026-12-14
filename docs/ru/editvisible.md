@@ -3,27 +3,27 @@ title: "Editvisible"
 sidebar_label: "Editvisible"
 ---
 
-## EditVisible (Statement)
+## EditVisible (Оператор)
 
-### Format
+### Формат
 
-**editvisible** ( [boolean_expression](../en/booleanexpressions.md) )\
-**editvisible** [boolean_expression](../en/booleanexpressions.md)
+**editvisible** ( [логическое_выражение](./booleanexpressions.md) )\
+**editvisible** [логическое_выражение](./booleanexpressions.md)
 
-### Description
+### Описание
 
-Sets the view option for the “Edit” portion of the main window, this is where the program is displayed and edited.
+Показывает или скрывает часть главного окна «Редактор», где отображается и редактируется программа.
 
-### Example
+### Пример
 
     editvisible 0
     pause 2
     editvisible 1
 
-### See Also
+### См. также
 
-[EditVisible](../en/editvisible.md), [GraphToolBarVisible](../en/graphtoolbarvisible.md), [GraphVisible](../en/graphvisible.md), [Include](../en/include.md),[MainToolbarVisible](../en/maintoolbarvisible.md), [Maximize](../en/maximize.md), [OutputToolBarVisible](../en/outputtoolbarvisible.md), [OutputVisible](../en/outputvisible.md), [RegexMinimal](../en/regexminimal.md), [Ostype](../en/ostype.md), [System](../en/system.md), [Version](../en/version.md)
+[EditVisible](./editvisible.md), [GraphToolBarVisible](./graphtoolbarvisible.md), [GraphVisible](./graphvisible.md), [Include](./include.md),[MainToolbarVisible](./maintoolbarvisible.md), [Maximize](./maximize.md), [OutputToolBarVisible](./outputtoolbarvisible.md), [OutputVisible](./outputvisible.md), [RegexMinimal](./regexminimal.md), [Ostype](./ostype.md), [System](./system.md), [Version](./version.md)
 
-### New To Version
+### Новое в версии
 
 0.9.6.65

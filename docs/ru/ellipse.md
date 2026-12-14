@@ -3,24 +3,24 @@ title: "Ellipse"
 sidebar_label: "Ellipse"
 ---
 
-## Ellipse (Statement)
+## Ellipse (Оператор)
 
-### Format
+### Формат
 
-**ellipse** [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), [height](../en/numericexpressions.md)\
-**ellipse** ( [x_position](../en/numericexpressions.md), [y_position](../en/numericexpressions.md), [width](../en/numericexpressions.md), [height](../en/numericexpressions.md) )
+**ellipse** [позиция_x](./numericexpressions.md), [позиция_y](./numericexpressions.md), [ширина](./numericexpressions.md), [высота](./numericexpressions.md)\
+**ellipse** ( [позиция_x](./numericexpressions.md), [позиция_y](./numericexpressions.md), [ширина](./numericexpressions.md), [высота](./numericexpressions.md) )
 
-### Description
+### Описание
 
-Draws an ellipse using the current pen and brush colors. The ellipse fills the [width](../en/numericexpressions.md) x [height](../en/numericexpressions.md) pixel rectangle whose top left corner is at [x_position](../en/numericexpressions.md),[y_position](../en/numericexpressions.md) — the same bounding box that [Rect](../en/rect.md) would draw.
+Рисует эллипс текущими цветами пера и кисти. Эллипс заполняет прямоугольник размером [ширина](./numericexpressions.md) x [высота](./numericexpressions.md) пикселей, левый верхний угол которого находится в точке [позиция_x](./numericexpressions.md),[позиция_y](./numericexpressions.md), — тот же описывающий прямоугольник, который нарисовал бы [Rect](./rect.md).
 
-The outline is drawn in the current pen color and thickness (see [PenWidth](../en/penwidth.md)) and the interior is filled with the current brush color (see [Color](../en/color.md)). Use a brush color of CLEAR to draw an un-filled ellipse.
+Контур рисуется текущим цветом и толщиной пера (см. [PenWidth](./penwidth.md)), а внутренность заливается текущим цветом кисти (см. [Color](./color.md)). Чтобы нарисовать незаполненный эллипс, используйте цвет кисти CLEAR.
 
-When [width](../en/numericexpressions.md) and [height](../en/numericexpressions.md) are equal the result is a circle. Note that [Circle](../en/circle.md) is positioned by its center point and radius, while **ellipse** is positioned by the top left corner of a bounding box.
+Если [ширина](./numericexpressions.md) и [высота](./numericexpressions.md) равны, получается круг. Обратите внимание: [Circle](./circle.md) располагается по центру и радиусу, а **ellipse** — по левому верхнему углу описывающего прямоугольника.
 
-The coordinates may be whole numbers or fractions. They are measured in pixels unless a [Window](../en/window.md) has been set, in which case they are in the units that window defines.
+Координаты могут быть целыми или дробными. Они измеряются в пикселях, если не задано окно [Window](./window.md); в этом случае они измеряются в единицах этого окна.
 
-### Example
+### Пример
 
     clg
 
@@ -35,13 +35,13 @@ The coordinates may be whole numbers or fractions. They are measured in pixels u
     color blue, clear
     ellipse 200,200,120,60
 
-draws\
+рисует\
 ![Ellipse](@site/static/img/wiki/ellipse.png)
 
-### See Also
+### См. также
 
-[Arc](../en/arc.md), [Chord](../en/chord.md), [Circle](../en/circle.md), [GetPenWidth](../en/getpenwidth.md), [Line](../en/line.md), [PenWidth](../en/penwidth.md), [Pie](../en/pie.md), [Plot](../en/plot.md), [Poly](../en/poly.md), [Rect](../en/rect.md), [Stamp](../en/stamp.md), [Window](../en/window.md)
+[Arc](./arc.md), [Chord](./chord.md), [Circle](./circle.md), [GetPenWidth](./getpenwidth.md), [Line](./line.md), [PenWidth](./penwidth.md), [Pie](./pie.md), [Plot](./plot.md), [Poly](./poly.md), [Rect](./rect.md), [Stamp](./stamp.md), [Window](./window.md)
 
-### Availability
+### Доступность
 
-Present in BASIC-256 but not previously documented. Described here from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256) source.
+Было в BASIC-256, но раньше не описывалось. Описано здесь по исходному коду [проекта продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

@@ -3,34 +3,34 @@ title: "Arraylength"
 sidebar_label: "Arraylength"
 ---
 
-## ArrayLength (Function)
+## ArrayLength (Функция)
 
-### Format
+### Формат
 
-variable **\[?\]**\
-variable **\[?,\]**\
-variable **\[?\]\[\]**\
-variable **\[,?\]**\
-variable **\[\]\[?\]**
+переменная **\[?\]**\
+переменная **\[?,\]**\
+переменная **\[?\]\[\]**\
+переменная **\[,?\]**\
+переменная **\[\]\[?\]**
 
-returns [numeric_expression](../en/numericexpressions.md)
+возвращает [числовое_выражение](./numericexpressions.md)
 
-### Description
+### Описание
 
 |           |                 |                                 |
 |-----------|-----------------|---------------------------------|
-| \[?\]     | One Dimensional | dimensioned length of the array |
-| \[?,\]    | Two Dimensional | returns the number of rows      |
-| \[?\]\[\] | Two Dimensional | returns the number of rows      |
-| \[,?\]    | Two Dimensional | returns the number of columns   |
-| \[\]\[?\] | Two Dimensional | returns the number of columns   |
+| \[?\]     | Одномерный | объявленная длина массива |
+| \[?,\]    | Двумерный | возвращает число строк      |
+| \[?\]\[\] | Двумерный | возвращает число строк      |
+| \[,?\]    | Двумерный | возвращает число столбцов   |
+| \[\]\[?\] | Двумерный | возвращает число столбцов   |
 
-### See Also
+### См. также
 
-[ArrayBase](../en/arraybase.md), [ArrayLength](../en/arraylength.md), [Assigned](../en/assigned.md), [Dim](../en/dim.md), [Fill](../en/fill.md), [Map](../en/map.md), [Mat](../en/mat.md), [Redim](../en/redim.md), [TypeOf](../en/typeof.md), [Unassign](../en/unassign.md), [VariableWatch](../en/variablewatch.md)
+[ArrayBase](./arraybase.md), [ArrayLength](./arraylength.md), [Assigned](./assigned.md), [Dim](./dim.md), [Fill](./fill.md), [Map](./map.md), [Mat](./mat.md), [Redim](./redim.md), [TypeOf](./typeof.md), [Unassign](./unassign.md), [VariableWatch](./variablewatch.md)
 
-### History
+### История
 
 |            |                              |
 |------------|------------------------------|
-| 1.99.99.67 | Added ‘c’ style element form |
+| 1.99.99.67 | Добавлена форма элементов в стиле ‘c’ |

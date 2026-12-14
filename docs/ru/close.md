@@ -3,19 +3,19 @@ title: "Close"
 sidebar_label: "Close"
 ---
 
-### Close
+## Close (Оператор)
 
-#### Формат:
+### Формат
 
 **close**\
-**close**()\
-**close** номер\_файла\
-**close**( номер\_файла )
+**close** ( )\
+**close** [номер_открытого_файла](./integerexpressions.md)\
+**close** ( [номер_открытого_файла](./integerexpressions.md) )
 
-#### Описание:
+### Описание
 
-Закрывает текущий открытый файл. Если открытых файлов нет - ничего не делает. Если *номер\_файла* не указан, используется значение нуль (0).
+Закрывает открытый файл. Если под этим номером файл не открыт, команда ничего не делает. Если номер файла не указан, используется файл номер ноль (0).
 
-#### Смотри также:
+### См. также
 
-[Changedir](./changedir.md), [Currentdir](./currentdir.md), [Eof](./eof.md), [Exists](./exists.md), [Kill](./kill.md), [Open](./open.md), [Read](./read.md), [Readline](./readline.md), [Reset](./reset.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writeline](./writeline.md)
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)

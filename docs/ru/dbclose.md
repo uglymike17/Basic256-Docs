@@ -3,25 +3,34 @@ title: "Dbclose"
 sidebar_label: "Dbclose"
 ---
 
-### DBClose
+## DBClose (Оператор)
 
-#### Формат:
+### Формат
 
 **dbclose**\
-**dbclose**()
+**dbclose** ( )\
+**dbclose** [номер_базы_данных](./integerexpressions.md)\
+**dbclose** ( [номер_базы_данных](./integerexpressions.md) )
 
-#### Описание:
+### Описание
 
-Закрывает открытый файл базы SQLite. Больше информации о базах данных и, в частности, об SQLite можно найти на домашней странице SQLite <http://sqlite.org> и странице SQL на Wikipedia <http://ru.wikipedia.org/wiki/SQL>.
+Закрывает открытый файл базы данных SQLite. Подключения к базам данных нумеруются от 0 до 7. Если номер базы данных не указан, закрывается файл базы данных \#0.
 
-#### Смотри также:
+### Пример
 
-[DBCloseSet](./dbcloseset.md), [DBExecute](./dbexecute.md), [DBFloat](./dbfloat.md), [DBInt](./dbint.md), [DBOpen](./dbopen.md), [DBOpenSet](./dbopenset.md), [DBRow](./dbrow.md), [DBString](./dbstring.md)
+См. пример использования на странице [DBOpen](./dbopen.md).
 
-#### Пример:
+### См. также
 
-Смотри пример использования на странице [DBOpen](./dbopen.md).
+*(См. [содержание](./start.md).)*
 
-#### Впервые в версии:
+### Внешние ссылки
 
-0.9.6y
+Больше сведений о базах данных вообще и об SQLite в частности можно найти на [домашней странице SQLite](http://sqlite.org) и в статье [SQL в Википедии](http://en.wikipedia.org/wiki/SQL).
+
+### История
+
+|          |                                              |
+|----------|----------------------------------------------|
+| 0.9.6y   | Новое в этой версии |
+| 0.9.9.19 | Добавлена возможность иметь 8 подключений к базам данных |

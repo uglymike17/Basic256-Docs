@@ -3,31 +3,31 @@ title: "ImageWidth"
 sidebar_label: "ImageWidth"
 ---
 
-## ImageWidth (Function)
+## ImageWidth (Функция)
 
-### Format
+### Формат
 
-**imagewidth** ( [internal_image_identifier](../en/stringexpressions.md))
+**imagewidth** ( [внутренний_идентификатор_изображения](./stringexpressions.md))
 
-returns [width](../en/integerexpressions.md)
+возвращает [ширину](./integerexpressions.md)
 
-### Description
+### Описание
 
-Returns the width of an image in memory.
+Возвращает ширину изображения в памяти.
 
-### Example
+### Пример
 
-    # shows the size of a selected image file (does not display)
+    # показывает размер выбранного файла изображения (не выводя его)
     f = openfiledialog("","","Image Files (*.png *.jpg *.bmp)")
     a = imageload(f)
     print imagewidth(a), imageheight(a)
 
-### See Also
+### См. также
 
-[ImageAutoCrop](../en/imageautocrop.md), [ImageCentered](../en/imagecentered.md), [ImageCopy](../en/imagecopy.md), [ImageCrop](../en/imagecrop.md), [ImageDraw](../en/imagedraw.md), [ImageFlip](../en/imageflip.md), [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), [ImageNew](../en/imagenew.md), [ImagePixel](../en/imagepixel.md), [ImageResize](../en/imageresize.md), [ImageRotate](../en/imagerotate.md), [ImageSetPixel](../en/imagesetpixel.md), [ImageSmooth](../en/imagesmooth.md), [ImageTransformed](../en/imagetransformed.md), [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
+[ImageAutoCrop](./imageautocrop.md), [ImageCentered](./imagecentered.md), [ImageCopy](./imagecopy.md), [ImageCrop](./imagecrop.md), [ImageDraw](./imagedraw.md), [ImageFlip](./imageflip.md), [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), [ImageNew](./imagenew.md), [ImagePixel](./imagepixel.md), [ImageResize](./imageresize.md), [ImageRotate](./imagerotate.md), [ImageSetPixel](./imagesetpixel.md), [ImageSmooth](./imagesmooth.md), [ImageTransformed](./imagetransformed.md), [ImageWidth](./imagewidth.md), [Unload](./unload.md)
 
-### History
+### История
 
 |      |                |
 |------|----------------|
-| 1.99 | New to Version |
+| 1.99 | Новое в этой версии |

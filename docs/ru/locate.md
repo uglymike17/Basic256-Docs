@@ -3,20 +3,20 @@ title: "Locate"
 sidebar_label: "Locate"
 ---
 
-## Locate (Statement)
+## Locate (Оператор)
 
-### Format
+### Формат
 
-**locate** [column](../en/integerexpressions.md), [row](../en/integerexpressions.md)\
-**locate** ( [column](../en/integerexpressions.md), [row](../en/integerexpressions.md) )
+**locate** [столбец](./integerexpressions.md), [строка](./integerexpressions.md)\
+**locate** ( [столбец](./integerexpressions.md), [строка](./integerexpressions.md) )
 
-### Description
+### Описание
 
-Moves the text cursor in the text output window, so that the next [Print](../en/print.md) puts its characters where you say rather than at the end of what is already there.
+Перемещает текстовый курсор в окне текстового вывода, чтобы следующий [Print](./print.md) поставил свои символы туда, куда вы скажете, а не в конец уже имеющегося текста.
 
-Columns and rows are counted **from zero**, the same way round and the same way up as the graphics window: **locate** 0, 0 is the top left corner, the first number is across and the second is down.
+Столбцы и строки считаются **с нуля**, в том же направлении, что и в окне графики: **locate** 0, 0 — левый верхний угол, первое число — по горизонтали, второе — вниз.
 
-What is printed after a **locate** *replaces* the characters it lands on instead of pushing them along. That is what lets a program rewrite one spot over and over -- a score, a clock, a counter -- without having to redraw everything around it:
+То, что печатается после **locate**, *заменяет* символы, на которые попадает, а не сдвигает их. Благодаря этому программа может переписывать одно место снова и снова — счёт, часы, счётчик, — не перерисовывая всё вокруг:
 
     for n = 1 to 10
        locate 10, 5
@@ -24,22 +24,22 @@ What is printed after a **locate** *replaces* the characters it lands on instead
        pause 0.2
     next n
 
-Rows and columns that do not exist yet are filled in with blanks, so **locate** always lands where it was asked to even on an empty window. In a window fixed by [TextScreen](../en/textscreen.md) there is nothing to fill in and nothing to grow into, so a column or row outside the screen is moved to the nearest one that is on it.
+Ещё не существующие строки и столбцы заполняются пробелами, так что **locate** всегда попадает туда, куда просили, даже в пустом окне. В окне фиксированного размера, заданного [TextScreen](./textscreen.md), заполнять и расширять нечего, поэтому столбец или строка за пределами экрана заменяются ближайшими на экране.
 
-[Print](../en/print.md) on its own is unaffected. With the cursor at the end of the text, which is where [Print](../en/print.md) leaves it, there is nothing to replace and nothing to notice.
+Обычный [Print](./print.md) это не затрагивает. Когда курсор стоит в конце текста — а именно там его оставляет [Print](./print.md), — заменять нечего, и ничего не заметно.
 
-[TextCol](../en/textcol.md) and [TextRow](../en/textrow.md) read the position back.
+[TextCol](./textcol.md) и [TextRow](./textrow.md) возвращают текущее положение.
 
 :::note
-In the ordinary text window a column is one *character* and not a fixed distance across the window, so a box drawn with **locate**, or columns of figures lined up with it, only come out straight in a fixed-width font -- [TextFont](../en/textfont.md) "Courier New", say. Use [TextScreen](../en/textscreen.md) if you want a column to be a column whatever the font is.
+В обычном текстовом окне столбец — это один *символ*, а не фиксированное расстояние по ширине окна, поэтому рамка, нарисованная с помощью **locate**, или выровненные им столбцы чисел получаются ровными только в моноширинном шрифте — например, [TextFont](./textfont.md) "Courier New". Используйте [TextScreen](./textscreen.md), если нужно, чтобы столбец оставался столбцом при любом шрифте.
 :::
 
-### Example
+### Пример
 
     textfont "Courier New", 12
     cls
 
-    # a box drawn by moving the cursor, not by padding out strings
+    # рамка, нарисованная перемещением курсора, а не дополнением строк пробелами
     locate 4, 2
     print "+--------------+";
     for r = 3 to 6
@@ -55,12 +55,12 @@ In the ordinary text window a column is one *character* and not a fixed distance
     locate 0, 9
     print "the box was drawn by position alone"
 
-### See Also
+### См. также
 
-[Cls](../en/cls.md), [Print](../en/print.md), [TextBackground](../en/textbackground.md), [TextChar](../en/textchar.md), [TextCol](../en/textcol.md), [TextColor](../en/textcolor.md), [TextFont](../en/textfont.md), [TextRow](../en/textrow.md), [TextScreen](../en/textscreen.md)
+[Cls](./cls.md), [Print](./print.md), [TextBackground](./textbackground.md), [TextChar](./textchar.md), [TextCol](./textcol.md), [TextColor](./textcolor.md), [TextFont](./textfont.md), [TextRow](./textrow.md), [TextScreen](./textscreen.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 2.3     | New To Version |
+| 2.3     | Новое в этой версии |

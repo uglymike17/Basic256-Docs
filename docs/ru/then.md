@@ -3,6 +3,6 @@ title: "Then"
 sidebar_label: "Then"
 ---
 
-## Then (Statement)
+## Then (Оператор)
 
-See [If](../en/if.md)
+См. [If](./if.md)

@@ -3,29 +3,29 @@ title: "Getclipboardstring"
 sidebar_label: "Getclipboardstring"
 ---
 
-## GetClipboardString (Function)
+## GetClipboardString (Функция)
 
-### Format
+### Формат
 
 **GetClipboardString** ( )
 
-returns [string](../en/stringexpressions.md)
+возвращает [строку](./stringexpressions.md)
 
-### Description
+### Описание
 
-Returns the string on the system system clipboard. If there is not a string on the clipboard it will return an empty string ’’.
+Возвращает строку из системного буфера обмена. Если в буфере обмена нет строки, возвращается пустая строка ’’.
 
-### Example
+### Пример
 
     a = GetClipboardString()
     print("the clipboard contains '"; a; "'")
 
-### See Also
+### См. также
 
-[GetClipboardImage](../en/getclipboardimage.md), [GetClipboardString](../en/getclipboardstring.md), [SetClipboardImage](../en/setclipboardimage.md), [SetClipboardString](../en/setclipboardstring.md)
+[GetClipboardImage](./getclipboardimage.md), [GetClipboardString](./getclipboardstring.md), [SetClipboardImage](./setclipboardimage.md), [SetClipboardString](./setclipboardstring.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 2.0.0.8 | New to Version |
+| 2.0.0.8 | Новое в этой версии |

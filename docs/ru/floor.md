@@ -3,26 +3,25 @@ title: "Floor"
 sidebar_label: "Floor"
 ---
 
-### Floor
+## Floor (Функция)
 
-#### Формат:
+### Формат
 
-**floor**( выражение )
+floor ( [числовое_выражение](./numericexpressions.md) )
 
-#### Описание:
+возвращает [целое_выражение](./integerexpressions.md)
 
-Возвращает наибольшее целое, не превосходящее заданное *выражение*.
+### Описание
 
-#### Смотри также:
+Возвращает наибольшее целое число, которое меньше или равно [выражению](./expressions.md)
 
-[Ceil](./ceil.md)
+| Значение | int() | ceil() | floor() |
+|-------|-------|--------|---------|
+| -4.56 | -4    | -4     | -5      |
+| -0.56 | 0     | 0      | -1      |
+| 0.56  | 0     | 1      | 0       |
+| 5.56  | 5     | 6      | 5       |
 
-#### Пример:
+### См. также
 
-    print floor(5.1)
-    print floor(12.8)\print floor(-3.2)
-
-Будем напечатано
-
-    5
-    12\-4
+[Abs](./abs.md), [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Ceil](./ceil.md), [Cos](./cos.md), [Degrees](./degrees.md), [Exp](./exp.md), [Float](./float.md), [Floor](./floor.md), [Int](./int.md), [IsNumeric](./isnumeric.md), [Log](./log.md), [Log10](./log10.md), [Radians](./radians.md), [Rand](./rand.md), [Round](./round.md), [Seed](./seed.md), [Sin](./sin.md), [Sqr](./sqr.md), [Tan](./tan.md)

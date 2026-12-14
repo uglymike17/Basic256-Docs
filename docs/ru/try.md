@@ -3,27 +3,27 @@ title: "Try / Catch / EndTry"
 sidebar_label: "Try / Catch / EndTry"
 ---
 
-## Try / Catch / EndTry (Statement)
+## Try / Catch / EndTry (Оператор)
 
-### Format
+### Формат
 
 **try**\
-(tab)[statement(s)](../en/programsyntax.md)\
+(tab)[оператор(ы)](./programsyntax.md)\
 **catch**\
-(tab)[statement(s)](../en/programsyntax.md)\
+(tab)[оператор(ы)](./programsyntax.md)\
 **end try**
 
-### Description
+### Описание
 
-Execute the [statement(s)](../en/programsyntax.md) inside the try. If a runtime error or a warning happens, the rest of the try part is skipped and the program jumps to the code in the catch. If nothing goes wrong, the catch part is skipped. Either way the program carries on after **end try**, which may also be written **endtry**.
+Выполняет [оператор(ы)](./programsyntax.md) внутри try. Если происходит ошибка выполнения или предупреждение, остаток части try пропускается, и программа переходит к коду в catch. Если ничего не случилось, часть catch пропускается. В любом случае программа продолжается после **end try**, который можно также писать **endtry**.
 
-- Errors that happen inside a [Subroutine](../en/subroutine.md) or [Function](../en/function.md) called from the try are caught too.
-- A try may be put inside another try. An error in the catch part of the inner one goes to the outer catch.
-- A try comes before an [OnError](../en/onerror.md) trap: an error inside a try goes to its catch.
+- Ошибки, произошедшие внутри [подпрограммы](./subroutine.md) или [функции](./function.md), вызванной из try, тоже перехватываются.
+- Try можно вложить в другой try. Ошибка в части catch внутреннего уходит во внешний catch.
+- Try имеет приоритет над ловушкой [OnError](./onerror.md): ошибка внутри try уходит в его catch.
 
-In the catch, [LastError](../en/lasterror.md), [LastErrorLine](../en/lasterrorline.md) and [LastErrorMessage](../en/lasterrormessage.md) tell you which error it was.
+В части catch [LastError](./lasterror.md), [LastErrorLine](./lasterrorline.md) и [LastErrorMessage](./lasterrormessage.md) сообщают, какая это была ошибка.
 
-### Example
+### Пример
 
     for t = -1 to 1
        try
@@ -33,18 +33,18 @@ In the catch, [LastError](../en/lasterror.md), [LastErrorLine](../en/lasterrorli
        end try
     next t
 
-will display
+выведет
 
     9/-1= -9.0
     division by zero
     9/1= 9.0
 
-### See Also
+### См. также
 
-[Error Codes](../en/errorcodes.md), [Lasterror](../en/lasterror.md), [Lasterrorextra](../en/lasterrorextra.md), [Lasterrorline](../en/lasterrorline.md), [Lasterrormessage](../en/lasterrormessage.md), [Offerror](../en/offerror.md), [Onerror](../en/onerror.md), [ThrowError](../en/throwerror.md), [Try / Catch / EndTry](../en/try.md)
+[Коды ошибок](./errorcodes.md), [Lasterror](./lasterror.md), [Lasterrorextra](./lasterrorextra.md), [Lasterrorline](./lasterrorline.md), [Lasterrormessage](./lasterrormessage.md), [Offerror](./offerror.md), [Onerror](./onerror.md), [ThrowError](./throwerror.md), [Try / Catch / EndTry](./try.md)
 
-### History
+### История
 
 |         |                |
 |---------|----------------|
-| 1.0.0.2 | New To Version |
+| 1.0.0.2 | Новое в этой версии |

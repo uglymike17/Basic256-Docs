@@ -3,40 +3,40 @@ title: "Window"
 sidebar_label: "Window"
 ---
 
-## Window (Statement)
+## Window (Оператор)
 
-### Format
+### Формат
 
-**window** [x1](../en/numericexpressions.md), [y1](../en/numericexpressions.md), [x2](../en/numericexpressions.md), [y2](../en/numericexpressions.md)\
-**window** ( [x1](../en/numericexpressions.md), [y1](../en/numericexpressions.md), [x2](../en/numericexpressions.md), [y2](../en/numericexpressions.md) )\
+**window** [x1](./numericexpressions.md), [y1](./numericexpressions.md), [x2](./numericexpressions.md), [y2](./numericexpressions.md)\
+**window** ( [x1](./numericexpressions.md), [y1](./numericexpressions.md), [x2](./numericexpressions.md), [y2](./numericexpressions.md) )\
 **window**
 
-### Description
+### Описание
 
-Gives the graphics area coordinates of your own choosing. [x1](../en/numericexpressions.md),[y1](../en/numericexpressions.md) becomes the top left corner of the drawing area and [x2](../en/numericexpressions.md),[y2](../en/numericexpressions.md) the bottom right corner. Every drawing statement then works in those units instead of in pixels, so **window -1,-1,1,1** puts 0,0 in the middle of the screen.
+Задаёт области графики координаты по вашему выбору. [x1](./numericexpressions.md),[y1](./numericexpressions.md) становится левым верхним углом области рисования, а [x2](./numericexpressions.md),[y2](./numericexpressions.md) — правым нижним. После этого все операторы рисования работают в этих единицах, а не в пикселях, так что **window -1,-1,1,1** помещает 0,0 в середину экрана.
 
-**window** with no arguments goes back to plain pixels. That is the state a program starts in, and it behaves exactly as if you had said **window** 0, 0, [GraphWidth](../en/graphwidth.md), [GraphHeight](../en/graphheight.md).
+**window** без аргументов возвращает обычные пиксели. В этом состоянии программа начинает работу, и оно ведёт себя точно так же, как если бы вы написали **window** 0, 0, [GraphWidth](./graphwidth.md), [GraphHeight](./graphheight.md).
 
-The order of the arguments chooses which way each axis runs, because y1 is always at the top and y2 always at the bottom:
+Порядок аргументов определяет, в какую сторону идёт каждая ось, потому что y1 всегда вверху, а y2 всегда внизу:
 
 |                        |                                                         |
 |------------------------|---------------------------------------------------------|
-| **window** -1,-1,1,1   | y increases downwards, the way the screen normally works |
-| **window** -1,1,1,-1   | y increases upwards, the way graph paper works           |
+| **window** -1,-1,1,1   | y растёт вниз, как обычно на экране |
+| **window** -1,1,1,-1   | y растёт вверх, как на миллиметровой бумаге |
 
-The same is true of x, so **window** 1,-1,-1,1 runs x from right to left.
+То же верно и для x, так что **window** 1,-1,-1,1 направляет x справа налево.
 
-[Pixel](../en/pixel.md), [MouseX](../en/mousex.md), [MouseY](../en/mousey.md), [ClickX](../en/clickx.md) and [ClickY](../en/clicky.md) read back in the same units, so you can find again what you drew.
+[Pixel](./pixel.md), [MouseX](./mousex.md), [MouseY](./mousey.md), [ClickX](./clickx.md) и [ClickY](./clicky.md) возвращают значения в тех же единицах, так что нарисованное можно снова найти.
 
-[PenWidth](../en/penwidth.md) and [Font](../en/font.md) keep their sizes in pixels. A line does not become thicker, and lettering does not become larger, just because the window makes a unit big.
+[PenWidth](./penwidth.md) и [Font](./font.md) сохраняют размеры в пикселях. Линия не становится толще, а надпись — крупнее только оттого, что окно сделало единицу большой.
 
-A picture keeps its size in pixels for the same reason. [Imgload](../en/imgload.md), [GetSlice](../en/getslice.md) and [PutSlice](../en/putslice.md) take their position in window units, but the image or the slice is painted at the size it really is. Use the scale argument of [Imgload](../en/imgload.md) to paint a picture larger or smaller.
+По той же причине картинка сохраняет свой размер в пикселях. [Imgload](./imgload.md), [GetSlice](./getslice.md) и [PutSlice](./putslice.md) принимают положение в единицах окна, но изображение или срез рисуется в своём настоящем размере. Чтобы нарисовать картинку крупнее или мельче, используйте аргумент масштаба [Imgload](./imgload.md).
 
-The window belongs to whatever you are drawing on, so it follows [SetGraph](../en/setgraph.md) onto an image and back again. The same **window** -1,-1,1,1 covers a small image and the whole graphics area alike.
+Окно принадлежит тому, на чём вы рисуете, так что оно следует за [SetGraph](./setgraph.md) на изображение и обратно. Одно и то же **window** -1,-1,1,1 покрывает и маленькое изображение, и всю область графики.
 
-A window that is not the same shape as the graphics area stretches what you draw, so a [Circle](../en/circle.md) comes out as an oval. A window with no width or no height is an error.
+Окно, форма которого не совпадает с формой области графики, растягивает нарисованное, так что [Circle](./circle.md) получается овалом. Окно без ширины или без высоты — ошибка.
 
-### Example
+### Пример
 
     graphsize 300,300
     clg
@@ -56,18 +56,18 @@ A window that is not the same shape as the graphics area stretches what you draw
        plot a, sin(a * 3) * 0.7
     next a
 
-draws\
+рисует\
 ![Window](@site/static/img/wiki/window.png)
 
-The circle has a radius of 1 and the curve runs from -1.5 to 1.5, with 0,0 in the middle and y increasing upwards. Nothing in the program needs to know how many pixels wide the graphics area is.
+Радиус круга равен 1, а кривая идёт от -1.5 до 1.5, с 0,0 в середине и y, растущим вверх. Ничто в программе не должно знать, сколько пикселей в ширину область графики.
 
-### See Also
+### См. также
 
-[Arc](../en/arc.md), [Chord](../en/chord.md), [Circle](../en/circle.md), [ClickX](../en/clickx.md), [ClickY](../en/clicky.md), [Font](../en/font.md), [GetSlice](../en/getslice.md), [GraphSize](../en/graphsize.md), [Imgload](../en/imgload.md), [Line](../en/line.md), [MouseX](../en/mousex.md), [MouseY](../en/mousey.md), [PenWidth](../en/penwidth.md), [Pie](../en/pie.md), [Pixel](../en/pixel.md), [Plot](../en/plot.md), [Poly](../en/poly.md), [PutSlice](../en/putslice.md), [Rect](../en/rect.md), [SetGraph](../en/setgraph.md), [Stamp](../en/stamp.md), [Text](../en/text.md)
+[Arc](./arc.md), [Chord](./chord.md), [Circle](./circle.md), [ClickX](./clickx.md), [ClickY](./clicky.md), [Font](./font.md), [GetSlice](./getslice.md), [GraphSize](./graphsize.md), [Imgload](./imgload.md), [Line](./line.md), [MouseX](./mousex.md), [MouseY](./mousey.md), [PenWidth](./penwidth.md), [Pie](./pie.md), [Pixel](./pixel.md), [Plot](./plot.md), [Poly](./poly.md), [PutSlice](./putslice.md), [Rect](./rect.md), [SetGraph](./setgraph.md), [Stamp](./stamp.md), [Text](./text.md)
 
-### History
+### История
 
 |         |                                                                                                   |
 |---------|---------------------------------------------------------------------------------------------------|
-| 2.1.2   | New To Version                                                                                    |
-| 2.3     | [Imgload](../en/imgload.md), [GetSlice](../en/getslice.md) and [PutSlice](../en/putslice.md) follow the window |
+| 2.1.2   | Новое в этой версии |
+| 2.3     | [Imgload](./imgload.md), [GetSlice](./getslice.md) и [PutSlice](./putslice.md) учитывают окно |

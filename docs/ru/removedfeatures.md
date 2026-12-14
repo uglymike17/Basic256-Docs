@@ -1,14 +1,14 @@
 ---
-title: "Removed Features"
-sidebar_label: "Removed Features"
+title: "Удалённые возможности"
+sidebar_label: "Удалённые возможности"
 ---
 
-## Removed Features and Statements
+## Удалённые возможности и операторы
 
-Sometimes during the evolution of a program (and many systems) it becomes apparent that features that were added at one point have become unnecessary or must be radically changed to support the future. This page lists the changes that fall into that category.
+Иногда в ходе развития программы (и многих систем) становится ясно, что когда-то добавленные возможности стали не нужны или должны быть радикально изменены ради будущего. На этой странице перечислены такие изменения.
 
-| Statements and Features Removed |  |  |
+| Удалённые операторы и возможности |  |  |
 |----|----|----|
-| Version | Statement(s) | Discussion |
-| 0.9.9.26 | **color** *red*, *blue*, *green* -and- **color** ( *red*, *blue*, *green* ) | This form of the color statement was deprecated and should be replaced with “**color** **rgb** ( *red*, *blue*, *green* ) |
-| 0.9.9.45 | **decimal** *n* | The decimal statement was used to specify the maximum number of decimal digits to show when displaying a floating point number. In the re-write to support the display of very large and really small numbers in scientific notation this feature was removed. |
+| Версия | Оператор(ы) | Пояснение |
+| 0.9.9.26 | **color** *red*, *blue*, *green* -и- **color** ( *red*, *blue*, *green* ) | Эта форма оператора color объявлена устаревшей, и её следует заменить на “**color** **rgb** ( *red*, *blue*, *green* )” |
+| 0.9.9.45 | **decimal** *n* | Оператор decimal задавал максимальное число знаков после запятой при выводе дробного числа. При переработке, позволившей выводить очень большие и очень малые числа в экспоненциальной записи, эта возможность была удалена. |

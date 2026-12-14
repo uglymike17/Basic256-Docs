@@ -3,28 +3,32 @@ title: "Upper"
 sidebar_label: "Upper"
 ---
 
-### Upper
+## Upper (Функция)
 
-#### Формат:
+### Формат
 
-**upper**( строка )
+**upper** ( [строковое_выражение](./stringexpressions.md) )
 
-#### Описание:
+возвращает [строковое_выражение](./stringexpressions.md)
 
-Возвращает строку, в которой все строчные буквы, в переменной (или константе), заданной параметром *строка*, заменены на прописные.
+### Описание
 
-#### Смотри также:
+Возвращает [строковое_выражение](./stringexpressions.md), в котором все буквы преобразованы в заглавные.
 
-[Lower](./lower.md)
+### Пример
 
-#### Пример:
+    print upper("BlUe!")
 
-    print upper("ПРИвет!")
+выведет
 
-Будет напечатано
+    BLUE!
 
-    ПРИВЕТ!
+### См. также
 
-#### Впервые в версии:
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
-0.9.5e
+### История
+
+|        |                |
+|--------|----------------|
+| 0.9.5e | Новое в этой версии |

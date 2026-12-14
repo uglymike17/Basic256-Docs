@@ -3,23 +3,23 @@ title: "Printercancel"
 sidebar_label: "Printercancel"
 ---
 
-## PrinterCancel (Statement)
+## PrinterCancel (Оператор)
 
-### Format
+### Формат
 
 **printercancel**\
 **printer cancel**
 
-### Description
+### Описание
 
-Cancels the current print document started with [printeron](../en/printeron.md). Graphics statements will return to drawing on the graphics area.
+Отменяет текущий документ печати, начатый оператором [printeron](./printeron.md). Графические операторы снова рисуют в области графики.
 
-### See Also
+### См. также
 
-[Printercancel](../en/printercancel.md), [Printeroff](../en/printeroff.md), [Printeron](../en/printeron.md), [Printerpage](../en/printerpage.md)
+[Printercancel](./printercancel.md), [Printeroff](./printeroff.md), [Printeron](./printeron.md), [Printerpage](./printerpage.md)
 
-### History
+### История
 
 |          |                |
 |----------|----------------|
-| 0.9.9.70 | New To Version |
+| 0.9.9.70 | Новое в этой версии |

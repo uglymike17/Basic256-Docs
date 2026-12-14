@@ -3,34 +3,34 @@ title: "SoundVolume"
 sidebar_label: "SoundVolume"
 ---
 
-## SoundVolume (Statement)
+## SoundVolume (Оператор)
 
-### Format
+### Формат
 
-**soundvolume** *player#*, *volume*\
-**soundvolume** *resource*, *volume*
+**soundvolume** *номер_плеера*, *громкость*\
+**soundvolume** *ресурс*, *громкость*
 
-### Description
+### Описание
 
-Sets the volume of an individual sound, without affecting other sounds or the master [Volume](../en/volume.md). *volume* ranges from 0 (silent) to 10 (full volume); values outside that range are clamped.
+Задаёт громкость отдельного звука, не затрагивая другие звуки и общую громкость [Volume](./volume.md). *громкость* — от 0 (тишина) до 10 (полная громкость); значения вне этого диапазона ограничиваются.
 
-- **soundvolume** *player#*, *volume* — sets the volume of a specific sound instance, where *player#* is the integer id returned by [SoundPlayer](../en/soundplayer.md).
-- **soundvolume** *resource*, *volume* — sets the default volume for a resource loaded with [SoundLoad](../en/soundload.md); every future play of that resource starts at this volume. If no resource with that handle is loaded, ERROR_SOUNDRESOURCE is thrown.
+- **soundvolume** *номер_плеера*, *громкость* — задаёт громкость конкретного экземпляра звука; *номер_плеера* — целый идентификатор, который возвращает [SoundPlayer](./soundplayer.md).
+- **soundvolume** *ресурс*, *громкость* — задаёт громкость по умолчанию для ресурса, загруженного через [SoundLoad](./soundload.md); каждое последующее воспроизведение этого ресурса начинается с этой громкостью. Если ресурс с таким дескриптором не загружен, возникает ошибка ERROR_SOUNDRESOURCE.
 
-### Example
+### Пример
 
     quiet$ = soundload("bounce.mp3")
-    soundvolume quiet$, 3      # future plays of this resource are quiet
+    soundvolume quiet$, 3      # последующие воспроизведения этого ресурса тихие
     soundplay quiet$
 
     music = soundplayer("song.mp3")
     soundplay music
-    soundvolume music, 8       # just this instance
+    soundvolume music, 8       # только этот экземпляр
 
-### See Also
+### См. также
 
-[Sound](../en/sound.md), [SoundLoad](../en/soundload.md), [SoundPlay](../en/soundplay.md), [SoundPlayer](../en/soundplayer.md), [Volume](../en/volume.md)
+[Sound](./sound.md), [SoundLoad](./soundload.md), [SoundPlay](./soundplay.md), [SoundPlayer](./soundplayer.md), [Volume](./volume.md)
 
-### Availability
+### Доступность
 
-BASIC-256 2.0 and later. Documented from the [BASIC-256 v2.1 continuation project](https://github.com/uglymike17/basic256).
+BASIC-256 2.0 и новее. Описано по [проекту продолжения BASIC-256 v2.1](https://github.com/uglymike17/basic256).

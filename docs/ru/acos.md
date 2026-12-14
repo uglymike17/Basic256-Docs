@@ -3,16 +3,18 @@ title: "Acos"
 sidebar_label: "Acos"
 ---
 
-### Acos
+## Acos (Функция)
 
-#### Формат:
+### Формат
 
-**acos**( выражение )
+**acos** ( [числовое_выражение](./numericexpressions.md) )
 
-#### Описание:
+возвращает [дробное_выражение](./floatexpressions.md)
 
-Вычисляет арккосинус выражения. Углы выражены в радианах (0 to 2pi).
+### Описание
 
-#### Смотри также:
+Вычисляет арккосинус [выражения](./expressions.md). Углы выражаются в радианах (от 0 до 2pi).
 
-[Asin](./asin.md), [Atan](./atan.md), [Cos](./cos.md), [Degrees](./degrees.md), [Radians](./radians.md), [Sin](./sin.md), [Tan](./tan.md)
+### См. также
+
+[Abs](./abs.md), [Acos](./acos.md), [Asin](./asin.md), [Atan](./atan.md), [Ceil](./ceil.md), [Cos](./cos.md), [Degrees](./degrees.md), [Exp](./exp.md), [Float](./float.md), [Floor](./floor.md), [Int](./int.md), [IsNumeric](./isnumeric.md), [Log](./log.md), [Log10](./log10.md), [Radians](./radians.md), [Rand](./rand.md), [Round](./round.md), [Seed](./seed.md), [Sin](./sin.md), [Sqr](./sqr.md), [Tan](./tan.md)

@@ -3,25 +3,31 @@ title: "Clickx"
 sidebar_label: "Clickx"
 ---
 
-### Clickx
+## Clickx (Функция)
 
-#### Формат:
+### Формат
 
 **clickx**\
-**clickx**()
+**clickx** ( )
 
-#### Описание:
+возвращает [целое_выражение](./integerexpressions.md)
 
-Возвращает координату x указателя мыши над окном графического вывода в момент последнего нажатия на кнопку мыши.
+### Описание
 
-#### Смотри также:
+Возвращает координату x указателя мыши над окном вывода графики в момент последнего щелчка кнопкой мыши.
 
-[Clickclear](./clickclear.md), [Clickb](./clickb.md), [Clicky](./clicky.md), [Mouseb](./mouseb.md), [Mousex](./mousex.md), [Mousey](./mousey.md)
+Положение измеряется в пикселях, если не задано окно [Window](./window.md); в этом случае — в единицах этого окна. Чтобы узнать, был ли вообще щелчок, используйте [ClickB](./clickb.md).
 
-#### Пример:
+### Пример
 
-Смотри пример программы с использованием [Clickb](./clickb.md).
+См. пример программы на странице [Clickb](./clickb.md).
 
-#### Впервые в версии:
+### См. также
 
-0.9.4d
+[Clickb](./clickb.md), [Clickclear](./clickclear.md), [Clickx](./clickx.md), [Clicky](./clicky.md), [Mouseb](./mouseb.md), [Mousex](./mousex.md), [Mousey](./mousey.md), [Window](./window.md)
+
+### История
+
+|        |                |
+|--------|----------------|
+| 0.9.4d | Новое в этой версии |

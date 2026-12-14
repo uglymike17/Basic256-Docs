@@ -3,23 +3,23 @@ title: "Explode"
 sidebar_label: "Explode"
 ---
 
-## Explode (Function)
+## Explode (Функция)
 
-### Format
+### Формат
 
-variable = **explode** ( [string_expression](../en/stringexpressions.md) , [delimiter_expression](../en/stringexpressions.md) )\
-variable = **explode** ( [string_expression](../en/stringexpressions.md) , [delimiter_expression](../en/stringexpressions.md) , [boolean_expression](../en/booleanexpressions.md) )\
-returns a [list](../en/lists.md) of strings. Typically this function is used to create an array.
+переменная = **explode** ( [строковое_выражение](./stringexpressions.md) , [выражение_разделитель](./stringexpressions.md) )\
+переменная = **explode** ( [строковое_выражение](./stringexpressions.md) , [выражение_разделитель](./stringexpressions.md) , [логическое_выражение](./booleanexpressions.md) )\
+возвращает [список](./lists.md) строк. Обычно эта функция используется для создания массива.
 
-### Description
+### Описание
 
-Splits up the [string_expression](../en/stringexpressions.md) into substrings wherever the [delimiter_expression](../en/stringexpressions.md) occurs.
+Разбивает [строковое_выражение](./stringexpressions.md) на подстроки везде, где встречается [выражение_разделитель](./stringexpressions.md).
 
-You may also specify an optional Boolean value to specify that the search will treat upper and lower case letters the same.
+Можно также указать необязательное логическое значение, означающее, что при поиске заглавные и строчные буквы не различаются.
 
-### Example
+### Пример
 
-    # explode on spaces
+    # разбить по пробелам
     a$ = "We all live in a yellow submarine."
     print a$
     w$ = explode(a$," ")
@@ -27,7 +27,7 @@ You may also specify an optional Boolean value to specify that the search will t
        print "w$["+t+"]=" + w$[t]
     next t
 
-    # explode on A or a
+    # разбить по A или a
     a$ = "klj;lkjalkjAlkj;"
     print a$
     w$ = explode(a$,"A",true)
@@ -35,7 +35,7 @@ You may also specify an optional Boolean value to specify that the search will t
        print "w$["+t+"]=" + w$[t]
     next t
 
-    # explode numbers on comma
+    # разбить числа по запятой
     a$="1,2,3,77,foo,9.987,6.45"
     print a$
     n = explode(a$,",")
@@ -43,7 +43,7 @@ You may also specify an optional Boolean value to specify that the search will t
        print "n["+t+"]=" + n[t]
     next t
 
-will display
+выведет
 
     We all live in a yellow submarine.
     w$[0]=We
@@ -66,13 +66,13 @@ will display
     n[5]=9.987
     n[6]=6.45
 
-### See Also
+### См. также
 
-[Asc](../en/asc.md), [Chr](../en/chr.md), [Count](../en/count.md), [Countx](../en/countx.md), [Explode](../en/explode.md), [Explodex](../en/explodex.md), [Implode](../en/implode.md), [Instr](../en/instr.md), [Instrx](../en/instrx.md), [Left](../en/left.md), [Length](../en/length.md), [Ljust](../en/ljust.md), [Lower](../en/lower.md), [LTrim](../en/ltrim.md), [MD5](../en/md5.md), [Mid](../en/mid.md), [Midx](../en/midx.md), [Replace](../en/replace.md), [Replacex](../en/replacex.md), [Right](../en/right.md), [Rjust](../en/rjust.md), [RTrim](../en/rtrim.md), [Serialize](../en/serialize.md), [String](../en/string.md), [Trim](../en/trim.md), [Unserialize](../en/unserialize.md), [Upper](../en/upper.md), [Zfill](../en/zfill.md)
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
 
-### History
+### История
 
 |            |                                                          |
 |------------|----------------------------------------------------------|
-| 0.9.6.55   | New to Version                                           |
-| 1.99.99.55 | now allow explode to be used anywhere a list may be used |
+| 0.9.6.55   | Новое в этой версии |
+| 1.99.99.55 | explode теперь можно использовать везде, где допустим список |

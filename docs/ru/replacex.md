@@ -3,31 +3,39 @@ title: "Replacex"
 sidebar_label: "Replacex"
 ---
 
-### Replacex
+## Replacex (Функция)
 
-#### Формат:
+### Формат
 
-**replace**x( строка, рег_выражение, на\_что_меняем )
+**replacex** ( [строковое_выражение_где_искать](./stringexpressions.md) , [регулярное_выражение](./regularexpressions.md) , [строковое_выражение](./stringexpressions.md) )
 
-#### Описание:
+возвращает [строковое_выражение](./stringexpressions.md)
 
-Возвращает новую строку, где все вхождения в *строку*, согласно регулярному выражению *рег_выражение*, заменены на подстроку *на\_что_меняем*.
+### Описание
 
-#### Смотри также:
+Возвращает новую строку, в которой все подстроки строки [строковое_выражение_где_искать](./stringexpressions.md), совпадающие с [регулярным_выражением](./regularexpressions.md), заменены на [строковое_выражение](./stringexpressions.md).
 
-[Replace](./replace.md)
+### Пример
 
-#### Пример:
+    a$ = "Ouvi bossa e saí da fossa"
+    print Replacex(a$,"bossa","sopa")
+    print Replacex(a$, "[bf]ossa", "sopa")
 
-    a$ = "В лесу родилась елочка, в лесу она росла."
-    print Replacex(a$,"ле.*у","горах")
-    print Replacex(a$,"[Ее]лочка","белочка")
+выведет
 
-Будет напечатано
+    Ouvi sopa e saí da fossa
+    Ouvi sopa e saí da sopa
 
-    В горах она росла.
-    В лесу родилась белочка, в лесу она росла.
+### Примечания
 
-#### Впервые в версии:
+По умолчанию регулярные выражения «жадные». Это поведение можно изменить оператором [RegexMinimal](./regexminimal.md).
 
-0.9.6.55
+### См. также
+
+[Asc](./asc.md), [Chr](./chr.md), [Count](./count.md), [Countx](./countx.md), [Explode](./explode.md), [Explodex](./explodex.md), [Implode](./implode.md), [Instr](./instr.md), [Instrx](./instrx.md), [Left](./left.md), [Length](./length.md), [Ljust](./ljust.md), [Lower](./lower.md), [LTrim](./ltrim.md), [MD5](./md5.md), [Mid](./mid.md), [Midx](./midx.md), [Replace](./replace.md), [Replacex](./replacex.md), [Right](./right.md), [Rjust](./rjust.md), [RTrim](./rtrim.md), [Serialize](./serialize.md), [String](./string.md), [Trim](./trim.md), [Unserialize](./unserialize.md), [Upper](./upper.md), [Zfill](./zfill.md)
+
+### История
+
+|          |                |
+|----------|----------------|
+| 0.9.6.56 | Новое в этой версии |

@@ -3,26 +3,30 @@ title: "Netread"
 sidebar_label: "Netread"
 ---
 
-### NetRead
+## NetRead (Функция)
 
-#### Формат:
+### Формат
 
 **netread**\
-**netread**( )\
-**netread**( номер\_сокета )
+**netread** ( )\
+**netread** ( [номер_сетевого_сокета](./integerexpressions.md) )
 
-#### Описание:
+возвращает [строковое_выражение](./stringexpressions.md)
 
-Читает данные из сетевого соединения и возвращает их в виде строки. Эта функция ждет, пока происходит получение данных. Если *номер\_сокета*, используется нулевой (0) номер.
+### Описание
 
-#### Смотри также:
+Читает данные из указанного сетевого подключения и возвращает их строкой. Функция ждёт, пока данные не будут получены. Если [номер_сетевого_сокета](./integerexpressions.md) не указан, используется сокет номер ноль (0).
 
-[NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetConnect](./netconnect.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetWrite](./netwrite.md)
+### Пример
 
-#### Пример:
+См. пример использования на странице [NetConnect](./netconnect.md).
 
-Пример использования смотри на странице [NetConnect](./netconnect.md).
+### См. также
 
-#### Впервые в версии:
+[Freenet](./freenet.md), [NetAddress](./netaddress.md), [NetClose](./netclose.md), [NetConnect](./netconnect.md), [NetData](./netdata.md), [NetListen](./netlisten.md), [NetRead](./netread.md), [NetWrite](./netwrite.md)
 
-0.9.6.31
+### История
+
+|          |                |
+|----------|----------------|
+| 0.9.6.31 | Новое в этой версии |

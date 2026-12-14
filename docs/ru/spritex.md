@@ -3,20 +3,24 @@ title: "Spritex"
 sidebar_label: "Spritex"
 ---
 
-### Spritex
+## Spritex (Функция)
 
-#### Формат:
+### Формат
 
-**spritex**( номер\_спрайта )
+**spritex** ( *номер_спрайта* )
 
-#### Описание:
+возвращает [целое_выражение](./integerexpressions.md)
+
+### Описание
 
 Возвращает координату x центра загруженного спрайта.
 
-#### Смотри также:
+### См. также
 
-[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteplace](./spriteplace.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritey](./spritey.md)
+[Spritecollide](./spritecollide.md), [Spritedim](./spritedim.md), [Spriteh](./spriteh.md), [Spritehide](./spritehide.md), [Spriteload](./spriteload.md), [Spritemove](./spritemove.md), [Spriteo](./spriteo.md), [Spritepoly](./spritepoly.md), [Spriteplace](./spriteplace.md), [Spriter](./spriter.md), [Sprites](./sprites.md), [Spriteshow](./spriteshow.md), [Spriteslice](./spriteslice.md), [Spritetext](./spritetext.md), [Spritev](./spritev.md), [Spritew](./spritew.md), [Spritex](./spritex.md), [Spritey](./spritey.md)
 
-#### Впервые в версии:
+### История
 
-0.9.6n
+|        |                |
+|--------|----------------|
+| 0.9.6n | Новое в этой версии |

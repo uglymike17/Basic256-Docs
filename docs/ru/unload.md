@@ -3,24 +3,24 @@ title: "Unload"
 sidebar_label: "Unload"
 ---
 
-## Unload (statement)
+## Unload (Оператор)
 
-### Format
+### Формат
 
-**unload** [internal_image_identifier](../en/stringexpressions.md)\
-**unload** [internal_sound_identifier](../en/stringexpressions.md)
+**unload** [внутренний_идентификатор_изображения](./stringexpressions.md)\
+**unload** [внутренний_идентификатор_звука](./stringexpressions.md)
 
-### Description
+### Описание
 
-Releases the internal storage for a loaded image or sound resource.
+Освобождает внутреннюю память, занятую загруженным изображением или звуковым ресурсом.
 
-### See Also
+### См. также
 
-ImageAutoCrop, ImageCentered, [ImageCopy](../en/imagecopy.md), ImageCrop, [ImageDraw](../en/imagedraw.md), ImageFlip, [ImageHeight](../en/imageheight.md), [ImageLoad](../en/imageload.md), ImageNew, ImagePixel, [ImageResize](../en/imageresize.md), ImageRotate, ImageSetPixel, ImageSmooth, ImageTransformed, [ImageWidth](../en/imagewidth.md), [Unload](../en/unload.md)
-SoundLength, SoundLoad, SoundPause, SoundPlay, SoundPosition, SoundResume, SoundSeek, SoundState, SoundStop, SoundVolume, SoundWait, [Unload](../en/unload.md)
+ImageAutoCrop, ImageCentered, [ImageCopy](./imagecopy.md), ImageCrop, [ImageDraw](./imagedraw.md), ImageFlip, [ImageHeight](./imageheight.md), [ImageLoad](./imageload.md), ImageNew, ImagePixel, [ImageResize](./imageresize.md), ImageRotate, ImageSetPixel, ImageSmooth, ImageTransformed, [ImageWidth](./imagewidth.md), [Unload](./unload.md)
+SoundLength, SoundLoad, SoundPause, SoundPlay, SoundPosition, SoundResume, SoundSeek, SoundState, SoundStop, SoundVolume, SoundWait, [Unload](./unload.md)
 
-### History
+### История
 
 |      |                |
 |------|----------------|
-| 1.99 | New to Version |
+| 1.99 | Новое в этой версии |

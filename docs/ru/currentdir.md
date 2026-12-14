@@ -3,21 +3,25 @@ title: "Currentdir"
 sidebar_label: "Currentdir"
 ---
 
-### Currentdir
+## Currentdir (Функция)
 
-#### Формат:
+### Формат
 
 **currentdir**\
-**currentdir**( )
+**currentdir** ( )
 
-#### Описание:
+возвращает [строковое_выражение](./stringexpressions.md)
 
-Возвращает полный путь к рабочему каталогу программы BASIC-256. Для всех систем (включая Windows<sup>tm</sup>) прямой слеш (/) используется для разделения имен каталогов в полном пути.
+### Описание
 
-#### Смотри также:
+Возвращает полный путь к текущему каталогу BASIC-256. Во всех системах (включая Windows) папки в полном пути разделяются прямой косой чертой (/).
 
-[Changedir](./changedir.md), [Close](./close.md), [Eof](./eof.md), [Exists](./exists.md), [Kill](./kill.md), [Open](./open.md), [Read](./read.md), [Readline](./readline.md), [Reset](./reset.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writeline](./writeline.md)
+### См. также
 
-#### Впервые в версии:
+[Changedir](./changedir.md), [Close](./close.md), [Currentdir](./currentdir.md), [Dir](./dir.md), [Eof](./eof.md), [Exists](./exists.md), [Freefile](./freefile.md), [Kill](./kill.md), [mkdir](./mkdir.md), [Open](./open.md), [Openb](./open.md), [OpenFileDialog](./opensavefiledialog.md), [OpenSerial](./openserial.md), [Read](./read.md), [Readbyte](./readbyte.md), [Readline](./readline.md), [Reset](./reset.md), [SaveFileDialog](./opensavefiledialog.md), [Seek](./seek.md), [Size](./size.md), [Write](./write.md), [Writebyte](./writebyte.md), [Writeline](./writeline.md)
 
-0.9.6r
+### История
+
+|        |                |
+|--------|----------------|
+| 0.9.6r | Новое в этой версии |
